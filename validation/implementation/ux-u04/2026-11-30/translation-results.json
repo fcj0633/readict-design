@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "点词不自动翻译",
+    "真实原句译文与原文同模块",
+    "译文返回不移动锚点",
+    "持久化仍关闭",
+    "选择短语不自动翻译",
+    "选区译文不移动锚点",
+    "选区卡片没有词典或收藏",
+    "仅两次主动翻译请求"
+  ],
+  "requests": 2,
+  "translations": [
+    {
+      "kind": "WORD_SENTENCE",
+      "cacheHit": false,
+      "provider": "qwen",
+      "model": "qwen-mt-flash"
+    },
+    {
+      "kind": "PASSAGE",
+      "cacheHit": false,
+      "provider": "qwen",
+      "model": "qwen-mt-flash"
+    }
+  ]
+}
