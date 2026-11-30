@@ -45,3 +45,5 @@
 - [M06 实施与验证记录](../../validation/implementation/m06/2026-11-25-local/README.md)：收藏、三态卡片、快照、删书保留与回原文；V9 仅测试库，开发库迁移待单独批准。
 
 - [UX-U03 正式前端融合本机实施与验证](../../validation/implementation/ux-u03/2026-11-28/README.md)：真实业务适配、共享设置与句子锚点修复，最终视觉待人工确认。
+
+- [M07 本机开发环境应用记录](../../validation/implementation/m07/2026-11-30-dev/README.md)：用户另行授权后readict_dev迁移V11、启用即时翻译，持久化关闭；原数据数量与前后端就绪检查通过。
