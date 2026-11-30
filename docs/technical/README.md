@@ -53,3 +53,5 @@
 - [UX-U04 词性展示与间距修正](../../validation/implementation/ux-u04/2026-11-30-pos-fix/README.md)：简化词性后缀、去除附加信息与未知横杠、收紧间距；86项前端测试及真实查词/收藏预览，待用户视觉评审。
 
 - [UX-U04 去除词性与释义空白](../../validation/implementation/ux-u04/2026-11-30-no-gap/README.md)：按后续反馈取消固定词性列和额外间距，真实页面回归，待用户视觉评审。
+
+- [UX-U04 释义排版最终记录](../../validation/implementation/ux-u04/2026-11-30-final/README.md)：经两轮预览选择逐条词性、无编号Grid排版，并按用户要求删除外发说明后提交；86项测试及真实词条、收藏详情回归。
