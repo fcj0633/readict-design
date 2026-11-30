@@ -49,3 +49,5 @@
 - [M07 本机开发环境应用记录](../../validation/implementation/m07/2026-11-30-dev/README.md)：用户另行授权后readict_dev迁移V11、启用即时翻译，持久化关闭；原数据数量与前后端就绪检查通过。
 
 - [UX-U04 查词与翻译卡片视觉优化](../../validation/implementation/ux-u04/2026-11-30/README.md)：正式前端字号、层级、紧凑操作、原文译文模块与稳定定位；真实开发页面及两次翻译预览，待用户视觉评审。
+
+- [UX-U04 词性展示与间距修正](../../validation/implementation/ux-u04/2026-11-30-pos-fix/README.md)：简化词性后缀、去除附加信息与未知横杠、收紧间距；86项前端测试及真实查词/收藏预览，待用户视觉评审。

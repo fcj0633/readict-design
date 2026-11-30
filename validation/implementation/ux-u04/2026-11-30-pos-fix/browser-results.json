@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "I default无内部编码或附加信息",
+    "I default44px列8px间距不拆行",
+    "I expanded无内部编码或附加信息",
+    "I expanded44px列8px间距不拆行",
+    "maybe default无内部编码或附加信息",
+    "maybe default44px列8px间距不拆行",
+    "maybe expanded无内部编码或附加信息",
+    "maybe expanded44px列8px间距不拆行",
+    "run default无内部编码或附加信息",
+    "run default44px列8px间距不拆行",
+    "run expanded无内部编码或附加信息",
+    "run expanded44px列8px间距不拆行",
+    "something default无内部编码或附加信息",
+    "something default44px列8px间距不拆行",
+    "something expanded无内部编码或附加信息",
+    "something expanded44px列8px间距不拆行",
+    "play 390无内部编码或附加信息",
+    "play 39044px列8px间距不拆行",
+    "收藏列表词性简洁",
+    "收藏详情词性简洁",
+    "零翻译调用",
+    "正常版本化接口恢复原阅读位置"
+  ],
+  "translationRequests": 0
+}
