@@ -1,0 +1,630 @@
+[
+  {
+    "sample_id": "S01",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "三项动作完整，表达自然。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S01",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "三项动作完整，口语表达自然。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S01",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "动作、否定及先后完整。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S02",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "到站前已离开的先后关系明确。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S02",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "末班车及完成先后完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S02",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "末班车、到站与离开先后准确。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S03",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "两处非确定性均保留；后一分句稍冗余。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S03",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "比较与似乎未变完整，中文自然。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S03",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "记忆比较与非确定性完整。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S04",
+    "option": "A",
+    "accuracy": 4,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [
+      "hallucination"
+    ],
+    "note": "原文未指定一排，轻微增加空间细节；归还原书架关系仍清楚。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S04",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "回到原先发现此书的书架，关系明确。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S04",
+    "option": "C",
+    "accuracy": 3,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "省略找到它中的宾语，使关系变为找到书架，而非原先在该处找到书。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S05",
+    "option": "A",
+    "accuracy": 4,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "无尝试道歉被简化为没说一句道歉，弱化了尝试这一细节；转折正确。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S05",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "无努力道歉语义准确，中文稍直译。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S05",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "not/but及没有尝试道歉完整自然。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S06",
+    "option": "A",
+    "accuracy": 3,
+    "fluency": 5,
+    "critical": true,
+    "error_tags": [
+      "hallucination"
+    ],
+    "note": "不比我了解更多被加强为双方一无所知；原文不说明我毫无了解，新增重要知识状态。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S06",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "误认、实际访客及了解程度比较均准确。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S06",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "语义完整，误认为主人的中文略生硬。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S07",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "即使条件及不加质疑的否定逻辑完整。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S07",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "证据不足仍为假设，结论关系准确。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S07",
+    "option": "C",
+    "accuracy": 4,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "idiom"
+    ],
+    "note": "毫无疑问地接受略偏确信程度，弱于不加质疑的审查含义；逻辑未翻反。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S08",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "因果、两度推迟和周末前期限完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S08",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "插入原因拆解清楚，强制期限完整。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S08",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "原因、次数、必须作出决定均准确。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S09",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "越仔细越不确定及两种解释保留。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S09",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "不确定仍管辖原因命题；并未断言政策有效，但中文嵌套较生硬。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S09",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "因果归属的不确定性和比较完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S10",
+    "option": "A",
+    "accuracy": 3,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "tone",
+      "hallucination"
+    ],
+    "note": "保留石与水却增加沉寂下来，改变落石扰动的开放意象；未新增具体人物行动。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S10",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "石块、静水、两人之间的意象完整简洁。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S10",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 3,
+    "critical": false,
+    "error_tags": [],
+    "note": "意象与关系完整，但像石头掉进了静止的水中一样结构明显直译。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S11",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "拟人与仿佛完整自然。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S11",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "拟人、接近门口及似乎完整。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S11",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "拟人意象及动作自然完整。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S12",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "薄帘、怒意与几乎遮不住的关系清楚。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S12",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "面纱及勉强遮掩为合法等义表达。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S12",
+    "option": "C",
+    "accuracy": 4,
+    "fluency": 3,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "后句未明确帘幕后面的遮掩关系，几乎没有掩饰的中文生硬；主旨仍可理解。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S13",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "岁月与怨恨转折正确，软化判断稍直译。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S13",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "两处岁月的作用及未变温和完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S13",
+    "option": "C",
+    "accuracy": 2,
+    "fluency": 3,
+    "critical": true,
+    "error_tags": [
+      "role",
+      "logic"
+    ],
+    "note": "they指岁月，却译为他们，引入未出现的人物作后半句主体，破坏核心转折的施动者。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S14",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "习语、说话人及两段引语完整。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S14",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "习语处理自然，对话标点流畅。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S14",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "习语准确；引语后多余空格和句式稍影响流畅，但不是格式异常输出。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S15",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "不指望、汤姆回答、空椅子完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S15",
+    "option": "B",
+    "accuracy": 4,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "不敢指望语气可接受；回答弱化为一边说，少了回应语境。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S15",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 3,
+    "critical": false,
+    "error_tags": [],
+    "note": "关键语义完整，看着空椅子后置且搭配空格，明显直译。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S16",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "保留她的解读，未变为他明确同意。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S16",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "沉默被她当作同意，主体准确。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S16",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "解读与真实同意的区别保留。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S17",
+    "option": "A",
+    "accuracy": 3,
+    "fluency": 5,
+    "critical": true,
+    "error_tags": [
+      "logic"
+    ],
+    "note": "as同时发生被灯光随即熄灭改成说话后熄灯；改变台词作为停电反应的时间逻辑。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S17",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "熄灯时低声说话及可被理解为反讽的措辞均保留。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S17",
+    "option": "C",
+    "accuracy": 4,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "tone"
+    ],
+    "note": "喃喃自语比嘟囔更弱；并置仍可表达同时，未强行判反讽错误。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S18",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "早知道与绝不会保留过去反事实。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S18",
+    "option": "B",
+    "accuracy": 4,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "保留假设但缺少当时或早知道，过去反事实时间弱化为一般条件，并未译为已知事实。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S18",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "当时的虚拟条件及绝不答应完整。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S19",
+    "option": "A",
+    "accuracy": 4,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [
+      "omission"
+    ],
+    "note": "保留直到才；发言未明确说完，判断糟糕弱于明确误判。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S19",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "证人说完及严重误判完整；有多么严重地失当略生硬。",
+    "provider": "hunyuan"
+  },
+  {
+    "sample_id": "S19",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 4,
+    "critical": false,
+    "error_tags": [],
+    "note": "关键先后及误判完整；有多么严重失误搭配不够自然。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S20",
+    "option": "A",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "两人均不满意；妹妹是未定年龄的合法译法。",
+    "provider": "alimt"
+  },
+  {
+    "sample_id": "S20",
+    "option": "B",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "也是如此清楚承接不满意；未把双重否定翻反。",
+    "provider": "qwen"
+  },
+  {
+    "sample_id": "S20",
+    "option": "C",
+    "accuracy": 5,
+    "fluency": 5,
+    "critical": false,
+    "error_tags": [],
+    "note": "anything but与neither逻辑完整，妹妹合法。",
+    "provider": "hunyuan"
+  }
+]

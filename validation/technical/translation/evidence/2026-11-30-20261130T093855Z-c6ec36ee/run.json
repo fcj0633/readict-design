@@ -1,0 +1,43 @@
+{
+  "run_id": "20261130T093855Z-c6ec36ee",
+  "created_utc": "2026-11-30T09:38:55.087881+00:00",
+  "samples_sha256": "c6ec36ee3512383a90607a9e5f773f197b9534ee8d18937d596cb001f6f28002",
+  "python": "3.10.8",
+  "packages": {
+    "requests": "2.33.1",
+    "alibabacloud_alimt20181012": "1.5.2",
+    "alibabacloud-tea-openapi": "0.4.8",
+    "alibabacloud-tea-util": "0.3.15"
+  },
+  "network": "local Windows, direct process, no environment proxy",
+  "timeouts_seconds": [
+    3,
+    15
+  ],
+  "call_limit": 75,
+  "budget_cap_cny": 5,
+  "reserve_per_attempt_cny": 0.05,
+  "prices_checked": "2026-11-30",
+  "catalog_prices": {
+    "alimt": {
+      "chars": 50
+    },
+    "qwen": {
+      "input": 0.7,
+      "output": 1.95
+    },
+    "hunyuan": {
+      "input": 0.5,
+      "output": 2
+    }
+  },
+  "actual_charge_cny": null,
+  "actual_charge_note": "Not returned by translation APIs; account bill not available",
+  "protocols": {
+    "qwen": "chat",
+    "hunyuan": "translations",
+    "alimt": "alimt-v2-sdk"
+  },
+  "actual_requests_this_run": 64,
+  "task_requests_total": 64
+}

@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-11-30",
+  "currency": "CNY",
+  "unit": "per 1000000 billed units",
+  "alimt": {
+    "region": "Hangzhou public endpoint",
+    "chars": 50,
+    "source": "https://help.aliyun.com/zh/machine-translation/product-overview/pricing-of-machine-translation-general-purpose-edition"
+  },
+  "qwen": {
+    "region": "Beijing",
+    "input": 0.7,
+    "output": 1.95,
+    "source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+  },
+  "hunyuan": {
+    "region": "Guangzhou",
+    "input": 0.5,
+    "output": 2,
+    "source": "https://cloud.tencent.com/document/product/1823/130055"
+  },
+  "actual_charge_cny": null,
+  "free_credit_used": null,
+  "note": "Catalog only, not an invoice. Alimt second smoke usage was not captured due to string parsing bug; preserved as null. No bill-access request was sent."
+}

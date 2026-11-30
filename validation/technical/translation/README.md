@@ -1,6 +1,8 @@
 # M07 翻译组件选型：真实 API 技术验证设计
 
-- 版本：0.1；日期：2026-11-30；状态：待执行，未形成选型结论。
+- 设计基线：0.1；日期：2026-11-30。原设计内容保留，实际执行结果见 [M07-V01 报告](REPORT.md) 及其独立证据目录；不代表正式 M07 已实现或选型已获批准。
+
+> 2026-11-30 执行更正：原默认端点 `alimt.cn-hangzhou.aliyuncs.com` 无法解析，已依据[官方 SDK 示例](https://help.aliyun.com/zh/machine-translation/developer-reference/java-sdk)更正为 `mt.cn-hangzhou.aliyuncs.com`，首次失败证据保留。本轮用户明确取消人工复核，采用 Codex 匿名单一 AI 评分，覆盖下文第7节的人工复核安排；不能视为独立人工评价。实现和复现入口见文末第12节。
 - 独立验证任务：M07-V01（选型验证），不是 M07 正式功能实现，不替代最终 M07-01～05。
 - 输入基线：readict-design 9c21179f83a2084dc8d006a71761303d0a47a88b；[模块计划 M07](../../../docs/technical/implementation/Readict-V1.1-模块化开发计划.md#m07-腾讯云主动翻译)、[系统设计第10章](../../../docs/technical/architecture/Readict-V1.1-系统技术设计.md#10-主动异步翻译)、[CR-0006](../../../docs/requirements/changes/CR-0006-查词卡片与单词收藏规则调整.md)。
 - 用户已报告阿里云机器翻译、百炼、腾讯云 TokenHub 的环境变量配置完成；此前千问 PowerShell 请求出现 HTTPS 基础连接关闭。凭据存在不等于实际授权或连通性通过，本次文档不读取密钥、不执行真实调用。
@@ -59,7 +61,7 @@ $python = ".\.artifacts\venv\Scripts\python.exe"
 | BAILIAN_BASE_URL | 百炼兼容模式 base URL | 必需，与 Key 的地域/工作空间一致，不含 chat/completions |
 | TOKENHUB_API_KEY | TokenHub Bearer 鉴权 | 必需 |
 | TOKENHUB_BASE_URL | TokenHub base URL | 必需，不含 api/translations |
-| ALIMT_ENDPOINT | 可选，阿里机器翻译地域端点 | 未设置采用官方开放门户核对的公共端点 alimt.cn-hangzhou.aliyuncs.com |
+| ALIMT_ENDPOINT | 可选，阿里机器翻译地域端点 | 未设置采用已实测的官方公共端点 mt.cn-hangzhou.aliyuncs.com |
 
 不重新申请 Key；通过已配置环境变量读取。不要使用 Get-ChildItem Env: 全量打印、curl verbose（可能泄露 Authorization）、将秘密作为 CLI 参数或交给 AI 聊天。只输出 SET/MISSING，读取时校验非空且无首尾空白（提示修正，不擅自改密钥）。Windows 新进程才读取新设置，若 PowerShell 中存在但 Codex 进程读不到，重启对应进程。
 
@@ -100,7 +102,7 @@ from alibabacloud_tea_util import models as util
 config = openapi.Config(
     access_key_id=os.environ["ALIBABA_CLOUD_ACCESS_KEY_ID"],
     access_key_secret=os.environ["ALIBABA_CLOUD_ACCESS_KEY_SECRET"],
-    endpoint=os.getenv("ALIMT_ENDPOINT", "alimt.cn-hangzhou.aliyuncs.com"),
+    endpoint=os.getenv("ALIMT_ENDPOINT", "mt.cn-hangzhou.aliyuncs.com"),
     protocol="https",
 )
 client = Client(config)  # 每个provider只创建一次，非每句重建
@@ -312,4 +314,31 @@ Test-NetConnection -ComputerName $apiHost -Port 443
 
 本轮不写正式翻译模块。选型完成后根据 CR-0006 修订 M07：阅读卡片主动翻译仅发送经校验的当前句；收藏详情若纳入主动翻译须基于用户拥有的附属例句 ID/真实快照，不恢复已清理的书籍定位字段；翻译保存只更新目标已有例句且防删除后复活，不自动追加或覆盖其他例句。是否保存译文、是否允许详情翻译以需求确认及供应商许可为准。下一步编写正式技术执行文档，统一 TranslationProvider、语言映射、超时、额度、缓存、异步 UI 与隐私说明，复用现有 Java/React/MySQL；只接入选定的一家。
 
-当前交付 README 与固定 samples.json，仅为验证设计。真实 API、评分、性能、费用和供应商许可尚未验证；用户已配置变量，但本会话无法访问其本机环境。执行者应直接使用本机环境运行，不让用户复制真实密钥到仓库/聊天。
+原设计提交时仅有 README 与固定 samples.json，尚无真实结果。2026-11-30 已完成独立执行；状态、失败与限制以 REPORT.md 为准。执行者应直接使用本机环境，不让用户复制真实密钥到仓库/聊天。
+
+## 12. 已实现的最小工具与复现
+
+`benchmark.py` 为持久化预算、串行调度、匿名材料及统计 CLI；`providers.py` 为三个真实适配器。无 Mock、付费裁判或测试框架。直接依赖锁在 requirements.txt，实际完整安装版本随证据归档。只支持 Windows 本机预算文件锁。
+
+~~~powershell
+# 在本目录，使用已配置的进程环境变量，不把密钥写入命令
+py -3 -m venv .artifacts/venv
+$python = ".\.artifacts\venv\Scripts\python.exe"
+& $python -m pip install -r requirements.txt
+& $python -m pip check
+& $python benchmark.py preflight
+# 以下会真实计费；本轮已经执行，不要为了看结果重复运行
+& $python benchmark.py smoke --providers alimt,qwen,hunyuan --then-run --live
+# run-id 使用上一命令实际输出；已有保留记录不会自动重发
+& $python benchmark.py blind --run <run-id>
+# 阅读 blind.json，写完整60条 ratings.json，再执行冻结和揭盲统计
+& $python benchmark.py summarize --run <run-id>
+~~~
+
+smoke 与正式轮用 `--then-run` 在同一进程复用客户端。恢复用 `run --run <run-id> --providers <标识> --live`；只恢复未预占的请求，不自动重发失败或中断未知请求。`--retry-smoke` 仅允许此前未成功的候选最多第二次 smoke，不能作为反复试用入口。`--hunyuan-protocol chat` 是手动选项，本轮没有使用，不能与专用协议混合比较。
+
+真实调用前核对目录价：脚本仅准入冻结执行日、北京 Qwen 和广州混元，其他日期或地域拒绝外呼，需先重新核价和更新 PRICES/PRICES_DATE。日期检查按 UTC，原始时间戳也为 UTC。全任务预算文件 `.artifacts/budget.json` 不应删除或重置以绕过75次限制。0.05元/次是本实验短句及输出上限下的保守预留，不是实际扣款。
+
+本轮正确的阿里响应 WordCount 类型是字符串；适配器同时保存原始数字字符串及解析整数。缺失值仍为 null。出现未核算缓存用量、计费字段缺失或配额错误时停止该候选后续调用。Qwen 未返回缓存字段不等于证实无缓存；只计算标准目录价，不将其视为账单。
+
+本机完整请求标识与独立匿名映射留在 `.artifacts/20261130T093855Z-c6ec36ee/`。证据目录只归档必要业务字段、原样译文、评分及统计，实际 request_id 替换为 SHA-256，不含密钥、工作空间主机、头部或签名。一次性安装、排障、归档脚本只在忽略目录，不提交。归档译文仅为本轮自编句子的组件选型证据，不授权第三方 EPUB 内容。

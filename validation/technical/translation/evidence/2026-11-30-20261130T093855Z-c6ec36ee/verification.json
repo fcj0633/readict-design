@@ -1,0 +1,33 @@
+{
+  "checked_utc": "2026-11-30T09:50:39.013203+00:00",
+  "python_compile": "passed: benchmark.py and providers.py",
+  "dependency_check": "passed: pip check, no broken requirements",
+  "offline_checks": [
+    "20 unique ordered samples and frozen SHA-256",
+    "64 attempt ledger entries completed; 60 unique formal provider/sample pairs",
+    "60 formal real outputs HTTP200, success, nonempty, exact original input",
+    "WordCount raw numeric strings match parsed ints, sum 1755",
+    "Returned token totals equal input plus output",
+    "60 anonymous ratings unchanged after unblinding; frozen hash matches",
+    "Independent P50/P95, critical count, accuracy and catalog cost recalculation",
+    "Archive checksums verified; request IDs replaced with SHA-256",
+    "No configured credential values or private workspace base URL in deliverables",
+    "run without --live refused before external call",
+    "Staged diff --check passed with per-command cr-at-eol; original CRLF evidence bytes preserved under repository * -text policy"
+  ],
+  "real_validation": {
+    "attempts": 64,
+    "successful_responses": 63,
+    "formal_outputs": 60,
+    "mock_outputs": 0
+  },
+  "not_tested": [
+    "production app integration",
+    "frontend build (unchanged)",
+    "PowerShell failure root cause",
+    "billing/credits",
+    "long-term SLA",
+    "Chat fallback",
+    "human review"
+  ]
+}

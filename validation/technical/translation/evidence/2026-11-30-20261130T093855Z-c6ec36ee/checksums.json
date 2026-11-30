@@ -1,0 +1,13 @@
+{
+  "attempt-ledger.json": "1c6e2f5cec8e055acb668f8cae4efecc939e8a1c9dd3f413bdc814a89101a09c",
+  "blind.json": "7bfd1c84d8125622b83341b7a6ef58978340a125e4e59b916b864dbd6883e739",
+  "installed-versions.json": "ee73db26f237e7b75ff8f9fdce117bfd7168308fc0db6b554f7695d3cb6e5369",
+  "price-snapshot.json": "43783cdc3e815e7a660e665a0efb20b8f688bc31a0134b3b5e55c5ff2638dbf9",
+  "ratings-unblinded.json": "545016cd11e68fe47c4bde67a11b80e8f68668b11a2419557cd3f625f7a53d27",
+  "ratings.json": "6fcb91f75455b9e4d445c72a19364cc84a4eb48cafacbcfe3b188bd85f0abe99",
+  "results.jsonl": "c554b9ff59722c3854db6bf1ee618fc1e1cfdee5343db1cc19370709883a4280",
+  "review-frozen.json": "bc71035a430b38c7d6b48e3360fea26028ab3c6f8fe9cc8d0a95f34111532fb3",
+  "run.json": "d7e6865f17b3bc30184c7b8a4190116309be01c915255d1915541688ae0ae82b",
+  "summary.json": "8bd87282d4b6f30a4f871015451335fbf53ed8cb1bca08978d5a9cf0d055b1a7",
+  "verification.json": "eb31ee9696c0cf21dbd03331ac08c4d5659e7aa717b16506bba4c7b76d364fe6"
+}
