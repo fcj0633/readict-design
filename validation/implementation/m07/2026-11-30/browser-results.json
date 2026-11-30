@@ -1,0 +1,92 @@
+{
+  "checks": [
+    "点击单词零翻译",
+    "查词仍发送真实请求",
+    "词典原句真实翻译",
+    "Escape关闭词典",
+    "选区不查词",
+    "选择不自动外呼",
+    "短语真实翻译",
+    "相邻块LF与准确边界",
+    "跨块选区真实翻译",
+    "同文本新键命中用户缓存",
+    "网络失败重用原key",
+    "关闭后迟到响应不恢复",
+    "没有运行时页面错误"
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "translationId": "54d28942-9da9-4c64-9222-f36e71c40f7b",
+        "sourceText": "The small boat reached the quiet harbor before sunset.",
+        "text": "小船在日落前抵达了宁静的港口。",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:25.001Z",
+        "cacheHit": true
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "translationId": "beda7c07-2813-4e50-a22f-786c6e116c43",
+        "sourceText": "quiet harbor",
+        "text": "宁静的港湾",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:26.033Z",
+        "cacheHit": true
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "translationId": "b88c77f6-ec23-4b1a-a43c-d30f931d031d",
+        "sourceText": "before sunset.\nBefore the final bell",
+        "text": "日落之前。\n在最后一声铃响之前",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:26.649Z",
+        "cacheHit": true
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "translationId": "beda7c07-2813-4e50-a22f-786c6e116c43",
+        "sourceText": "quiet harbor",
+        "text": "宁静的港湾",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:26.033Z",
+        "cacheHit": true
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "translationId": "beda7c07-2813-4e50-a22f-786c6e116c43",
+        "sourceText": "quiet harbor",
+        "text": "宁静的港湾",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:26.033Z",
+        "cacheHit": true
+      }
+    }
+  ],
+  "errors": [],
+  "translationRequests": 7,
+  "lookups": 1
+}

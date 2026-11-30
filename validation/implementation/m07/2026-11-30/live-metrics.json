@@ -1,0 +1,32 @@
+{
+  "provider": "qwen",
+  "model": "qwen-mt-flash",
+  "realExternalCalls": 5,
+  "javaSmokeCalls": 2,
+  "readerCalls": 3,
+  "readerProviderMetrics": [
+    {
+      "providerMs": 776,
+      "inputTokens": 42,
+      "outputTokens": 12
+    },
+    {
+      "providerMs": 208,
+      "inputTokens": 34,
+      "outputTokens": 4
+    },
+    {
+      "providerMs": 235,
+      "inputTokens": 39,
+      "outputTokens": 10
+    }
+  ],
+  "readerServerRequestMs": [
+    878,
+    261,
+    283
+  ],
+  "actualCharge": null,
+  "postBudgetFinalServerProviderCalls": 0,
+  "limitations": "5 self-authored inputs; not an SLA, benchmark or deployment-network guarantee"
+}

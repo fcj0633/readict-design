@@ -1,0 +1,16 @@
+[
+  {
+    "source": "The small boat reached the quiet harbor before sunset.",
+    "text": "小船在日落前抵达了宁静的港口。",
+    "ms": 1107,
+    "inputTokens": 42,
+    "outputTokens": 12
+  },
+  {
+    "source": "before the final bell",
+    "text": "终场铃响之前",
+    "ms": 269,
+    "inputTokens": 36,
+    "outputTokens": 5
+  }
+]

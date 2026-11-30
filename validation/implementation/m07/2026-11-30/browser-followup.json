@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "真实反向鼠标拖选可用",
+    "跨行内节点规范文本",
+    "窄屏浮层未裁切",
+    "没有运行时页面错误"
+  ],
+  "responses": [],
+  "errors": [],
+  "translationRequests": 0,
+  "lookups": 0
+}

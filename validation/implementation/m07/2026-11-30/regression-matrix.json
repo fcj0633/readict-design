@@ -1,0 +1,50 @@
+{
+  "AC-CR7-01": {
+    "status": "passed-with-material-limit",
+    "evidence": "真实点击查词、零翻译；现有发音/收藏回归保留，测试库无录音未播放"
+  },
+  "AC-CR7-02": {
+    "status": "passed",
+    "evidence": "原生选区零查词/翻译，按钮后仅发送规范选区"
+  },
+  "AC-CR7-03": {
+    "status": "passed-core",
+    "evidence": "真实反向鼠标、行内节点、连续块、元素边界/br/Shift；普通链接文本及触屏手柄未单独验收"
+  },
+  "AC-CR7-04": {
+    "status": "passed-core",
+    "evidence": "任意范围按块重建；跨块真实调用；连续两句的句法无特殊限制，未另付费取样"
+  },
+  "AC-CR7-05": {
+    "status": "passed",
+    "evidence": "词典不可用时原句独立真实翻译，来源仍服务端校验"
+  },
+  "AC-CR7-06": {
+    "status": "passed",
+    "evidence": "长度/英文/空白/代理对与伪造范围单元及IT；拒绝零provider调用"
+  },
+  "AC-CR7-07": {
+    "status": "passed-core",
+    "evidence": "pending无重复、原key网络重试、关闭迟到；跨页自然运行单独未录制"
+  },
+  "AC-CR7-08": {
+    "status": "passed",
+    "evidence": "他人书籍IT、伪造范围单元/IT；真实HTTP401/403"
+  },
+  "AC-CR7-09": {
+    "status": "passed",
+    "evidence": "重启后真实用户持久缓存复用、缓存关闭内存模式IT、用户隔离"
+  },
+  "AC-CR7-10": {
+    "status": "passed-core",
+    "evidence": "两态/旧哈希/首次合法快照FavoriteIT；前端可空元数据解码，最终详情视觉待评审"
+  },
+  "AC-CR7-11": {
+    "status": "passed",
+    "evidence": "禁用无DB/provider调用、硬截止取消、体积限额、受控网络与429；不影响阅读"
+  },
+  "AC-CR7-12": {
+    "status": "partial",
+    "evidence": "1440×900/390×844真实EPUB浮层/译文截图；实体触屏/人工视觉未确认"
+  }
+}

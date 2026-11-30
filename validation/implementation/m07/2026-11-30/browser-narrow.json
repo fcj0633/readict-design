@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "窄屏浮层未裁切",
+    "窄屏真实后端缓存译文",
+    "没有运行时页面错误"
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "translationId": "beda7c07-2813-4e50-a22f-786c6e116c43",
+        "sourceText": "quiet harbor",
+        "text": "宁静的港湾",
+        "provider": "qwen",
+        "model": "qwen-mt-flash",
+        "sourceLang": "en",
+        "targetLang": "zh-CN",
+        "translatedAt": "2026-11-30T10:41:26.033Z",
+        "cacheHit": true
+      }
+    }
+  ],
+  "errors": [],
+  "translationRequests": 1,
+  "lookups": 0
+}

@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "键盘Shift选区未触发翻页或查词",
+    "Element边界与br采用规范LF",
+    "pending期间无重复按钮",
+    "限流倒计时禁止外呼",
+    "登录后无CSRF拒绝",
+    "匿名带CSRF仍拒绝",
+    "无页面运行时错误"
+  ],
+  "responses": [
+    {
+      "status": 429,
+      "body": {
+        "status": 429,
+        "code": "TRANSLATION_RATE_LIMITED",
+        "title": "翻译额度已达上限"
+      }
+    }
+  ],
+  "errors": [],
+  "translationRequests": 1,
+  "lookups": 0
+}
