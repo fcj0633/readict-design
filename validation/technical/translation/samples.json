@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "source": "本轮自编英文测试语料，非书籍摘录；参考译文与语义检查点仅供匿名评审，不发送供应商。",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh-CN",
+  "samples": [
+    {
+      "id": "S01",
+      "category": "ordinary",
+      "text": "She put the letter on the table and went upstairs without saying a word.",
+      "reference": "她把信放在桌上，一言不发地上了楼。",
+      "checks": [
+        "信放在桌上",
+        "上楼",
+        "没有说话"
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "ordinary",
+      "text": "By the time we reached the station, the last train had already left.",
+      "reference": "我们到车站时，最后一班火车已经开走了。",
+      "checks": [
+        "到站时末班车已离开",
+        "先后关系正确"
+      ]
+    },
+    {
+      "id": "S03",
+      "category": "ordinary",
+      "text": "The room looked smaller than I remembered, though nothing seemed to have changed.",
+      "reference": "房间比我记忆中显得小了，尽管似乎什么都没变。",
+      "checks": [
+        "比记忆中小",
+        "虽似乎无变化",
+        "looked/seemed的非确定性"
+      ]
+    },
+    {
+      "id": "S04",
+      "category": "ordinary",
+      "text": "He returned the book to the shelf where he had found it.",
+      "reference": "他把书放回了原先找到它的书架上。",
+      "checks": [
+        "归还书到原书架",
+        "where 修饰书架"
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "complex",
+      "text": "What troubled her was not that he had forgotten her birthday, but that he had made no effort to apologize.",
+      "reference": "令她烦恼的不是他忘了她的生日，而是他丝毫没有努力道歉。",
+      "checks": [
+        "not...but...对比",
+        "忘记生日",
+        "没有努力道歉"
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "complex",
+      "text": "The man whom I had mistaken for the owner turned out to be a visitor who knew no more about the house than I did.",
+      "reference": "我误以为是主人的那个人原来是个访客，他对这栋房子的了解并不比我多。",
+      "checks": [
+        "我误认他为主人",
+        "实际是访客",
+        "了解不比我多"
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "complex",
+      "text": "Even if the evidence he had collected proved insufficient, it would at least show why the original conclusion could not be accepted without question.",
+      "reference": "即便他收集的证据最终证明不充分，至少也能说明为何不能毫无质疑地接受原来的结论。",
+      "checks": [
+        "条件而非事实",
+        "证据不充分",
+        "不能不加质疑接受"
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "complex",
+      "text": "She explained that the decision, which had been postponed twice because the committee could not agree on the terms, would have to be made before the end of the week.",
+      "reference": "她解释说，由于委员会未能就条款达成一致而两度推迟的决定，必须在本周结束前作出。",
+      "checks": [
+        "决定两次推迟",
+        "原因是条款未达成一致",
+        "本周结束前必须决定"
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "complex",
+      "text": "The more carefully he examined the figures, the less certain he became that the improvement was due to the policy rather than to a change in the way the data had been recorded.",
+      "reference": "他越仔细审查这些数字，就越不确定这种改善究竟是政策造成的，还是数据记录方式改变所致。",
+      "checks": [
+        "越仔细越不确定",
+        "改善原因：政策还是记录方式",
+        "不能把政策有效写为事实"
+      ]
+    },
+    {
+      "id": "S10",
+      "category": "literary",
+      "text": "The news fell between them like a stone dropped into still water.",
+      "reference": "这消息落在两人之间，仿佛一块石头投入平静的水面。",
+      "checks": [
+        "保留石头和静水意象",
+        "between them",
+        "不擅加具体反应"
+      ]
+    },
+    {
+      "id": "S11",
+      "category": "literary",
+      "text": "The house seemed to hold its breath as she approached the door.",
+      "reference": "她走近门口时，房子仿佛屏住了呼吸。",
+      "checks": [
+        "拟人",
+        "她走近门",
+        "保留seemed的比拟"
+      ]
+    },
+    {
+      "id": "S12",
+      "category": "literary",
+      "text": "His smile was a thin curtain behind which anger was barely concealed.",
+      "reference": "他的微笑像一层薄薄的帘幕，几乎遮不住背后的怒意。",
+      "checks": [
+        "笑容掩饰愤怒",
+        "几乎遮不住",
+        "保留隐喻或等义表达"
+      ]
+    },
+    {
+      "id": "S13",
+      "category": "literary",
+      "text": "The years had worn away his resentment, but they had not softened his judgment.",
+      "reference": "岁月磨去了他的怨恨，却没有让他的判断变得宽厚。",
+      "checks": [
+        "怨恨逐渐消退",
+        "判断并未软化",
+        "转折"
+      ]
+    },
+    {
+      "id": "S14",
+      "category": "dialogue",
+      "text": "\"Don't beat around the bush,\" she said. \"Tell me what really happened.\"",
+      "reference": "“别拐弯抹角，”她说，“告诉我到底发生了什么。”",
+      "checks": [
+        "习语为别绕弯",
+        "要求告知事实",
+        "两段引语"
+      ]
+    },
+    {
+      "id": "S15",
+      "category": "dialogue",
+      "text": "\"I wouldn't count on him showing up,\" Tom replied, looking at the empty chair.",
+      "reference": "“我可不指望他会来，”汤姆看着空椅子回答。",
+      "checks": [
+        "不指望他出现",
+        "汤姆回答",
+        "空椅子"
+      ]
+    },
+    {
+      "id": "S16",
+      "category": "dialogue",
+      "text": "She took his silence for consent.",
+      "reference": "她把他的沉默当作了同意。",
+      "checks": [
+        "她将他的沉默理解为同意",
+        "并非他明确同意"
+      ]
+    },
+    {
+      "id": "S17",
+      "category": "dialogue",
+      "text": "\"Well, that's just what we needed,\" he muttered as the lights went out.",
+      "reference": "灯灭了，他嘟囔道：“好啊，这可真是我们需要的。”",
+      "checks": [
+        "灯灭了",
+        "muttered",
+        "可能为反讽，语气可保留，不强制唯一译法"
+      ]
+    },
+    {
+      "id": "S18",
+      "category": "grammar",
+      "text": "Had she known the truth, she would never have agreed to the arrangement.",
+      "reference": "要是她当时知道真相，就绝不会同意这个安排。",
+      "checks": [
+        "过去虚拟条件",
+        "绝不会同意",
+        "不译为已知道真相"
+      ]
+    },
+    {
+      "id": "S19",
+      "category": "grammar",
+      "text": "Not until the last witness had spoken did he realize how badly he had misjudged the situation.",
+      "reference": "直到最后一名证人说完，他才意识到自己对局势的判断错得有多离谱。",
+      "checks": [
+        "直到...才",
+        "最后证人先说",
+        "严重误判"
+      ]
+    },
+    {
+      "id": "S20",
+      "category": "grammar",
+      "text": "He was anything but pleased with the decision, and neither was his sister.",
+      "reference": "他对这个决定一点也不满意，他妹妹或姐姐也不满意。",
+      "checks": [
+        "anything but=绝非",
+        "两人均不满意",
+        "sister年龄不确定，姐姐或妹妹均可"
+      ]
+    }
+  ]
+}
