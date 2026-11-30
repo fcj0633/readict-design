@@ -51,3 +51,5 @@
 - [UX-U04 查词与翻译卡片视觉优化](../../validation/implementation/ux-u04/2026-11-30/README.md)：正式前端字号、层级、紧凑操作、原文译文模块与稳定定位；真实开发页面及两次翻译预览，待用户视觉评审。
 
 - [UX-U04 词性展示与间距修正](../../validation/implementation/ux-u04/2026-11-30-pos-fix/README.md)：简化词性后缀、去除附加信息与未知横杠、收紧间距；86项前端测试及真实查词/收藏预览，待用户视觉评审。
+
+- [UX-U04 去除词性与释义空白](../../validation/implementation/ux-u04/2026-11-30-no-gap/README.md)：按后续反馈取消固定词性列和额外间距，真实页面回归，待用户视觉评审。
