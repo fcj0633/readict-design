@@ -1,0 +1,27 @@
+{
+  "suites": [
+    {
+      "name": "com.readict.favorites.FavoriteIT",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "42.553"
+    },
+    {
+      "name": "com.readict.translation.TranslationIT",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "13.238"
+    }
+  ],
+  "total": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source": "Full directed verify run: FavoriteIT + TranslationIT only; exclude unrelated stale target reports."
+}

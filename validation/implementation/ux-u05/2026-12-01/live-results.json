@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "加载收藏和详情零翻译",
+    "真实千问翻译成功",
+    "首次翻译在原文下显示",
+    "重开详情不自动翻译",
+    "真实千问翻译成功",
+    "主动再点复用用户缓存",
+    "宽窄切换不自动请求",
+    "新译文未保存到收藏",
+    "无页面异常"
+  ],
+  "requests": 2,
+  "externalCalls": 1,
+  "results": [
+    {
+      "status": 200,
+      "durationMs": 1221,
+      "sourceText": "Maybe the quiet harbor will welcome our boat before sunset.",
+      "text": "或许，在日落之前，宁静的港湾会迎接我们的船。",
+      "provider": "qwen",
+      "model": "qwen-mt-flash",
+      "cacheHit": false,
+      "translationId": null
+    },
+    {
+      "status": 200,
+      "durationMs": 106,
+      "sourceText": "Maybe the quiet harbor will welcome our boat before sunset.",
+      "text": "或许，在日落之前，宁静的港湾会迎接我们的船。",
+      "provider": "qwen",
+      "model": "qwen-mt-flash",
+      "cacheHit": true,
+      "translationId": null
+    }
+  ],
+  "errors": []
+}

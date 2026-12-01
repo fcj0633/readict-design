@@ -1,0 +1,219 @@
+{
+  "source": "ux-u05-it-final.log: executed test classes only (exclude stale target reports)",
+  "suites": [
+    {
+      "name": "com.readict.DatabaseEnvironmentGuardTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.701"
+    },
+    {
+      "name": "com.readict.IdentityRulesTest",
+      "tests": "26",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.68"
+    },
+    {
+      "name": "com.readict.lexical.application.LookupReceiptStoreTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.032"
+    },
+    {
+      "name": "com.readict.lexical.application.LookupServiceTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "9.089"
+    },
+    {
+      "name": "com.readict.lexical.application.LookupSourceValidatorTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.24"
+    },
+    {
+      "name": "com.readict.lexical.audio.AudioBundleValidatorTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.783"
+    },
+    {
+      "name": "com.readict.lexical.audio.AudioCatalogTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.397"
+    },
+    {
+      "name": "com.readict.lexical.audio.AudioIoTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.08"
+    },
+    {
+      "name": "com.readict.lexical.audio.AudioRangeTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.079"
+    },
+    {
+      "name": "com.readict.lexical.audio.AudioStorageTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.715"
+    },
+    {
+      "name": "com.readict.lexical.core.BundleValidatorTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.61"
+    },
+    {
+      "name": "com.readict.lexical.core.LocalDictionaryProviderTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.263"
+    },
+    {
+      "name": "com.readict.library.infrastructure.epub.EpubPipelineTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.298"
+    },
+    {
+      "name": "com.readict.library.infrastructure.epub.EpubReaderTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.34"
+    },
+    {
+      "name": "com.readict.library.infrastructure.epub.TextIndexerTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.0"
+    },
+    {
+      "name": "com.readict.library.infrastructure.storage.BookStorageTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.38"
+    },
+    {
+      "name": "com.readict.LocalOutboxSenderTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.682"
+    },
+    {
+      "name": "com.readict.reading.application.ProgressCalculatorTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.016"
+    },
+    {
+      "name": "com.readict.reading.application.ProgressValidationTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.032"
+    },
+    {
+      "name": "com.readict.translation.infrastructure.LimitedBodyTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.015"
+    },
+    {
+      "name": "com.readict.translation.QwenLiveTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "1",
+      "time": "0.0"
+    },
+    {
+      "name": "com.readict.translation.QwenTranslationProviderTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.11"
+    },
+    {
+      "name": "com.readict.translation.TranslationDisabledTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.445"
+    },
+    {
+      "name": "com.readict.translation.TranslationSourceResolverTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.349"
+    },
+    {
+      "name": "com.readict.TypeHandlerTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.975"
+    },
+    {
+      "name": "com.readict.WebContractTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.295"
+    }
+  ],
+  "total": {
+    "tests": 123,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  }
+}

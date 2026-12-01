@@ -1,0 +1,18 @@
+{
+  "suite": {
+    "name": "com.readict.translation.TranslationIT",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "23.436"
+  },
+  "cases": [
+    "legacySixFieldDigestRemainsReplayable"
+  ],
+  "sources": [
+    "WORD_SENTENCE",
+    "PASSAGE"
+  ],
+  "note": "Supplemental rerun of one existing test; not an additional unique test."
+}

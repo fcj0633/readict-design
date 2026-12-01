@@ -57,3 +57,5 @@
 - [UX-U04 去除词性与释义空白](../../validation/implementation/ux-u04/2026-11-30-no-gap/README.md)：按后续反馈取消固定词性列和额外间距，真实页面回归，待用户视觉评审。
 
 - [UX-U04 释义排版最终记录](../../validation/implementation/ux-u04/2026-11-30-final/README.md)：经两轮预览选择逐条词性、无编号Grid排版，并按用户要求删除外发说明后提交；86项测试及真实词条、收藏详情回归。
+
+- [UX-U05 实施与验证记录](../../validation/implementation/ux-u05/2026-12-01/README.md)：收藏紧凑列表、响应式独立详情、例句可信快照主动翻译；真实COL和千问验证，最终视觉待评审，录音材料限制详见报告。

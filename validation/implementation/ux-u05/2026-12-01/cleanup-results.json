@@ -1,0 +1,10 @@
+{
+  "database": "readict_test",
+  "accountsRemoved": 2,
+  "booksRemoved": 3,
+  "remainingTaskUsers": 0,
+  "temporaryDictionaryRemoved": true,
+  "activeDictionary": "NULL:2",
+  "persistentTranslations": 0,
+  "remainingStorageFiles": 0
+}

@@ -1,6 +1,7 @@
 # UX-U05：收藏词汇库与例句主动翻译技术执行文档
 
 - 日期：2026-11-30；状态：设计完成，待实施与视觉评审。独立任务 UX-U05（非追认 M06/M07 已完成范围）。
+- 实施关联：[2026-12-01实施与验证记录](../../../validation/implementation/ux-u05/2026-12-01/README.md)：正式代码及核心验证完成，最终视觉待用户评审；本轮真实录音材料限制见报告。以下设计基线与原验收要求保留。
 - 应用源码基线：[b300b26a72a8e921fac1375934980bcbc34a13b3](https://github.com/fcj0633/readict-app/tree/b300b26a72a8e921fac1375934980bcbc34a13b3)；设计基线 d794140be487f4cc2b0feb3e3ce4d52efdd0fc8c。
 - 需求：[CR-0008](../../requirements/changes/CR-0008-收藏词汇库精简与例句主动翻译.md)；继承 [CR-0006](../../requirements/changes/CR-0006-查词卡片与单词收藏规则调整.md)、[CR-0007](../../requirements/changes/CR-0007-阅读器选区主动翻译.md)、[M07执行设计](M07-主动句子与选区翻译技术执行文档.md)、[ADR-0009](../decisions/ADR-0009-M07采用千问翻译专项模型.md)；视觉基线 [UX-U04最终记录](../../../validation/implementation/ux-u04/2026-11-30-final/README.md)。旧设计冲突以 CR-0008 为准，历史报告不改写。
 - 目标：精简收藏浏览、取消搜索、独立详情及收藏例句主动翻译；保持 Java21/Spring Boot、MyBatis XML/MySQL、React/TS 现有架构；不重做词典/阅读器/翻译供应商、无新表和迁移。
