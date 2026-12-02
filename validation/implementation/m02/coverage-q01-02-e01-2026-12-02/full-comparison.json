@@ -1,0 +1,194 @@
+{
+  "scopeCounts": {
+    "UNKNOWN": 1193,
+    "ROOT_REDIRECT": 4068,
+    "OPTIONAL_REFERENCE": 3784,
+    "PHRASE_NAVIGATION": 1606,
+    "SENSE_REQUIRED_REFERENCE": 229
+  },
+  "scopeSources": {
+    "UNKNOWN": 1154,
+    "ROOT_REDIRECT": 4048,
+    "OPTIONAL_REFERENCE": 3676,
+    "PHRASE_NAVIGATION": 848,
+    "SENSE_REQUIRED_REFERENCE": 227
+  },
+  "transitions": {
+    "FAIL->FAIL": 5110,
+    "ENTRY->ENTRY": 87401,
+    "SKIP->SKIP": 25293,
+    "ALIAS->ALIAS": 3867,
+    "FAIL->ENTRY": 184,
+    "FAIL->ALIAS": 17
+  },
+  "r4": {
+    "schemaVersion": "readict-col-extraction-diagnostic-2",
+    "diagnosticOnly": true,
+    "rulesVersion": "col-extract-r4",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91268,
+      "sourceSkipped": 25293,
+      "sourceFailed": 5311,
+      "candidateEntryCount": 92907,
+      "candidateSenseCount": 149337,
+      "sourceAliased": 3867,
+      "referenceCount": 10880,
+      "derivationNoteCount": 1005
+    },
+    "errors": {
+      "HEADWORD_UNSUPPORTED": 2146,
+      "REFERENCE_TARGET_QUARANTINED": 655,
+      "MEANING_BOUNDARY_UNKNOWN": 1140,
+      "SOURCE_TEXT_DEFECT": 1779,
+      "REFERENCE_DISPLAY_CONFLICT": 26,
+      "REFERENCE_CYCLE": 17,
+      "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+      "REFERENCE_STRUCTURE_UNKNOWN": 2,
+      "INFLECTION_TARGET_QUARANTINED": 18,
+      "SENSE_MISSING": 45,
+      "REFERENCE_DANGLING": 4,
+      "REGION_STRUCTURE_UNKNOWN": 13
+    },
+    "skipReasons": {
+      "OUT_OF_SCOPE_PHRASE": 25293
+    },
+    "referenceStatuses": {
+      "TARGET_QUARANTINED": 1580,
+      "TARGET_PRESENT": 15646,
+      "OUT_OF_SCOPE_PHRASE": 2307,
+      "CYCLE": 31,
+      "DANGLING": 4
+    },
+    "representativeReview": {
+      "required": 50,
+      "present": 50,
+      "missing": [],
+      "usableExactHeadwords": [
+        "an",
+        "bank",
+        "beautiful",
+        "book",
+        "child",
+        "colour",
+        "fast",
+        "foot",
+        "go",
+        "good",
+        "hard",
+        "lay",
+        "lead",
+        "mother-in-law",
+        "mouse",
+        "present",
+        "reading",
+        "record",
+        "run",
+        "running",
+        "set",
+        "the",
+        "well",
+        "wind"
+      ],
+      "coverageMeaning": "present includes index keys and quarantined subentries; usableExactHeadwords is separate; aliases need reference review",
+      "reviewed": 0
+    },
+    "approvedExclusions": [],
+    "releaseEligible": false,
+    "nextStage": "BLOCKED_PENDING_QUALITY_AND_SOURCE_REVIEW"
+  },
+  "e01": {
+    "schemaVersion": "readict-col-extraction-diagnostic-2",
+    "diagnosticOnly": true,
+    "rulesVersion": "col-extract-r4-e01",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91469,
+      "sourceSkipped": 25293,
+      "sourceFailed": 5110,
+      "candidateEntryCount": 93262,
+      "candidateSenseCount": 152171,
+      "sourceAliased": 3884,
+      "referenceCount": 10880,
+      "derivationNoteCount": 1005
+    },
+    "errors": {
+      "HEADWORD_UNSUPPORTED": 2146,
+      "REFERENCE_TARGET_QUARANTINED": 488,
+      "MEANING_BOUNDARY_UNKNOWN": 1140,
+      "SOURCE_TEXT_DEFECT": 1779,
+      "REFERENCE_DISPLAY_CONFLICT": 26,
+      "REFERENCE_CYCLE": 17,
+      "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+      "REFERENCE_STRUCTURE_UNKNOWN": 2,
+      "SENSE_MISSING": 45,
+      "REFERENCE_DANGLING": 4,
+      "REGION_STRUCTURE_UNKNOWN": 13
+    },
+    "skipReasons": {
+      "OUT_OF_SCOPE_PHRASE": 25293
+    },
+    "referenceStatuses": {
+      "TARGET_QUARANTINED": 1021,
+      "TARGET_PRESENT": 16205,
+      "OUT_OF_SCOPE_PHRASE": 2307,
+      "CYCLE": 31,
+      "DANGLING": 4
+    },
+    "representativeReview": {
+      "required": 50,
+      "present": 50,
+      "missing": [],
+      "usableExactHeadwords": [
+        "an",
+        "bank",
+        "beautiful",
+        "best",
+        "better",
+        "book",
+        "child",
+        "close",
+        "colour",
+        "fast",
+        "foot",
+        "go",
+        "good",
+        "hard",
+        "lay",
+        "lead",
+        "leave",
+        "lie",
+        "lying",
+        "mother-in-law",
+        "mouse",
+        "open",
+        "present",
+        "quickly",
+        "reading",
+        "record",
+        "run",
+        "running",
+        "see",
+        "set",
+        "spring",
+        "the",
+        "think",
+        "well",
+        "wind"
+      ],
+      "coverageMeaning": "present includes index keys and quarantined subentries; usableExactHeadwords is separate; aliases need reference review",
+      "reviewed": 0
+    },
+    "approvedExclusions": [],
+    "releaseEligible": false,
+    "nextStage": "BLOCKED_PENDING_QUALITY_AND_SOURCE_REVIEW"
+  }
+}

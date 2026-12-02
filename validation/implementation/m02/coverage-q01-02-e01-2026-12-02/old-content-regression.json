@@ -1,0 +1,15 @@
+{
+  "oldComponents": 92907,
+  "e01Components": 93262,
+  "removed": 0,
+  "changedCore": 0,
+  "added": 355,
+  "candidateToFinalCoreIdentical": true,
+  "excludedMetadata": [
+    "scope",
+    "required",
+    "scopeRuleId",
+    "scopeEvidence",
+    "resolutions"
+  ]
+}

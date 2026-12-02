@@ -1,0 +1,50 @@
+{
+  "r4Warnings": 800,
+  "e01Warnings": 801,
+  "newWarnings": [
+    {
+      "sourceOrdinal": 45233,
+      "surface": "give-and-take",
+      "target": "give",
+      "reason": "ROOT_SEE_IS_NOT_LEMMA_EQUIVALENCE_PROOF",
+      "sourceRange": {
+        "startOffset": 316,
+        "endOffset": 772,
+        "unit": "UTF16_CODE_UNIT"
+      }
+    }
+  ],
+  "meaning": "Warning is evidence insufficiency, not proof every alias is incorrect; candidate algorithm unchanged.",
+  "acceptance": "BLOCKED_PENDING_IDENTITY_REVIEW",
+  "r4": {
+    "schema": "readict-col-mapping-audit-1",
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "rulesVersion": "col-extract-r4",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "entries": 92907,
+    "generated": 73700,
+    "formCount": 73624,
+    "rejectedAttempts": 536,
+    "identityWarnings": 800
+  },
+  "e01": {
+    "schema": "readict-col-mapping-audit-1",
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "rulesVersion": "col-extract-r4-e01",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "entries": 93262,
+    "generated": 74510,
+    "formCount": 74336,
+    "rejectedAttempts": 536,
+    "identityWarnings": 801
+  },
+  "mappingFilesRepeatable": true
+}

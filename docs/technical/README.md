@@ -61,3 +61,5 @@
 - [UX-U04 释义排版最终记录](../../validation/implementation/ux-u04/2026-11-30-final/README.md)：经两轮预览选择逐条词性、无编号Grid排版，并按用户要求删除外发说明后提交；86项测试及真实词条、收藏详情回归。
 
 - [UX-U05 实施与验证记录](../../validation/implementation/ux-u05/2026-12-01/README.md)：收藏紧凑列表、响应式独立详情、例句可信快照主动翻译；真实COL和千问验证，最终视觉待评审，录音材料限制详见报告。
+
+- [Q01-02 引用作用域 E01 实际报告](../../validation/implementation/m02/coverage-q01-02-e01-2026-12-02/README.md)：恢复201条源记录的实验候选；默认r4和旧义项保持，新增映射身份仍阻断，未改活动数据集。

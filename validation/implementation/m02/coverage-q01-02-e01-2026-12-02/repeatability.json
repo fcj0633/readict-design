@@ -1,0 +1,48 @@
+{
+  "experimentFiles": {
+    "candidates.jsonl": {
+      "sha256": "8e8b207774226b14550b81fed6964ba96c47296992e85e006f71ed548da0890b",
+      "sizeBytes": 124775191
+    },
+    "dispositions.jsonl": {
+      "sha256": "ddba29bcfa1ed5f832c0156d8e64bb31a43aaeaaafdb982a8f6699cb817b1742",
+      "sizeBytes": 28470583
+    },
+    "issues.jsonl": {
+      "sha256": "aa8bf6157641ddf5c8e8dc9bca4604b07f5d6ec8ff2dd760bac1194257911668",
+      "sizeBytes": 2040793
+    },
+    "quarantine.jsonl": {
+      "sha256": "bbfade72b20374444f40cf69b09e888161c582f22fd290453625564159568b9c",
+      "sizeBytes": 8420640
+    },
+    "references.jsonl": {
+      "sha256": "fa09ec59fe5b3cb62a28f98738f2af442e0ee073782647127dfd75e4d69c1876",
+      "sizeBytes": 8324793
+    },
+    "representative-review.jsonl": {
+      "sha256": "5880e7c9aca47a8b181cbe9a410c3ff915fe8cd2c28fe200d9c43bb8aac7276f",
+      "sizeBytes": 866127
+    }
+  },
+  "qualityReportIdentical": true,
+  "runs": [
+    {
+      "peakRssBytes": 417067008,
+      "durationMs": 155687,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    {
+      "peakRssBytes": 346222592,
+      "durationMs": 159599,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    }
+  ],
+  "exitCodes": [
+    3,
+    3
+  ],
+  "defaultR4SixFilesMatchQ0101": true
+}

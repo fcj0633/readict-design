@@ -1,0 +1,48 @@
+{
+  "inputFingerprintsAtEnd": {
+    "readict-design/dict/col/col.mdx": {
+      "size": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "readict-design/dict/col/col.mdd": {
+      "size": 1853,
+      "sha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3"
+    },
+    "readict-design/dict/col/result-min.css": {
+      "size": 2537,
+      "sha256": "8e7df4686258fc5eae1e9e5c13aab8ba0a5afe39f8d35306f0625695b141316b"
+    }
+  },
+  "mappingAuditRecheck": {
+    "r4_forms.jsonl": true,
+    "e01_forms.jsonl": true,
+    "r4_rejected.json": true,
+    "e01_rejected.json": true
+  },
+  "nodeTests": {
+    "total": 121,
+    "passed": 121,
+    "failed": 0
+  },
+  "databaseCommandsExecuted": false,
+  "formalBundleGenerated": false,
+  "partialEntryEnabled": false,
+  "files": {
+    "src\\bundle.mjs": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f",
+    "src\\cli.mjs": "cf1036df0d41dc44c0f6f23062564e7fc767fe4ced15331e0976f4ab6185ee93",
+    "src\\diagnose.mjs": "355fbe149c174c1b5bbebc6baafa9697ec5a7bf1c37e9adcd61af6de3317335a",
+    "src\\evidence.mjs": "4bbee5717253728ae61627cc133ddd11f554b3fad1e5ec0bf2b592c535db6d6a",
+    "src\\experiment.mjs": "8c799054e90a21e2e6026b394000cd79affe2d48b18f220b113d7b2f630c7b5b",
+    "src\\extract.mjs": "aeb99248f2f5caf3672d82a0ecb8e335458c0a6300a810cd55a99cb9c5cfcf05",
+    "src\\forms.mjs": "eb9989140b99bedd8ba1ead0d95613373c1dc609ecec1e8cbd98f28488122b14",
+    "src\\identity.mjs": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0",
+    "src\\mapping-audit.mjs": "70cadc1684dc6e3e55c5b7030d6fc8b286a217359b3108fae747101ceb88f077",
+    "src\\normalize.mjs": "92ab13742be8da4a08ec576a3a764dd22bef895ca7508e90c811eb422459147e",
+    "src\\parser-adapter.mjs": "46d98c11db2644b331f324cb9ef32dc1ee4b2f6d48f67ff868d52f3fc62b2abc",
+    "src\\references.mjs": "c8cec3a9a9d3a024329c7761b3dad5fc096809859efe33b30d321d228a23e018",
+    "src\\segment.mjs": "cd12fb4a06f742532512c723be8fc7ca552a1afe0d0019bbf764373974a13709",
+    "src\\trace.mjs": "5cce9b8dbc0ffdc4538d45b5f929e64733243dbd664daaad53598adb0353dd0e"
+  },
+  "traceMetadataOnlyChangeEvidenceIdentical": true,
+  "testLogSha256": "7f1c4210a4ee20420e6de8389361494139bb8f99471c010f54938d112e805898"
+}
