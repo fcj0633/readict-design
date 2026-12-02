@@ -1,0 +1,1179 @@
+{
+  "seed": "E02-acceptance-holdout-v3",
+  "supersedes": "Previous holdouts promoted to regression; leaves missing English object before comma found in semantic review",
+  "holdout": [
+    {
+      "ordinals": [
+        101347
+      ],
+      "hashes": [
+        "8dcac72ffabce6ceecb6260cb644c915d036c685ac3d026168cb3444f8c419d3"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        17140
+      ],
+      "hashes": [
+        "e461dec72967bdc96521ab681543d9a0da0cd796beff169dd68daf97ec03ddd6"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|JOINT|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        31759
+      ],
+      "hashes": [
+        "139d872ab3e09675cd38c348393cdb88c82530059a7af7f17bb8f19ae221e403"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        44668
+      ],
+      "hashes": [
+        "54ab8ac7f95e707c91efcfaa08eb17ecdc6d1726798d1ffe3aee5d536688a8af"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        42813
+      ],
+      "hashes": [
+        "423226afe485a582e5d98e4b5c4fce592e50fe45ef0732867ea55c2714c525e5"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|JOINT|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        4971
+      ],
+      "hashes": [
+        "346875b90c9a18291f2a83b1bc4b090cba8e81760ab988eed50d5640d829a0d3"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        46228
+      ],
+      "hashes": [
+        "cc522332494d7e6d622bdb5db28006c02ebd015c0746c2c42187099a684ad1a2"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        101365
+      ],
+      "hashes": [
+        "ec6b9c5daeeae89fb8a12c16177ab4d6a5dc20ccc51354a938bb37dcb02378e1"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        119957,
+        119959
+      ],
+      "hashes": [
+        "8835635971f76d4ccd639866560540ce5e09034175302934f7124dfcac31ccf3",
+        "d643a5ad97cba631c741ef2ae82605ea4bb92ae5b3357cafa1aec4f65aa6987f"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        41982
+      ],
+      "hashes": [
+        "9a53f701a213178639710bee2317fd4fc65d213573ac7ea4f16205b485054479"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        91134,
+        91135,
+        91136,
+        91138
+      ],
+      "hashes": [
+        "0d256286d0becd831f48927da9885545d5629d923393b0f70da4114c14c4feff",
+        "1626352f0d2cabb49500b7873a9234ec3fd013945da625dcef6f98d065fe425f"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        38
+      ],
+      "hashes": [
+        "a2a6b87b688bf5e8af8a90201b05f3cf5ad35006a38e52d37f97eb8768bc0a9d"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        2173,
+        2177,
+        2181
+      ],
+      "hashes": [
+        "fe47acc14e0f6ce2b5b37db564efec8fb06009f64ce5468556e47bd3aa4df192",
+        "f557cc195c39c1edc03cbeef1da0898d4d9eae412b1a4948fe129a865ff0cea7"
+      ],
+      "signatures": [
+        "SUBENTRY_STRUCTURE_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|BOUND_FORM"
+      ]
+    },
+    {
+      "ordinals": [
+        3138
+      ],
+      "hashes": [
+        "a1a5a45a47e065099d6dc1ca27be39076e8060740494dc1406e1df45ac84e7bf"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        24492
+      ],
+      "hashes": [
+        "f51e102603631fafe0f225892b40ed4d45b600193297287ba9e792afc5d47fac"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        9489,
+        9490
+      ],
+      "hashes": [
+        "967a1f30918b54c5eb25b02a5341a0c223411956c4ee044f984e5c651e45f756",
+        "998f2566382029263c854a35cb09a878532d931b7ba70186b823535393e03b4a"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        76337
+      ],
+      "hashes": [
+        "2b0a74a2a5d017a3ceab479ba3116debfc7d2b10f3d7568fe7a33ec093c5e8d4"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        114992
+      ],
+      "hashes": [
+        "aa8f10d314b7648bd27694e8d39140e91ea863ae15df3c484f1fc97c71cee743"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        113910
+      ],
+      "hashes": [
+        "4dad3d6c318b0dc42118802f3a45c7bcf902d50fd645be62b1539af26efffee5"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        11222
+      ],
+      "hashes": [
+        "7b4264779e7be98510118fafc9f9aa8f29eaf208f1e759c32f0e890701ae1395"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        49103,
+        49105,
+        49108,
+        49111
+      ],
+      "hashes": [
+        "1b3aa214969de10138e66d1be618864f46b5fc78f33b2d4d79829b6f15ea9bfa",
+        "ff41a384c2e04126fed2958f0a33670749349832bd2585d748dcb9a1bdd9cb43"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        94936,
+        94938
+      ],
+      "hashes": [
+        "d58f6f2ba603b40ec538bbd62c00f081d410a7dbb2088d24595f73a5f5a4e3ba",
+        "27165ea51092d032d688b3e36e52dbeee4f0c04fd4a76d99319179531f8383c6"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        5457
+      ],
+      "hashes": [
+        "88893836f7d621922f3a8daa0b33e054701eedf8c605603434b2e609a3d126e8"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120689
+      ],
+      "hashes": [
+        "8bce718ba863520db74807b5be4c34a9c7f10209829a1980e6c586804fa1f8f4"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        66537
+      ],
+      "hashes": [
+        "6a5151cdd97384b55a65355e97dc6ed37b358ad8909aed50076c18c0e3ec55bc"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        107829
+      ],
+      "hashes": [
+        "5edf227ee819d3edb04a503e041edd251feab672f54009011cbe47f941844dda"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        32751
+      ],
+      "hashes": [
+        "110df93b03fe24dea1a405fe0f816958407efbcafd72f3090d81bb2fe5172daa"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        86585,
+        86586
+      ],
+      "hashes": [
+        "629562d09f4245eb974da398ae3130c75035d7b14f1b49abe49e00b54e5e586b",
+        "88e5e0f6b2c5910f93fa10dd5e5fbca61255b69e6f48504eae56e90a60c18e4f"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        80309,
+        80310
+      ],
+      "hashes": [
+        "34951ecd843b2bdab5a28fc0e04b40893f8077728ac571cc23d27143d2d871d7",
+        "60c8e02ad3c02cb3152c2cec75e400a493e5f55ebdbcc426f2d9efaa698196cb"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        108628
+      ],
+      "hashes": [
+        "2716e50733d0650103ccc857828b84d55502b07db9b8c1773396a083ac15c344"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        71926,
+        71928
+      ],
+      "hashes": [
+        "d55cd7627c9d4e1cef730500dd19a23d03b52fea2ba9c33746d98527c30f4135",
+        "9cb02e995038b90e708107bd35a042bd649a12aa7ab493363ea1520d00ba0299"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        100284
+      ],
+      "hashes": [
+        "651e1bbeb549d1fc5d81e236728074143c818b0dc0fb986483af592f6927857e"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        101968
+      ],
+      "hashes": [
+        "cbae618920ee1a4606cedaa0170469c719b8199021e6766d0da2f26b27928e90"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        48624,
+        48634,
+        48660
+      ],
+      "hashes": [
+        "07e35ca997e80c4a3a7b82135a0c4297c31e1dec407a7911d89799d5e6bfcfaf",
+        "aa86113dd20717217867a26e066fa95372d58fa3c69d977b52bc22ad00ddbab6"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        86178
+      ],
+      "hashes": [
+        "748ff23aceec829ec5efebcbe82b19223e9b24674a50860e851f6c1998a7a318"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        96941
+      ],
+      "hashes": [
+        "84ea77e71beb3103a49bbee2a25263972405e17c3f0dd9b38efcbb1946591361"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        20765,
+        20766
+      ],
+      "hashes": [
+        "34a9133a8b7742b4b4dad0af7e6bd7c25bd817e545082412037d63ce40688563",
+        "0c9de943991440e8c0603c880b9f0275ae1cc33e33b0b5af8e5a526d1613ae0d"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        25369
+      ],
+      "hashes": [
+        "0c5b4da5e554f83f058c626aa8e9d7b0ee1ece043da65afa69dd721ff5506afd"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        105329
+      ],
+      "hashes": [
+        "3673f750cb64b4c5b10c8faf96f3ac534203690cbc6de7672fb0d02690e65ec7"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        94499,
+        94500,
+        94501,
+        94502
+      ],
+      "hashes": [
+        "f5031a62598a3f1465dcdc11155c544c8d42303bef51111310a59eea1a72dca3",
+        "dc37fa80925cab61b4b5397ff4b8e369b25e23caca4c590b60ee2303936c5d35"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        7611
+      ],
+      "hashes": [
+        "b06866ec1f57615d705739ead9942066b34da466eeb11acd5fab541809013f69"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        24494
+      ],
+      "hashes": [
+        "7dfea5e3d2653027873aa17f03c94824a561593f4b8a66896a783ebbb1026b87"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        86175
+      ],
+      "hashes": [
+        "1ca956ddd3d62d7cce0b73a438e1a6535207ab04aa42f21c0cefc4a9576559e6"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        97379,
+        97389,
+        97391,
+        97393
+      ],
+      "hashes": [
+        "6c433935d38efb51dc2f7bd5f6406b73447da4f0c9318062f0871a8e8de54844",
+        "4f3c17608bec28ca4142ab137070e6ec63bd19f51508b66e262dd43115e0a77a"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        60340
+      ],
+      "hashes": [
+        "f88c17dec612ed25e7cf0de310c0088f31595f1903611f97e2c5e0820072a8d2"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        59091,
+        59093,
+        59094
+      ],
+      "hashes": [
+        "3e55d4e509a6b97fe9b151a667a78fe4798e49ef72ab0534f6b61032e1a027f4",
+        "1dffc08b859e4fbd164a812430fde0ff7c755e8f10e68c86859f5ba2554b9f85"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        82551,
+        82553
+      ],
+      "hashes": [
+        "5f4b41f83eb37214f1d33b205bd178aa145b737d05f7db7172833fcc7d520e7d",
+        "b8a90b4ed67b7c5b6cb30f9bb9caaef5ceb6b1e54ffad139934c7bf954d10a82"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        2213
+      ],
+      "hashes": [
+        "c8bfe12fbbaacd3f1b92a6f85cedf55c18b265235cac25d33563f08fb4fa3932"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        16438,
+        16439,
+        16452
+      ],
+      "hashes": [
+        "bd0693e27ff309c8393196a914e97895694d4714564c2926081c005b9d09dae5",
+        "6e8b1bc65a704b065ac0e8c4e73105b4dc687ff613bc3f3154360d40a7c3d037"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        13802
+      ],
+      "hashes": [
+        "66d71a4dc3097997b67b7cbbb8f7ce4510acb0a1974e19c415b23f7d51fdbdcd"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        109214
+      ],
+      "hashes": [
+        "b0b49c21531ec5b1d39a04673eda23fe60c1cb2296bcb80f6700014a2bd0f0c2"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        86837
+      ],
+      "hashes": [
+        "7f56976ffba48eaf63aff76a9ca77a173837a7a24dc0cae651ed7af0f2e60b17"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        112277
+      ],
+      "hashes": [
+        "652afc8537f0663439b558a7535b23c8ab7398cb6b6fed4a24429008d1fd124b"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        56688
+      ],
+      "hashes": [
+        "a13dbbd4a9626f30408a76e8a35f7f23db66a7ff771b5df28cd42a8136ede263"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        7213
+      ],
+      "hashes": [
+        "df1328ad27459fa5bc309b38b766c288dcb6b7ae693986cec98192457f94a881"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        100675
+      ],
+      "hashes": [
+        "85deb7a7929bbdab7a745895e5e2e10480d0d47412e65191a910677c13b357be"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        93766
+      ],
+      "hashes": [
+        "4c539b97264b420c999aa901d9bbcbeab869312b07dd7d0708f4920dc337ecb4"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        65954,
+        65961
+      ],
+      "hashes": [
+        "662abcba92f29d5b87f6b225cc9764ccfc16d6db83c82072205347bb579487ce",
+        "810c118ae0544323f3d7b69e58eb00a1587e9e0fd820d1c42c594bec32d57b4e"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        30756,
+        30757
+      ],
+      "hashes": [
+        "4e0ebb62a0f63db02cc5c442ad52715e4f09d2daf97cf917f3f490095e3aea21",
+        "8cd7dd5c96743d9f4b178c543a7789a2fa099b4a82ff62e2f9e6f72e32a73ca5"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120403
+      ],
+      "hashes": [
+        "2373d20059d39de970eadca654661f7e2e965cc030b0731c6c6533a4c67db738"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        26087
+      ],
+      "hashes": [
+        "3c444e41a28881f01f780586248d30fbe04ada5e6c0ad2c6131f9b9f23dd4443"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        99882
+      ],
+      "hashes": [
+        "762b7f2e6a228ae943dbed8aecf08b135802e1434b405d6d7314c7cd68136e06"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        75978
+      ],
+      "hashes": [
+        "d3198de16216ba1867d93a197ecca48cb5625d6339fc4ea6e31ffe1d33e12be3"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        8927,
+        8928,
+        8929,
+        8931
+      ],
+      "hashes": [
+        "c1da5dffa74b657a874d0802b1e2a2ee34a0c45832bfbb6c45daf3798c546787",
+        "32c4b2af9ec3cffb3a411d439c0f3781e7065d5b61a82060470268013fa3d7de"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        53163,
+        53164
+      ],
+      "hashes": [
+        "18b3eb664b708e1c6cde0288db0466c0e261ce7ec3a9bc7d3c2eaca3b181c2a0",
+        "eecc05dc092b23dbb94bffc6077cbae21aa7b2ba89a69aff880e8422610a783f"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        119283
+      ],
+      "hashes": [
+        "16a1b2825d6f54df68e594b7840f99152ab61c93e480ccecc08ebd3f3d39a4c3"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        82850
+      ],
+      "hashes": [
+        "5d1cdd05954f11cbce435341c8d8402fe96c6e60d1026ebb999838ad0a3cc735"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        104239
+      ],
+      "hashes": [
+        "e118390d6b9e512b098fa2baf4d5ec6051028fc956d1228a52fcea783f39d873"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120375
+      ],
+      "hashes": [
+        "764d6bba6e4aab4d6afc1c1c0ab5a5e8f476588aa558072802c17c44c030e9b5"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        13499
+      ],
+      "hashes": [
+        "4375ba0d580b11aba34f7a24310d8752aa3d96f8e73ef544b246d04057ac7288"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        98384,
+        98385,
+        98388,
+        98393
+      ],
+      "hashes": [
+        "eff491e022c872c4f1ee2972264b3644cbfcfef585046e1678c31e422d6d5a03",
+        "d399b3b2001f868d6bb38cd5daee8d369107e0890011a28d0e3b4906e66d01ff"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        10982,
+        10983
+      ],
+      "hashes": [
+        "6c597bf5dffd9833b4476b584b15de76c9cb4203ce6e8196ddcdc8adc2195942",
+        "a19fc8816d6393c3e3c1a0c1956fd68f45d2d3066100633e33e81cd65ce2577f"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        20630
+      ],
+      "hashes": [
+        "138157b5d6d84a458d3ba275ae7daa06c206b9416277f96ac7f440b5a0798d12"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        66180
+      ],
+      "hashes": [
+        "7d795ccfd5035af69a4fda942f5cbd855e268930a024f78ed3ebf399e9b78fb8"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        28094
+      ],
+      "hashes": [
+        "6ce84c9a6be929b6265cc666fa87c94d1474b8cc20e969dc76aab1f86f11f3db"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        44402
+      ],
+      "hashes": [
+        "ffc1354cf33ca4b7a9faff8df18d192d643e7f96f777fda45d1a8907b81276ba"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        43550
+      ],
+      "hashes": [
+        "5169ef32bdc5cf99a5db8ad9510d3d446ea33e6b37482c6747a0cee54f384da7"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        101072,
+        101082,
+        101090
+      ],
+      "hashes": [
+        "a6485943501ae4c55fe43b8b6e653d7e0217477ac1a196497d7f139b32345928",
+        "a081e5c8fe55b13c810b8ad6b64bfac2f22f77f0c5c71f2fc9fb3affb897621b"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        10831
+      ],
+      "hashes": [
+        "2cc3b52f0189bd5a2a582cf6c020f14aba8a92fb2f657982a758a608d299a02b"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        75471
+      ],
+      "hashes": [
+        "6f3091916b1037078ad799db25657bd7fcab8312cca7419ce9bc2a4c6619d38e"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        70452
+      ],
+      "hashes": [
+        "6ab6a8caf314b9402c9e6243a4187d9cb8bc2e91357ffe8d7d7988424bee5307"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        13881,
+        13947
+      ],
+      "hashes": [
+        "35bbdeb24328067de3bb1b0227c2ed6494df3669d64263e42820a891f124e1b7",
+        "c0605f9a53d7255e9427c44ddec51c953f7084d9b9aff216e2ea6dc62a7f7224"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        68051
+      ],
+      "hashes": [
+        "3428b58fc1ff972235809930dce7eaa338879af7a50847251f8d912c28ed1c78"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120559
+      ],
+      "hashes": [
+        "de9f1e61850cc88c212acedf216425037a54c0eee357219dc3063fea785e4435"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        26903,
+        26904
+      ],
+      "hashes": [
+        "7a85415f5d6dffdd3b4acb939bbfa0fea0fd6b103a3845d245b20e479777a5a7",
+        "1a63ca636d921f42068522689e6458a662141bf6877de7dc4f524fb679bfeba6"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        106113,
+        106165
+      ],
+      "hashes": [
+        "d3f2e6c4e51f64577f16b11691417e8c6a0e5ca6429fdcfbee723fc119cb6410",
+        "e702bf096c9ab3744b02ca73b0e33a36b5f683affb0e7d3766d4831350c596ad"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        64909
+      ],
+      "hashes": [
+        "15bd97eae810aad1ea94ce875a24ed41ef68bc924a9650d3453e01828d7b324b"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        104432
+      ],
+      "hashes": [
+        "eca9cc16d77cf23beeed3bcbc8b6fe58fcae5b75f6307f0256db97f82197b5ef"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        9395
+      ],
+      "hashes": [
+        "766cdc01408d55ee8ff1c6a87c60a99c3760b849a1643d602314e576e48c616d"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        99464
+      ],
+      "hashes": [
+        "b46b19cb441e2634c674ead5da83de87ae57ea67ab493de4e8e00ccafcd374e0"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        88691
+      ],
+      "hashes": [
+        "845bce651513cec804b31c27cc32f3a1038c169612ec43213d35567962983cb9"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        42016
+      ],
+      "hashes": [
+        "84039ec76fc4d7617fdf4cd0316d045ba962dbca80a6d16e4a6b53541a9d328d"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        102107
+      ],
+      "hashes": [
+        "d640b3edfc076ca4b481a2d217ff1653c9e815aea213f4ad140d58554d28df57"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        33012
+      ],
+      "hashes": [
+        "81bebae7082eabdf6781a03afc58bd5e0fb402df47bc3366db8d78b49f0636fc"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        22997
+      ],
+      "hashes": [
+        "0cef2b684ac69a79c83c927db1f97bd29ea83fb4dfa6e5c0a30f1cd32c6d1454"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        64987,
+        64988
+      ],
+      "hashes": [
+        "657f38051b4522a0b033f6befe89324d3aa806fce32e032213b6ab0394c1967a",
+        "af827e52d30715b406728a990f0aa1837e2f5a312852b28055634548c589fd05"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        98473,
+        98474
+      ],
+      "hashes": [
+        "3d89520e65168b2c493586de36ccf05188800b81bb2b0bdf10f41add4528d26b",
+        "53530deb5add0d942a351628462339318fd870c985213f147c618f7561ae8ba7"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        106383
+      ],
+      "hashes": [
+        "966241c1e488ff29baea9b0bd4a345baf5f509ed745d2aed22103442f8dd4c93"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        62410
+      ],
+      "hashes": [
+        "fc728a39115600ad5058dc23fcf14221ee65227986a02ab7f4c0693442796b07"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        31867
+      ],
+      "hashes": [
+        "fa34d2057f2418f2aa7536d02a88b4340d720543168bcf5c0ca7ac1e94f5789b"
+      ],
+      "signatures": [
+        "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      ]
+    }
+  ]
+}

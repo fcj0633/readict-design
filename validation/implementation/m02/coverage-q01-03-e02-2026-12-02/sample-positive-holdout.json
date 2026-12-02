@@ -1,0 +1,217 @@
+{
+  "seed": "E02-positive-unseen-v1",
+  "method": "All remaining unseen positive groups; strata selected by final outcome before opening source bodies; not used as corpus coverage estimate",
+  "holdout": [
+    {
+      "ordinals": [
+        24494
+      ],
+      "hashes": [
+        "7dfea5e3d2653027873aa17f03c94824a561593f4b8a66896a783ebbb1026b87"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        20566
+      ],
+      "hashes": [
+        "13a0280f7cbad01d74b843388aaa29d794f536d7aa99ef4c7c5b0b68142c7785"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        24492
+      ],
+      "hashes": [
+        "f51e102603631fafe0f225892b40ed4d45b600193297287ba9e792afc5d47fac"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120403
+      ],
+      "hashes": [
+        "2373d20059d39de970eadca654661f7e2e965cc030b0731c6c6533a4c67db738"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        42016
+      ],
+      "hashes": [
+        "84039ec76fc4d7617fdf4cd0316d045ba962dbca80a6d16e4a6b53541a9d328d"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        69523
+      ],
+      "hashes": [
+        "02d837d7b5f250fff9387603f332858121baf90b0e7c13ffd973b5d4fa2af7a9"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        108628
+      ],
+      "hashes": [
+        "2716e50733d0650103ccc857828b84d55502b07db9b8c1773396a083ac15c344"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        62255
+      ],
+      "hashes": [
+        "1773777f459266aad3021f2663390b181df8c2d41b856d0ea65b1ef075a8bc1f"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        43961
+      ],
+      "hashes": [
+        "f4acd9929440705e5440d88ced5f6f5d60436a9ecb0b8ef9a5f779163be528a1"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120402
+      ],
+      "hashes": [
+        "1406b3126e3b3b256e45288ff10a89bc5cbda81bad65a62340afd606be3618c0"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        56688
+      ],
+      "hashes": [
+        "a13dbbd4a9626f30408a76e8a35f7f23db66a7ff771b5df28cd42a8136ede263"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        30097
+      ],
+      "hashes": [
+        "f027472a0d71a6341ca0289628c197778989ceae291e360520bc8e98446c0966"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        120499,
+        120586
+      ],
+      "hashes": [
+        "12ae4ba82b48855a9af1585a1782a68d31f818bbf31cc4f740b036e931b54e2f",
+        "8cdf5e5eb8017ac8415b08a61583ddc6674443eb454f96cd1e159c0b2ea18401"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        46798
+      ],
+      "hashes": [
+        "9257ff8f6e36446c1c96ff64a0fe260c0fb8ec0f567dda79403d38194748e061"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        96941
+      ],
+      "hashes": [
+        "84ea77e71beb3103a49bbee2a25263972405e17c3f0dd9b38efcbb1946591361"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        44257
+      ],
+      "hashes": [
+        "b338808610c0b9a51c4ba5df86f0f2a98c6f2f30560b8b6f35bfd6b24473189b"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        119283
+      ],
+      "hashes": [
+        "16a1b2825d6f54df68e594b7840f99152ab61c93e480ccecc08ebd3f3d39a4c3"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        99055
+      ],
+      "hashes": [
+        "6e5d85db92a5200cec84bc63318a20e6d831a8838aeeabb3d55f7e7d9589b316"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    },
+    {
+      "ordinals": [
+        97543
+      ],
+      "hashes": [
+        "934676086c7be24c9f327abf2e3b4e6ad41258c25f958d3a09b66ce591041607"
+      ],
+      "signatures": [
+        "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      ]
+    }
+  ]
+}

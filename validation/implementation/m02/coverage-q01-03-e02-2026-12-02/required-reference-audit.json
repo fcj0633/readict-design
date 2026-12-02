@@ -1,0 +1,1447 @@
+{
+  "r4-delivery": {
+    "acceptedSourcesWithBlockedRequiredReferences": 15,
+    "edges": [
+      {
+        "sourceOrdinal": 9074,
+        "sourceRange": {
+          "startOffset": 22336,
+          "endOffset": 23646,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 9108,
+        "sourceRange": {
+          "startOffset": 22156,
+          "endOffset": 23430,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 13218,
+        "sourceRange": {
+          "startOffset": 47386,
+          "endOffset": 48704,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 13262,
+        "sourceRange": {
+          "startOffset": 47144,
+          "endOffset": 48426,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 14548,
+        "sourceRange": {
+          "startOffset": 21871,
+          "endOffset": 23201,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 14569,
+        "sourceRange": {
+          "startOffset": 21835,
+          "endOffset": 23129,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 39304,
+        "sourceRange": {
+          "startOffset": 19618,
+          "endOffset": 20922,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42557,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42580,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42616,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42649,
+            "path": [
+              "free"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 39314,
+        "sourceRange": {
+          "startOffset": 19551,
+          "endOffset": 20819,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42557,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42580,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42616,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42649,
+            "path": [
+              "free"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45232,
+        "sourceRange": {
+          "startOffset": 33627,
+          "endOffset": 34937,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45248,
+        "sourceRange": {
+          "startOffset": 33504,
+          "endOffset": 34778,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45252,
+        "sourceRange": {
+          "startOffset": 33504,
+          "endOffset": 34778,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 46069,
+        "sourceRange": {
+          "startOffset": 26973,
+          "endOffset": 28283,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 73914,
+            "path": [
+              "old"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 46069,
+        "sourceRange": {
+          "startOffset": 49369,
+          "endOffset": 50676,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 45900,
+            "path": [
+              "gold"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 45981,
+            "path": [
+              "gold"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 28411,
+          "endOffset": 29723,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47119,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47126,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47127,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47129,
+            "path": [
+              "grip"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 32621,
+          "endOffset": 33933,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 38247,
+          "endOffset": 39557,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110632,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110638,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110639,
+            "path": [
+              "touch"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 39649,
+          "endOffset": 40962,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110858,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110862,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110881,
+            "path": [
+              "track"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 28267,
+          "endOffset": 29543,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47119,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47126,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47127,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47129,
+            "path": [
+              "grip"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 32369,
+          "endOffset": 33645,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 37851,
+          "endOffset": 39125,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110632,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110638,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110639,
+            "path": [
+              "touch"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 39217,
+          "endOffset": 40494,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110858,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110862,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110881,
+            "path": [
+              "track"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 65740,
+        "sourceRange": {
+          "startOffset": 21000,
+          "endOffset": 22315,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 59208,
+            "path": [
+              "know"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 59221,
+            "path": [
+              "know"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "e01-delivery": {
+    "acceptedSourcesWithBlockedRequiredReferences": 0,
+    "edges": []
+  },
+  "e02-acceptance-a": {
+    "acceptedSourcesWithBlockedRequiredReferences": 14,
+    "edges": [
+      {
+        "sourceOrdinal": 9074,
+        "sourceRange": {
+          "startOffset": 22336,
+          "endOffset": 23646,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 9108,
+        "sourceRange": {
+          "startOffset": 22156,
+          "endOffset": 23430,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 13218,
+        "sourceRange": {
+          "startOffset": 47386,
+          "endOffset": 48704,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 13262,
+        "sourceRange": {
+          "startOffset": 47144,
+          "endOffset": 48426,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 14548,
+        "sourceRange": {
+          "startOffset": 21871,
+          "endOffset": 23201,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 14569,
+        "sourceRange": {
+          "startOffset": 21835,
+          "endOffset": 23129,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47224,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47237,
+            "path": [
+              "ground"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47270,
+            "path": [
+              "ground"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 39304,
+        "sourceRange": {
+          "startOffset": 19618,
+          "endOffset": 20922,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42557,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42580,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42616,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42649,
+            "path": [
+              "free"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 39314,
+        "sourceRange": {
+          "startOffset": 19551,
+          "endOffset": 20819,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42557,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42580,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42616,
+            "path": [
+              "free"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 42649,
+            "path": [
+              "free"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45232,
+        "sourceRange": {
+          "startOffset": 33627,
+          "endOffset": 34937,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45248,
+        "sourceRange": {
+          "startOffset": 33504,
+          "endOffset": 34778,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 45252,
+        "sourceRange": {
+          "startOffset": 33504,
+          "endOffset": 34778,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91191,
+            "path": [
+              "rise"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 91196,
+            "path": [
+              "rise"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 46069,
+        "sourceRange": {
+          "startOffset": 26973,
+          "endOffset": 28283,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 73914,
+            "path": [
+              "old"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 46069,
+        "sourceRange": {
+          "startOffset": 49369,
+          "endOffset": 50676,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 45900,
+            "path": [
+              "gold"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 45981,
+            "path": [
+              "gold"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 28411,
+          "endOffset": 29723,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47119,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47126,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47127,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47129,
+            "path": [
+              "grip"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 32621,
+          "endOffset": 33933,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 38247,
+          "endOffset": 39557,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110632,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110638,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110639,
+            "path": [
+              "touch"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62976,
+        "sourceRange": {
+          "startOffset": 39649,
+          "endOffset": 40962,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110858,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110862,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110881,
+            "path": [
+              "track"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 28267,
+          "endOffset": 29543,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47119,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47126,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47127,
+            "path": [
+              "grip"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 47129,
+            "path": [
+              "grip"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 32369,
+          "endOffset": 33645,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67461,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67476,
+            "path": [
+              "mind"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 67482,
+            "path": [
+              "mind"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 37851,
+          "endOffset": 39125,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110632,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110638,
+            "path": [
+              "touch"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110639,
+            "path": [
+              "touch"
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 62981,
+        "sourceRange": {
+          "startOffset": 39217,
+          "endOffset": 40494,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "kind": "SEE",
+        "scope": null,
+        "required": true,
+        "failed": [
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110858,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110862,
+            "path": [
+              "track"
+            ]
+          },
+          {
+            "status": "TARGET_QUARANTINED",
+            "sourceOrdinal": 110881,
+            "path": [
+              "track"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "combined-acceptance-a": {
+    "acceptedSourcesWithBlockedRequiredReferences": 0,
+    "edges": []
+  }
+}

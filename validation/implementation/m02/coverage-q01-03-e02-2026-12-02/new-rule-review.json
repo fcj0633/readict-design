@@ -1,0 +1,451 @@
+{
+  "positives": [
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 61633,
+      "headword": "light",
+      "sourceRecordHash": "7ff0f2e1dd99fe0ddfd77cc6b1678fc9fc5a250bdb759709aa290c73b983cf2d",
+      "paragraphHash": "5fbb42cd0315212d2fc5d1203291918677ecd3a5cec316b7a4c48bf9a499f54d",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 60882,
+      "headword": "left",
+      "sourceRecordHash": "df541dea4b9e7727859adb7419310a848b5f10714299f6904d8c88c009629190",
+      "paragraphHash": "936b39f0f6b06fae0fb400b4efdfbf2531508b3ffd50c9ee1d24633ae9b94cf5",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 63579,
+      "headword": "lying",
+      "sourceRecordHash": "f78084cf20f419fa68e9d738364fce0c8dfb56a746e53dc5dc51904d4761a183",
+      "paragraphHash": "da3c27e02fc25a11595b8daba7cbb971394e01a8c5d3c369312cb5311e962004",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 15847,
+      "headword": "can't",
+      "sourceRecordHash": "698a5b2172c21d10c8d23bcd35a8ce00a972ff4a91c420cf8b5629bf55c9b03c",
+      "paragraphHash": "8a4eb649cbea36b1078ac26734748571b7bc1aab6d43def60b3b49b8fe041e0b",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 95343,
+      "headword": "seen",
+      "sourceRecordHash": "59e45365b58637e917708cd9967f0460ee6749b00ee92c4962ca59650b0c874f",
+      "paragraphHash": "c0aeb5dbd8ded0e5f00a1e8b58b2078335ad979e043011f799f3528919b62e1d",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 93750,
+      "headword": "saw",
+      "sourceRecordHash": "d0dc2d4f30876ccfad922ee594039b33cd30de2a2a75e00ab94ec74ec830e863",
+      "paragraphHash": "59956f1408fdc696acebce504a43a1b10f4417c7c40236a23e316980ebc351e0",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 109112,
+      "headword": "thought",
+      "sourceRecordHash": "dab945f62e77feab16ce13ff7c7dab28808dd830ce8c474c5eafdcf3f521201f",
+      "paragraphHash": "c4c6cdfbdfdd3e91682b4c6d81938fb487abaa69ee4be505d8481124dd0f8d59",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 71504,
+      "headword": "never",
+      "sourceRecordHash": "5ee38a1a3ea32a9a589ef9303b1c92e2ef81bb32e49d8a64679b4fbe80232572",
+      "paragraphHash": "70485362e662f237484295a91d71b43fdddceb78743ebb53460570119361219b",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 92884,
+      "headword": "said",
+      "sourceRecordHash": "099a8284460baf876a4f9f267b5c9b66597f97c68f470fe4a97a99b1bad23da1",
+      "paragraphHash": "544206dd0d45fce61a27cefeecbb46f08691df996d472cae8100e761fe8ebdc0",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_LATIN_PAREN_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 119257,
+      "headword": "who'll",
+      "sourceRecordHash": "87a98584ca9dc3512ec75c6309ddc6f772d10c10dd19f4c0f38dfb51fc173e1a",
+      "paragraphHash": "d41a41d6f50bfc6fadf415951ac5a012df33054b1e671d4fafe76e924e5628e8",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 87765,
+      "headword": "read",
+      "sourceRecordHash": "97bb9baa16fe6dbf70d7e22a9b0809e2cd621061534c865c18f707a3d49f707a",
+      "paragraphHash": "2611527b241e42d5611ac74f103c2b5380258a43cd8e7e217c64289a1c8356a5",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 44474,
+      "headword": "gelt",
+      "sourceRecordHash": "14e44e2a1338d03df4cce8fd996994dbb3f0b9da271433dcdc69c22492b419d3",
+      "paragraphHash": "ea49d87cad69839b043d1884a928103867500e5b3d3f591f3c5bd428b4c4844f",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 33462,
+      "headword": "durst",
+      "sourceRecordHash": "881b511de2ac8afbc2f70b91c65e4a03023192f68ea4baa1460cbcc7d3a14631",
+      "paragraphHash": "ce6d9604a3dd261c611d2d60ad5797a58e941014ed1baa2c2da4ab0dbc6cade2",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 96963,
+      "headword": "shied",
+      "sourceRecordHash": "c7d0edc25c7e0c8a64ece841e456db5a12ffae5f1b03c90f74756d1c1fb03e99",
+      "paragraphHash": "c5e3fa77c456e2ab27fa48adad0245bdb3db3e3c9ccdf11cef9ae7bce697be18",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 20564,
+      "headword": "clove",
+      "sourceRecordHash": "d51a5db6313020da2558e47caff26ab8c3884d5ec356a2c620b1508b8e08e861",
+      "paragraphHash": "ed4d7f83570aa4a8d42c0a4898c1652e24d05e80cdc820e0c32dbfef95470243",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 97636,
+      "headword": "shier",
+      "sourceRecordHash": "ad86d8a29313eed6524d4829307b80e841884c1e207b5b357ad2c5bd4213bd39",
+      "paragraphHash": "806641287817a858edc5090d69e2c7fa273b1d4ae11439583b2c35f4cb7dc8d9",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 41785,
+      "headword": "forbore",
+      "sourceRecordHash": "2ec6315a1c85d118007e4cf9297fcefb59989cb134a7e01812b606dc45b87a03",
+      "paragraphHash": "76787b0f12de7a79de8800d6bde885147ddedeefccb151f96b3f444543f80d51",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 25406,
+      "headword": "crew",
+      "sourceRecordHash": "315d71a46cfe1d69d48c8e48dc7bd81d8ffe02fb7127748a082a71ef3b88cd0e",
+      "paragraphHash": "cca3f54e63374f6f347cbe1d32faa8b8722374905df87a93522a3481a854fb2c",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 92066,
+      "headword": "rove",
+      "sourceRecordHash": "7acc74a5bb8b1eb87f9bdd50bf1e1e59ec56051d3091c0f44b6e0f20abf92f07",
+      "paragraphHash": "ef4e4d910204acce6a23deeca38ed5b3a2aeb82f44f28c0ac6f3c03335641050",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    },
+    {
+      "rule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION",
+      "role": "positive",
+      "sourceOrdinal": 88834,
+      "headword": "reft",
+      "sourceRecordHash": "436e940cfab6d90dd345c2d7ab456e9a5dc6f639fabe2e8737e785121919c59d",
+      "paragraphHash": "1f80b853f4587c653820b9797a56245eab98fd3206ac3f727df791f05f040987",
+      "review": "execution agent raw text and field correspondence; no user approval"
+    }
+  ],
+  "negatives": [
+    {
+      "sourceOrdinal": 67535,
+      "indexKey": "mini",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 857,
+        "endOffset": 1844,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "5f33f4ed4c7eea7594f208b14bbf6bd05b3ca390681e060a14bb448759697b58",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 58541,
+      "indexKey": "kero",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 501,
+        "endOffset": 1638,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "db64e40d226462b6ffb565383a52f56a35aebf952ad34dad49b072347814143b",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 108183,
+      "indexKey": "tense",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 7136,
+        "endOffset": 8047,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "fb6b206b12b0f40589ba6c9eae26e9cbfcfbda4f98bb5de234286a72288d61d4",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 86664,
+      "indexKey": "quint",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 1855,
+        "endOffset": 3052,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "a9212295a1c3fb2e980839cd9a854de9c900be5ebeba2501454af0c7c00bd288",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 109297,
+      "indexKey": "thrown",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1370,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "63b28d0f7e4daa0bdb42bf721a1137b84e333b005210061b89ca29eedcad16f6",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 25334,
+      "indexKey": "crematory",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 873,
+        "endOffset": 1198,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "9f0da4bd053b767f6d3666ebc47997ff561a23207c1bc5a96121e3e56e2c0e4f",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 115928,
+      "indexKey": "veggie",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 897,
+        "endOffset": 1317,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "edc17d1a5deaacbf3ee547fe1d783f40ece0c67511f22858ef09b3e936f87afd",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 115928,
+      "indexKey": "veggie",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 2653,
+        "endOffset": 3004,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "edc17d1a5deaacbf3ee547fe1d783f40ece0c67511f22858ef09b3e936f87afd",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 6062,
+      "indexKey": "aspirant",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 1727,
+        "endOffset": 2188,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "0841061efc030497fe0b7ec40d2c3d2ee5c0a2d13ee79db721f9b318017c88ae",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 101272,
+      "indexKey": "sped",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 499,
+        "endOffset": 1382,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "ae043f6fac078a2bcc3d963b7bdfc8f2a1ee5268000dae5bb01472ae8cb201ee",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 96378,
+      "indexKey": "sewn",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 499,
+        "endOffset": 1363,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "da561024683fe99cfb9c9a759d163885641ead4c5ff3d6c7eb957c0f0709ba50",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 69970,
+      "indexKey": "muon",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1617,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "5b9f157c7db58ec6fac9907667d8e079fe754ddbda9f0c1fbc3f72e29fc93052",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 33669,
+      "indexKey": "dyspepsia",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 510,
+        "endOffset": 938,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "0545dfd441122c4bda7260fbe0830a29dadd11d38a42fcba6563b946074f49ce",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 101769,
+      "indexKey": "splotches",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 865,
+        "endOffset": 1184,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "d54a2fa7c587f004ad370d97680901e7fd7e8068375a4aa335cccf6d5324b0e7",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 121060,
+      "indexKey": "yon",
+      "issue": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 497,
+        "endOffset": 2064,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "a344b30e64d082f77a77fc8f68e727282d7e184475cb3358318daaef78e203d1",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 34917,
+      "indexKey": "els",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 495,
+        "endOffset": 1734,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "e3b5f90b3d1a1d89a05e64f21cb28d485f1df52d4492c0ec769c0ada8ef20a85",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 114002,
+      "indexKey": "unemployment",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 1858,
+        "endOffset": 2103,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "08a3b04b93af61fa786a0a57c2d3326d7f9fafbff7e254917cb46e3ba160a701",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 64185,
+      "indexKey": "maize",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 583,
+        "endOffset": 818,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "4f9c33271a5c133d58b08e637eb61a3d4242acf0fde492d9ca22273e709d1ff9",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 90169,
+      "indexKey": "retail",
+      "issue": "SOURCE_TEXT_DEFECT",
+      "sourceRange": {
+        "startOffset": 1450,
+        "endOffset": 1907,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "eb964df54554d295e2c3feded70be51da86860c5b444e3f2e9afff7f67657687",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    },
+    {
+      "sourceOrdinal": 50289,
+      "indexKey": "hex",
+      "issue": "MEANING_BOUNDARY_UNKNOWN",
+      "sourceRange": {
+        "startOffset": 3537,
+        "endOffset": 4597,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "2fcb90070ddc4192461305ca8f03453ef2a9bec4a20c0df7ed0503b3c00f12a6",
+      "role": "negative",
+      "review": "source target gap, unsupported prefix or unresolved boundary remains blocked"
+    }
+  ],
+  "independentPositiveGroups": {
+    "paren": 7,
+    "form": 12
+  },
+  "subheadScope": "Unknown owner blocking verified in actual corpus; nested POS declaration recognition tested synthetically, no claim of recovered complex headwords"
+}

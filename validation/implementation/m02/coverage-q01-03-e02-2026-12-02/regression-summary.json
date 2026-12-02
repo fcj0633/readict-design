@@ -1,0 +1,23 @@
+{
+  "r4ToE02": {
+    "removed": [
+      "s65740:r0:c0",
+      "s65740:r1:c0",
+      "s65740:r2:c0"
+    ],
+    "changed": [],
+    "added": 223,
+    "explanation": "mean shared issue severity collision; see mean-issue-collision.json"
+  },
+  "e01ToCombined": {
+    "oldComponents": 93262,
+    "newComponents": 93499,
+    "removed": [],
+    "changed": [],
+    "added": 237
+  },
+  "unknownOwner": {
+    "blockedParagraphs": 98,
+    "misattributedQuarantinedSenses": []
+  }
+}

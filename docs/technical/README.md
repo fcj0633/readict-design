@@ -63,3 +63,5 @@
 - [UX-U05 实施与验证记录](../../validation/implementation/ux-u05/2026-12-01/README.md)：收藏紧凑列表、响应式独立详情、例句可信快照主动翻译；真实COL和千问验证，最终视觉待评审，录音材料限制详见报告。
 
 - [Q01-02 引用作用域 E01 实际报告](../../validation/implementation/m02/coverage-q01-02-e01-2026-12-02/README.md)：恢复201条源记录的实验候选；默认r4和旧义项保持，新增映射身份仍阻断，未改活动数据集。
+
+- [Q01-03 E02实际报告](../../validation/implementation/m02/coverage-q01-03-e02-2026-12-02/README.md)：组合新增213源、237组件、565义项候选；固定50词离线非空但有12歧义。独立E02的mean回归和共享issue去重缺陷已定位，正式采用仍阻断。

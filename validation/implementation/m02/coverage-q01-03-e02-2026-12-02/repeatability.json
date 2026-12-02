@@ -1,0 +1,102 @@
+{
+  "experiments": {
+    "e02": {
+      "files": {
+        "candidates.jsonl": {
+          "sha256": "5bf4f4128a95889f5cb83de82c3e2ed7ff18d0b314f0c28e42923c0058e4b2f1",
+          "bytes": 122176862
+        },
+        "dispositions.jsonl": {
+          "sha256": "e7e195f8e9d6a58fb1a8923302eb674ad55dc90656aa4c68a92ea81f40b16962",
+          "bytes": 28469819
+        },
+        "issues.jsonl": {
+          "sha256": "11ff3f02bdbb2750026883398616a79feeb02f3874da47c382a180fd4fa71a30",
+          "bytes": 2050397
+        },
+        "quarantine.jsonl": {
+          "sha256": "64d593360f965cdbb5ccf9e89099044621886043278d5db479056f4769cb1ba5",
+          "bytes": 10323756
+        },
+        "references.jsonl": {
+          "sha256": "0d8aea4758a4208de6b43fcde747cf464057a4fcf01df319fc97832236370e92",
+          "bytes": 6283257
+        },
+        "representative-review.jsonl": {
+          "sha256": "fd8b8cea9596378e2ca4a8b6da074037867df47f071435ac64accb8557a52a0c",
+          "bytes": 798754
+        }
+      },
+      "qualityReportIdentical": true,
+      "mappingFilesIdentical": true,
+      "runs": [
+        {
+          "peakRssBytes": 399491072,
+          "durationMs": 199907,
+          "parserVersion": "js-mdict@6.0.6",
+          "nodeVersion": "v24.14.0"
+        },
+        {
+          "peakRssBytes": 341987328,
+          "durationMs": 328419,
+          "parserVersion": "js-mdict@6.0.6",
+          "nodeVersion": "v24.14.0"
+        }
+      ],
+      "exitCodes": [
+        3,
+        3
+      ]
+    },
+    "combined": {
+      "files": {
+        "candidates.jsonl": {
+          "sha256": "e95144c8ef3f8bfbf338e76e1d59528648d8c07141d7fd5936fbcdb1c6cf9292",
+          "bytes": 125261173
+        },
+        "dispositions.jsonl": {
+          "sha256": "364336b51c21700686967333a06e4d68ff2d8d95570666a2b880ac466c9f8f98",
+          "bytes": 28464692
+        },
+        "issues.jsonl": {
+          "sha256": "41e67e1af123f4d33405d4ebbeedabd996ce6cea7b2adea808fc4eb036b0665b",
+          "bytes": 2000570
+        },
+        "quarantine.jsonl": {
+          "sha256": "1cd76015072e89d13c54754e4a7498406793aeee7cfdcc6996bb96a535fc051f",
+          "bytes": 7971787
+        },
+        "references.jsonl": {
+          "sha256": "34d986a9fea7f3bea4eb0b6f22c6123bd6c7f760db16d028f25b195f348f21ff",
+          "bytes": 8294452
+        },
+        "representative-review.jsonl": {
+          "sha256": "ec7ee07cc5f8ce24d54baf834a77bb79c1c0045ad73d824d59502e30097e133f",
+          "bytes": 876337
+        }
+      },
+      "qualityReportIdentical": true,
+      "mappingFilesIdentical": true,
+      "runs": [
+        {
+          "peakRssBytes": 413544448,
+          "durationMs": 196464,
+          "parserVersion": "js-mdict@6.0.6",
+          "nodeVersion": "v24.14.0"
+        },
+        {
+          "peakRssBytes": 385536000,
+          "durationMs": 309363,
+          "parserVersion": "js-mdict@6.0.6",
+          "nodeVersion": "v24.14.0"
+        }
+      ],
+      "exitCodes": [
+        3,
+        3
+      ]
+    }
+  },
+  "r4SixFilesUnchanged": true,
+  "e01SixFilesUnchanged": true
+}

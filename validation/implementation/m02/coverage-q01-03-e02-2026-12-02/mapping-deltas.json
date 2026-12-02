@@ -1,0 +1,613 @@
+{
+  "r4-delivery->e02-acceptance-a": {
+    "old": 73624,
+    "new": 73742,
+    "added": 123,
+    "removed": 5,
+    "changedEvidence": [
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rang",
+        "target": "s91118:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 3,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rung",
+        "target": "s91077:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rung",
+        "target": "s91118:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11584:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92410:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rang",
+        "target": "s91077:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 3,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11571:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11549:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92410:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92470:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92470:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      }
+    ]
+  },
+  "e01-delivery->combined-acceptance-a": {
+    "old": 74336,
+    "new": 74516,
+    "added": 180,
+    "removed": 0,
+    "changedEvidence": [
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "seen",
+        "target": "s95294:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13218:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13262:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13218:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "bore",
+        "target": "s9074:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "seen",
+        "target": "s95357:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "saw",
+        "target": "s95294:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 4,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "known",
+        "target": "s59221:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "known",
+        "target": "s59221:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "seen",
+        "target": "s95357:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rang",
+        "target": "s91118:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 3,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13218:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "borne",
+        "target": "s9108:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "saw",
+        "target": "s95357:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 4,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "saw",
+        "target": "s95294:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 4,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13262:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13262:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "borne",
+        "target": "s9074:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "saw",
+        "target": "s95357:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 4,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rung",
+        "target": "s91077:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "bore",
+        "target": "s9108:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rung",
+        "target": "s91118:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 2,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "knew",
+        "target": "s59208:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "knew",
+        "target": "s59221:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11584:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "known",
+        "target": "s59208:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13218:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "known",
+        "target": "s59208:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92410:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13218:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "rang",
+        "target": "s91077:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 3,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11571:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "knew",
+        "target": "s59208:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "blew",
+        "target": "s11549:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13262:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "lain",
+        "target": "s61511:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "knew",
+        "target": "s59221:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broken",
+        "target": "s13262:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "seen",
+        "target": "s95294:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92410:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92470:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32720:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "ran",
+        "target": "s92470:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drawn",
+        "target": "s32686:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32686:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "feet",
+        "target": "s41674:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13218:r2:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "drew",
+        "target": "s32720:r1:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      },
+      {
+        "surfaceKey": "broke",
+        "target": "s13262:r0:c0",
+        "removedEvidence": 0,
+        "addedEvidence": 1,
+        "priorityChanged": false
+      }
+    ]
+  }
+}
