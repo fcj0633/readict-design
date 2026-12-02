@@ -1,0 +1,14 @@
+{
+  "trace-summary.json": {
+    "equal": true,
+    "sha256": "739382722e7d289590a72fc41b907f639ce544b470d6225efbc54a5902d7f939"
+  },
+  "structure-signatures.json": {
+    "equal": true,
+    "sha256": "e4fbe1cbe08b06f5179d85fa13d366bc595b7f7e18d3f5c11c48f4dfcb2eb602"
+  },
+  "dependency-paths.json": {
+    "equal": true,
+    "sha256": "34770c60171eaa7b42cfbed4a600d75b5626b6b38ad2f3e71043bd865114e59e"
+  }
+}

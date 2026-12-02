@@ -2,6 +2,8 @@
 
 版本：0.1；日期：2026-12-02。状态：**源码和真实输入结构已分析；本文件为待实施、待验收的优化方案，不代表 r5 已开发或新数据集已启用。** 本次仅提交设计文档，未修改正式应用、数据库或词典数据。
 
+实施补记（2026-12-02）：Q01-01 已实际复现 r4 全量诊断及开发库固定50词，并交付 trace／只读 query 工具；17缺词失败链与结构统计见 [Q01-01执行报告](../../../validation/implementation/m02/coverage-q01-2026-12-02/README.md)。六份诊断JSONL与历史逐字节一致；本轮未改采用规则、未迁移／导入／激活，Q01-02～06未实施。英文括注结构计数较原探针多3条尚未闭合，样本审核范围和其他限制以报告为准。上段保留本计划初稿状态，不表示后续步骤已完成。
+
 - 正式应用基线： [d319aa2](https://github.com/fcj0633/readict-app/commit/d319aa220f6a6a841f9465c9a846895ee61465f5)。
 - 设计基线：2cc0d76e3421bcdea26e7b4b2546af7fbe3edeff。
 - 前置资料：[M02 执行文档](M02-COL词典数据底座技术设计与执行文档.md)、[ADR-0006](../decisions/ADR-0006-COL本机MVP有限覆盖采用.md)、[r4 验收](../../../validation/implementation/m02/local-mvp-2026-11-22/README.md)、[r4 转换摘要](../../../validation/implementation/m02/local-mvp-2026-11-22/conversion-summary.json)、[固定50词](../../../validation/implementation/m02/local-mvp-2026-11-22/fixed-50-results.csv)、[隔离队列](../../../validation/implementation/m02/local-mvp-2026-11-22/source-review-queue.csv)、[r3 固定57词](../../../validation/implementation/m02/extractor-r3-2026-11-21/fixed-57-results.csv)。

@@ -1,0 +1,30 @@
+{
+  "readict-app": {
+    "head": "d319aa220f6a6a841f9465c9a846895ee61465f5",
+    "branch": "q01-01-dictionary-trace",
+    "status": ""
+  },
+  "readict-design": {
+    "head": "1322d7ff4521f8c618c75ea32b16c63fd7c6aa09",
+    "branch": "q01-01-dictionary-trace",
+    "status": "M docs/requirements/changes/README.md\n M prototypes/reader-ui/README.md\n M prototypes/reader-ui/public/covers/garden.jpg\n M prototypes/reader-ui/public/covers/pride.jpg\n M prototypes/reader-ui/src/components/Bookshelf.tsx\n M prototypes/reader-ui/src/data/mock.ts\n M prototypes/reader-ui/src/lib/store.tsx\n M prototypes/reader-ui/src/lib/types.ts\n?? audio/\n?? dict/\n?? \"docs/requirements/changes/CR-0001-Quiet-Library\\351\\246\\226\\351\\241\\265\\345\\216\\237\\345\\236\\213.md\"\n?? prototypes/reader-ui/public/covers/gatsby.jpg\n?? prototypes/reader-ui/public/covers/jane.jpg\n?? prototypes/reader-ui/public/covers/little-women.jpg\n?? prototypes/reader-ui/public/covers/moby.jpg\n?? prototypes/reader-ui/public/covers/sources.json\n?? prototypes/reader-ui/scripts/bookshelf-preview.js\n?? prototypes/reader-ui/src/components/bookshelf.css"
+  },
+  "files": {
+    "readict-design/dict/col/col.mdx": {
+      "size": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "readict-design/dict/col/col.mdd": {
+      "size": 1853,
+      "sha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3"
+    },
+    "readict-design/dict/col/result-min.css": {
+      "size": 2537,
+      "sha256": "8e7df4686258fc5eae1e9e5c13aab8ba0a5afe39f8d35306f0625695b141316b"
+    },
+    "readict-app/tools/dictionary-import/package-lock.json": {
+      "size": 2517,
+      "sha256": "69e1a74be3f15781059ff7dd17defc82ca5a6da68795db791b8b081db2fa041d"
+    }
+  }
+}

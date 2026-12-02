@@ -1,0 +1,7948 @@
+[
+  {
+    "word": "read",
+    "sourceOrdinal": 87730,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 19708,
+          "endOffset": 20781,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 15,
+            "paragraphOrder": 0,
+            "signature": "POS|ARROW|LINK|HAN|OTHER",
+            "textHash": "2611527b241e42d5611ac74f103c2b5380258a43cd8e7e217c64289a1c8356a5",
+            "lexicalUnitCount": 11,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 18574,
+          "endOffset": 19616,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "reading"
+        ]
+      },
+      {
+        "kind": "SOURCE_REFERENCE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 19708,
+          "endOffset": 20781,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "read"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          87730
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      87730,
+      87765
+    ],
+    "reason": "联合过去式/过去分词说明以英文词头衔接中文；分段失败并存在同形自引用，整源隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "reads",
+    "sourceOrdinal": 87765,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 19672,
+          "endOffset": 20709,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 15,
+            "paragraphOrder": 0,
+            "signature": "POS|ARROW|LINK|HAN|OTHER",
+            "textHash": "2611527b241e42d5611ac74f103c2b5380258a43cd8e7e217c64289a1c8356a5",
+            "lexicalUnitCount": 11,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 18574,
+          "endOffset": 19580,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "reading"
+        ]
+      },
+      {
+        "kind": "SOURCE_REFERENCE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 19672,
+          "endOffset": 20709,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "read"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          87765
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      87730,
+      87750,
+      87763,
+      87765,
+      87767
+    ],
+    "reason": "与 read 同摘要正文；同一关系段边界失败，正式词形表没有可采用主组件",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "saw",
+    "sourceOrdinal": 93750,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 1660,
+          "endOffset": 2527,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "59956f1408fdc696acebce504a43a1b10f4417c7c40236a23e316980ebc351e0",
+            "lexicalUnitCount": 8,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "causalPaths": [
+      {
+        "path": [
+          93750
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      93750,
+      93757,
+      93763,
+      93772,
+      95294,
+      95295,
+      95345,
+      95346,
+      95357,
+      95365,
+      95366
+    ],
+    "reason": "(see) 开头的中文关系段未被识别；独立 saw 的局部3义项也被整源隔离；see 目标另被依赖隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "see",
+    "sourceOrdinal": 95294,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 34330,
+          "endOffset": 35647,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "day"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 35739,
+          "endOffset": 37049,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "dead"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 37141,
+          "endOffset": 38459,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 38551,
+          "endOffset": 39861,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 39953,
+          "endOffset": 41265,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "far"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 41357,
+          "endOffset": 42660,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "fit"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 42752,
+          "endOffset": 44055,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "red"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 44147,
+          "endOffset": 45454,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "wait"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          95294,
+          27370,
+          73914,
+          46069,
+          73914
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          95294,
+          27370,
+          73914,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          27370,
+          73914,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          27471,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          27471,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          27471,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38239,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38255,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          95294,
+          38307,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      93750,
+      93757,
+      93763,
+      93772,
+      95294,
+      95343,
+      95347,
+      95354,
+      95357
+    ],
+    "reason": "局部2组件26义项成功；短语导航作为必要依赖，经 day/dead/eye 传播失败",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": true
+  },
+  {
+    "word": "seen",
+    "sourceOrdinal": 95343,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 499,
+          "endOffset": 1373,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "c0aeb5dbd8ded0e5f00a1e8b58b2078335ad979e043011f799f3528919b62e1d",
+            "lexicalUnitCount": 8,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "causalPaths": [
+      {
+        "path": [
+          95343
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      95294,
+      95295,
+      95343,
+      95345,
+      95346,
+      95357,
+      95365,
+      95366
+    ],
+    "reason": "关系译文英文括注起头，边界失败；see 原型被隔离，两个层次均阻断",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "thought",
+    "sourceOrdinal": 109112,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 985,
+          "endOffset": 1885,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "c4c6cdfbdfdd3e91682b4c6d81938fb487abaa69ee4be505d8481124dd0f8d59",
+            "lexicalUnitCount": 11,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 10125,
+          "endOffset": 11181,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "second thought"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          109112
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      108962,
+      108964,
+      108968,
+      108971,
+      108973,
+      108974,
+      109112,
+      109114,
+      109120
+    ],
+    "reason": "(think) 开头联合屈折说明未分段；独立名词义项被连带隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "think",
+    "sourceOrdinal": 108962,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 19700,
+          "endOffset": 21115,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "thinking",
+          "thought"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 32242,
+          "endOffset": 33566,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "hear"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 33657,
+          "endOffset": 34977,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "better"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 35069,
+          "endOffset": 36374,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "big"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 36466,
+          "endOffset": 37777,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "twice"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          27471,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          27471,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          27471,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9974
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          72693,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9975,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          72693,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9977,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          72693,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72691,
+          108971,
+          9979,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          27471,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          27471,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          27471,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9974
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72691,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          72693
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9975,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72691,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          72693
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9977,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72691,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          72693
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          72693,
+          108971,
+          9979,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9974,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          27471,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          27471,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          27471,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          72693,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9974,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9975
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110862,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          103697,
+          110881,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          108962
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          72693,
+          108971
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          46069,
+          73914,
+          46069
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          46069,
+          45900
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9977,
+          46069,
+          45981
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9979,
+          72691
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110858
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110862
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          27471,
+          110881
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      },
+      {
+        "path": [
+          108962,
+          9975,
+          72691,
+          108971,
+          9979,
+          72693,
+          103697,
+          110858,
+          9129
+        ],
+        "terminal": "BUDGET_OR_CYCLE"
+      }
+    ],
+    "allMatchedSources": [
+      108962,
+      108970,
+      108971
+    ],
+    "reason": "本地2组件23义项成功；think better of ... 导航依赖 better 的失败分支，整源隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": true
+  },
+  {
+    "word": "left",
+    "sourceOrdinal": 60882,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 1243,
+          "endOffset": 2140,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "936b39f0f6b06fae0fb400b4efdfbf2531508b3ffd50c9ee1d24633ae9b94cf5",
+            "lexicalUnitCount": 11,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "causalPaths": [
+      {
+        "path": [
+          60882
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      60803,
+      60804,
+      60812,
+      60813,
+      60816,
+      60882,
+      60903
+    ],
+    "reason": "(leave) 开头关系段失败；独立义项与该说明同源，整源隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "leave",
+    "sourceOrdinal": 60803,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 30992,
+          "endOffset": 32028,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "left"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 2,
+        "sourceRange": {
+          "startOffset": 39395,
+          "endOffset": 40709,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "take"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          60803,
+          106977,
+          120182
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          60803,
+          106977,
+          120192
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          60803,
+          106977,
+          120204
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          60803,
+          107004,
+          120182
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          60803,
+          107004,
+          120192
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          60803,
+          107004,
+          120204
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      44072,
+      44073,
+      60803,
+      60816
+    ],
+    "reason": "本地3组件25义项成功；take 导航依赖失败后连带隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "lie",
+    "sourceOrdinal": 61511,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 12077,
+          "endOffset": 13389,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "state"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 13481,
+          "endOffset": 14804,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "take"
+        ]
+      },
+      {
+        "kind": "SEE_ALSO",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 20404,
+          "endOffset": 21442,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "lying"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          61511,
+          106977,
+          120182
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          61511,
+          106977,
+          120192
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          61511,
+          106977,
+          120204
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          61511,
+          107004,
+          120182
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          61511,
+          107004,
+          120192
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      },
+      {
+        "path": [
+          61511,
+          107004,
+          120204
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      59801,
+      61511,
+      61519
+    ],
+    "reason": "本地3组件11义项成功；take 导航依赖失败后连带隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "lying",
+    "sourceOrdinal": 63579,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1380,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "da3c27e02fc25a11595b8daba7cbb971394e01a8c5d3c369312cb5311e962004",
+            "lexicalUnitCount": 8,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "causalPaths": [
+      {
+        "path": [
+          63579
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      61511,
+      61512,
+      61513,
+      61520,
+      63579
+    ],
+    "reason": "(lie) 开头现在分词关系译文边界失败；原型 lie 同时被隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "light",
+    "sourceOrdinal": 61633,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 31324,
+          "endOffset": 32257,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 21,
+            "paragraphOrder": 0,
+            "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "5fbb42cd0315212d2fc5d1203291918677ecd3a5cec316b7a4c48bf9a499f54d",
+            "lexicalUnitCount": 10,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 14696,
+          "endOffset": 16111,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "lighter",
+          "lighting"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 22010,
+          "endOffset": 23338,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "sweetness"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          61633
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      44179,
+      44180,
+      61633,
+      61635,
+      61638,
+      61659,
+      61663,
+      61698,
+      71231,
+      71232,
+      90933,
+      90934,
+      103714,
+      103715,
+      104050,
+      104051
+    ],
+    "reason": "(Light) 后接中文组合词说明未分段；本地11组件义项仍无法进入包",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "spring",
+    "sourceOrdinal": 102013,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 10889,
+          "endOffset": 12201,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "mind"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          102013,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          102013,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      64865,
+      102013,
+      102014,
+      102019,
+      102021,
+      102038,
+      102039,
+      102040,
+      102041,
+      102043
+    ],
+    "reason": "本地1组件7义项成功；mind 导航目标失败，整源隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "close",
+    "sourceOrdinal": 20454,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 17541,
+          "endOffset": 18583,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "closing"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 18675,
+          "endOffset": 19999,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 20091,
+          "endOffset": 21400,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "rank"
+        ]
+      },
+      {
+        "kind": "SEE_ALSO",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 48388,
+          "endOffset": 49432,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "close-up"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 49524,
+          "endOffset": 50842,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "quarter"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 50934,
+          "endOffset": 52245,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "range"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38239,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38255,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          38307,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          20454,
+          86369
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      20454
+    ],
+    "reason": "本地10组件34义项成功；eye、quarter 导航失败；quarter 数字释义1/4不满足 segment 必含汉字条件",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "open",
+    "sourceOrdinal": 74352,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE_ALSO",
+        "region": 1,
+        "sourceRange": {
+          "startOffset": 46094,
+          "endOffset": 47136,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": true,
+        "targets": [
+          "opening"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 66508,
+          "endOffset": 67815,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "arm"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 67906,
+          "endOffset": 69221,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 69312,
+          "endOffset": 70624,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 70715,
+          "endOffset": 72025,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "eye"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 72116,
+          "endOffset": 73423,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "fire"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 73515,
+          "endOffset": 74830,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "heart"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 74922,
+          "endOffset": 76237,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "heaven"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 76329,
+          "endOffset": 77636,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "mind"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 77728,
+          "endOffset": 79040,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "mind"
+        ]
+      },
+      {
+        "kind": "SEE",
+        "region": 3,
+        "sourceRange": {
+          "startOffset": 79132,
+          "endOffset": 80456,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "option"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38239,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67476,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38255,
+          67482,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80201,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80201,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80202,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80202,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80210,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80210,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80214,
+          10800
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          74352,
+          38307,
+          67461,
+          80214,
+          10825
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      74352,
+      74353,
+      74369,
+      74370,
+      74371,
+      74384,
+      74392,
+      74404,
+      74409,
+      74411,
+      74413,
+      74416
+    ],
+    "reason": "本地9组件48义项成功；多段短语导航指向 eye/mind，必要依赖全分支策略造成连带隔离",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": true
+  },
+  {
+    "word": "quickly",
+    "sourceOrdinal": 86564,
+    "localIssues": [],
+    "references": [
+      {
+        "kind": "SEE",
+        "region": 0,
+        "sourceRange": {
+          "startOffset": 11452,
+          "endOffset": 12765,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "optionalInR4": false,
+        "targets": [
+          "flash"
+        ]
+      }
+    ],
+    "causalPaths": [
+      {
+        "path": [
+          86564,
+          40709
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          86564,
+          40719
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "path": [
+          86564,
+          40723
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      19163,
+      86564
+    ],
+    "reason": "quick 中3个独立子组件有自身义项；quick→flash 失效使4组件一起隔离；19163另有前置词形候选，但主标题是范围外短语，归属待核",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  },
+  {
+    "word": "can't",
+    "sourceOrdinal": 15847,
+    "localIssues": [
+      {
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1381,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "paragraphs": [
+          {
+            "majorOrder": 0,
+            "paragraphOrder": 0,
+            "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+            "textHash": "8a4eb649cbea36b1078ac26734748571b7bc1aab6d43def60b3b49b8fe041e0b",
+            "lexicalUnitCount": 9,
+            "segmentResultPresent": false
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "causalPaths": [
+      {
+        "path": [
+          15847
+        ],
+        "terminal": "LOCAL_ISSUE",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "allMatchedSources": [
+      15847
+    ],
+    "reason": "(cannot) 开头口语形式说明未被分段；没有正式 entry/form，不是原始索引不存在",
+    "causalPathLimit": 128,
+    "causalPathsMayBeTruncated": false
+  }
+]
