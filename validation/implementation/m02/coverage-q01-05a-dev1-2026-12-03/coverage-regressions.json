@@ -1,0 +1,922 @@
+[
+  {
+    "key": "had",
+    "oldLemmas": [
+      "have"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 47977,
+        "entryKey": "s47977:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hugest",
+    "oldLemmas": [
+      "huge"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "dreamiest",
+    "oldLemmas": [
+      "dreamy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "shadiest",
+    "oldLemmas": [
+      "shady"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "conceits",
+    "oldLemmas": [
+      "conceit"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "cheapest",
+    "oldLemmas": [
+      "cheap"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "cheeriest",
+    "oldLemmas": [
+      "cheery"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "lodgings",
+    "oldLemmas": [
+      "lodging"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "worse",
+    "oldLemmas": [
+      "badly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120375,
+        "entryKey": "s120375:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "resembling",
+    "oldLemmas": [
+      "resemble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "hastier",
+    "oldLemmas": [
+      "hasty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "strangest",
+    "oldLemmas": [
+      "strange"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "staving",
+    "oldLemmas": [
+      "stave"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "girdled",
+    "oldLemmas": [
+      "girdle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "yarns",
+    "oldLemmas": [
+      "yarn"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "meanest",
+    "oldLemmas": [
+      "mean"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "manliest",
+    "oldLemmas": [
+      "manly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "happier",
+    "oldLemmas": [
+      "happy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "chowders",
+    "oldLemmas": [
+      "chowder"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "minutest",
+    "oldLemmas": [
+      "minute"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "strictest",
+    "oldLemmas": [
+      "strict"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "humanities",
+    "oldLemmas": [
+      "humanity"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "profoundest",
+    "oldLemmas": [
+      "profound"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "bitterest",
+    "oldLemmas": [
+      "bitter"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "anxieties",
+    "oldLemmas": [
+      "anxiety"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "costliest",
+    "oldLemmas": [
+      "costly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "loftiest",
+    "oldLemmas": [
+      "lofty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "velvets",
+    "oldLemmas": [
+      "velvet"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "fullest",
+    "oldLemmas": [
+      "full"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "bunched",
+    "oldLemmas": [
+      "bunch"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "profounder",
+    "oldLemmas": [
+      "profound"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "shabbiest",
+    "oldLemmas": [
+      "shabby"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "shallowest",
+    "oldLemmas": [
+      "shallow"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "gazettes",
+    "oldLemmas": [
+      "gazette"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "girdling",
+    "oldLemmas": [
+      "girdle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "fungi",
+    "oldLemmas": [
+      "fungus"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "subtler",
+    "oldLemmas": [
+      "subtle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "nobler",
+    "oldLemmas": [
+      "noble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sadder",
+    "oldLemmas": [
+      "sad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "prouder",
+    "oldLemmas": [
+      "proud"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sympathies",
+    "oldLemmas": [
+      "sympathy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "holiest",
+    "oldLemmas": [
+      "holy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "purest",
+    "oldLemmas": [
+      "pure"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "ugliest",
+    "oldLemmas": [
+      "ugly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sleepiest",
+    "oldLemmas": [
+      "sleepy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "saddest",
+    "oldLemmas": [
+      "sad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sunniest",
+    "oldLemmas": [
+      "sunny"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "shadings",
+    "oldLemmas": [
+      "shading"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "severest",
+    "oldLemmas": [
+      "severe"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sufferings",
+    "oldLemmas": [
+      "suffering"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "gloomiest",
+    "oldLemmas": [
+      "gloomy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "privations",
+    "oldLemmas": [
+      "privation"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "noblest",
+    "oldLemmas": [
+      "noble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "worst",
+    "oldLemmas": [
+      "badly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120384,
+        "entryKey": "s120384:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "speediest",
+    "oldLemmas": [
+      "speedy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "loveliest",
+    "oldLemmas": [
+      "lovely"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "dam",
+    "oldLemmas": [
+      "dam"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 27042,
+        "entryKey": "s27042:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27042,
+        "entryKey": "s27042:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27064,
+        "entryKey": "s27064:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27064,
+        "entryKey": "s27064:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27065,
+        "entryKey": "s27065:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27065,
+        "entryKey": "s27065:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27098,
+        "entryKey": "s27098:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27098,
+        "entryKey": "s27098:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "tougher",
+    "oldLemmas": [
+      "tough"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "mosses",
+    "oldLemmas": [
+      "moss"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "softest",
+    "oldLemmas": [
+      "soft"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "toughest",
+    "oldLemmas": [
+      "tough"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "wines",
+    "oldLemmas": [
+      "wine"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "daintiest",
+    "oldLemmas": [
+      "dainty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "stoutest",
+    "oldLemmas": [
+      "stout"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "knottiest",
+    "oldLemmas": [
+      "knotty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "silks",
+    "oldLemmas": [
+      "silk"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "subtlest",
+    "oldLemmas": [
+      "subtle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "fobbing",
+    "oldLemmas": [
+      "fob"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "constituting",
+    "oldLemmas": [
+      "constitute"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "gentler",
+    "oldLemmas": [
+      "gentle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "fresher",
+    "oldLemmas": [
+      "fresh"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 42751,
+        "entryKey": "s42751:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 42752,
+        "entryKey": "s42752:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "weightiest",
+    "oldLemmas": [
+      "weighty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "lotions",
+    "oldLemmas": [
+      "lotion"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "clumsiest",
+    "oldLemmas": [
+      "clumsy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "holier",
+    "oldLemmas": [
+      "holy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "weariest",
+    "oldLemmas": [
+      "weary"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "dumbest",
+    "oldLemmas": [
+      "dumb"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "cruellest",
+    "oldLemmas": [
+      "cruel"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "feebler",
+    "oldLemmas": [
+      "feeble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "staved",
+    "oldLemmas": [
+      "stave"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "fiercer",
+    "oldLemmas": [
+      "fierce"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "summing",
+    "oldLemmas": [
+      "sum"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "summed",
+    "oldLemmas": [
+      "sum"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "vaguest",
+    "oldLemmas": [
+      "vague"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sheerest",
+    "oldLemmas": [
+      "sheer"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "sanest",
+    "oldLemmas": [
+      "sane"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "coarser",
+    "oldLemmas": [
+      "coarse"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "clumsier",
+    "oldLemmas": [
+      "clumsy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "cleverer",
+    "oldLemmas": [
+      "clever"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "longest-running",
+    "oldLemmas": [
+      "long-running"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "dads",
+    "oldLemmas": [
+      "dad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "weirdest",
+    "oldLemmas": [
+      "weird"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "a's",
+    "oldLemmas": [
+      "a"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "b's",
+    "oldLemmas": [
+      "b"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "creepier",
+    "oldLemmas": [
+      "creepy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "shiniest",
+    "oldLemmas": [
+      "shiny"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "messed",
+    "oldLemmas": [
+      "mess"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "grandparents",
+    "oldLemmas": [
+      "grandparent"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "newer",
+    "oldLemmas": [
+      "new"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "angrier",
+    "oldLemmas": [
+      "angry"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "moms",
+    "oldLemmas": [
+      "mom"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "latched",
+    "oldLemmas": [
+      "latch"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  },
+  {
+    "key": "newest",
+    "oldLemmas": [
+      "new"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": []
+  }
+]

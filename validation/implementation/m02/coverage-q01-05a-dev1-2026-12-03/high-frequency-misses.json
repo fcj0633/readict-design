@@ -1,0 +1,4439 @@
+[
+  {
+    "key": "was",
+    "occurrences": 3652,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "he",
+    "occurrences": 3370,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 49244,
+        "entryKey": "s49244:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "is",
+    "occurrences": 2217,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 56624,
+        "entryKey": "s56624:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "not",
+    "occurrences": 1577,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 72646,
+        "entryKey": "s72646:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "had",
+    "occurrences": 1474,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 47977,
+        "entryKey": "s47977:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "one",
+    "occurrences": 1320,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 74186,
+        "entryKey": "s74186:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 74186,
+        "entryKey": "s74186:r2:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 74208,
+        "entryKey": "s74208:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 74208,
+        "entryKey": "s74208:r2:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "then",
+    "occurrences": 1134,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 108687,
+        "entryKey": "s108687:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "were",
+    "occurrences": 1080,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 118657,
+        "entryKey": "s118657:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "been",
+    "occurrences": 750,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 9328,
+        "entryKey": "s9328:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "do",
+    "occurrences": 599,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 31653,
+        "entryKey": "s31653:r0:c0",
+        "issueCodes": [
+          "SENSE_MISSING"
+        ]
+      },
+      {
+        "sourceOrdinal": 31653,
+        "entryKey": "s31653:r1:c0",
+        "issueCodes": [
+          "SENSE_MISSING"
+        ]
+      },
+      {
+        "sourceOrdinal": 31653,
+        "entryKey": "s31653:r2:c0",
+        "issueCodes": [
+          "SENSE_MISSING"
+        ]
+      },
+      {
+        "sourceOrdinal": 31653,
+        "entryKey": "s31653:r4:c0",
+        "issueCodes": [
+          "SENSE_MISSING"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "did",
+    "occurrences": 466,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "two",
+    "occurrences": 440,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 112972,
+        "entryKey": "s112972:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "back",
+    "occurrences": 394,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 7450,
+        "entryKey": "s7450:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 7450,
+        "entryKey": "s7450:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 7450,
+        "entryKey": "s7450:r2:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 7569,
+        "entryKey": "s7569:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 7569,
+        "entryKey": "s7569:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 7569,
+        "entryKey": "s7569:r2:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "don't",
+    "occurrences": 388,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "it's",
+    "occurrences": 375,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "three",
+    "occurrences": 312,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "didn't",
+    "occurrences": 289,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "lombard",
+    "occurrences": 287,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "men",
+    "occurrences": 275,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "thou",
+    "occurrences": 270,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 109110,
+        "entryKey": "s109110:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "blore",
+    "occurrences": 269,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "vera",
+    "occurrences": 267,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ever",
+    "occurrences": 260,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 37281,
+        "entryKey": "s37281:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "stubb",
+    "occurrences": 236,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "armstrong",
+    "occurrences": 231,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "queequeg",
+    "occurrences": 226,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "i'm",
+    "occurrences": 225,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "he's",
+    "occurrences": 204,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "let",
+    "occurrences": 200,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 61181,
+        "entryKey": "s61181:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 61229,
+        "entryKey": "s61229:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "cried",
+    "occurrences": 199,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "i'd",
+    "occurrences": 196,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "heard",
+    "occurrences": 183,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "mrs",
+    "occurrences": 179,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "starbuck",
+    "occurrences": 179,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "juli",
+    "occurrences": 174,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "rogers",
+    "occurrences": 173,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "says",
+    "occurrences": 161,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "years",
+    "occurrences": 159,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "bryce",
+    "occurrences": 153,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "there's",
+    "occurrences": 153,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "stood",
+    "occurrences": 149,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "done",
+    "occurrences": 140,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 31998,
+        "entryKey": "s31998:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32004,
+        "entryKey": "s32004:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "i've",
+    "occurrences": 140,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "i'll",
+    "occurrences": 133,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "towards",
+    "occurrences": 132,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "pequod",
+    "occurrences": 129,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "shall",
+    "occurrences": 129,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 96587,
+        "entryKey": "s96587:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "whale's",
+    "occurrences": 129,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "brent",
+    "occurrences": 127,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "wasn't",
+    "occurrences": 126,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "can't",
+    "occurrences": 122,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "stand",
+    "occurrences": 117,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 102559,
+        "entryKey": "s102559:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 102559,
+        "entryKey": "s102559:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 102628,
+        "entryKey": "s102628:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 102628,
+        "entryKey": "s102628:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "couldn't",
+    "occurrences": 114,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "together",
+    "occurrences": 111,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 110093,
+        "entryKey": "s110093:r0:c0",
+        "issueCodes": [
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "word",
+    "occurrences": 111,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120182,
+        "entryKey": "s120182:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 120182,
+        "entryKey": "s120182:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 120192,
+        "entryKey": "s120192:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 120192,
+        "entryKey": "s120192:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 120204,
+        "entryKey": "s120204:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 120204,
+        "entryKey": "s120204:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "you're",
+    "occurrences": 111,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "four",
+    "occurrences": 110,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 42300,
+        "entryKey": "s42300:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 42334,
+        "entryKey": "s42334:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "wargrave",
+    "occurrences": 110,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "philip",
+    "occurrences": 108,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "started",
+    "occurrences": 108,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "what's",
+    "occurrences": 105,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "nantucket",
+    "occurrences": 96,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "five",
+    "occurrences": 83,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "soul",
+    "occurrences": 81,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 100679,
+        "entryKey": "s100679:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 100681,
+        "entryKey": "s100681:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 100688,
+        "entryKey": "s100688:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "emily",
+    "occurrences": 80,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "cannot",
+    "occurrences": 78,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ahab's",
+    "occurrences": 77,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ship's",
+    "occurrences": 77,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "harpooneer",
+    "occurrences": 75,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "claythorne",
+    "occurrences": 74,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "wouldn't",
+    "occurrences": 74,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "bildad",
+    "occurrences": 73,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "mouth",
+    "occurrences": 72,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 69460,
+        "entryKey": "s69460:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 69463,
+        "entryKey": "s69463:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 69467,
+        "entryKey": "s69467:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 69473,
+        "entryKey": "s69473:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "peleg",
+    "occurrences": 71,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "others",
+    "occurrences": 70,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "whalemen",
+    "occurrences": 68,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "won't",
+    "occurrences": 67,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "lynetta",
+    "occurrences": 66,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "shelly",
+    "occurrences": 65,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "pull",
+    "occurrences": 64,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 85504,
+        "entryKey": "s85504:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 85509,
+        "entryKey": "s85509:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 85514,
+        "entryKey": "s85514:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 85525,
+        "entryKey": "s85525:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "man's",
+    "occurrences": 63,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "words",
+    "occurrences": 61,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "start",
+    "occurrences": 59,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 102732,
+        "entryKey": "s102732:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 102733,
+        "entryKey": "s102733:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 102739,
+        "entryKey": "s102739:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 102757,
+        "entryKey": "s102757:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "fell",
+    "occurrences": 57,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 39346,
+        "entryKey": "s39346:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39351,
+        "entryKey": "s39351:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39353,
+        "entryKey": "s39353:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39365,
+        "entryKey": "s39365:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "killed",
+    "occurrences": 57,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "owen",
+    "occurrences": 57,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "harpooneers",
+    "occurrences": 56,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "chair",
+    "occurrences": 55,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 17881,
+        "entryKey": "s17881:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 17884,
+        "entryKey": "s17884:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 17885,
+        "entryKey": "s17885:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 17893,
+        "entryKey": "s17893:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "macarthur",
+    "occurrences": 55,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "show",
+    "occurrences": 54,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 97435,
+        "entryKey": "s97435:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 97435,
+        "entryKey": "s97435:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 97452,
+        "entryKey": "s97452:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 97452,
+        "entryKey": "s97452:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 97482,
+        "entryKey": "s97482:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 97482,
+        "entryKey": "s97482:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "tashtego",
+    "occurrences": 54,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "thousand",
+    "occurrences": 54,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 109122,
+        "entryKey": "s109122:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 109127,
+        "entryKey": "s109127:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "year",
+    "occurrences": 54,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120870,
+        "entryKey": "s120870:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 120886,
+        "entryKey": "s120886:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "struck",
+    "occurrences": 53,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "dropped",
+    "occurrences": 52,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "marston",
+    "occurrences": 52,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "you've",
+    "occurrences": 52,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "ground",
+    "occurrences": 51,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 47224,
+        "entryKey": "s47224:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47224,
+        "entryKey": "s47224:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47224,
+        "entryKey": "s47224:r2:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47237,
+        "entryKey": "s47237:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47237,
+        "entryKey": "s47237:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47237,
+        "entryKey": "s47237:r2:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47270,
+        "entryKey": "s47270:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47270,
+        "entryKey": "s47270:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 47270,
+        "entryKey": "s47270:r2:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "wide",
+    "occurrences": 51,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 119331,
+        "entryKey": "s119331:r0:c0",
+        "issueCodes": [
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "david",
+    "occurrences": 50,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "sharks",
+    "occurrences": 50,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "doesn't",
+    "occurrences": 49,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "pequod's",
+    "occurrences": 49,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "rolled",
+    "occurrences": 49,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "they're",
+    "occurrences": 49,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "cry",
+    "occurrences": 48,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 25437,
+        "entryKey": "s25437:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 25439,
+        "entryKey": "s25439:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 25969,
+        "entryKey": "s25969:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "garrett",
+    "occurrences": 48,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "isn't",
+    "occurrences": 47,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "third",
+    "occurrences": 47,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 109003,
+        "entryKey": "s109003:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 109025,
+        "entryKey": "s109025:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "anthony",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "darla",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fifty",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 39864,
+        "entryKey": "s39864:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 39866,
+        "entryKey": "s39866:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "hadn't",
+    "occurrences": 46,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "manner",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 64683,
+        "entryKey": "s64683:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "twenty",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 112882,
+        "entryKey": "s112882:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 112885,
+        "entryKey": "s112885:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "wake",
+    "occurrences": 46,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 117438,
+        "entryKey": "s117438:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 117440,
+        "entryKey": "s117440:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 117448,
+        "entryKey": "s117448:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 117452,
+        "entryKey": "s117452:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "we're",
+    "occurrences": 46,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "eight",
+    "occurrences": 45,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "free",
+    "occurrences": 44,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 42557,
+        "entryKey": "s42557:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 42580,
+        "entryKey": "s42580:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 42616,
+        "entryKey": "s42616:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 42649,
+        "entryKey": "s42649:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "nigh",
+    "occurrences": 44,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "pulled",
+    "occurrences": 43,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "afterwards",
+    "occurrences": 42,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ha",
+    "occurrences": 41,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 47912,
+        "entryKey": "s47912:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "kill",
+    "occurrences": 41,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 58747,
+        "entryKey": "s58747:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 58749,
+        "entryKey": "s58749:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 58767,
+        "entryKey": "s58767:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "let's",
+    "occurrences": 41,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "boat's",
+    "occurrences": 40,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "rose",
+    "occurrences": 40,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 91815,
+        "entryKey": "s91815:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 91843,
+        "entryKey": "s91843:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "cool",
+    "occurrences": 39,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 23664,
+        "entryKey": "s23664:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 23673,
+        "entryKey": "s23673:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 23683,
+        "entryKey": "s23683:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 23688,
+        "entryKey": "s23688:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "mast-head",
+    "occurrences": 39,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "later",
+    "occurrences": 38,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 60340,
+        "entryKey": "s60340:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "chet",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "daggoo",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "gold",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 45900,
+        "entryKey": "s45900:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 45981,
+        "entryKey": "s45981:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "hung",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 52232,
+        "entryKey": "s52232:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "loski",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "met",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "sit",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 98372,
+        "entryKey": "s98372:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 98402,
+        "entryKey": "s98402:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "steelkilt",
+    "occurrences": 37,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "who's",
+    "occurrences": 37,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "greenland",
+    "occurrences": 36,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "whaleman",
+    "occurrences": 36,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "haven't",
+    "occurrences": 35,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "cast",
+    "occurrences": 34,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 16789,
+        "entryKey": "s16789:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 16839,
+        "entryKey": "s16839:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "julianna",
+    "occurrences": 34,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "strike",
+    "occurrences": 34,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 104143,
+        "entryKey": "s104143:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 104143,
+        "entryKey": "s104143:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 104155,
+        "entryKey": "s104155:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 104155,
+        "entryKey": "s104155:r1:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "d'ye",
+    "occurrences": 33,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "drop",
+    "occurrences": 33,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 32958,
+        "entryKey": "s32958:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32986,
+        "entryKey": "s32986:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32990,
+        "entryKey": "s32990:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32992,
+        "entryKey": "s32992:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "longer",
+    "occurrences": 33,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "meet",
+    "occurrences": 33,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 65954,
+        "entryKey": "s65954:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 65961,
+        "entryKey": "s65961:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "ones",
+    "occurrences": 33,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "you'll",
+    "occurrences": 33,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "mast-heads",
+    "occurrences": 32,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "mike",
+    "occurrences": 32,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "pulling",
+    "occurrences": 32,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "stands",
+    "occurrences": 32,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "we've",
+    "occurrences": 32,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "deal",
+    "occurrences": 31,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 27548,
+        "entryKey": "s27548:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 27548,
+        "entryKey": "s27548:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 27556,
+        "entryKey": "s27556:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 27556,
+        "entryKey": "s27556:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 27560,
+        "entryKey": "s27560:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 27560,
+        "entryKey": "s27560:r1:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "hugo",
+    "occurrences": 31,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ii",
+    "occurrences": 31,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "picked",
+    "occurrences": 31,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "quarter-deck",
+    "occurrences": 31,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "here's",
+    "occurrences": 30,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "pale",
+    "occurrences": 30,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 76494,
+        "entryKey": "s76494:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 76495,
+        "entryKey": "s76495:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 76497,
+        "entryKey": "s76497:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 76499,
+        "entryKey": "s76499:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "we'll",
+    "occurrences": 30,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "worse",
+    "occurrences": 30,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120375,
+        "entryKey": "s120375:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "nay",
+    "occurrences": 29,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 70915,
+        "entryKey": "s70915:r0:c0",
+        "issueCodes": [
+          "SENSE_MISSING"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "spread",
+    "occurrences": 29,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 101990,
+        "entryKey": "s101990:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 101996,
+        "entryKey": "s101996:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 101998,
+        "entryKey": "s101998:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "sweet",
+    "occurrences": 29,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 106113,
+        "entryKey": "s106113:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 106165,
+        "entryKey": "s106165:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "eyeing",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "gale",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 43704,
+        "entryKey": "s43704:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 43712,
+        "entryKey": "s43712:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "iii",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "matt",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "thirty",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 109040,
+        "entryKey": "s109040:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 109042,
+        "entryKey": "s109042:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "we'd",
+    "occurrences": 28,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "whiteness",
+    "occurrences": 28,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "you'd",
+    "occurrences": 28,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "filled",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 39963,
+        "entryKey": "s39963:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39965,
+        "entryKey": "s39965:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39987,
+        "entryKey": "s39987:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "flew",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 40923,
+        "entryKey": "s40923:r0:c0",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 40924,
+        "entryKey": "s40924:r0:c0",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "glad",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 45277,
+        "entryKey": "s45277:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "he'll",
+    "occurrences": 27,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "months",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "queequeg's",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "tis",
+    "occurrences": 27,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fedallah",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "level",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 61276,
+        "entryKey": "s61276:r0:c0",
+        "issueCodes": [
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 61279,
+        "entryKey": "s61279:r0:c0",
+        "issueCodes": [
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 61289,
+        "entryKey": "s61289:r0:c0",
+        "issueCodes": [
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "lombard's",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "mcclure",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "nine",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "shock",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 97157,
+        "entryKey": "s97157:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 97159,
+        "entryKey": "s97159:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 97168,
+        "entryKey": "s97168:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "twelve",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "whale-ship",
+    "occurrences": 26,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "bent",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 9683,
+        "entryKey": "s9683:r0:c1",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9683,
+        "entryKey": "s9683:r0:c2",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9688,
+        "entryKey": "s9688:r0:c1",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9688,
+        "entryKey": "s9688:r0:c2",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9690,
+        "entryKey": "s9690:r0:c1",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9690,
+        "entryKey": "s9690:r0:c2",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 9740,
+        "entryKey": "s9740:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "centre",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 17561,
+        "entryKey": "s17561:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 17581,
+        "entryKey": "s17581:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "french",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "lifted",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "showed",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "stubb's",
+    "occurrences": 25,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fall",
+    "occurrences": 24,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 38620,
+        "entryKey": "s38620:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 38643,
+        "entryKey": "s38643:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 38660,
+        "entryKey": "s38660:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "whale-boat",
+    "occurrences": 24,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fifteen",
+    "occurrences": 23,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "maine",
+    "occurrences": 23,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "separate",
+    "occurrences": 23,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 95966,
+        "entryKey": "s95966:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 95970,
+        "entryKey": "s95970:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 95972,
+        "entryKey": "s95972:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "bag",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 7709,
+        "entryKey": "s7709:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 7720,
+        "entryKey": "s7720:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "descried",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "lakeman",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "nearer",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "roll",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 91557,
+        "entryKey": "s91557:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 91564,
+        "entryKey": "s91564:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 91610,
+        "entryKey": "s91610:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "souls",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "space",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 100879,
+        "entryKey": "s100879:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 100889,
+        "entryKey": "s100889:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 100907,
+        "entryKey": "s100907:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "starting",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "thin",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 108949,
+        "entryKey": "s108949:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 108976,
+        "entryKey": "s108976:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 108979,
+        "entryKey": "s108979:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 108980,
+        "entryKey": "s108980:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "world's",
+    "occurrences": 22,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "box",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 12825,
+        "entryKey": "s12825:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 12844,
+        "entryKey": "s12844:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "breeze",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 13339,
+        "entryKey": "s13339:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 13341,
+        "entryKey": "s13341:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 13342,
+        "entryKey": "s13342:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 13344,
+        "entryKey": "s13344:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "captain's",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "dropping",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 32958,
+        "entryKey": "s32958:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32958,
+        "entryKey": "s32958:r0:c2",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32986,
+        "entryKey": "s32986:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32986,
+        "entryKey": "s32986:r0:c2",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32990,
+        "entryKey": "s32990:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32990,
+        "entryKey": "s32990:r0:c2",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32992,
+        "entryKey": "s32992:r0:c1",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32992,
+        "entryKey": "s32992:r0:c2",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "england",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "everybody",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "juli's",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "log",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 62566,
+        "entryKey": "s62566:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 62583,
+        "entryKey": "s62583:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 62642,
+        "entryKey": "s62642:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "radney",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "rise",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 91191,
+        "entryKey": "s91191:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 91196,
+        "entryKey": "s91196:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "save",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 93713,
+        "entryKey": "s93713:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 93716,
+        "entryKey": "s93716:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 93721,
+        "entryKey": "s93721:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "slightest",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "trunk",
+    "occurrences": 21,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 112277,
+        "entryKey": "s112277:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "atlantic",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "deeper",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "jon",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "nantucketer",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "ribs",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "starbuck's",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "stueby",
+    "occurrences": 20,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "car",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 16115,
+        "entryKey": "s16115:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 16593,
+        "entryKey": "s16593:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "charge",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 18173,
+        "entryKey": "s18173:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 18190,
+        "entryKey": "s18190:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      },
+      {
+        "sourceOrdinal": 18192,
+        "entryKey": "s18192:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "islands",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "largest",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "morris",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "quarter",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 86369,
+        "entryKey": "s86369:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "simple",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 98123,
+        "entryKey": "s98123:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "try-works",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "upwards",
+    "occurrences": 19,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "armstrong's",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "bedford",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "cries",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "double",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 32216,
+        "entryKey": "s32216:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32253,
+        "entryKey": "s32253:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32309,
+        "entryKey": "s32309:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 32339,
+        "entryKey": "s32339:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "fill",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 39963,
+        "entryKey": "s39963:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39965,
+        "entryKey": "s39965:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 39987,
+        "entryKey": "s39987:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "fly",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 40958,
+        "entryKey": "s40958:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 41347,
+        "entryKey": "s41347:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN",
+          "REFERENCE_OUT_OF_SCOPE_PHRASE",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "god's",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "greater",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 46796,
+        "entryKey": "s46796:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "other's",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "relief",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 89220,
+        "entryKey": "s89220:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 89223,
+        "entryKey": "s89223:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "shoes",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "train",
+    "occurrences": 18,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 111022,
+        "entryKey": "s111022:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 111022,
+        "entryKey": "s111022:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 111025,
+        "entryKey": "s111025:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 111025,
+        "entryKey": "s111025:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 111036,
+        "entryKey": "s111036:r0:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 111036,
+        "entryKey": "s111036:r1:c0",
+        "issueCodes": [
+          "SUBENTRY_STRUCTURE_UNKNOWN",
+          "SUBENTRY_OWNER_UNRESOLVED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "blore's",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "cyril",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "eighteen",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fast-fish",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "flash",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 40709,
+        "entryKey": "s40709:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 40719,
+        "entryKey": "s40719:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 40723,
+        "entryKey": "s40723:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "hang",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 48624,
+        "entryKey": "s48624:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 48634,
+        "entryKey": "s48634:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      {
+        "sourceOrdinal": 48660,
+        "entryKey": "s48660:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT",
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "heavens",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "iv",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 56921,
+        "entryKey": "s56921:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 56939,
+        "entryKey": "s56939:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "kick",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 58674,
+        "entryKey": "s58674:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 58682,
+        "entryKey": "s58682:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 58686,
+        "entryKey": "s58686:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 58692,
+        "entryKey": "s58692:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "loskis",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "oarsmen",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "seton",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "somebody",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "thousands",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "tone",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 110240,
+        "entryKey": "s110240:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 110246,
+        "entryKey": "s110246:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 110256,
+        "entryKey": "s110256:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 110285,
+        "entryKey": "s110285:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "where's",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "wrapped",
+    "occurrences": 17,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120444,
+        "entryKey": "s120444:r0:c0",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "anybody",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "fro",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "hasn't",
+    "occurrences": 16,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "hussey",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "leslie",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "lift",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 61612,
+        "entryKey": "s61612:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 61614,
+        "entryKey": "s61614:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 61615,
+        "entryKey": "s61615:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 61621,
+        "entryKey": "s61621:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "loose-fish",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "mystic",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 70359,
+        "entryKey": "s70359:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 70362,
+        "entryKey": "s70362:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "one's",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 74207,
+        "entryKey": "s74207:r0:c0",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "shouldn't",
+    "occurrences": 16,
+    "structuralHit": true,
+    "relationDisplayAvailable": true,
+    "quarantinedExact": [],
+    "reason": "RELATION_ONLY_OR_MAPPING_NOT_PROVEN"
+  },
+  {
+    "key": "torn",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 110497,
+        "entryKey": "s110497:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "truck",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 112202,
+        "entryKey": "s112202:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 112204,
+        "entryKey": "s112204:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 112215,
+        "entryKey": "s112215:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "unaccountable",
+    "occurrences": 16,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 113380,
+        "entryKey": "s113380:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "africa",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "champ",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 17984,
+        "entryKey": "s17984:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      },
+      {
+        "sourceOrdinal": 18002,
+        "entryKey": "s18002:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "falling",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "flag",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 40583,
+        "entryKey": "s40583:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "fourth",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 42344,
+        "entryKey": "s42344:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 42352,
+        "entryKey": "s42352:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "reason": "WHOLE_SOURCE_ISOLATION"
+  },
+  {
+    "key": "highest",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "isles",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "lads",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  },
+  {
+    "key": "latitudes",
+    "occurrences": 15,
+    "structuralHit": false,
+    "relationDisplayAvailable": false,
+    "quarantinedExact": [],
+    "reason": "NO_ADOPTED_EXACT_OR_SCOPED_MAPPING"
+  }
+]

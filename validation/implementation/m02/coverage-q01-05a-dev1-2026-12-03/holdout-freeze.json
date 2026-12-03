@@ -1,0 +1,1184 @@
+{
+  "seed": "dev1-holdout-2",
+  "frozenBeforeImplementation": true,
+  "grouping": "connected source hash, declared headword, and source-target decision evidence",
+  "excludedSourceCount": 4748,
+  "excludedGroupCount": 3686,
+  "groups": [
+    {
+      "groupId": "d5b6335a558a0d3f306430ba4d92ad5e905802dc0c9834b207e45037c7fea4be",
+      "sourceOrdinals": [
+        85323,
+        85324
+      ]
+    },
+    {
+      "groupId": "83aeab9613ba80fc9c4c7603312d98d241dd0d723b96944f3e30250efe3ab056",
+      "sourceOrdinals": [
+        62073,
+        62074
+      ]
+    },
+    {
+      "groupId": "a1a03c98fce37d27c235ffa7fcb39915cd790b7a5b40d17c5f8d6be06cbf3583",
+      "sourceOrdinals": [
+        82489,
+        82490
+      ]
+    },
+    {
+      "groupId": "c3cb0df3da6699f6132915b4471fcbccfc795a582720236ea4eaf86db45daaa7",
+      "sourceOrdinals": [
+        57208,
+        57209
+      ]
+    },
+    {
+      "groupId": "d47f70afdce5947b944c304db0f6bc7f06f62e345eb709d982f6ca3a582d526d",
+      "sourceOrdinals": [
+        118871,
+        118872,
+        118873,
+        118874
+      ]
+    },
+    {
+      "groupId": "0c9f72ac4a6f45ca58a1533dbcd883b16fad71fbfbaa526cc759957a41c8c722",
+      "sourceOrdinals": [
+        23902,
+        23903
+      ]
+    },
+    {
+      "groupId": "bc98c731a61abf1b3ca83f06e81552f8fc47b4a72c811d667605c3c33b25d535",
+      "sourceOrdinals": [
+        92043,
+        92050
+      ]
+    },
+    {
+      "groupId": "5e89b12e996c0f7042ae6e88a8b0db4f3cb1f63115c51b049b43b14f6df8ebcc",
+      "sourceOrdinals": [
+        96777,
+        96780,
+        96784
+      ]
+    },
+    {
+      "groupId": "7cceb45c9bcb52b3ac9c2628454e8681c5890857f656b2b16ba9e69e00188522",
+      "sourceOrdinals": [
+        43089,
+        43090,
+        43091
+      ]
+    },
+    {
+      "groupId": "5898cb48fadccfead61358c4943d559ff904ba3e1cf908ca8ee02965ce1e81d5",
+      "sourceOrdinals": [
+        4830,
+        4831
+      ]
+    },
+    {
+      "groupId": "7c6b7f3180e6258727faa73f038a53255d9c774946bf2e535a643a68988c5408",
+      "sourceOrdinals": [
+        75434
+      ]
+    },
+    {
+      "groupId": "9c74f47cd3f7c4c28430dc11e3058cd9891fb1ec9e8739a97e71d4d74e601066",
+      "sourceOrdinals": [
+        40419,
+        40442
+      ]
+    },
+    {
+      "groupId": "da442dedb1bb3842dbba4ac6c189dcdf031684ea9b0ad64a315de336161175d3",
+      "sourceOrdinals": [
+        8947,
+        8948
+      ]
+    },
+    {
+      "groupId": "f3a8be5afff60e7d3046d8e4c16a62029bce12bdbb2490de147f7b92dd52683f",
+      "sourceOrdinals": [
+        37348,
+        37349,
+        37350,
+        37351
+      ]
+    },
+    {
+      "groupId": "1ca03f4c2f156f89f5075fe6976a6082af63c8e1ce45db6b0b86d99c51a49afc",
+      "sourceOrdinals": [
+        43417,
+        43419,
+        43420
+      ]
+    },
+    {
+      "groupId": "2ec4c1eb3922b0b9fc58220beed464a8ba2aaf41477692dadfe5929b7b0de949",
+      "sourceOrdinals": [
+        99695,
+        99696,
+        99697,
+        99698
+      ]
+    },
+    {
+      "groupId": "6c1833f1d3883d9bf0d8fde3bf2c9c84bfc83abd64d7f4914b7e9fdda1e7562f",
+      "sourceOrdinals": [
+        21297,
+        21300
+      ]
+    },
+    {
+      "groupId": "97331674e1e93ebedb1ea4b41975e5781d2894b81ee39e28d50db981c3df9159",
+      "sourceOrdinals": [
+        37435,
+        37436,
+        37439
+      ]
+    },
+    {
+      "groupId": "4f5a991df1020594986747039a4a9adca05832ae1619763ae1914ec362b22eef",
+      "sourceOrdinals": [
+        22484,
+        22485
+      ]
+    },
+    {
+      "groupId": "5b38af340eaa6d4ad7439ac0ac80c7b6cb9fe4108b28f41b8aee93187fd2bc29",
+      "sourceOrdinals": [
+        48890,
+        48899
+      ]
+    },
+    {
+      "groupId": "f0b2b7a7fa2270149ed8d340e691af7a74e825b88077c8ee5dda399206e9cca8",
+      "sourceOrdinals": [
+        98794
+      ]
+    },
+    {
+      "groupId": "a9159a418c544175b352f1851facbd2b6485795884f7cc37cbc9736025824ba6",
+      "sourceOrdinals": [
+        95144
+      ]
+    },
+    {
+      "groupId": "4085d82ff0304a7c3f4ebab2b4780228e5bc055022f04033dfd2f08a54f3cfd7",
+      "sourceOrdinals": [
+        48577
+      ]
+    },
+    {
+      "groupId": "edcf39c1cc648c2ed20feeeb00ec1086eab3ec8f349022aa37fe5c869cd0cd63",
+      "sourceOrdinals": [
+        21536
+      ]
+    },
+    {
+      "groupId": "d7a2eb4e5069a60067739d5ea3e02bf10fb94327b938ac17f42092b27858e4ea",
+      "sourceOrdinals": [
+        26392,
+        26394
+      ]
+    },
+    {
+      "groupId": "f24bd0dd51cc7ff77c4674a4b8cebdb67eca5f7349306637dafaf446c6dab3ba",
+      "sourceOrdinals": [
+        53825,
+        53826,
+        53827
+      ]
+    },
+    {
+      "groupId": "696bb6f41475007be1606f0220de12abf82e0b09705f3bf12561327d4848f264",
+      "sourceOrdinals": [
+        31160,
+        31162,
+        31163
+      ]
+    },
+    {
+      "groupId": "08b5211779a837872ac34f6fa9407eba467d78b0f2cc82d109548d4517750d8e",
+      "sourceOrdinals": [
+        53874,
+        53875,
+        53877
+      ]
+    },
+    {
+      "groupId": "85cfe550f94f780c04880b40be9b912c635c9a1ae2fd6d3d9607b9a7e16aae73",
+      "sourceOrdinals": [
+        8705,
+        8706
+      ]
+    },
+    {
+      "groupId": "05fe1b8d50d90c8126999cd9b4351f60d0589969c5f6d705c912c98afe7d80c6",
+      "sourceOrdinals": [
+        8259,
+        8313
+      ]
+    },
+    {
+      "groupId": "24aab79af4aef08db402621af4d8d0af9be812043b6f2dae421145baa272c679",
+      "sourceOrdinals": [
+        88796,
+        88797,
+        88798,
+        88807
+      ]
+    },
+    {
+      "groupId": "e23f51ec711ca20ed90f622e2b741a75a293df4eb7c5160b6a6a9e6ebb65425e",
+      "sourceOrdinals": [
+        95667,
+        95668
+      ]
+    },
+    {
+      "groupId": "a03aa9b5230f4f1e65aa9ae0fb9514d714ecb31c4c366bb90a62a80f4cb466d9",
+      "sourceOrdinals": [
+        35749,
+        35750
+      ]
+    },
+    {
+      "groupId": "7eb4213ba277a21360d089506a91bb83a90a567eb7393cdba1f3edff2dc61151",
+      "sourceOrdinals": [
+        60101
+      ]
+    },
+    {
+      "groupId": "c6c965ef0a22c213893651904a39cc56aa3fbb1fa526c0a88f29903d2f03db53",
+      "sourceOrdinals": [
+        73159
+      ]
+    },
+    {
+      "groupId": "a992210b8fe6d77f009e3b6b2f1163bdaf69063e7e6cbbafd8195774647de5c5",
+      "sourceOrdinals": [
+        84003
+      ]
+    },
+    {
+      "groupId": "0d889aa8e72f3a5dc2d63229ff4a5a5094996f327e673db3d35829dc2d6f3142",
+      "sourceOrdinals": [
+        32174,
+        32178
+      ]
+    },
+    {
+      "groupId": "dcc03c4677b1c0bc05e77e51c326b51f536e1694cac9e90dbf06ab6bbeb27ba1",
+      "sourceOrdinals": [
+        31120,
+        31121,
+        31124,
+        31126
+      ]
+    },
+    {
+      "groupId": "b4bbbd1db48e3a345bc14122e5fcd5db378a31a91ddc7bdb034fddbae3b4ba15",
+      "sourceOrdinals": [
+        35112,
+        35113,
+        35123,
+        35124
+      ]
+    },
+    {
+      "groupId": "27c6697810097b1b622b83d5c93dbb1b40c8bd35643d8e911134e8cfcdf4fdb2",
+      "sourceOrdinals": [
+        58960,
+        58969
+      ]
+    },
+    {
+      "groupId": "280d9d0653c2180a6e140ee3d96d3416feec56bdbc40459e7cdf517c4b38d387",
+      "sourceOrdinals": [
+        17756,
+        17757
+      ]
+    },
+    {
+      "groupId": "41bce6f6d947a6f07da50bb52dd43da1465e2fab48cfe8f150f34f02f745c618",
+      "sourceOrdinals": [
+        60541,
+        60542
+      ]
+    },
+    {
+      "groupId": "fb8a80404d9a88bc6b1ce0db6f4998a7805487508fab5b66cb805e2a72fa6b70",
+      "sourceOrdinals": [
+        19225,
+        19226,
+        19227,
+        19228
+      ]
+    },
+    {
+      "groupId": "4a5e473f5bc693888b8374a36ac6cb25fdb7c8b94e0e96a19c496d0f9a5ef52e",
+      "sourceOrdinals": [
+        59945,
+        60106
+      ]
+    },
+    {
+      "groupId": "199b33de677d45f36f4a9947a7534c76b7643f79f3e072410846d7d833f65b8e",
+      "sourceOrdinals": [
+        115442,
+        115443,
+        115446,
+        115448
+      ]
+    },
+    {
+      "groupId": "88183cbca8ccfbb2cb104d5d1e33e25c49f2c8a6580bd016524346202ce68d82",
+      "sourceOrdinals": [
+        107585,
+        107586
+      ]
+    },
+    {
+      "groupId": "051c86fd94c422f6bf5c5d597ed5036c19442b551ca83e54823d2fb7aab05d7c",
+      "sourceOrdinals": [
+        76942,
+        76944
+      ]
+    },
+    {
+      "groupId": "b37fffbe8f23ddecfced16d484f76c141e03580ac70c3664d58886d4555ec833",
+      "sourceOrdinals": [
+        46617,
+        46618,
+        46620
+      ]
+    },
+    {
+      "groupId": "5108b46375f0457e222fab71db318d9d01b1ea28344279d08190c972b03dae78",
+      "sourceOrdinals": [
+        13463,
+        13464
+      ]
+    },
+    {
+      "groupId": "bb4b29f8511ad9ad02b4eece88583565d4dc77dc8ccee1126ff01a1823e37eaf",
+      "sourceOrdinals": [
+        27325,
+        27327,
+        27329,
+        27330
+      ]
+    },
+    {
+      "groupId": "fb525431c43413c6ec5391463064354bb5529043b6529531af41e71a7f8c45fd",
+      "sourceOrdinals": [
+        35233,
+        35235,
+        35242,
+        35249
+      ]
+    },
+    {
+      "groupId": "386f8df2241b987d92cd92a202ac6492a3fa887a78402e6e507f1389282056be",
+      "sourceOrdinals": [
+        104329,
+        104331,
+        104332,
+        104333
+      ]
+    },
+    {
+      "groupId": "66be9f54bcd1750561f2ea64c8f40853d754725f3d759fc879175d2b20c1b61a",
+      "sourceOrdinals": [
+        94547,
+        94549
+      ]
+    },
+    {
+      "groupId": "21228454bfdfcf3bd18357c193b0614299d7fdbf0d96aa51582730a02893826a",
+      "sourceOrdinals": [
+        5707,
+        5708,
+        5709,
+        5710
+      ]
+    },
+    {
+      "groupId": "d1b3566c7ea99ef2c1d263bb9824aee386791f00e7fb16dfca0cddfdf338d3f1",
+      "sourceOrdinals": [
+        83801,
+        83802
+      ]
+    },
+    {
+      "groupId": "9bd6def77fdaf42eba2d6ba75072d7af3b6e36075adf2f3e2555f7ad1ff74bb6",
+      "sourceOrdinals": [
+        61514,
+        61515
+      ]
+    },
+    {
+      "groupId": "8a393a1cd72bae3d89c92b54b0217205448dcfc6e34f1f443165bf88d379dc72",
+      "sourceOrdinals": [
+        60773,
+        60775,
+        60779,
+        60782
+      ]
+    },
+    {
+      "groupId": "bfe157f989bb04fe34830dfbea1ffa4e062a8961aef9ea973048770a68ca3551",
+      "sourceOrdinals": [
+        50340,
+        50839
+      ]
+    },
+    {
+      "groupId": "de3e2e6872c7771f68c495097a604b8848edcbad10e7bafde4f8fc8124582c10",
+      "sourceOrdinals": [
+        111339
+      ]
+    },
+    {
+      "groupId": "468a44ef7bde612fa749b38fb8cf76d3892e2326cf85971301243ba025b07c9d",
+      "sourceOrdinals": [
+        81381,
+        81382
+      ]
+    },
+    {
+      "groupId": "9d40066d76a5c04c48780483fbb865625cfff13030231b1e5b53b98bf7c8d55b",
+      "sourceOrdinals": [
+        72409,
+        72410
+      ]
+    },
+    {
+      "groupId": "64b14a5b634aa5dbffb6033917703b90cf8c58caaa051be136034d94baf47a08",
+      "sourceOrdinals": [
+        88475,
+        88476,
+        88478,
+        88479
+      ]
+    },
+    {
+      "groupId": "1f85ae63adf6aec2b289a44e5d13295048619a46f07ff692317b3ea4eb8cc85c",
+      "sourceOrdinals": [
+        84973,
+        84974
+      ]
+    },
+    {
+      "groupId": "e4a7b7f93a0ec69cc3c621a5a5ee7ec6ed4b02d6a1c9e883f14c7cb76f506a56",
+      "sourceOrdinals": [
+        119702,
+        119703,
+        119704,
+        119706
+      ]
+    },
+    {
+      "groupId": "50f044910acd6291622e0fb579414323f325654125eb60482f1e13493979bc0d",
+      "sourceOrdinals": [
+        53298,
+        120982
+      ]
+    },
+    {
+      "groupId": "7ca7f54e9e1de97416a8b0c95239cd22885f388c745077ca9f95b0cc640fae8d",
+      "sourceOrdinals": [
+        89329,
+        89330,
+        89334,
+        89335
+      ]
+    },
+    {
+      "groupId": "3fabee79894bfdaa855ae87599e37d523f4c48f4b5cade2a707707ac24e3bbbd",
+      "sourceOrdinals": [
+        94907,
+        94908
+      ]
+    },
+    {
+      "groupId": "ef0416c3c3db0d2ab3744fc32e99b82677a70bc2b1e234c9c9ec7c4b65ef577f",
+      "sourceOrdinals": [
+        13247
+      ]
+    },
+    {
+      "groupId": "e6bab57aac2a33ba80c5555a516fb4fa4961948553b45df3f7d90e911898d104",
+      "sourceOrdinals": [
+        44304,
+        44305
+      ]
+    },
+    {
+      "groupId": "9111f0bb253febd7ab410e49dd3d681c32226f5eafa35d2583f44a26fe289ffc",
+      "sourceOrdinals": [
+        117472
+      ]
+    },
+    {
+      "groupId": "03cfb553569a4fa86ce9115f8370283e217ff444bddb70072a94d12627fb3288",
+      "sourceOrdinals": [
+        27882,
+        27883,
+        27884,
+        27885
+      ]
+    },
+    {
+      "groupId": "dd142da9b45ca541d16551c727ab802b98040b5d5d84ef884de2f722fa30cdb8",
+      "sourceOrdinals": [
+        6530,
+        6531,
+        6532,
+        6533
+      ]
+    },
+    {
+      "groupId": "b06458770c4074fed7e5c8638eb40386a4bda3531a90b714c73f96df211d3a86",
+      "sourceOrdinals": [
+        51841
+      ]
+    },
+    {
+      "groupId": "e22fcd8a934e68b8b2c511f83eabe1ebb766bfe785bc1c4f5094548bc06a2a2b",
+      "sourceOrdinals": [
+        118175,
+        118189,
+        118190
+      ]
+    },
+    {
+      "groupId": "3be87d43d5d004597877767068289184c57a7ebd9fb69670e1a6d9a066b7582d",
+      "sourceOrdinals": [
+        49043,
+        49044,
+        49045,
+        49046
+      ]
+    },
+    {
+      "groupId": "ce51ee70a9fdbc0d714c9bdea8f7a15e8bd27ae88729d480345b1d117142e22a",
+      "sourceOrdinals": [
+        55995,
+        55996,
+        55997,
+        55998
+      ]
+    },
+    {
+      "groupId": "a322f95f4a70d62da9ab859cd3a14bbc5f4ddb4cf9820c293f07567a5c93d8d6",
+      "sourceOrdinals": [
+        36962,
+        36963
+      ]
+    },
+    {
+      "groupId": "8c4347dd393cb6797f2cc6d9d07c3ffad1374457003dfd6072b5054aba5a6ace",
+      "sourceOrdinals": [
+        21794,
+        21795
+      ]
+    },
+    {
+      "groupId": "3390e0cfdbee2e7be3e6dcff5e99ff024c769ae5ca5fcd22dc12c3478c5d4e2c",
+      "sourceOrdinals": [
+        65011,
+        65012
+      ]
+    },
+    {
+      "groupId": "ff52c992d29b8700811aa13ade1744ebcf2a564902c19ae324d6bf9ed2d1cfb2",
+      "sourceOrdinals": [
+        17321,
+        17322,
+        17326,
+        17327
+      ]
+    },
+    {
+      "groupId": "178ee7ee497c47768715624134a9b657616a52725638c5183416ce27933ea815",
+      "sourceOrdinals": [
+        89348,
+        89349,
+        89354,
+        89358
+      ]
+    },
+    {
+      "groupId": "70446bfa66fa066aee30b591db1323375cf4e571f63b7ef38b1d646259793115",
+      "sourceOrdinals": [
+        52747,
+        52748
+      ]
+    },
+    {
+      "groupId": "ffafbe885c5333683e5aa1238c5870b1d92433d6791b922215363614701a0878",
+      "sourceOrdinals": [
+        109271,
+        109272,
+        109273,
+        109274
+      ]
+    },
+    {
+      "groupId": "4fb7008f9b893db3a43216e2f53f238641f60501876935c2ba8d96dc47eea886",
+      "sourceOrdinals": [
+        93228
+      ]
+    },
+    {
+      "groupId": "7ae962c47098a04945dbdabfb7bdfe88aac45f0996a0fd1ee4ab635bcfd2d726",
+      "sourceOrdinals": [
+        10361,
+        10362
+      ]
+    },
+    {
+      "groupId": "9b17c4cdd7d944f02260cb9da04644f4481410d932fef214e8ae45053ed4fcb1",
+      "sourceOrdinals": [
+        62147,
+        62224
+      ]
+    },
+    {
+      "groupId": "473db3f53f9677d60253ee9d96e9bc5335a13e895d03cd309ea1a4b4f3f609eb",
+      "sourceOrdinals": [
+        90299,
+        90300,
+        90301,
+        90302
+      ]
+    },
+    {
+      "groupId": "197bc9cc462a1f94d91d87c4e1c615efac840c1b0e8a31478c0a1a43cbc4e0c1",
+      "sourceOrdinals": [
+        91829
+      ]
+    },
+    {
+      "groupId": "d13b5543ea88b65464d0eea23216740ede3071b66fe0b614e1a75c305bdfbea3",
+      "sourceOrdinals": [
+        77798,
+        77803
+      ]
+    },
+    {
+      "groupId": "ac1e43fafa378dc99ad3528d7b0b4223b96a13b682d210e30339e3373d499978",
+      "sourceOrdinals": [
+        79422
+      ]
+    },
+    {
+      "groupId": "958e38dc4359b8fdb5ef7a82849a35dd43e98aad01656df2cb06dc8f576b2161",
+      "sourceOrdinals": [
+        86828,
+        86829
+      ]
+    },
+    {
+      "groupId": "ab701a4842d1d1c7b9b0b46a209818cf6f2eebf3d5811d37795a7e16041dc052",
+      "sourceOrdinals": [
+        114430,
+        114431
+      ]
+    },
+    {
+      "groupId": "e13723772f469764e859053bbf1fbb208eaea907001b6571106564e2230bad45",
+      "sourceOrdinals": [
+        105356,
+        105357
+      ]
+    },
+    {
+      "groupId": "01c7f225a6975e8af8887ce4b79ff9531b84663869bfb0628a5e29bd1b9400f3",
+      "sourceOrdinals": [
+        106119,
+        106120
+      ]
+    },
+    {
+      "groupId": "1c5a1dd3361e623e296480994599d9647d84a4d6d0d8dfbca3f7b5ef7280e0e1",
+      "sourceOrdinals": [
+        109101,
+        109102
+      ]
+    },
+    {
+      "groupId": "818f3313cf7ef9aa5407e0bb1663f74b824ceabe21279c78c8e3772dba7f5cd7",
+      "sourceOrdinals": [
+        98119,
+        98120,
+        98121,
+        98122
+      ]
+    },
+    {
+      "groupId": "691ec046147273f010c740fbb98ddb5ae7125a65f832b7d43fdb64d741eb59fb",
+      "sourceOrdinals": [
+        61048,
+        61049
+      ]
+    },
+    {
+      "groupId": "df5a90ea9c9bae16c87c69857c6e7adf7f6db37ef562f2210818b2b2583493f5",
+      "sourceOrdinals": [
+        40981
+      ]
+    },
+    {
+      "groupId": "77ec75ad07eb008bf80591407e5453cc3f1a14b2b107e3b9d259821b15841a46",
+      "sourceOrdinals": [
+        65413,
+        65414,
+        65441,
+        65463
+      ]
+    },
+    {
+      "groupId": "476c49863704e4eaeec7a3e73e7acb8d068932e5f4d443273e9c25bdd823e035",
+      "sourceOrdinals": [
+        92297
+      ]
+    },
+    {
+      "groupId": "5dac246ebddceb5e6b7cb765dcfb96876aaaf7d0e9dba6d36ce3fa72a10a233d",
+      "sourceOrdinals": [
+        4514,
+        4515
+      ]
+    },
+    {
+      "groupId": "1d8e7ef527f0e786223b51ac1efc6f92bc52c46f765e5cbe3dc357a488eb63a5",
+      "sourceOrdinals": [
+        6614,
+        6615
+      ]
+    },
+    {
+      "groupId": "ead6a109cf68db3cff68f1b31d9039cd04e496a3f1785b84da046c706418a513",
+      "sourceOrdinals": [
+        96882
+      ]
+    },
+    {
+      "groupId": "ac37533bab42df745daa9da4331ec78304c81ae20aba8d562347afbf39e9f7ed",
+      "sourceOrdinals": [
+        84329,
+        84330
+      ]
+    },
+    {
+      "groupId": "899e0e99af71b51d8c6f7fb76f2fbfaf7c7e314e6d4c6a7c66ab80e40b8c8bd4",
+      "sourceOrdinals": [
+        88905,
+        88909
+      ]
+    },
+    {
+      "groupId": "37c6bb5af750304320d30a7be453b7976d444fb60e6280402fed796c50579dfc",
+      "sourceOrdinals": [
+        36537,
+        36543
+      ]
+    },
+    {
+      "groupId": "4351ae10a82d14edfca0cad60bed09b63327fe78ccfeea39fd56b78321fe4b06",
+      "sourceOrdinals": [
+        28797,
+        28798,
+        28799,
+        28800
+      ]
+    },
+    {
+      "groupId": "3f75187eebb54cf9a80376f4e0faacc129b216899e2b2d06846ca2b083806770",
+      "sourceOrdinals": [
+        99807,
+        99809
+      ]
+    },
+    {
+      "groupId": "021eaedaa1390d075dbbd22891c39fac1af81962d0417fb7aff08d1663498e89",
+      "sourceOrdinals": [
+        53319,
+        53320
+      ]
+    },
+    {
+      "groupId": "82ee069577326e21ebaaf5b5205f28172e0da22af9d187eb963d4b9cde1343f0",
+      "sourceOrdinals": [
+        82024,
+        82025
+      ]
+    },
+    {
+      "groupId": "97ffe6f36bde311ad83e6289ef60c51b2ffcbc96e26ef13e1f72ce4e8674466f",
+      "sourceOrdinals": [
+        57071,
+        57076,
+        57078
+      ]
+    },
+    {
+      "groupId": "ecd4faa44423a190cf073585323f3e207dfb219389cdc66f64c0b19e88e51d63",
+      "sourceOrdinals": [
+        59778,
+        59779
+      ]
+    },
+    {
+      "groupId": "53578dc20938af3ecd30bd7f08edd0775f8304499822ce7b538c22b026637f43",
+      "sourceOrdinals": [
+        53716,
+        53717
+      ]
+    },
+    {
+      "groupId": "605081cbea4e86b2c91acdfa32f2f67ae275bb682158f961d969cdb66d615844",
+      "sourceOrdinals": [
+        22340,
+        22342
+      ]
+    },
+    {
+      "groupId": "f3a3288cd6263e5ca5f2569472a6505c1455ea72198b236566bbb35aeb0b7e65",
+      "sourceOrdinals": [
+        47579
+      ]
+    },
+    {
+      "groupId": "0b7e0a3ff55c57f0896daff107659ee625413a7a9d509d1f1dc5541d12b02bca",
+      "sourceOrdinals": [
+        58364,
+        58365
+      ]
+    },
+    {
+      "groupId": "4381d5da21b66249976ad508d9e54f2b7d131464be5101837a273ecbb4cde807",
+      "sourceOrdinals": [
+        31345
+      ]
+    },
+    {
+      "groupId": "01283d76d1493ce93c62c54152c077a11c71118bff036204ce272a7bdeba1fbc",
+      "sourceOrdinals": [
+        112397
+      ]
+    },
+    {
+      "groupId": "8958632989e7b7d4478575ee6e87dbb985dcf9d7afbd5e5e5b19398c5998e05c",
+      "sourceOrdinals": [
+        12393,
+        12397
+      ]
+    },
+    {
+      "groupId": "313cde47b6d5b8d716b765e32502c996ab1d9bc0bdbf5af7244d2b8e43aed840",
+      "sourceOrdinals": [
+        80109
+      ]
+    },
+    {
+      "groupId": "cbc1c550c29965b63482f8388649cc43674c6230649985f23be52b42bce8b227",
+      "sourceOrdinals": [
+        73898
+      ]
+    },
+    {
+      "groupId": "4335efc5c30842c41c21c7024bc59c6becbfbf7f9e465484452deb6b30021784",
+      "sourceOrdinals": [
+        73635,
+        73637
+      ]
+    },
+    {
+      "groupId": "b36a83e6b53ae8c38f77dd554e1fd9d89594e3888b6a22fc199c4fc02a8d4520",
+      "sourceOrdinals": [
+        42946,
+        42948
+      ]
+    },
+    {
+      "groupId": "c7e6c785ba0d6d9d6dbe69ab4e2ce5fea822b9938514c3d4d9f454ff3a834642",
+      "sourceOrdinals": [
+        16715,
+        16726,
+        16728,
+        16739
+      ]
+    },
+    {
+      "groupId": "cc05f1a589687dee94222abe8ae73dccf06391e46c36b8366f7af9a9784234f0",
+      "sourceOrdinals": [
+        29529,
+        29535
+      ]
+    },
+    {
+      "groupId": "0afeaddba7e1993abe4d89004d9c49a55a75ffd2b46217d1e4f6c6c12387dede",
+      "sourceOrdinals": [
+        11829,
+        11830
+      ]
+    },
+    {
+      "groupId": "2d1247e3a309e73fbe395bbbe200cd5cafd2a8f6acafd010ff76d774b952e65d",
+      "sourceOrdinals": [
+        12734,
+        12736
+      ]
+    },
+    {
+      "groupId": "d69be6baf8e2d31a195be3102395007217cb3d856c7dd625a40f2476877ad31e",
+      "sourceOrdinals": [
+        113093,
+        113094
+      ]
+    },
+    {
+      "groupId": "4a81dd345453204a26c02893a186acf2ee3261ad02fe0ae44ec0666790b37107",
+      "sourceOrdinals": [
+        85692,
+        85694
+      ]
+    },
+    {
+      "groupId": "748fb319d268d389f9278884586c5871f8917614e79a1b7a2743373d3a2c8290",
+      "sourceOrdinals": [
+        76930,
+        76931,
+        76932
+      ]
+    },
+    {
+      "groupId": "3881bcb5395dfded840de73933efb017fae24096938cf0b2639d2360270cb195",
+      "sourceOrdinals": [
+        51177,
+        51178
+      ]
+    },
+    {
+      "groupId": "01363adbeb3343ae08c4e64d853c2ab4eff07baf51f33602e7b806ebcbd0bb33",
+      "sourceOrdinals": [
+        84911,
+        84912
+      ]
+    },
+    {
+      "groupId": "f98ee2dd058d286d4dc16079200afe5ba904d81922653c8c318a8605e2090577",
+      "sourceOrdinals": [
+        40046,
+        40185,
+        40195
+      ]
+    },
+    {
+      "groupId": "713b7f60ca9af1c623f1b1d0bbfe57ffccf772fe8c7ae00488f43bbf4a2022d2",
+      "sourceOrdinals": [
+        72157
+      ]
+    },
+    {
+      "groupId": "e0e63c47dd8c29e9a340669373cf34d65fb32451f708829008abc14415b5617d",
+      "sourceOrdinals": [
+        66636,
+        66637
+      ]
+    },
+    {
+      "groupId": "0774a895d3a8f9437bac3ed9a26c499908015f5972c43ff46ce5fedce71df911",
+      "sourceOrdinals": [
+        27144,
+        27147
+      ]
+    },
+    {
+      "groupId": "fc18f6d57d1112ef06e64b70a5154e0e68c899737e12fced530ffb7bcfb4977b",
+      "sourceOrdinals": [
+        88517,
+        88518,
+        88519,
+        88520
+      ]
+    },
+    {
+      "groupId": "9b59352fdc2d245d4023cbbddc5227a1fd9dfeb39e08de1c5c7bfdfa584e2c4b",
+      "sourceOrdinals": [
+        85250,
+        85251
+      ]
+    },
+    {
+      "groupId": "206236540f006b2b60d69af8bcb082d6e7c2490b4d5ae25d3c7936fb0dcc8b2c",
+      "sourceOrdinals": [
+        99496,
+        99497
+      ]
+    },
+    {
+      "groupId": "d26b7b06e8f1ce7a3cd3e73b6e61dfae02e2b602448ef61cac09c0db70fadf0c",
+      "sourceOrdinals": [
+        5636,
+        5637
+      ]
+    },
+    {
+      "groupId": "274da0828fa13fe3792e63f5deb7ffdbea70bb1b58ef7ed8e1dfd35dd0a6927a",
+      "sourceOrdinals": [
+        23617,
+        23618,
+        23619,
+        23620
+      ]
+    },
+    {
+      "groupId": "a702dbfa1c199aa6c2c7137ee537be718343940ba5e9de6798a7207a9a78daba",
+      "sourceOrdinals": [
+        76843,
+        76844
+      ]
+    },
+    {
+      "groupId": "b7da38eb7574b84c0bfc9a71ba13562131c2f9244c4ecc7a2ce9506b82cda174",
+      "sourceOrdinals": [
+        80586,
+        80587,
+        80588,
+        80589
+      ]
+    },
+    {
+      "groupId": "987659be3847969d2f99be0adcabdd45b4f0e46d81b8261ebd9cc69af42312e2",
+      "sourceOrdinals": [
+        40246
+      ]
+    },
+    {
+      "groupId": "4d87c4e388dd77bfcd7544ce1d2790b40ce509cd518218569bdd39985d3ec29a",
+      "sourceOrdinals": [
+        87754,
+        87755
+      ]
+    },
+    {
+      "groupId": "f5e0102dac683dba4f21bf13ed47197b1a1ca8f476a0a1ada0909a22b68e463c",
+      "sourceOrdinals": [
+        108380,
+        108381
+      ]
+    },
+    {
+      "groupId": "f95cdab47a4ba1e38d3415f630d0f7992103ae3ae2ae3beaa31b132671cdad75",
+      "sourceOrdinals": [
+        56170,
+        56173
+      ]
+    },
+    {
+      "groupId": "643f1c1a3d338b6652e945f3cd00850787838212244a0378a07d805e43b006a8",
+      "sourceOrdinals": [
+        25796
+      ]
+    },
+    {
+      "groupId": "c9165c6c1d992c01f2d6e6c845b832f8db5d2e7a8b7be8e947b15d0e55f8df64",
+      "sourceOrdinals": [
+        104787,
+        104788,
+        104790,
+        104797
+      ]
+    },
+    {
+      "groupId": "c7e99debb8d8aad6e5efa72ddc65133f60281f50b1f7d63e394653bef69ffdb0",
+      "sourceOrdinals": [
+        103860,
+        103861,
+        103864,
+        103865
+      ]
+    },
+    {
+      "groupId": "89e746493cd4bd9267ff45787a25fff8e9df80689ff9fedde9748b0462a6ab98",
+      "sourceOrdinals": [
+        14373,
+        14433
+      ]
+    },
+    {
+      "groupId": "727427c9ae5866cfe869ae94321f0ab2478431968978207af864d283fd438b06",
+      "sourceOrdinals": [
+        105024,
+        105025
+      ]
+    },
+    {
+      "groupId": "9e18575929071fabd7b0abd38bb012cec925208461186ac72cd5448a9e9f5ca2",
+      "sourceOrdinals": [
+        24744,
+        24745
+      ]
+    },
+    {
+      "groupId": "31074f0a6b743c1bf8acef7a9f7351b842d7d8fadfbffce2b52481e1b899ec61",
+      "sourceOrdinals": [
+        39678,
+        39684
+      ]
+    },
+    {
+      "groupId": "3bcfded3bc2654d21ef29140291b22eb6caada11bdd89aca120fc0a09dd07e89",
+      "sourceOrdinals": [
+        53518,
+        53519
+      ]
+    },
+    {
+      "groupId": "874e8363ac2b68528026bd55700d50c2b0973787f139462870f18c92fa431078",
+      "sourceOrdinals": [
+        17894,
+        17895
+      ]
+    },
+    {
+      "groupId": "0db81bd4dffb3293fe17ed2781a2a5755a2fe75f233815709f30440551524d19",
+      "sourceOrdinals": [
+        12639,
+        12640
+      ]
+    },
+    {
+      "groupId": "472e39c2c337b9781050c85a3fc3558a5aca4772f0fb6cfeb4729c5860c74e49",
+      "sourceOrdinals": [
+        84361,
+        84365,
+        84366
+      ]
+    },
+    {
+      "groupId": "468c8465069fd43421184dd2ad18fc475d3c4df5bc4243449567b6a932f2d7e4",
+      "sourceOrdinals": [
+        53430,
+        53431
+      ]
+    },
+    {
+      "groupId": "8a960767cff9e7c69df831824f3c3c136b6e5574d9bb0ddafab206a761648b40",
+      "sourceOrdinals": [
+        35892,
+        35893,
+        35894
+      ]
+    }
+  ],
+  "phase": "before revision 2 implementation, after demoting revision 1 samples"
+}

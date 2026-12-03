@@ -1,0 +1,37 @@
+{
+  "refined-a": {
+    "peakRssBytes": 580825088,
+    "durationMs": 229892,
+    "parserVersion": "js-mdict@6.0.6",
+    "nodeVersion": "v24.14.0"
+  },
+  "refined-b": {
+    "peakRssBytes": 583385088,
+    "durationMs": 227845,
+    "parserVersion": "js-mdict@6.0.6",
+    "nodeVersion": "v24.14.0"
+  },
+  "refined-a-mappings": {
+    "durationMs": 52060,
+    "peakRssBytes": 710291456,
+    "nodeVersion": "v24.14.0"
+  },
+  "refined-b-mappings": {
+    "durationMs": 53907,
+    "peakRssBytes": 691052544,
+    "nodeVersion": "v24.14.0"
+  },
+  "delivery-a-mappings": {
+    "durationMs": 45615,
+    "peakRssBytes": 678117376,
+    "nodeVersion": "v24.14.0"
+  },
+  "delivery-b-mappings": {
+    "durationMs": 46087,
+    "peakRssBytes": 680755200,
+    "nodeVersion": "v24.14.0"
+  },
+  "coverage-accepted": {
+    "peakRssBytes": 425177088
+  }
+}

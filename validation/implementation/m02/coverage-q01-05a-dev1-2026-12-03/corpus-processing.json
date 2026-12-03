@@ -1,0 +1,38 @@
+[
+  {
+    "corpusId": "candidate-1",
+    "status": "OK",
+    "sourceSha256": "81bc079841a38e91a02a7776d04786a2fc311cfd300064e9fc533ce7c54cf7b4",
+    "indexSha256": "49bb3f7303d3e6aa946736849c3c22b387b541f8820f7279c6db1986303bcdb6",
+    "tokens": 214144,
+    "unsupported": 3,
+    "allTextRuns": 212890,
+    "allTokenUnits": 251823
+  },
+  {
+    "corpusId": "candidate-2",
+    "status": "OK",
+    "sourceSha256": "163acf8336a4b01048bf360b3bdac7420a7b96148a857dd9871295512ce42316",
+    "indexSha256": "172b9e62907c5c6c640adfa35b6464a521d165aae23211dd32389d991a26cd0e",
+    "tokens": 54759,
+    "unsupported": 0,
+    "allTextRuns": 54154,
+    "allTokenUnits": 66832
+  },
+  {
+    "corpusId": "candidate-3",
+    "status": "OK",
+    "sourceSha256": "7dac9b37d5316c84f41b4bd8598c2eaed2aae06fb5bf05d4986bad281fdaeb8c",
+    "indexSha256": "1126d8357d6144cb4073c0c5a12d79f2418cfe2220274930191431c5506e79ff",
+    "tokens": 56889,
+    "unsupported": 2,
+    "allTextRuns": 56984,
+    "allTokenUnits": 68321
+  },
+  {
+    "corpusId": "candidate-4",
+    "status": "FAILED",
+    "reason": "EPUB_INVALID_XHTML",
+    "sourceSha256": "ea91abacde2b41ee0469bb1787265f3e1b88bfef03decbe47a7fa9e1168531b5"
+  }
+]

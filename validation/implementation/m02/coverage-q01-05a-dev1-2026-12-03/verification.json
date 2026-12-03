@@ -1,0 +1,26 @@
+{
+  "tests": {
+    "passed": 312,
+    "failed": 0,
+    "command": "npm test (tools/dictionary-import)"
+  },
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "recommendation": "CONTINUE_DEV1",
+  "reasons": [
+    "credible content remains over-isolated in 24 of 25 newly failed sources",
+    "independent holdout lacks rare relationship rule families",
+    "fourth EPUB failed unchanged M03 XHTML pipeline",
+    "comparison and contraction target scope still unresolved"
+  ],
+  "fixedFocusChecks": 22,
+  "noDatabase": true,
+  "noFormalBundle": true,
+  "noPartialEntry": true,
+  "formalChannelGuard": {
+    "code": "INPUT_INVALID",
+    "nodeExitCode": 2,
+    "outputDirectoryCreated": false
+  },
+  "finalPreflightManifestAccepted": true
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "name": "books has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "reads has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "reading has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "booked has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "ran has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "seen has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "saw has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "thought has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "left has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "lay has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "lying has scoped independent candidate",
+    "passed": true
+  },
+  {
+    "name": "books has distinct noun plural and third-person claims",
+    "passed": true
+  },
+  {
+    "name": "booked excludes noun, phrase, only-imperative and only-continuous",
+    "passed": true
+  },
+  {
+    "name": "ran excludes noun, phrase, only-imperative and only-continuous",
+    "passed": true
+  },
+  {
+    "name": "seen excludes noun, phrase, only-imperative and only-continuous",
+    "passed": true
+  },
+  {
+    "name": "saw keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "thought keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "left keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "lay keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "lying keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "reading keeps genuine lexical alternatives",
+    "passed": true
+  },
+  {
+    "name": "running keeps genuine lexical alternatives",
+    "passed": true
+  }
+]

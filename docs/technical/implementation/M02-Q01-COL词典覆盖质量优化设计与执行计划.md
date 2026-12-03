@@ -67,7 +67,7 @@ MDX/MDD 指纹与 r4 历史输入一致。MDX 头标注 Title 为柯林斯英汉
 
 ### 1.4 r4 基线及关键记录
 
-历史 r4：121872 源位置，91268 成功（含 ALIAS）、25293 SKIP、5311 FAIL；92907 词条组件、149337 义项、73624 映射行、62738 去重 lemmaKey、27078 去重 surfaceKey、88141 两类键并集。固定50词 30 FOUND + 3 AMBIGUOUS + 17 NOT_FOUND。非随机样本，不外推全词典准确率。失败事件 5688：HEADWORD_UNSUPPORTED 2146、SOURCE_TEXT_DEFECT 1779、MEANING_BOUNDARY_UNKNOWN 1140、REFERENCE_TARGET_QUARANTINED 448，其他见转换摘要。错误事件不等于词数。
+历史 r4：121872 源位置，91268 成功（含 ALIAS）、25293 SKIP、5312 FAIL；92907 词条组件、149337 义项、73624 映射行、62738 去重 lemmaKey、27078 去重 surfaceKey、88141 两类键并集。固定50词 30 FOUND + 3 AMBIGUOUS + 17 NOT_FOUND。非随机样本，不外推全词典准确率。失败事件 5688：HEADWORD_UNSUPPORTED 2146、SOURCE_TEXT_DEFECT 1779、MEANING_BOUNDARY_UNKNOWN 1140、REFERENCE_TARGET_QUARANTINED 448，其他见转换摘要。错误事件不等于词数。
 
 | 词 | 源序号 | 实际原始结构观察与历史结果 |
 |---|---:|---|
@@ -187,7 +187,7 @@ pattern 结构先分组（简单列表、also 变体、AM/Brit/US 拼写、带�
 3. 新增可维护的 trace 子命令，建议 src/trace.mjs、cli.mjs、package.json、test/trace.test.mjs。参数 --mdx、--words-file（UTF-8 每行词，避免 can't 的命令行 quoting）、--diagnostic（可选）、--bundle（可选）、--out。先按 ParserAdapter 流式枚举定位 exact raw key/规范查询键/子头/词形候选；可复用 diagnose 构建的索引与引用路径，不能扫描到第一个就停止。原始 HTML 单词级本机保存，以 ordinal 作文件名防路径注入；记录 SHA 和 UTF16 范围，输出 JSON/CSV 摘要。限制输入字节数、词数、引用遍历跳数和报告大小；禁止执行 HTML。
 4. trace 输出每个 query 的原始 surface、normalizedKey、所有来源 ordinal、raw index、head/child、规则版本、原始结构签名、错误具体 p/位置、已提取/隔离组件与义项、依赖路径、alias candidates、正式 entries/senses/forms、活动数据集查词（另行运行 Java 只读探针）和最终失败阶段。阶段枚举 RAW_ABSENT、HEAD_UNSUPPORTED、BOUNDARY_REJECTED、REFERENCE_BLOCKED、SUBENTRY_REJECTED、MAPPING_LOST、BUNDLE_ABSENT、DB_ABSENT、LOOKUP_MISMATCH、SELECTION_MISMATCH，支持多个原因，不能只输出 NOT_FOUND。
 5. Java 侧可新增独立测试/诊断 runner 或 DictionaryTool 的只读 query 命令（当前没有 query）。不得新增匿名 HTTP 入口；不绕过书籍归属/Session/原文校验。输出 Provider 的 status/queryKey/datasetId/lemmaKeys/entry+sense 数、来源；不写用户数据。
-6. 样本：固定50全部，17缺词；新增 quick、cannot、flash、eye、mind、day、dead，及其实际依赖路径。用户提供的新缺词另建列表，不替换原样本。生成按失败结构签名的全量统计（段落数/源记录数/独立键/高频影响/可保留候选）。对 5311 FAIL 不只采样高频；先按 issue × DOM 签名分层，再抽样。原始文件及报告全文仅本机；Git 只提交脱敏/不含全文的计数、摘要、样本标识、脚本与测试。
+6. 样本：固定50全部，17缺词；新增 quick、cannot、flash、eye、mind、day、dead，及其实际依赖路径。用户提供的新缺词另建列表，不替换原样本。生成按失败结构签名的全量统计（段落数/源记录数/独立键/高频影响/可保留候选）。对 5312 FAIL 不只采样高频；先按 issue × DOM 签名分层，再抽样。原始文件及报告全文仅本机；Git 只提交脱敏/不含全文的计数、摘要、样本标识、脚本与测试。
 
 验收：17历史缺词逐词得到失败阶段或明确无法定位证据，read/open/see/quick 原始和 DB 路径可复现；本轮 lxml 结构计数与正式 parse5 统计口径对照。禁止在诊断阶段改 rulesVersion 或正式数据。
 
@@ -323,7 +323,7 @@ D 语义人工/代理复核：冻结结构训练/holdout（按 sourceRecordHash/
 
 ## 9. Q01-02 E01 实际执行补充（2026-12-02）
 
-[实际实施与验证报告](../../../validation/implementation/m02/coverage-q01-02-e01-2026-12-02/README.md)记录显式实验、真实原文审核及两次全量复现。局部FAIL保持4917；最终FAIL由5311降至5110，恢复184 ENTRY、17 ALIAS，新增355组件和2834义项候选。默认r4六文件与Q01-01一致，原有效核心内容未退化。
+[实际实施与验证报告](../../../validation/implementation/m02/coverage-q01-02-e01-2026-12-02/README.md)记录显式实验、真实原文审核及两次全量复现。局部FAIL保持4917；最终FAIL由5312降至5110，恢复184 ENTRY、17 ALIAS，新增355组件和2834义项候选。默认r4六文件与Q01-01一致，原有效核心内容未退化。
 
 技术实验与兼容验证通过，但整体新增候选的语义采用仍阻断：give-and-take根部SEE至give不足以证明lemma等价；leave另有原文中英文不匹配。712条新增映射未批准。没有正式包、部分采用、数据库切换或Q01-03～06实施；当前活动数据集保持原状。后续先处理边界/结构，再独立验证跳转与lemma身份，不倒改原设计和历史质量结论。
 
@@ -345,3 +345,9 @@ D 语义人工/代理复核：冻结结构训练/holdout（按 sourceRecordHash/
 Q01-05现拆为05A正式契约设计和05B条件局部采用。详见[05A设计与执行计划](M02-Q01-05A-词汇身份与词形映射作用域设计与执行计划.md)及[实际离线验证](../../../validation/implementation/m02/coverage-q01-05a-2026-12-03/README.md)。推荐保留组件并显式限制义项范围，以现有JSON元数据承载；查询、回执、收藏兼容及新旧版本必须协同实现。
 
 本轮已分类31806移除映射、3375别名、643新增FAIL和153移除组件；25327映射仅为结构恢复潜力，原文初审验证其中20个映射子集，不等于全量语义通过。Node/独立Java范围探针各64项、投影20项及原Node195项通过。无正式源码/包/数据库/收藏修改，无PARTIAL_ENTRY。高频2000键和三本EPUB完成协议/材料盘点，覆盖未运行；05B仍待条件评估，正式契约实施与数据集采用待审核。
+
+## 13. 05A-DEV1 Node诊断实现与真实语料执行（2026-12-03）
+
+05A主体设计已获审核，按用户授权执行DEV1，详见[DEV1实现与验收报告](../../../validation/implementation/m02/coverage-q01-05a-dev1-2026-12-03/README.md)。新模式全量生成65774条显式范围映射，历史25327结构潜力中24280条达到当前规则条件；312项Node测试、旧六模式与双次新实验确定性对照通过。三本成功EPUB及冻结2000键完成离线覆盖，第四本Procrastination未通过现有M03 XHTML管线并显式登记失败。
+
+当前交付仍为诊断候选：25个新增隔离源含过度隔离可信内容，稀有关系类型独立holdout和比较级/缩约范围尚有缺口，建议继续DEV1，尚不进入DEV2。未生成正式包、连接数据库、运行迁移或改变收藏；DEV2—DEV6及05B均未执行。此段为新增执行关联，不改变前述05A/E03历史结论。

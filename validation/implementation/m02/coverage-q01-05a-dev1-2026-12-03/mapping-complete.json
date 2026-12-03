@@ -1,0 +1,46 @@
+{
+  "statistics": {
+    "aliasTotal": 3381,
+    "aliasResolved": 3379,
+    "aliasMapped": 346,
+    "aliasUnmapped": 3035,
+    "formCandidates": 72241,
+    "formAccepted": 65807,
+    "formPending": 6434,
+    "scopeKinds": {
+      "ENTRY_ALL": 43927,
+      "SENSE_SET": 21847
+    }
+  },
+  "inputFingerprints": {
+    "candidates.jsonl": {
+      "sizeBytes": 187786784,
+      "sha256": "d4cff4ffe5ab9a298682fb4f3fbf04cded60ad973d468b6b5307f99dddcd81a8"
+    },
+    "dispositions.jsonl": {
+      "sizeBytes": 28521274,
+      "sha256": "310bf0b8dc4650a8cb6229af9a269b1a15cd15715e4040f1f4af7215927261cc"
+    },
+    "references.jsonl": {
+      "sizeBytes": 12425507,
+      "sha256": "d16a3ca0365ae8861867c029891dd782957ccda22f1eff59d3e4b8d2f986c42b"
+    },
+    "resolution-index.jsonl": {
+      "sizeBytes": 44953013,
+      "sha256": "5da16b8602cee81f705f9077b50c6feb728aa952888d32b7fdc893b986c5e7c4"
+    }
+  },
+  "schema": "readict-col-mapping-audit-1",
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "rulesVersion": "col-extract-r5-identity-scope-1-dev1",
+  "source": {
+    "sizeBytes": 24594337,
+    "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+  },
+  "entries": 93388,
+  "generated": 72241,
+  "formCount": 65774,
+  "rejectedAttempts": 6434,
+  "identityWarnings": 0
+}

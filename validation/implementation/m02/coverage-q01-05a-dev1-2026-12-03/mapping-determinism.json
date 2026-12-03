@@ -1,0 +1,32 @@
+{
+  "aliases.jsonl": {
+    "sha256": "c36d3414df9ad3d38c3db5e3ebcb6f79c2b00878c235d6c14e99ceae98695e3e",
+    "equal": true,
+    "unchangedFromRefined": true
+  },
+  "complete.json": {
+    "sha256": "a59a4954111d7c7cd45397ac152a4bc790cfeead5a0d5650cb3e4d9db70dabb3",
+    "equal": true,
+    "unchangedFromRefined": true
+  },
+  "decisions.jsonl": {
+    "sha256": "41b775af85ce9d5a9034fa7c473691055db06576fc3d97c729e6790159e9b9f0",
+    "equal": true,
+    "unchangedFromRefined": false
+  },
+  "forms.jsonl": {
+    "sha256": "7c6eb12b9f46c3417664f046a638c346f2877ded197e3fac9512e52d2390be6c",
+    "equal": true,
+    "unchangedFromRefined": true
+  },
+  "identity-warnings.json": {
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "equal": true,
+    "unchangedFromRefined": true
+  },
+  "rejected.json": {
+    "sha256": "b7b98e5283c860e8d9a2611463cb48bb6faaccc8f4b46b70c9704f5d97dae31a",
+    "equal": true,
+    "unchangedFromRefined": true
+  }
+}
