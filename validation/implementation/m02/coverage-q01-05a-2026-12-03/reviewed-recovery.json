@@ -1,0 +1,624 @@
+{
+  "count": 20,
+  "mappings": [
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s118435:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "6d8494af2e96587b32d37727a036cc00cf59d842840a21fbc997df3a694d9fdd",
+        "ff54f4d3e057aab62c5c4847cc165f38384b725248d01fb17fc43bef47cf9999"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adverb"
+      ],
+      "targetUnknownIndependentSenses": 1,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+        "21a07423164a30ece07cf8d779ec2751645fcbc4f56caa353d6a09316002e38a"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 4,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+        "dd950738f28c697671390b234c05f4264bb252c75ca7216c0243685f890ddc7a"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 1,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r2:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+        "1119f00e0662f80cf12753cdc74d367101a7112b3f4c14af196642a320e1649b"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s118435:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "a30f2a21cfd2263189aa8e3ed717f57a40fb1f8ad3dc626f63bc2c8313094399",
+        "fb1ad2c02283db276c8fad1612b00fe845bc75226a389a0f9ca38bdf964b042c",
+        "d3e480a5db2ba8f984221b46e7c32dc90d9a421e22ce2df340f51f19f5ab2b25",
+        "762bc99c86a3335fd60d6e1fd1a2e7d94f3995c0ccd2b67a4aca5604659bddf1",
+        "fd4a5aebb8da294bfced27e3f5def157ab825f41dbeb9af34eaf57becc28baef"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adverb"
+      ],
+      "targetUnknownIndependentSenses": 1,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+        "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+        "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+        "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+        "dadbe8b0220fc4d99e2b81d86566c76cef3edd936f719ffcfd816f5476474db9"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 4,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+        "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+        "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+        "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+        "c5efad0f412f85ae65d9d9d8865ac55d72a037121dce2e6782ef94f7294673b8"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 1,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r2:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+        "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+        "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+        "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+        "a7d976175fdb430fd27209aa2e5b87398260bae4bf0e49bcbc9000cbdb9cdbd6"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "booked",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "297670f5c40f3ce9bf94e24f87e5fc694d0ed8bacc9ab7cfa08ee2276baf800c"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 2,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "booking",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "229b2f9e1d67186fa4bdf9132d91337073d61c07fc04c409be16719d5a2eb687"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 2,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "books",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "ccd7c903bab39475366bb144046019a395faa0bc4b141135527b78179bce2150"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 2,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "feet",
+      "targetComponentKey": "s41674:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "45d654e68dbe0bd5e2767121d5723ffcf9c53fbcc525c4c6970ea92bf7d156a4",
+        "c7761f1be43bbdb7ca5bd2005db4ba8aa0cbf08b17770e40a5ad96031a42bf32"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "adjective",
+        "noun"
+      ],
+      "targetUnknownIndependentSenses": 16,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "lay",
+      "targetComponentKey": "s61511:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "595bdbb293f06ef149cdc662af4466f27745a9db8a1f52d35ca0a3a01d73f9dc"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "lying",
+      "targetComponentKey": "s61511:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "ea0935f85310c10b90045a03d009cd3cfaa06b134146c2406668c452bf799847"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "lying",
+      "targetComponentKey": "s61511:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "c28c5e91be83fd9427477a3021fa682ce5766ff6b28e2458a73c8d6fe5159023"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "reading",
+      "targetComponentKey": "s87730:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "b6075375b5c2950e567d53b6e1dda8ae9819e3fe8c60f8286ad885644eb569f9"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "reads",
+      "targetComponentKey": "s87730:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "b6df2bfbfe8a270346ea949010802353184a8cd2598cec98de72ca9f290a8a2f"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "saw",
+      "targetComponentKey": "s95294:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "dbf7223e4a4c146d3934d925bcf78e2e268b22b568911e23b59e28598386e3b4",
+        "2be8de0a50e4c6b06990bf0b2d8a967746e3232c86e34b6c1f0541aa672e9423",
+        "32c39e1d41e9d592df9eeb763556535fa539c1c089e030bf2a9276f1b6266b51",
+        "d77d10f752a0b53c196c1e644609b71f51af41cce3f84c80443e8f98e65a5e4b",
+        "bc8d6be2e907b09e38be8992c957f493faa23cf758eff026ab6a45f69755ee47"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 8,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "seen",
+      "targetComponentKey": "s95294:r1:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "29780d6cb33599617866cab60c6080250598aff8e59f1aaa9835334ed99c9ff5",
+        "991f4fd5a08ee4d3a2905c035563a10bfec89690febe84763dfc455ac6ebd111"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 8,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2"
+        ]
+      }
+    },
+    {
+      "surfaceKey": "thought",
+      "targetComponentKey": "s108962:r0:c0",
+      "relation": "INFLECTION",
+      "engineeringReason": "DECISION_LEDGER",
+      "classification": "SCOPE_STRUCTURAL_POTENTIAL",
+      "decisionIds": [
+        "e37b9baa1779f848fe6cc1341c7755f2ede182c4736b46629f4dbafaa9e094f0"
+      ],
+      "relationshipCategories": [
+        "INFLECTION"
+      ],
+      "targetIndependentPos": [
+        "noun",
+        "verb"
+      ],
+      "targetUnknownIndependentSenses": 0,
+      "semanticReview": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+      "verdict": "RECOVERABLE_REVIEWED_SUBSET",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      }
+    }
+  ],
+  "boundary": "agent-reviewed mapping subsets, not user approval or full dictionary semantic review"
+}

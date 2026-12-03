@@ -1,0 +1,327 @@
+{
+  "engine": "v24.14.0",
+  "prototype": true,
+  "passed": 64,
+  "results": [
+    {
+      "id": "valid_subset",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "valid_all",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "valid_multi_claim_union",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "valid_spelling_variant",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "valid_contraction",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "valid_redirect",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "missing_scope",
+      "expected": "SCOPE_INVALID",
+      "actual": "SCOPE_INVALID"
+    },
+    {
+      "id": "unknown_scope",
+      "expected": "SCOPE_INVALID",
+      "actual": "SCOPE_INVALID"
+    },
+    {
+      "id": "empty_scope",
+      "expected": "SCOPE_INVALID",
+      "actual": "SCOPE_INVALID"
+    },
+    {
+      "id": "duplicate_sense",
+      "expected": "SCOPE_INVALID",
+      "actual": "SCOPE_INVALID"
+    },
+    {
+      "id": "missing_sense",
+      "expected": "SENSE_REFERENCE",
+      "actual": "SENSE_REFERENCE"
+    },
+    {
+      "id": "cross_entry_sense",
+      "expected": "SENSE_REFERENCE",
+      "actual": "SENSE_REFERENCE"
+    },
+    {
+      "id": "relation_as_meaning",
+      "expected": "SENSE_NOT_INDEPENDENT",
+      "actual": "SENSE_NOT_INDEPENDENT"
+    },
+    {
+      "id": "unresolved_as_meaning",
+      "expected": "SENSE_NOT_INDEPENDENT",
+      "actual": "SENSE_NOT_INDEPENDENT"
+    },
+    {
+      "id": "cross_dataset",
+      "expected": "DATASET_REFERENCE",
+      "actual": "DATASET_REFERENCE"
+    },
+    {
+      "id": "cross_dataset_entry",
+      "expected": "DATASET_REFERENCE",
+      "actual": "DATASET_REFERENCE"
+    },
+    {
+      "id": "missing_entry",
+      "expected": "ENTRY_REFERENCE",
+      "actual": "ENTRY_REFERENCE"
+    },
+    {
+      "id": "all_incomplete",
+      "expected": "ALL_SCOPE_MISMATCH",
+      "actual": "ALL_SCOPE_MISMATCH"
+    },
+    {
+      "id": "claims_empty",
+      "expected": "CLAIM_INVALID",
+      "actual": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_union_mismatch",
+      "expected": "CLAIM_INVALID",
+      "actual": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_duplicate",
+      "expected": "CLAIM_INVALID",
+      "actual": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_without_evidence",
+      "expected": "CLAIM_INVALID",
+      "actual": "CLAIM_INVALID"
+    },
+    {
+      "id": "relation_unknown",
+      "expected": "RELATION_INVALID",
+      "actual": "RELATION_INVALID"
+    },
+    {
+      "id": "priority_wrong",
+      "expected": "RELATION_INVALID",
+      "actual": "RELATION_INVALID"
+    },
+    {
+      "id": "surface_not_normalized",
+      "expected": "SURFACE_INVALID",
+      "actual": "SURFACE_INVALID"
+    },
+    {
+      "id": "unknown_mapping_field",
+      "expected": "FIELD_INVALID",
+      "actual": "FIELD_INVALID"
+    },
+    {
+      "id": "unknown_scope_field",
+      "expected": "SCOPE_INVALID",
+      "actual": "SCOPE_INVALID"
+    },
+    {
+      "id": "old_new_version_mixed",
+      "expected": "VERSION_UNSUPPORTED",
+      "actual": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "new_policy_partial",
+      "expected": "VERSION_UNSUPPORTED",
+      "actual": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "new_missing_contract",
+      "expected": "VERSION_UNSUPPORTED",
+      "actual": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "legacy_without_scope",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "legacy_unknown_relation",
+      "expected": "RELATION_INVALID",
+      "actual": "RELATION_INVALID"
+    },
+    {
+      "id": "legacy_with_new_fields",
+      "expected": "FIELD_INVALID",
+      "actual": "FIELD_INVALID"
+    },
+    {
+      "id": "real_scope_0_books",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_1_booked",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_2_booking",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_3_reads",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_4_reading",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_5_ran",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_6_running",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_7_seen",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_8_seen",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_9_saw",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_10_saw",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_11_feet",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_12_feet",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_13_feet",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_14_thought",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_15_left",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_16_lay",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_17_lying",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_18_lying",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_19_better",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_20_better",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_21_better",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_22_better",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_23_best",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_24_best",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_25_best",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_26_best",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_27_acclimatise",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_28_aluminum",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_29_analyze",
+      "expected": "OK",
+      "actual": "OK"
+    },
+    {
+      "id": "real_scope_30_behavior",
+      "expected": "OK",
+      "actual": "OK"
+    }
+  ]
+}

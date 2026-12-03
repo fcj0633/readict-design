@@ -1,0 +1,2695 @@
+{
+  "purpose": "scope-only Node/Java feasibility prototype; not a bundle or upgraded production validator",
+  "context": {
+    "datasetId": "D1",
+    "entries": {
+      "E1": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "RELATION_ONLY",
+          "p3": "UNRESOLVED"
+        }
+      },
+      "E2": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT"
+        }
+      },
+      "E3": {
+        "datasetId": "D2",
+        "senses": {
+          "p0": "INDEPENDENT"
+        }
+      },
+      "s108962:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "INDEPENDENT",
+          "p15": "INDEPENDENT"
+        }
+      },
+      "s118435:r1:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT"
+        }
+      },
+      "s12286:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT"
+        }
+      },
+      "s3106:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT"
+        }
+      },
+      "s3703:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT"
+        }
+      },
+      "s41674:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "INDEPENDENT",
+          "p15": "INDEPENDENT",
+          "p16": "INDEPENDENT",
+          "p17": "INDEPENDENT",
+          "p18": "INDEPENDENT"
+        }
+      },
+      "s41674:r1:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT"
+        }
+      },
+      "s41674:r2:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT"
+        }
+      },
+      "s46069:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "INDEPENDENT",
+          "p15": "INDEPENDENT"
+        }
+      },
+      "s46069:r1:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT"
+        }
+      },
+      "s46069:r2:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT"
+        }
+      },
+      "s561:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT"
+        }
+      },
+      "s60803:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "INDEPENDENT",
+          "p15": "INDEPENDENT",
+          "p16": "INDEPENDENT",
+          "p17": "INDEPENDENT",
+          "p18": "INDEPENDENT",
+          "p19": "INDEPENDENT",
+          "p20": "INDEPENDENT"
+        }
+      },
+      "s61511:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT"
+        }
+      },
+      "s61511:r1:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT"
+        }
+      },
+      "s87730:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "RELATION_ONLY"
+        }
+      },
+      "s92410:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT",
+          "p14": "INDEPENDENT",
+          "p15": "INDEPENDENT",
+          "p16": "INDEPENDENT",
+          "p17": "INDEPENDENT",
+          "p18": "INDEPENDENT",
+          "p19": "INDEPENDENT",
+          "p20": "INDEPENDENT",
+          "p21": "INDEPENDENT",
+          "p22": "INDEPENDENT",
+          "p23": "INDEPENDENT",
+          "p24": "INDEPENDENT",
+          "p25": "INDEPENDENT",
+          "p26": "INDEPENDENT",
+          "p27": "INDEPENDENT",
+          "p28": "INDEPENDENT",
+          "p29": "INDEPENDENT",
+          "p30": "INDEPENDENT"
+        }
+      },
+      "s9456:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT"
+        }
+      },
+      "s95294:r0:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT",
+          "p12": "INDEPENDENT",
+          "p13": "INDEPENDENT"
+        }
+      },
+      "s95294:r1:c0": {
+        "datasetId": "D1",
+        "senses": {
+          "p0": "INDEPENDENT",
+          "p1": "INDEPENDENT",
+          "p2": "INDEPENDENT",
+          "p3": "INDEPENDENT",
+          "p4": "INDEPENDENT",
+          "p5": "INDEPENDENT",
+          "p6": "INDEPENDENT",
+          "p7": "INDEPENDENT",
+          "p8": "INDEPENDENT",
+          "p9": "INDEPENDENT",
+          "p10": "INDEPENDENT",
+          "p11": "INDEPENDENT"
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "valid_subset",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "valid_all",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0",
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "valid_multi_claim_union",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          },
+          {
+            "evidenceId": "ev2",
+            "senseKeys": [
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "valid_spelling_variant",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "SPELLING_VARIANT",
+        "priority": 20,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "valid_contraction",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "CONTRACTION",
+        "priority": 30,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "valid_redirect",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "REDIRECT",
+        "priority": 20,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "missing_scope",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SCOPE_INVALID"
+    },
+    {
+      "id": "unknown_scope",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "POS_ONLY",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SCOPE_INVALID"
+    },
+    {
+      "id": "empty_scope",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": []
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SCOPE_INVALID"
+    },
+    {
+      "id": "duplicate_sense",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SCOPE_INVALID"
+    },
+    {
+      "id": "missing_sense",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p9"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SENSE_REFERENCE"
+    },
+    {
+      "id": "cross_entry_sense",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "E2:p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SENSE_REFERENCE"
+    },
+    {
+      "id": "relation_as_meaning",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p2"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SENSE_NOT_INDEPENDENT"
+    },
+    {
+      "id": "unresolved_as_meaning",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p3"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SENSE_NOT_INDEPENDENT"
+    },
+    {
+      "id": "cross_dataset",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D2",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "DATASET_REFERENCE"
+    },
+    {
+      "id": "cross_dataset_entry",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E3",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "DATASET_REFERENCE"
+    },
+    {
+      "id": "missing_entry",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "absent",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "ENTRY_REFERENCE"
+    },
+    {
+      "id": "all_incomplete",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "ALL_SCOPE_MISMATCH"
+    },
+    {
+      "id": "claims_empty",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": []
+      },
+      "expected": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_union_mismatch",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_duplicate",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0",
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "CLAIM_INVALID"
+    },
+    {
+      "id": "claim_without_evidence",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "CLAIM_INVALID"
+    },
+    {
+      "id": "relation_unknown",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "SYNONYM",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "RELATION_INVALID"
+    },
+    {
+      "id": "priority_wrong",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 99,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "RELATION_INVALID"
+    },
+    {
+      "id": "surface_not_normalized",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "Books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SURFACE_INVALID"
+    },
+    {
+      "id": "unknown_mapping_field",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ],
+        "posScope": "verb"
+      },
+      "expected": "FIELD_INVALID"
+    },
+    {
+      "id": "unknown_scope_field",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ],
+          "pos": "verb"
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "SCOPE_INVALID"
+    },
+    {
+      "id": "old_new_version_mixed",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r4",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "new_policy_partial",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v2",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "new_missing_contract",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "VERSION_UNSUPPORTED"
+    },
+    {
+      "id": "legacy_without_scope",
+      "version": {
+        "schemaVersion": "readict-col-bundle-2",
+        "rulesVersion": "col-extract-r4",
+        "converterVersion": "readict-col-converter-4",
+        "adoptionPolicy": "col-local-mvp-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "legacy_unknown_relation",
+      "version": {
+        "schemaVersion": "readict-col-bundle-2",
+        "rulesVersion": "col-extract-r4",
+        "converterVersion": "readict-col-converter-4",
+        "adoptionPolicy": "col-local-mvp-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "SPELLING_VARIANT",
+        "priority": 10
+      },
+      "expected": "RELATION_INVALID"
+    },
+    {
+      "id": "legacy_with_new_fields",
+      "version": {
+        "schemaVersion": "readict-col-bundle-2",
+        "rulesVersion": "col-extract-r4",
+        "converterVersion": "readict-col-converter-4",
+        "adoptionPolicy": "col-local-mvp-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "E1",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "ev1",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "FIELD_INVALID"
+    },
+    {
+      "id": "real_scope_0_books",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s12286:r0:c0",
+        "surfaceKey": "books",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p2",
+            "p4"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-0",
+            "senseKeys": [
+              "p2",
+              "p4"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_1_booked",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s12286:r0:c0",
+        "surfaceKey": "booked",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p2",
+            "p4"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-1",
+            "senseKeys": [
+              "p2",
+              "p4"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_2_booking",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s12286:r0:c0",
+        "surfaceKey": "booking",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p2",
+            "p4"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-2",
+            "senseKeys": [
+              "p2",
+              "p4"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_3_reads",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s87730:r0:c0",
+        "surfaceKey": "reads",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-3",
+            "senseKeys": [
+              "p0",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p9",
+              "p10",
+              "p11",
+              "p12",
+              "p13"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_4_reading",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s87730:r0:c0",
+        "surfaceKey": "reading",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p7",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-4",
+            "senseKeys": [
+              "p0",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p7",
+              "p9",
+              "p10",
+              "p11",
+              "p12",
+              "p13"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_5_ran",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s92410:r0:c0",
+        "surfaceKey": "ran",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-5",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11",
+              "p12",
+              "p13",
+              "p14",
+              "p15",
+              "p16",
+              "p17",
+              "p19",
+              "p20",
+              "p21",
+              "p22",
+              "p23",
+              "p24",
+              "p25",
+              "p26",
+              "p27",
+              "p28",
+              "p29",
+              "p30"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_6_running",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s92410:r0:c0",
+        "surfaceKey": "running",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20",
+            "p21",
+            "p22",
+            "p23",
+            "p24",
+            "p25",
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-6",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11",
+              "p12",
+              "p13",
+              "p14",
+              "p15",
+              "p16",
+              "p17",
+              "p18",
+              "p19",
+              "p20",
+              "p21",
+              "p22",
+              "p23",
+              "p24",
+              "p25",
+              "p26",
+              "p27",
+              "p28",
+              "p29",
+              "p30"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_7_seen",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s95294:r0:c0",
+        "surfaceKey": "seen",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-7",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11",
+              "p12"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_8_seen",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s95294:r1:c0",
+        "surfaceKey": "seen",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-8",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_9_saw",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s95294:r0:c0",
+        "surfaceKey": "saw",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-9",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11",
+              "p12"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_10_saw",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s95294:r1:c0",
+        "surfaceKey": "saw",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-10",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_11_feet",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s41674:r0:c0",
+        "surfaceKey": "feet",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-11",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_12_feet",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s41674:r1:c0",
+        "surfaceKey": "feet",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-12",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_13_feet",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s41674:r2:c0",
+        "surfaceKey": "feet",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-13",
+            "senseKeys": [
+              "p0",
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_14_thought",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s108962:r0:c0",
+        "surfaceKey": "thought",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-14",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_15_left",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s60803:r0:c0",
+        "surfaceKey": "left",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11",
+            "p12",
+            "p13",
+            "p14",
+            "p15",
+            "p16",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-15",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p6",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11",
+              "p12",
+              "p13",
+              "p14",
+              "p15",
+              "p16",
+              "p17",
+              "p18",
+              "p19",
+              "p20"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_16_lay",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s61511:r0:c0",
+        "surfaceKey": "lay",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p4",
+            "p5",
+            "p6",
+            "p7"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-16",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p4",
+              "p5",
+              "p6",
+              "p7"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_17_lying",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s61511:r0:c0",
+        "surfaceKey": "lying",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p4",
+            "p5",
+            "p6",
+            "p7"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-17",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p4",
+              "p5",
+              "p6",
+              "p7"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_18_lying",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s61511:r1:c0",
+        "surfaceKey": "lying",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p1"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-18",
+            "senseKeys": [
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_19_better",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r0:c0",
+        "surfaceKey": "better",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-19",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_20_better",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r1:c0",
+        "surfaceKey": "better",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-20",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_21_better",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r2:c0",
+        "surfaceKey": "better",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-21",
+            "senseKeys": [
+              "p1",
+              "p2",
+              "p3"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_22_better",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s118435:r1:c0",
+        "surfaceKey": "better",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-22",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_23_best",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r0:c0",
+        "surfaceKey": "best",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-23",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2",
+              "p3",
+              "p4",
+              "p5",
+              "p7",
+              "p8",
+              "p9",
+              "p10",
+              "p11"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_24_best",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r1:c0",
+        "surfaceKey": "best",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-24",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_25_best",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s46069:r2:c0",
+        "surfaceKey": "best",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-25",
+            "senseKeys": [
+              "p1",
+              "p2",
+              "p3"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_26_best",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s118435:r1:c0",
+        "surfaceKey": "best",
+        "relation": "INFLECTION",
+        "priority": 10,
+        "scope": {
+          "kind": "SENSE_SET",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-26",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_27_acclimatise",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s561:r0:c0",
+        "surfaceKey": "acclimatise",
+        "relation": "SPELLING_VARIANT",
+        "priority": 20,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-27",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_28_aluminum",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s3106:r0:c0",
+        "surfaceKey": "aluminum",
+        "relation": "SPELLING_VARIANT",
+        "priority": 20,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-28",
+            "senseKeys": [
+              "p0"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_29_analyze",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s3703:r0:c0",
+        "surfaceKey": "analyze",
+        "relation": "SPELLING_VARIANT",
+        "priority": 20,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-29",
+            "senseKeys": [
+              "p0",
+              "p1"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    },
+    {
+      "id": "real_scope_30_behavior",
+      "version": {
+        "schemaVersion": "readict-col-bundle-3",
+        "rulesVersion": "col-extract-r5-identity-scope-1",
+        "converterVersion": "readict-col-converter-5",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "lexicalContractVersion": "col-lexical-scope-v1"
+      },
+      "mapping": {
+        "datasetId": "D1",
+        "entryId": "s9456:r0:c0",
+        "surfaceKey": "behavior",
+        "relation": "SPELLING_VARIANT",
+        "priority": 20,
+        "scope": {
+          "kind": "ENTRY_ALL",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        "claims": [
+          {
+            "evidenceId": "fixture-reviewed-30",
+            "senseKeys": [
+              "p0",
+              "p1",
+              "p2"
+            ]
+          }
+        ]
+      },
+      "expected": "OK"
+    }
+  ]
+}

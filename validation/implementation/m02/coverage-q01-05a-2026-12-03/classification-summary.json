@@ -1,0 +1,56 @@
+{
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "removedMappings": {
+    "total": 31806,
+    "classification": {
+      "COMPONENT_OR_POS_CORRECTION": 2334,
+      "EVIDENCE_SOURCE_BLOCKED": 29,
+      "IDENTITY_OR_PATH_UNPROVEN": 2428,
+      "NON_IDENTITY_RELATION": 738,
+      "SCOPE_STRUCTURAL_POTENTIAL": 25327,
+      "SCOPE_WITHOUT_TYPED_INDEPENDENT_SENSE": 488,
+      "TARGET_SOURCE_BLOCKED": 95,
+      "VARIANT_OR_CONTRACTION_CONTRACT": 367
+    },
+    "engineeringReason": {
+      "DECISION_LEDGER": 29348,
+      "MAPPING_EVIDENCE_SOURCE_BLOCKED": 29,
+      "TARGET_COMPONENT_OR_POS_SCOPE_CORRECTED": 2334,
+      "TARGET_COMPONENT_SOURCE_BLOCKED": 95
+    },
+    "individuallySemanticReviewed": 20,
+    "reviewedMeaning": "20 mapping subsets reviewed; remaining classification is automated, no full semantic audit"
+  },
+  "aliases": {
+    "total": 3375,
+    "classification": {
+      "CONTRACTION": 5,
+      "IDENTITY_UNKNOWN": 2016,
+      "SPELLING_VARIANT": 631,
+      "SYNONYM_NAVIGATION": 723
+    },
+    "withTargetCrossEvidence": 272,
+    "multiBranch": 70,
+    "mapped": 0,
+    "agentReviewedVariantMappings": 4
+  },
+  "newFailures": {
+    "total": 643,
+    "previousOutcome": {
+      "ALIAS": 517,
+      "ENTRY": 126
+    },
+    "classification": {
+      "DIRECT_PHRASE_ONLY": 634,
+      "PHRASE_AND_OTHER_FAILURE": 1,
+      "PROPAGATED_OR_OTHER_FAILURE": 8
+    }
+  },
+  "removedComponents": {
+    "total": 153,
+    "distinctSources": 126,
+    "senses": 310
+  },
+  "elapsedSeconds": 14.983
+}

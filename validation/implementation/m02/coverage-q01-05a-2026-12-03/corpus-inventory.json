@@ -1,0 +1,89 @@
+{
+  "candidates": [
+    {
+      "corpusId": "candidate-1",
+      "source": "REPO_PUBLIC_SAMPLE",
+      "fingerprint": {
+        "sizeBytes": 1628868,
+        "sha256": "81bc079841a38e91a02a7776d04786a2fc311cfd300064e9fc533ce7c54cf7b4"
+      },
+      "metadata": {
+        "title": [
+          "Moby-Dick"
+        ],
+        "language": [
+          "en-US"
+        ]
+      },
+      "spineItems": 144,
+      "coverageRun": "NOT_RUN",
+      "permissionStatus": "USE_EXISTING_SAMPLE_TERMS"
+    },
+    {
+      "corpusId": "candidate-2",
+      "source": "LOCAL_PERSONAL_CANDIDATE",
+      "fingerprint": {
+        "sizeBytes": 311482,
+        "sha256": "163acf8336a4b01048bf360b3bdac7420a7b96148a857dd9871295512ce42316"
+      },
+      "metadata": {
+        "title": [
+          "And Then There Were None"
+        ],
+        "language": [
+          "en"
+        ]
+      },
+      "spineItems": 34,
+      "coverageRun": "NOT_RUN",
+      "permissionStatus": "LOCAL_AVAILABILITY_ONLY_NOT_RIGHTS_VERIFICATION"
+    },
+    {
+      "corpusId": "candidate-3",
+      "source": "LOCAL_PERSONAL_CANDIDATE",
+      "fingerprint": {
+        "sizeBytes": 265313,
+        "sha256": "7dac9b37d5316c84f41b4bd8598c2eaed2aae06fb5bf05d4986bad281fdaeb8c"
+      },
+      "metadata": {
+        "title": [
+          "Flipped"
+        ],
+        "language": [
+          "en"
+        ]
+      },
+      "spineItems": 23,
+      "coverageRun": "NOT_RUN",
+      "permissionStatus": "LOCAL_AVAILABILITY_ONLY_NOT_RIGHTS_VERIFICATION"
+    },
+    {
+      "corpusId": "candidate-4",
+      "source": "LOCAL_PERSONAL_CANDIDATE",
+      "fingerprint": {
+        "sizeBytes": 1547815,
+        "sha256": "ea91abacde2b41ee0469bb1787265f3e1b88bfef03decbe47a7fa9e1168531b5"
+      },
+      "metadata": {
+        "title": [
+          "Procrastination"
+        ],
+        "language": [
+          "en"
+        ]
+      },
+      "spineItems": 24,
+      "coverageRun": "NOT_RUN",
+      "permissionStatus": "LOCAL_AVAILABILITY_ONLY_NOT_RIGHTS_VERIFICATION"
+    }
+  ],
+  "frequencySampleRun": "NOT_RUN",
+  "coverageRun": "NOT_RUN",
+  "defaultHighFrequencyKeys": 2000,
+  "defaultCorpusIds": [
+    "candidate-1",
+    "candidate-2",
+    "candidate-3"
+  ],
+  "optionalNonfictionCorpusId": "candidate-4"
+}

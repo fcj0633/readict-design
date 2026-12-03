@@ -1,0 +1,126 @@
+{
+  "schema": "readict-q01-05a-evidence-manifest-1",
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "technicalDesign": {
+    "path": "docs/technical/implementation/M02-Q01-05A-词汇身份与词形映射作用域设计与执行计划.md",
+    "sizeBytes": 38500,
+    "sha256": "95ffeb5d2d69fa3a3a86d3270d1182572c45ebb218506f43947312218f833575"
+  },
+  "files": [
+    {
+      "name": "alias-classification.tsv",
+      "sizeBytes": 267657,
+      "sha256": "97cb0900f42b6f70253470e02e30d8d9a1bd5e9eea26319e5c55be9dc2ded715"
+    },
+    {
+      "name": "alias-examples.json",
+      "sizeBytes": 6099,
+      "sha256": "12a380dbd0c6897e2c105fec0bfb5e0f4f80d9e433cf261a96179de1767aa1ef"
+    },
+    {
+      "name": "classification-summary.json",
+      "sizeBytes": 1511,
+      "sha256": "7fc72f5a48d004b5cd1ae36471f8c68875481783fc4fcd28a91ad2a50d2cdcc6"
+    },
+    {
+      "name": "contract-example.json",
+      "sizeBytes": 5024,
+      "sha256": "89cc311dad788810350f6bce5b4c61e8665c23ace5089d31dbd29d8abfbbcfcb"
+    },
+    {
+      "name": "corpus-inventory.json",
+      "sizeBytes": 2237,
+      "sha256": "5889a86bd1d7a0acf63bab0fad4e896bee9c0abf8eaaa2046e095676ccf116d3"
+    },
+    {
+      "name": "four-way-projection.json",
+      "sizeBytes": 594595,
+      "sha256": "c759ea63c42504b87dde565fc6effdcbcfd77cad986365ab590e29c354284aa8"
+    },
+    {
+      "name": "java-contract-results.json",
+      "sizeBytes": 6095,
+      "sha256": "6a193ff272b80c5379b74ccd615a1d4b05cd53ca6f74c1fa7f60d9ff40366a89"
+    },
+    {
+      "name": "new-failures-assessed.json",
+      "sizeBytes": 766608,
+      "sha256": "b2a11022023d8cd721f61d8da90f9d49f26c02569734c46a8f9b321cbccdda3c"
+    },
+    {
+      "name": "node-contract-results.json",
+      "sizeBytes": 6670,
+      "sha256": "b5b2edc66fc00afdf6c748e5a6141c5908029426b525b0ed11d33f9bc7979ddf"
+    },
+    {
+      "name": "projection-checks.json",
+      "sizeBytes": 1970,
+      "sha256": "0118f236c1dac005af54e89fc163c83ab4892d63ffd5d3d5457962b18e8dec21"
+    },
+    {
+      "name": "README.md",
+      "sizeBytes": 7621,
+      "sha256": "bd6c67f2da88f10dce21985ba2219a99dbcff0918a287eae33cff9993944248f"
+    },
+    {
+      "name": "reference-scope-summary.json",
+      "sizeBytes": 19740,
+      "sha256": "cc9ea752603e292c93c08843c211c76cc960c752724d139854102e869959cdb6"
+    },
+    {
+      "name": "removed-components-assessed.json",
+      "sizeBytes": 115900,
+      "sha256": "c374b48ad3b44507b7224b6aa26fb03f0892b4564e33c4d896c085762cdcb25d"
+    },
+    {
+      "name": "removed-mapping-classification.tsv",
+      "sizeBytes": 5352315,
+      "sha256": "3522bdfdc9afc6cf03eab168c6f466c07d5e2ca2a668a840d3a471e6350e3461"
+    },
+    {
+      "name": "reproduction.md",
+      "sizeBytes": 8577,
+      "sha256": "087ee9855f0c07644a9e9772c53aef089b5fa295b7e68917581f6f6136b25660"
+    },
+    {
+      "name": "reviewed-recovery.json",
+      "sizeBytes": 17586,
+      "sha256": "85594c3435568776a86bad920ded69b3ea877d408c3bf4b16ea4d8b6e90ea30b"
+    },
+    {
+      "name": "reviewed-scope-fixtures.json",
+      "sizeBytes": 111419,
+      "sha256": "22bd9dddb8204b0b4ddf5da58e5953105b03d617ace30d3ee6eb165b9946eae3"
+    },
+    {
+      "name": "scope-contract-vectors.json",
+      "sizeBytes": 66546,
+      "sha256": "39bf2141ed9d05074af077ef59f6c9fe19e5848e657377a477bfc77fc02a3725"
+    },
+    {
+      "name": "semantic-review.md",
+      "sizeBytes": 4925,
+      "sha256": "560917065cad6d1282022f8a22ed0beaf340cfbd4a932b63dfee7999005e04d6"
+    },
+    {
+      "name": "source-evidence.json",
+      "sizeBytes": 11845,
+      "sha256": "b7c9373442c0e57f3d9f422830ecc2c569b4ee702b739bd5aff77edf6ef9659b"
+    },
+    {
+      "name": "verification.json",
+      "sizeBytes": 6050,
+      "sha256": "df0756419db329069f5e88a8dba2011076657373a56bafbc1d783e58a997eaed"
+    }
+  ],
+  "checks": {
+    "jsonParsed": 17,
+    "removedUniqueKeys": 31806,
+    "aliasUniqueSources": 3375,
+    "nodeJavaResultsEqual": true,
+    "relativeLinksValid": true,
+    "sourceFilesUnchanged": true,
+    "historicalInputsUnchanged": true
+  }
+}

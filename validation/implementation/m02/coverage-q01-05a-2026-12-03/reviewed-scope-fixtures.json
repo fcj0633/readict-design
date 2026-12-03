@@ -1,0 +1,3639 @@
+{
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "mappings": [
+    {
+      "surfaceKey": "books",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "ccd7c903bab39475366bb144046019a395faa0bc4b141135527b78179bce2150",
+          "sourceOrdinal": 12286,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 521,
+            "endOffset": 1335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4513,
+            "endOffset": 5574,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "bf0a8fd2e121f2b3f1d7de92b648baaf8d758e99fd6101d2037f0a1aa78042e9"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6831,
+            "endOffset": 7907,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2c1f53f510d34314a451f5c46f7ffc2bd53a309b3b22ae56b69a3d4d39711652"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "booked",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "297670f5c40f3ce9bf94e24f87e5fc694d0ed8bacc9ab7cfa08ee2276baf800c",
+          "sourceOrdinal": 12286,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 521,
+            "endOffset": 1335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4513,
+            "endOffset": 5574,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "bf0a8fd2e121f2b3f1d7de92b648baaf8d758e99fd6101d2037f0a1aa78042e9"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6831,
+            "endOffset": 7907,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2c1f53f510d34314a451f5c46f7ffc2bd53a309b3b22ae56b69a3d4d39711652"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "booking",
+      "targetComponentKey": "s12286:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "229b2f9e1d67186fa4bdf9132d91337073d61c07fc04c409be16719d5a2eb687",
+          "sourceOrdinal": 12286,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 521,
+            "endOffset": 1335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4513,
+            "endOffset": 5574,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "bf0a8fd2e121f2b3f1d7de92b648baaf8d758e99fd6101d2037f0a1aa78042e9"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6831,
+            "endOffset": 7907,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2c1f53f510d34314a451f5c46f7ffc2bd53a309b3b22ae56b69a3d4d39711652"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "reads",
+      "targetComponentKey": "s87730:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "b6df2bfbfe8a270346ea949010802353184a8cd2598cec98de72ca9f290a8a2f",
+          "sourceOrdinal": 87730,
+          "sourceRecordHash": "6e2bd64142d41c840beaf6b733a24c1ab3e587b9e7e32f6300fd280514d6517c",
+          "sourceRange": {
+            "startOffset": 471,
+            "endOffset": 1056,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 1246,
+            "endOffset": 2316,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "749b968f17da175868c0e2c498526dfa3d2210e15cac409861c53b789b7c6d03"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 3945,
+            "endOffset": 4973,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "83c6ce849e45263b62bfec0fe2005d23a236a335247c48fed2cfc988ee4e5289"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 5330,
+            "endOffset": 6366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "19a892126ee5921cbb855be78d04d79a939ea523a88fd47f5e25e68d42657e10"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6745,
+            "endOffset": 7839,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2f6f2352568aa42b618b335a88fcb5f9fa3aa47a3e3ccf77f95f597bfe2be4f7"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 8069,
+            "endOffset": 8590,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "47244f9ccafbf18517794efd080e3e21818741e0a43f14bd02dfa9f97e10d466"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 8868,
+            "endOffset": 9533,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1d4695b136185af31199799d729d3e94737e44ef0bb0f9f140422fdcdbae2215"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 9786,
+            "endOffset": 10826,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2bcbb5d890744b4cff7d740870f6fdce23abadcd363b81108366f2a1e5b50f73"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 11885,
+            "endOffset": 12924,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fc9082f74b823e5d9323d6e3cd98dddccc6ab5f33154168e8bfb6376874a4491"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 13196,
+            "endOffset": 14258,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "44b71342696f4b1ae7590a67452ab59a0f50c93608cd804512952e6c20ba8762"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 14587,
+            "endOffset": 15712,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ad4824b33dbb9fdbf17360894d26dc7849ca98cffa1d8eda025af76eea27a5ff"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 15991,
+            "endOffset": 17050,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "256ccba4f71e3e4aa6b495a79d3d9f12ec6a29ceb07b4dfd2a718bd7bde4c630"
+        },
+        {
+          "senseKey": "p13",
+          "sourceRange": {
+            "startOffset": 17304,
+            "endOffset": 18335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "01fc5343ac765cdebbe0f8a1e0d7a91050a4bc1ed92d023ade18b3d723a59f56"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "reading",
+      "targetComponentKey": "s87730:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "b6075375b5c2950e567d53b6e1dda8ae9819e3fe8c60f8286ad885644eb569f9",
+          "sourceOrdinal": 87730,
+          "sourceRecordHash": "6e2bd64142d41c840beaf6b733a24c1ab3e587b9e7e32f6300fd280514d6517c",
+          "sourceRange": {
+            "startOffset": 471,
+            "endOffset": 1056,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 1246,
+            "endOffset": 2316,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "749b968f17da175868c0e2c498526dfa3d2210e15cac409861c53b789b7c6d03"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 3945,
+            "endOffset": 4973,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "83c6ce849e45263b62bfec0fe2005d23a236a335247c48fed2cfc988ee4e5289"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 5330,
+            "endOffset": 6366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "19a892126ee5921cbb855be78d04d79a939ea523a88fd47f5e25e68d42657e10"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6745,
+            "endOffset": 7839,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2f6f2352568aa42b618b335a88fcb5f9fa3aa47a3e3ccf77f95f597bfe2be4f7"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 8069,
+            "endOffset": 8590,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "47244f9ccafbf18517794efd080e3e21818741e0a43f14bd02dfa9f97e10d466"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 9786,
+            "endOffset": 10826,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2bcbb5d890744b4cff7d740870f6fdce23abadcd363b81108366f2a1e5b50f73"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 11885,
+            "endOffset": 12924,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fc9082f74b823e5d9323d6e3cd98dddccc6ab5f33154168e8bfb6376874a4491"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 13196,
+            "endOffset": 14258,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "44b71342696f4b1ae7590a67452ab59a0f50c93608cd804512952e6c20ba8762"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 14587,
+            "endOffset": 15712,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ad4824b33dbb9fdbf17360894d26dc7849ca98cffa1d8eda025af76eea27a5ff"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 15991,
+            "endOffset": 17050,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "256ccba4f71e3e4aa6b495a79d3d9f12ec6a29ceb07b4dfd2a718bd7bde4c630"
+        },
+        {
+          "senseKey": "p13",
+          "sourceRange": {
+            "startOffset": 17304,
+            "endOffset": 18335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "01fc5343ac765cdebbe0f8a1e0d7a91050a4bc1ed92d023ade18b3d723a59f56"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "ran",
+      "targetComponentKey": "s92410:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "a986f927ccc63c1320c65b87f99b1aec79df39841e8833871c37703fe1441ffa",
+          "sourceOrdinal": 87270,
+          "sourceRecordHash": "139d42f54d1ff3d33ea6b2cbabfc70d7d1d366c05f72bfc994287de334612fb1",
+          "sourceRange": {
+            "startOffset": 497,
+            "endOffset": 1364,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "8c32fe0241f80e6ae9b5cec6083e3ee6de8f0753148d4e2f987b34407ada9c8c",
+          "sourceOrdinal": 92410,
+          "sourceRecordHash": "152b84cc26998ad551623b5baa253a19fd971053eb05bc125cd1eddda4c0c6c3",
+          "sourceRange": {
+            "startOffset": 1286,
+            "endOffset": 2096,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2198,
+            "endOffset": 3285,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ebe678954e890797d09c90756677b3c08d1272083dd98864a57e75f17311b7e2"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3699,
+            "endOffset": 4736,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d94d08ba7e3d449751605e61b667448f52072413368508966779c1ee94016881"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 5106,
+            "endOffset": 6167,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8e6624397cbc72f5dafb10f1df12d37e84494b7924a3f397fe853e9c8334a1aa"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 6473,
+            "endOffset": 7634,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2ddb40a6f1131cea85fd73a2f7a80433869b46266afce24d74f10dffdf011e40"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7893,
+            "endOffset": 8952,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fd01eee12d5f9a098b7277b19cebd16f0d1ad84c38781666cdf76395ace4bd0a"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 9260,
+            "endOffset": 10313,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ab115daf440d7438edcae3368c6a7aca035a0f60c7926d37ad239c60d06e877d"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 10557,
+            "endOffset": 11629,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "133c6d481a9920f8f93e96e8f45b39b5b6a73801b4000a084d2104695b1a73d7"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11937,
+            "endOffset": 12967,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2c6c9c0292c768addaa4e43faf3c6ce44d104dcd1be3bdfbe587a4d34632ea1c"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 13421,
+            "endOffset": 14473,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "41d6db0663cb34056ce3c23bf9971b8a425c730f4da34f83a9f744508bf75eea"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 14863,
+            "endOffset": 15506,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d631752bfbca8d9a86bd0042dab07d76cc0bc58752246286a54385333b766368"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 15792,
+            "endOffset": 16878,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "11f3a45ad4684670d81a8074d4af2f5c4bf3c017a1c245027866db305aed2c9e"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 17160,
+            "endOffset": 17784,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "146367d65b8de3a375c68c75023498dd7c9f6e0bad7ead070f2f4031797ce431"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 18037,
+            "endOffset": 19112,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ea96feae3bcb941044048427f38c26ce3b03e48a721bbadb81f672a2573d9fb6"
+        },
+        {
+          "senseKey": "p13",
+          "sourceRange": {
+            "startOffset": 19331,
+            "endOffset": 20412,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d2fda7f2a8f992060042573ea66ef25291f8b109b8b53213b309459a4c4daf5a"
+        },
+        {
+          "senseKey": "p14",
+          "sourceRange": {
+            "startOffset": 20689,
+            "endOffset": 21214,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1142869f090036cab7592be5a0d5e25e41f4154fb0d483a0ee37de37087a0b7c"
+        },
+        {
+          "senseKey": "p15",
+          "sourceRange": {
+            "startOffset": 21442,
+            "endOffset": 21976,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1b86711c5738c065af864ec5e77ac432c378a805d574bc97e356977ca31b284c"
+        },
+        {
+          "senseKey": "p16",
+          "sourceRange": {
+            "startOffset": 22230,
+            "endOffset": 23255,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8250b40edda140d3b8d2734dfb6a479055fe362be550f478a9cc1fc63c358fb7"
+        },
+        {
+          "senseKey": "p17",
+          "sourceRange": {
+            "startOffset": 23486,
+            "endOffset": 24538,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "29b44f87082d4e31ef7fa98097e83834c9929f8386648e5f0db48fc192761dd1"
+        },
+        {
+          "senseKey": "p19",
+          "sourceRange": {
+            "startOffset": 25684,
+            "endOffset": 26276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0811001b6c49b580c8ee12870c5333e0ce6959af47033dd811869cc9825b7cdc"
+        },
+        {
+          "senseKey": "p20",
+          "sourceRange": {
+            "startOffset": 26549,
+            "endOffset": 27131,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fb229a9ea14a9e1d63587e23ce167116803c7aa415a4f2b4f6d96531768b8192"
+        },
+        {
+          "senseKey": "p21",
+          "sourceRange": {
+            "startOffset": 27394,
+            "endOffset": 28467,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "a66a16992facaae80038554719bfe2188daf527be7b85451c01086271b5dbe58"
+        },
+        {
+          "senseKey": "p22",
+          "sourceRange": {
+            "startOffset": 28763,
+            "endOffset": 29826,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1f015450135025fa8ca5af2246ad20c8c8c14f914c245fcdef55b3fe67313c1a"
+        },
+        {
+          "senseKey": "p23",
+          "sourceRange": {
+            "startOffset": 30053,
+            "endOffset": 31149,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0291d62fc04738a9b5114b9adafd2e791b2d84388e95cba46a92a48b57c12c6f"
+        },
+        {
+          "senseKey": "p24",
+          "sourceRange": {
+            "startOffset": 31390,
+            "endOffset": 32432,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "691773a5a2fbd33003e28a754111ebdc2b57fbb109ab14b6f0cf9257c6ef0eb8"
+        },
+        {
+          "senseKey": "p25",
+          "sourceRange": {
+            "startOffset": 32674,
+            "endOffset": 33741,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "16143e581f3db65b52a166162e031b859d6edc92fa797fe080ea4f371c125f15"
+        },
+        {
+          "senseKey": "p26",
+          "sourceRange": {
+            "startOffset": 34059,
+            "endOffset": 35131,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "53631d6bb969709593c1c975ed0da4e90e7169cf2347acf8c0b65b224de12c8d"
+        },
+        {
+          "senseKey": "p27",
+          "sourceRange": {
+            "startOffset": 35456,
+            "endOffset": 36480,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "a9e130e1d8ca2690ed54a766d243663ee920017d9efcf61d4350428753b9743e"
+        },
+        {
+          "senseKey": "p28",
+          "sourceRange": {
+            "startOffset": 36736,
+            "endOffset": 37807,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "447c285c07ba54a50d60366299917c2ec80a97d8c1339902de49c111a0d59f4d"
+        },
+        {
+          "senseKey": "p29",
+          "sourceRange": {
+            "startOffset": 38224,
+            "endOffset": 38935,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "6fbed877eb2e6a4aeb4ab28291fe8f5053d68d9f038b4dfc7e369b1c376b5e66"
+        },
+        {
+          "senseKey": "p30",
+          "sourceRange": {
+            "startOffset": 39195,
+            "endOffset": 40236,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0be5aa3cc86184747341848e00205a235ed6b01d956b7b5191cd3e9aa9bc1fc3"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "running",
+      "targetComponentKey": "s92410:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "9ae61d0ff2f4806433111a308c14d6aa402d2ce4b63c30cd2a0a76a0f40c8f29",
+          "sourceOrdinal": 92410,
+          "sourceRecordHash": "152b84cc26998ad551623b5baa253a19fd971053eb05bc125cd1eddda4c0c6c3",
+          "sourceRange": {
+            "startOffset": 1286,
+            "endOffset": 2096,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2198,
+            "endOffset": 3285,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ebe678954e890797d09c90756677b3c08d1272083dd98864a57e75f17311b7e2"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3699,
+            "endOffset": 4736,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d94d08ba7e3d449751605e61b667448f52072413368508966779c1ee94016881"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 5106,
+            "endOffset": 6167,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8e6624397cbc72f5dafb10f1df12d37e84494b7924a3f397fe853e9c8334a1aa"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 6473,
+            "endOffset": 7634,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2ddb40a6f1131cea85fd73a2f7a80433869b46266afce24d74f10dffdf011e40"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7893,
+            "endOffset": 8952,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fd01eee12d5f9a098b7277b19cebd16f0d1ad84c38781666cdf76395ace4bd0a"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 9260,
+            "endOffset": 10313,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ab115daf440d7438edcae3368c6a7aca035a0f60c7926d37ad239c60d06e877d"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 10557,
+            "endOffset": 11629,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "133c6d481a9920f8f93e96e8f45b39b5b6a73801b4000a084d2104695b1a73d7"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11937,
+            "endOffset": 12967,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2c6c9c0292c768addaa4e43faf3c6ce44d104dcd1be3bdfbe587a4d34632ea1c"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 13421,
+            "endOffset": 14473,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "41d6db0663cb34056ce3c23bf9971b8a425c730f4da34f83a9f744508bf75eea"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 14863,
+            "endOffset": 15506,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d631752bfbca8d9a86bd0042dab07d76cc0bc58752246286a54385333b766368"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 15792,
+            "endOffset": 16878,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "11f3a45ad4684670d81a8074d4af2f5c4bf3c017a1c245027866db305aed2c9e"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 17160,
+            "endOffset": 17784,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "146367d65b8de3a375c68c75023498dd7c9f6e0bad7ead070f2f4031797ce431"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 18037,
+            "endOffset": 19112,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ea96feae3bcb941044048427f38c26ce3b03e48a721bbadb81f672a2573d9fb6"
+        },
+        {
+          "senseKey": "p13",
+          "sourceRange": {
+            "startOffset": 19331,
+            "endOffset": 20412,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d2fda7f2a8f992060042573ea66ef25291f8b109b8b53213b309459a4c4daf5a"
+        },
+        {
+          "senseKey": "p14",
+          "sourceRange": {
+            "startOffset": 20689,
+            "endOffset": 21214,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1142869f090036cab7592be5a0d5e25e41f4154fb0d483a0ee37de37087a0b7c"
+        },
+        {
+          "senseKey": "p15",
+          "sourceRange": {
+            "startOffset": 21442,
+            "endOffset": 21976,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1b86711c5738c065af864ec5e77ac432c378a805d574bc97e356977ca31b284c"
+        },
+        {
+          "senseKey": "p16",
+          "sourceRange": {
+            "startOffset": 22230,
+            "endOffset": 23255,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8250b40edda140d3b8d2734dfb6a479055fe362be550f478a9cc1fc63c358fb7"
+        },
+        {
+          "senseKey": "p17",
+          "sourceRange": {
+            "startOffset": 23486,
+            "endOffset": 24538,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "29b44f87082d4e31ef7fa98097e83834c9929f8386648e5f0db48fc192761dd1"
+        },
+        {
+          "senseKey": "p18",
+          "sourceRange": {
+            "startOffset": 24794,
+            "endOffset": 25366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "efdc99cef399d79abeccdcdccd17592a6b3cf1ab86971e0a3f4c147784ab0dfe"
+        },
+        {
+          "senseKey": "p19",
+          "sourceRange": {
+            "startOffset": 25684,
+            "endOffset": 26276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0811001b6c49b580c8ee12870c5333e0ce6959af47033dd811869cc9825b7cdc"
+        },
+        {
+          "senseKey": "p20",
+          "sourceRange": {
+            "startOffset": 26549,
+            "endOffset": 27131,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fb229a9ea14a9e1d63587e23ce167116803c7aa415a4f2b4f6d96531768b8192"
+        },
+        {
+          "senseKey": "p21",
+          "sourceRange": {
+            "startOffset": 27394,
+            "endOffset": 28467,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "a66a16992facaae80038554719bfe2188daf527be7b85451c01086271b5dbe58"
+        },
+        {
+          "senseKey": "p22",
+          "sourceRange": {
+            "startOffset": 28763,
+            "endOffset": 29826,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1f015450135025fa8ca5af2246ad20c8c8c14f914c245fcdef55b3fe67313c1a"
+        },
+        {
+          "senseKey": "p23",
+          "sourceRange": {
+            "startOffset": 30053,
+            "endOffset": 31149,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0291d62fc04738a9b5114b9adafd2e791b2d84388e95cba46a92a48b57c12c6f"
+        },
+        {
+          "senseKey": "p24",
+          "sourceRange": {
+            "startOffset": 31390,
+            "endOffset": 32432,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "691773a5a2fbd33003e28a754111ebdc2b57fbb109ab14b6f0cf9257c6ef0eb8"
+        },
+        {
+          "senseKey": "p25",
+          "sourceRange": {
+            "startOffset": 32674,
+            "endOffset": 33741,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "16143e581f3db65b52a166162e031b859d6edc92fa797fe080ea4f371c125f15"
+        },
+        {
+          "senseKey": "p26",
+          "sourceRange": {
+            "startOffset": 34059,
+            "endOffset": 35131,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "53631d6bb969709593c1c975ed0da4e90e7169cf2347acf8c0b65b224de12c8d"
+        },
+        {
+          "senseKey": "p27",
+          "sourceRange": {
+            "startOffset": 35456,
+            "endOffset": 36480,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "a9e130e1d8ca2690ed54a766d243663ee920017d9efcf61d4350428753b9743e"
+        },
+        {
+          "senseKey": "p28",
+          "sourceRange": {
+            "startOffset": 36736,
+            "endOffset": 37807,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "447c285c07ba54a50d60366299917c2ec80a97d8c1339902de49c111a0d59f4d"
+        },
+        {
+          "senseKey": "p29",
+          "sourceRange": {
+            "startOffset": 38224,
+            "endOffset": 38935,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "6fbed877eb2e6a4aeb4ab28291fe8f5053d68d9f038b4dfc7e369b1c376b5e66"
+        },
+        {
+          "senseKey": "p30",
+          "sourceRange": {
+            "startOffset": 39195,
+            "endOffset": 40236,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0be5aa3cc86184747341848e00205a235ed6b01d956b7b5191cd3e9aa9bc1fc3"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "seen",
+      "targetComponentKey": "s95294:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "0645e066cba3f8ab980bf60254485c6f46cbbf55d0fa8d551c0b9da88895ce2f",
+          "sourceOrdinal": 95294,
+          "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+          "sourceRange": {
+            "startOffset": 1149,
+            "endOffset": 2185,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        },
+        {
+          "decisionId": "991f4fd5a08ee4d3a2905c035563a10bfec89690febe84763dfc455ac6ebd111",
+          "sourceOrdinal": 95343,
+          "sourceRecordHash": "59e45365b58637e917708cd9967f0460ee6749b00ee92c4962ca59650b0c874f",
+          "sourceRange": {
+            "startOffset": 499,
+            "endOffset": 1373,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2287,
+            "endOffset": 2854,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "77a40a6beb142cd790172144784b4bdcae9a51b74c12133cd5f182284fd0c6f8"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3228,
+            "endOffset": 4229,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8acda2993614cc46032e864bffc3f8c1a09691dc0cd9fc60d64b2004713af466"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4590,
+            "endOffset": 5182,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "32b8eeefeaa8ac8730c5b24bc95819aec84eee7f5c97ac55b38e515371be7d27"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 5418,
+            "endOffset": 6030,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "3ddd08da232bfa1607d216437ac763d1d639dbfa7d9a1e5365a8f4b86317bec4"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6593,
+            "endOffset": 7236,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "f885f8c8b239da6605425919c4441430d30337b35eca3984e6e4846309f6fdd5"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 7608,
+            "endOffset": 8666,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "73c8fe157ae47bf832b769b0b8c02c0b2a9de0bb803b95c8f563398fcab92a28"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 9243,
+            "endOffset": 9995,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "5ad2f7726cb47830690212d4123de8f68b5375fe9bad197a31c56ded4296b6e6"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 10238,
+            "endOffset": 10838,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "6023d5ca8e43066164f20cac219dd89e10d0e43e17ed68973b7666affbfb7ffe"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 11083,
+            "endOffset": 11732,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "c5a93431c9a425944827e99e9570d18308171418561d73c23819e43401537868"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 12172,
+            "endOffset": 13243,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2d6d8d07e5889c8bad2fc87b9d088ee1f413c295a14c5c02ef8730a47545de03"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 13465,
+            "endOffset": 14542,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1071e648ce5778f54489bef6048a04ef58fe5746c58a22eb6fc15be4ebeaf2c7"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 14776,
+            "endOffset": 15811,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ba183ca9e402421588a196a933ff0b9480915d73e74077f01815b7151074a0d9"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 16057,
+            "endOffset": 17126,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "b511c26e6283afed495df19c6dc0727944140a1ebc006eb3ebe9dd347efa0202"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "seen",
+      "targetComponentKey": "s95294:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "29780d6cb33599617866cab60c6080250598aff8e59f1aaa9835334ed99c9ff5",
+          "sourceOrdinal": 95294,
+          "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+          "sourceRange": {
+            "startOffset": 18725,
+            "endOffset": 19761,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        },
+        {
+          "decisionId": "991f4fd5a08ee4d3a2905c035563a10bfec89690febe84763dfc455ac6ebd111",
+          "sourceOrdinal": 95343,
+          "sourceRecordHash": "59e45365b58637e917708cd9967f0460ee6749b00ee92c4962ca59650b0c874f",
+          "sourceRange": {
+            "startOffset": 499,
+            "endOffset": 1373,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 19961,
+            "endOffset": 21092,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1923b45df7c788c4779681b2b72da1359c073313d296ba313fd169f6d8887525"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 21516,
+            "endOffset": 22654,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "45eb449746a04f30e2a79b64d7e520f16923f8be5261937f95bb75a6354af7bc"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 22883,
+            "endOffset": 23989,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ae0a40d17b37a10f1102bfe1c935c58bdc7025c126f18baf6fca40259f7a06d1"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "saw",
+      "targetComponentKey": "s95294:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "dbf7223e4a4c146d3934d925bcf78e2e268b22b568911e23b59e28598386e3b4",
+          "sourceOrdinal": 93750,
+          "sourceRecordHash": "d0dc2d4f30876ccfad922ee594039b33cd30de2a2a75e00ab94ec74ec830e863",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "2be8de0a50e4c6b06990bf0b2d8a967746e3232c86e34b6c1f0541aa672e9423",
+          "sourceOrdinal": 93757,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "32c39e1d41e9d592df9eeb763556535fa539c1c089e030bf2a9276f1b6266b51",
+          "sourceOrdinal": 93763,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "d77d10f752a0b53c196c1e644609b71f51af41cce3f84c80443e8f98e65a5e4b",
+          "sourceOrdinal": 93772,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "a959f8ee2ed735443c4e3b505b6608743e161e39452845e791cfcdec25147d1b",
+          "sourceOrdinal": 95294,
+          "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+          "sourceRange": {
+            "startOffset": 1149,
+            "endOffset": 2185,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2287,
+            "endOffset": 2854,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "77a40a6beb142cd790172144784b4bdcae9a51b74c12133cd5f182284fd0c6f8"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3228,
+            "endOffset": 4229,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8acda2993614cc46032e864bffc3f8c1a09691dc0cd9fc60d64b2004713af466"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4590,
+            "endOffset": 5182,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "32b8eeefeaa8ac8730c5b24bc95819aec84eee7f5c97ac55b38e515371be7d27"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 5418,
+            "endOffset": 6030,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "3ddd08da232bfa1607d216437ac763d1d639dbfa7d9a1e5365a8f4b86317bec4"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 6593,
+            "endOffset": 7236,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "f885f8c8b239da6605425919c4441430d30337b35eca3984e6e4846309f6fdd5"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 7608,
+            "endOffset": 8666,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "73c8fe157ae47bf832b769b0b8c02c0b2a9de0bb803b95c8f563398fcab92a28"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 9243,
+            "endOffset": 9995,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "5ad2f7726cb47830690212d4123de8f68b5375fe9bad197a31c56ded4296b6e6"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 10238,
+            "endOffset": 10838,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "6023d5ca8e43066164f20cac219dd89e10d0e43e17ed68973b7666affbfb7ffe"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 11083,
+            "endOffset": 11732,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "c5a93431c9a425944827e99e9570d18308171418561d73c23819e43401537868"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 12172,
+            "endOffset": 13243,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2d6d8d07e5889c8bad2fc87b9d088ee1f413c295a14c5c02ef8730a47545de03"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 13465,
+            "endOffset": 14542,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1071e648ce5778f54489bef6048a04ef58fe5746c58a22eb6fc15be4ebeaf2c7"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 14776,
+            "endOffset": 15811,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ba183ca9e402421588a196a933ff0b9480915d73e74077f01815b7151074a0d9"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 16057,
+            "endOffset": 17126,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "b511c26e6283afed495df19c6dc0727944140a1ebc006eb3ebe9dd347efa0202"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "saw",
+      "targetComponentKey": "s95294:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "dbf7223e4a4c146d3934d925bcf78e2e268b22b568911e23b59e28598386e3b4",
+          "sourceOrdinal": 93750,
+          "sourceRecordHash": "d0dc2d4f30876ccfad922ee594039b33cd30de2a2a75e00ab94ec74ec830e863",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "2be8de0a50e4c6b06990bf0b2d8a967746e3232c86e34b6c1f0541aa672e9423",
+          "sourceOrdinal": 93757,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "32c39e1d41e9d592df9eeb763556535fa539c1c089e030bf2a9276f1b6266b51",
+          "sourceOrdinal": 93763,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "d77d10f752a0b53c196c1e644609b71f51af41cce3f84c80443e8f98e65a5e4b",
+          "sourceOrdinal": 93772,
+          "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+          "sourceRange": {
+            "startOffset": 1660,
+            "endOffset": 2527,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "bc8d6be2e907b09e38be8992c957f493faa23cf758eff026ab6a45f69755ee47",
+          "sourceOrdinal": 95294,
+          "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+          "sourceRange": {
+            "startOffset": 18725,
+            "endOffset": 19761,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 19961,
+            "endOffset": 21092,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1923b45df7c788c4779681b2b72da1359c073313d296ba313fd169f6d8887525"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 21516,
+            "endOffset": 22654,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "45eb449746a04f30e2a79b64d7e520f16923f8be5261937f95bb75a6354af7bc"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 22883,
+            "endOffset": 23989,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ae0a40d17b37a10f1102bfe1c935c58bdc7025c126f18baf6fca40259f7a06d1"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "feet",
+      "targetComponentKey": "s41674:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "45d654e68dbe0bd5e2767121d5723ffcf9c53fbcc525c4c6970ea92bf7d156a4",
+          "sourceOrdinal": 39318,
+          "sourceRecordHash": "7316f3b4b87d42327f8f20976b8e038abb4ead17baf9394655de426ddee80287",
+          "sourceRange": {
+            "startOffset": 499,
+            "endOffset": 1366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "c7761f1be43bbdb7ca5bd2005db4ba8aa0cbf08b17770e40a5ad96031a42bf32",
+          "sourceOrdinal": 41674,
+          "sourceRecordHash": "e14568a3f890d4017000b19dd8b7a2680e8a0e26ffa5a1cc785efed72c2f1f95",
+          "sourceRange": {
+            "startOffset": 1318,
+            "endOffset": 1672,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 1774,
+            "endOffset": 2820,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "noun",
+          "paragraphSha256": "70cee9f6c930ff6b574b5fe13421f88f7493cfeb5904c578fcb87b0e5202a144"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "feet",
+      "targetComponentKey": "s41674:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "45d654e68dbe0bd5e2767121d5723ffcf9c53fbcc525c4c6970ea92bf7d156a4",
+          "sourceOrdinal": 39318,
+          "sourceRecordHash": "7316f3b4b87d42327f8f20976b8e038abb4ead17baf9394655de426ddee80287",
+          "sourceRange": {
+            "startOffset": 499,
+            "endOffset": 1366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "1872b9bb5f1003da682bcb4302641aa2216b96063719450907bb55d3962a9b2d",
+          "sourceOrdinal": 41674,
+          "sourceRecordHash": "e14568a3f890d4017000b19dd8b7a2680e8a0e26ffa5a1cc785efed72c2f1f95",
+          "sourceRange": {
+            "startOffset": 30331,
+            "endOffset": 30685,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 30886,
+            "endOffset": 32069,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "noun",
+          "paragraphSha256": "827df3b996d644e7a38964b5bb9ee37a189bf63ceff3967786924d9712a09acb"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "feet",
+      "targetComponentKey": "s41674:r2:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "45d654e68dbe0bd5e2767121d5723ffcf9c53fbcc525c4c6970ea92bf7d156a4",
+          "sourceOrdinal": 39318,
+          "sourceRecordHash": "7316f3b4b87d42327f8f20976b8e038abb4ead17baf9394655de426ddee80287",
+          "sourceRange": {
+            "startOffset": 499,
+            "endOffset": 1366,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "725240fb959ab2acfe8d3a57d762f0f50eb25ae82e2d6ddc4549f12498903fa8",
+          "sourceOrdinal": 41674,
+          "sourceRecordHash": "e14568a3f890d4017000b19dd8b7a2680e8a0e26ffa5a1cc785efed72c2f1f95",
+          "sourceRange": {
+            "startOffset": 32845,
+            "endOffset": 33199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 33403,
+            "endOffset": 34357,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "noun",
+          "paragraphSha256": "b23b3a781610ab218c8c785619983634244b7dfb753c69f4e99d562ab7b7d461"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 34724,
+            "endOffset": 35692,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "noun",
+          "paragraphSha256": "f57a9c03017c41ef71e276bce73af60ca9204abf2fdbb9083c060574c29b3c0e"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "thought",
+      "targetComponentKey": "s108962:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "e37b9baa1779f848fe6cc1341c7755f2ede182c4736b46629f4dbafaa9e094f0",
+          "sourceOrdinal": 108962,
+          "sourceRecordHash": "c8a504b422034d8e73b2d726a7d0a81f9411c7213b6f5847c89e7a16cbc0a38c",
+          "sourceRange": {
+            "startOffset": 1141,
+            "endOffset": 1958,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2060,
+            "endOffset": 2646,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1a4f5c1046bb9d4072d4f5955a8ded66e5e1f3ae9443bb1cf89554ec1a78de37"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3243,
+            "endOffset": 3923,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "96174939645967fac9a17247eab184d34c649f4ef13314f6796f62df2396dd2f"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4326,
+            "endOffset": 4930,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "16b673736ae0fcfeb914a942290fce0b9c4938798d1e581df79204a86cf99a5f"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 5461,
+            "endOffset": 6493,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2a9e9ff368333ded26120680e06361201c1696d6d9536d000885d310bbe52aa5"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 7373,
+            "endOffset": 8051,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ca2d4f4bdaf41a3eab2aac588e08eb708bc239a1e27c015b10dc575eb0957c9c"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 8481,
+            "endOffset": 9071,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "48861c403b49ea801e0929612f74b0c46633710a911f4d3d59916d4425ffa057"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 9449,
+            "endOffset": 10518,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "056f89fd3cf4f7050eb0102da78f552ef168a475f326ffc46c32e02ec7093418"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 10759,
+            "endOffset": 11385,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "10739cd4acd8f62672f98d60b28759f75575fb6a6afd2373ab4b12dce882fbbe"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 11765,
+            "endOffset": 12432,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "1f4e93777670abea571b155f27d4107d5fd5e1f0cc18c0092379d44b7d312127"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 12931,
+            "endOffset": 13555,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d48bd2972b7745e96ef1f6ebc1ca08254599955bee50e7f48c756b7a6b9e6f4a"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 13962,
+            "endOffset": 15035,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "76fd525de1f3b4c600eb9dc7e77e7372e24593946e9d9799daffaa4fb24949a0"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "left",
+      "targetComponentKey": "s60803:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "3cd4c814dafb647407021278bc1befdd5342fbde910e27286ed06ad5527849a5",
+          "sourceOrdinal": 60803,
+          "sourceRecordHash": "aed24aa2e3aa74dd17f456df84f569deb3f4039299f56981925f5c8e543fd8f7",
+          "sourceRange": {
+            "startOffset": 1301,
+            "endOffset": 2114,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2216,
+            "endOffset": 3245,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "8bdae6bc071a17b2f70499f3dbf94c60d3156aeebfdb187cb491f3f3015d1bbf"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3620,
+            "endOffset": 4731,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "38abcd3f98b9948478dd5bfdf74f8bfcf7d81a3d1b7effc7aef6b2fc4e80904d"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 5111,
+            "endOffset": 6236,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "c27510ec8a8c50cc3cccd993d3742bd8f1592cd4b3087232f7064c6817b658f0"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 6475,
+            "endOffset": 7654,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "758f5a6a2791184e5770a9c358cf9ff13cd251322c3656878362127dbadf005c"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 8092,
+            "endOffset": 9170,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "a6c6de351279ea8328eadb2a6cf9cf3960c88a3ce224540e442b4b1abb4fc21b"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 9564,
+            "endOffset": 10610,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "9914bc78b453af2366b55836fae34023c3cf2e4f8ee5de9b27622b23b7c3e0ad"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 10867,
+            "endOffset": 12033,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "9b39d685980555e8852dcce89f526f15d9a1e4b8d196aa7572a04e51af381593"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 12417,
+            "endOffset": 13468,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "30273271409314781c334ea67a0be444c3da64ecf4137018009fb9d1cc561f42"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 13709,
+            "endOffset": 14830,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "2e738063086e77801e28d7b36c680409eb674d13229c2796350636112b254ed7"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 15079,
+            "endOffset": 16138,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "41685c4d3a34b6dd31c382e372fccc2cdb375c6db348a02a54d487ed1ed6eb7b"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 16400,
+            "endOffset": 17446,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "9b28ceab3435ee2abdea67b79be3f97301ef0c98ed8bac86f8e65c60b710bf0d"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 17732,
+            "endOffset": 18794,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "4837559e89e998709738b232e26a60ad87f9225107f039a5ed6d1b9b22f7ab3e"
+        },
+        {
+          "senseKey": "p12",
+          "sourceRange": {
+            "startOffset": 19036,
+            "endOffset": 20125,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "68348607966bd8bf2b023e5403b7935e3431e071d66fc4d2f6c20cb0f82046f6"
+        },
+        {
+          "senseKey": "p13",
+          "sourceRange": {
+            "startOffset": 20482,
+            "endOffset": 21520,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0dabf7aa231894bbd2bd9e94d92446571ca7fdf481a5a8532c34375a6289aca4"
+        },
+        {
+          "senseKey": "p14",
+          "sourceRange": {
+            "startOffset": 21781,
+            "endOffset": 22858,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "9fdac0574f4d605e0d1c673e28067f015b605c89ea93f59514d5f1269f5d1668"
+        },
+        {
+          "senseKey": "p15",
+          "sourceRange": {
+            "startOffset": 23276,
+            "endOffset": 24403,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "de1b8e8009f44dad19e35917c8b35418f67db4b32b69066c4bd4268c9dd5a980"
+        },
+        {
+          "senseKey": "p16",
+          "sourceRange": {
+            "startOffset": 24639,
+            "endOffset": 25695,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "0c3c497f6c1b216dc0ed1b176ac783a026c79a0d4afe16336eb0f5d444112f4a"
+        },
+        {
+          "senseKey": "p17",
+          "sourceRange": {
+            "startOffset": 25933,
+            "endOffset": 27005,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "5d616c0b6fced753fd157bfc1ce17f5307ad774412b0dfe3d6f39a839640460b"
+        },
+        {
+          "senseKey": "p18",
+          "sourceRange": {
+            "startOffset": 27097,
+            "endOffset": 28145,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "fef82d5b1392c6a3b2219ca8cd29d17e7420e5b80ee8663cd9c62b4fedef0b13"
+        },
+        {
+          "senseKey": "p19",
+          "sourceRange": {
+            "startOffset": 28401,
+            "endOffset": 29466,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "ae53966cb5b69f5768726bb6d5ba4028741a8637e6f497358bc8114625091948"
+        },
+        {
+          "senseKey": "p20",
+          "sourceRange": {
+            "startOffset": 29738,
+            "endOffset": 30753,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "5101d06a4fb53ed36de4071fc732d2505c3f19475c1b603415fb5cf183343b58"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "lay",
+      "targetComponentKey": "s61511:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "595bdbb293f06ef149cdc662af4466f27745a9db8a1f52d35ca0a3a01d73f9dc",
+          "sourceOrdinal": 61511,
+          "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+          "sourceRange": {
+            "startOffset": 1156,
+            "endOffset": 2191,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2293,
+            "endOffset": 3335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "f86bf42e91a1afd761d591ceba5237fc992ea1b4c705d8fd10777fe7569df6b2"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3563,
+            "endOffset": 4594,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "4eef06b7003989e0eab2817a74a8cd783cd6773ceec40f7dcac216098edbcbd5"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4829,
+            "endOffset": 5882,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "033b41e095cd31187c2a168e39370d11b1bd9d9ee5bafee6faeb197f527cd851"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7228,
+            "endOffset": 8358,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "80adc64e04d78c40e9de6ab7063c913ff72192c939e5110267e8ac1c6d5a9562"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 8610,
+            "endOffset": 9713,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d60ed9cebb306aebeca13aeb9eafd5d3429431c381fbbdf3739267ce34e29c1a"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 9992,
+            "endOffset": 11189,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "4693b6c2bb7307f6294617b0d61cf04953ec6cfd954b617614854a0648c525d3"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11465,
+            "endOffset": 11847,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "284e8833ebb76835ed9db9d0ccd29c5bcd89c8cc1fcad9a7f06a7b9c32d88dd1"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "lying",
+      "targetComponentKey": "s61511:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "ea0935f85310c10b90045a03d009cd3cfaa06b134146c2406668c452bf799847",
+          "sourceOrdinal": 61511,
+          "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+          "sourceRange": {
+            "startOffset": 1156,
+            "endOffset": 2191,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2293,
+            "endOffset": 3335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "f86bf42e91a1afd761d591ceba5237fc992ea1b4c705d8fd10777fe7569df6b2"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3563,
+            "endOffset": 4594,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "4eef06b7003989e0eab2817a74a8cd783cd6773ceec40f7dcac216098edbcbd5"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4829,
+            "endOffset": 5882,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "033b41e095cd31187c2a168e39370d11b1bd9d9ee5bafee6faeb197f527cd851"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7228,
+            "endOffset": 8358,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "80adc64e04d78c40e9de6ab7063c913ff72192c939e5110267e8ac1c6d5a9562"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 8610,
+            "endOffset": 9713,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "d60ed9cebb306aebeca13aeb9eafd5d3429431c381fbbdf3739267ce34e29c1a"
+        },
+        {
+          "senseKey": "p6",
+          "sourceRange": {
+            "startOffset": 9992,
+            "endOffset": 11189,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "4693b6c2bb7307f6294617b0d61cf04953ec6cfd954b617614854a0648c525d3"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11465,
+            "endOffset": 11847,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "284e8833ebb76835ed9db9d0ccd29c5bcd89c8cc1fcad9a7f06a7b9c32d88dd1"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "lying",
+      "targetComponentKey": "s61511:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "c28c5e91be83fd9427477a3021fa682ce5766ff6b28e2458a73c8d6fe5159023",
+          "sourceOrdinal": 61511,
+          "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+          "sourceRange": {
+            "startOffset": 15260,
+            "endOffset": 16069,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 17699,
+            "endOffset": 18724,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "verb",
+          "paragraphSha256": "da4a844c3cdfbbce4ec9e043fd1cd7061e6b3b78cfb199b1386172df7e494d7e"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+          "sourceOrdinal": 9974,
+          "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+          "sourceRange": {
+            "startOffset": 1434,
+            "endOffset": 2301,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+          "sourceOrdinal": 9975,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+          "sourceOrdinal": 9977,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+          "sourceOrdinal": 9979,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "dadbe8b0220fc4d99e2b81d86566c76cef3edd936f719ffcfd816f5476474db9",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 1521,
+            "endOffset": 2104,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2206,
+            "endOffset": 3115,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "b93560dff2e340df473bf51872a10fc793d4f51a8f0cd1c1c12e693b021edb24"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3495,
+            "endOffset": 4425,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "11c0a4d2dcfbd99b869d294ac248a376951198917de4236ce5aad67840277d2e"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4849,
+            "endOffset": 5871,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "19f54db20f2c88e60331590cfd980f48642a4b69c0c818fa6d46aab1f2049bc7"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 6218,
+            "endOffset": 7298,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "5f08b52415f9d76431fb45b0d6e079cc605403c1d47af7c9d58dfd5595dec77d"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7706,
+            "endOffset": 8728,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "2cf246233dc61e7f1eb9a4a9c0d797ab8ad8da89cd5e805ec0318144a0c6cbea"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 9144,
+            "endOffset": 10254,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "8f9d66a970e6c1817684edf3519beffad698f84aaa3881a0d909e0bc2a8bf4e1"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11374,
+            "endOffset": 12385,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "af0a510cbc23653a4dc741799dcfa69b8e44173a567b24df214acc7cfa13872a"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 12805,
+            "endOffset": 13885,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "f54c20cbc794827ea01a36e9492ddfd4a73b759c557a48b6d5bffbdc98fb71ed"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 14163,
+            "endOffset": 15178,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "e336ad6fd900e65282cdb7bcaa56b15d1af2bdec6f11f2a1bf50756a8df3570f"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 15551,
+            "endOffset": 16128,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "80f2aac0ccef01217149dacc2e16c5b2e2d2c9471b6576212e655bb39f516802"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 16350,
+            "endOffset": 16959,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "7788d605beb386a267bb246094f2d853464e7cd881a2a1b504e3ed78b9de06d0"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+          "sourceOrdinal": 9974,
+          "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+          "sourceRange": {
+            "startOffset": 1434,
+            "endOffset": 2301,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+          "sourceOrdinal": 9975,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+          "sourceOrdinal": 9977,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+          "sourceOrdinal": 9979,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "c5efad0f412f85ae65d9d9d8865ac55d72a037121dce2e6782ef94f7294673b8",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 34352,
+            "endOffset": 34935,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 35136,
+            "endOffset": 35718,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "09d4b929fd47e8e4798ad0a58a932aecd919c1ff6c2bc402e2d1208691078b7e"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s46069:r2:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "4fa4212934de7e3f0c43b7993614397e40cfbd3891d431a470fa7caf5e981eca",
+          "sourceOrdinal": 9974,
+          "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+          "sourceRange": {
+            "startOffset": 1434,
+            "endOffset": 2301,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "9a0af9bcd8d243bf0fff79d0e6707f98542b123c61c985e0193a834fdab6b1e4",
+          "sourceOrdinal": 9975,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+          "sourceOrdinal": 9977,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "e3e5ab2b5bff55cdd8c3bde6648a310de3654671386db4a830d5bc0bfeb4bd5b",
+          "sourceOrdinal": 9979,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 1429,
+            "endOffset": 2296,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "a7d976175fdb430fd27209aa2e5b87398260bae4bf0e49bcbc9000cbdb9cdbd6",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 41871,
+            "endOffset": 42454,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 43864,
+            "endOffset": 44886,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "6ffd916579b99cf1b33c3eddaad108b542755ecaedf011d271456609ed62e1f1"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 45106,
+            "endOffset": 46170,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "101a5947ac4028ec0fdb104fe4d3b72d7706f537e46ef6bfe7156a746ec99f09"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 46520,
+            "endOffset": 47512,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "1f34b1170b3f4e31d02ce6ff08f0f04a92c95cd078150a6c84f7c92e32491d00"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "better",
+      "targetComponentKey": "s118435:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "a30f2a21cfd2263189aa8e3ed717f57a40fb1f8ad3dc626f63bc2c8313094399",
+          "sourceOrdinal": 9974,
+          "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+          "sourceRange": {
+            "startOffset": 2392,
+            "endOffset": 3259,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "fb1ad2c02283db276c8fad1612b00fe845bc75226a389a0f9ca38bdf964b042c",
+          "sourceOrdinal": 9975,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 2387,
+            "endOffset": 3254,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "d3e480a5db2ba8f984221b46e7c32dc90d9a421e22ce2df340f51f19f5ab2b25",
+          "sourceOrdinal": 9977,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 2387,
+            "endOffset": 3254,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "762bc99c86a3335fd60d6e1fd1a2e7d94f3995c0ccd2b67a4aca5604659bddf1",
+          "sourceOrdinal": 9979,
+          "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+          "sourceRange": {
+            "startOffset": 2387,
+            "endOffset": 3254,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "fd4a5aebb8da294bfced27e3f5def157ab825f41dbeb9af34eaf57becc28baef",
+          "sourceOrdinal": 118435,
+          "sourceRecordHash": "b915d54b570d266554436d16e93383499e89f60cb4ab6a3ce3afd00caca40f55",
+          "sourceRange": {
+            "startOffset": 12870,
+            "endOffset": 13453,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 13660,
+            "endOffset": 14250,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adverb",
+          "paragraphSha256": "c9eacc9b138e17090345cff4f9578da825ae3ba3eb30b02e2a42ac90b18f17ea"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r0:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+          "sourceOrdinal": 9891,
+          "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+          "sourceRange": {
+            "startOffset": 622,
+            "endOffset": 1487,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "21a07423164a30ece07cf8d779ec2751645fcbc4f56caa353d6a09316002e38a",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 1521,
+            "endOffset": 2104,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 2206,
+            "endOffset": 3115,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "b93560dff2e340df473bf51872a10fc793d4f51a8f0cd1c1c12e693b021edb24"
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 3495,
+            "endOffset": 4425,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "11c0a4d2dcfbd99b869d294ac248a376951198917de4236ce5aad67840277d2e"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 4849,
+            "endOffset": 5871,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "19f54db20f2c88e60331590cfd980f48642a4b69c0c818fa6d46aab1f2049bc7"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 6218,
+            "endOffset": 7298,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "5f08b52415f9d76431fb45b0d6e079cc605403c1d47af7c9d58dfd5595dec77d"
+        },
+        {
+          "senseKey": "p4",
+          "sourceRange": {
+            "startOffset": 7706,
+            "endOffset": 8728,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "2cf246233dc61e7f1eb9a4a9c0d797ab8ad8da89cd5e805ec0318144a0c6cbea"
+        },
+        {
+          "senseKey": "p5",
+          "sourceRange": {
+            "startOffset": 9144,
+            "endOffset": 10254,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "8f9d66a970e6c1817684edf3519beffad698f84aaa3881a0d909e0bc2a8bf4e1"
+        },
+        {
+          "senseKey": "p7",
+          "sourceRange": {
+            "startOffset": 11374,
+            "endOffset": 12385,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "af0a510cbc23653a4dc741799dcfa69b8e44173a567b24df214acc7cfa13872a"
+        },
+        {
+          "senseKey": "p8",
+          "sourceRange": {
+            "startOffset": 12805,
+            "endOffset": 13885,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "f54c20cbc794827ea01a36e9492ddfd4a73b759c557a48b6d5bffbdc98fb71ed"
+        },
+        {
+          "senseKey": "p9",
+          "sourceRange": {
+            "startOffset": 14163,
+            "endOffset": 15178,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "e336ad6fd900e65282cdb7bcaa56b15d1af2bdec6f11f2a1bf50756a8df3570f"
+        },
+        {
+          "senseKey": "p10",
+          "sourceRange": {
+            "startOffset": 15551,
+            "endOffset": 16128,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "80f2aac0ccef01217149dacc2e16c5b2e2d2c9471b6576212e655bb39f516802"
+        },
+        {
+          "senseKey": "p11",
+          "sourceRange": {
+            "startOffset": 16350,
+            "endOffset": 16959,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "7788d605beb386a267bb246094f2d853464e7cd881a2a1b504e3ed78b9de06d0"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+          "sourceOrdinal": 9891,
+          "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+          "sourceRange": {
+            "startOffset": 622,
+            "endOffset": 1487,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "dd950738f28c697671390b234c05f4264bb252c75ca7216c0243685f890ddc7a",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 34352,
+            "endOffset": 34935,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 35136,
+            "endOffset": 35718,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "09d4b929fd47e8e4798ad0a58a932aecd919c1ff6c2bc402e2d1208691078b7e"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s46069:r2:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "a4c2ebc0a50529723e40e71bae90c146d626b9d7394ee18843300d08445bd296",
+          "sourceOrdinal": 9891,
+          "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+          "sourceRange": {
+            "startOffset": 622,
+            "endOffset": 1487,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "1119f00e0662f80cf12753cdc74d367101a7112b3f4c14af196642a320e1649b",
+          "sourceOrdinal": 46069,
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "sourceRange": {
+            "startOffset": 41871,
+            "endOffset": 42454,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 43864,
+            "endOffset": 44886,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "6ffd916579b99cf1b33c3eddaad108b542755ecaedf011d271456609ed62e1f1"
+        },
+        {
+          "senseKey": "p2",
+          "sourceRange": {
+            "startOffset": 45106,
+            "endOffset": 46170,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "101a5947ac4028ec0fdb104fe4d3b72d7706f537e46ef6bfe7156a746ec99f09"
+        },
+        {
+          "senseKey": "p3",
+          "sourceRange": {
+            "startOffset": 46520,
+            "endOffset": 47512,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adjective",
+          "paragraphSha256": "1f34b1170b3f4e31d02ce6ff08f0f04a92c95cd078150a6c84f7c92e32491d00"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "best",
+      "targetComponentKey": "s118435:r1:c0",
+      "relation": "INFLECTION",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "decisionId": "6d8494af2e96587b32d37727a036cc00cf59d842840a21fbc997df3a694d9fdd",
+          "sourceOrdinal": 9891,
+          "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+          "sourceRange": {
+            "startOffset": 1804,
+            "endOffset": 2669,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR"
+        },
+        {
+          "decisionId": "ff54f4d3e057aab62c5c4847cc165f38384b725248d01fb17fc43bef47cf9999",
+          "sourceOrdinal": 118435,
+          "sourceRecordHash": "b915d54b570d266554436d16e93383499e89f60cb4ab6a3ce3afd00caca40f55",
+          "sourceRange": {
+            "startOffset": 12870,
+            "endOffset": 13453,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 13660,
+            "endOffset": 14250,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "pos": "adverb",
+          "paragraphSha256": "c9eacc9b138e17090345cff4f9578da825ae3ba3eb30b02e2a42ac90b18f17ea"
+        }
+      ],
+      "review": {
+        "method": "AGENT_ORIGINAL_PARAGRAPH_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "acclimatise",
+      "targetComponentKey": "s561:r0:c0",
+      "relation": "SPELLING_VARIANT",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "targetComponentKey": "s561:r0:c0",
+          "sourceOrdinal": 561,
+          "sourceRecordHash": "5aa16128944055a9acf1cdf5f71c578cf07ddf27d518e440bc7e056ffeda72d1",
+          "sourceRange": {
+            "startOffset": 1292,
+            "endOffset": 1343,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "type": "ALSO_VARIANT",
+          "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "pos": "verb",
+          "sourceRange": {
+            "startOffset": 1438,
+            "endOffset": 2518,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        }
+      ],
+      "review": {
+        "method": "AGENT_TARGET_VARIANT_INTRO_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "aluminum",
+      "targetComponentKey": "s3106:r0:c0",
+      "relation": "SPELLING_VARIANT",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0"
+        ]
+      },
+      "evidence": [
+        {
+          "targetComponentKey": "s3106:r0:c0",
+          "sourceOrdinal": 3106,
+          "sourceRecordHash": "36c8f4a9590ca7699230bbc5e4010a2ba8201a6968a830fedc7c2fc53a8c794a",
+          "sourceRange": {
+            "startOffset": 535,
+            "endOffset": 606,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "type": "AM_VARIANT",
+          "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "pos": "noun",
+          "sourceRange": {
+            "startOffset": 666,
+            "endOffset": 1646,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        }
+      ],
+      "review": {
+        "method": "AGENT_TARGET_VARIANT_INTRO_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "analyze",
+      "targetComponentKey": "s3703:r0:c0",
+      "relation": "SPELLING_VARIANT",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1"
+        ]
+      },
+      "evidence": [
+        {
+          "targetComponentKey": "s3703:r0:c0",
+          "sourceOrdinal": 3703,
+          "sourceRecordHash": "aeb74a7fd67cfdfca1818b5057d899776a2b62f3021c05025b7527e9175466bf",
+          "sourceRange": {
+            "startOffset": 1312,
+            "endOffset": 1381,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "type": "AM_VARIANT",
+          "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "pos": "verb",
+          "sourceRange": {
+            "startOffset": 1476,
+            "endOffset": 2536,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        },
+        {
+          "senseKey": "p1",
+          "pos": "verb",
+          "sourceRange": {
+            "startOffset": 2828,
+            "endOffset": 3886,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        }
+      ],
+      "review": {
+        "method": "AGENT_TARGET_VARIANT_INTRO_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    },
+    {
+      "surfaceKey": "behavior",
+      "targetComponentKey": "s9456:r0:c0",
+      "relation": "SPELLING_VARIANT",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2"
+        ]
+      },
+      "evidence": [
+        {
+          "targetComponentKey": "s9456:r0:c0",
+          "sourceOrdinal": 9456,
+          "sourceRecordHash": "df804ab513bc163c4a8542066ebf3d034f44e5ca4605a586648400ff6c0c8452",
+          "sourceRange": {
+            "startOffset": 894,
+            "endOffset": 965,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "type": "AM_VARIANT",
+          "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+        }
+      ],
+      "targetEvidence": [
+        {
+          "senseKey": "p0",
+          "pos": "noun",
+          "sourceRange": {
+            "startOffset": 1060,
+            "endOffset": 2150,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        },
+        {
+          "senseKey": "p1",
+          "pos": "noun",
+          "sourceRange": {
+            "startOffset": 2508,
+            "endOffset": 3539,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        },
+        {
+          "senseKey": "p2",
+          "pos": "unknown",
+          "sourceRange": {
+            "startOffset": 3831,
+            "endOffset": 4873,
+            "unit": "UTF16_CODE_UNIT"
+          }
+        }
+      ],
+      "review": {
+        "method": "AGENT_TARGET_VARIANT_INTRO_REVIEW",
+        "completeLexicalCoverage": false,
+        "approval": "PENDING_USER_REVIEW"
+      }
+    }
+  ]
+}
