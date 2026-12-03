@@ -1,0 +1,459 @@
+{
+  "old": 74516,
+  "new": 42729,
+  "addedCount": 19,
+  "removedCount": 31806,
+  "unexplainedCount": 0,
+  "removalReasons": {
+    "DECISION_LEDGER": 29348,
+    "TARGET_COMPONENT_OR_POS_SCOPE_CORRECTED": 2334,
+    "TARGET_COMPONENT_SOURCE_BLOCKED": 95,
+    "MAPPING_EVIDENCE_SOURCE_BLOCKED": 29
+  },
+  "added": [
+    {
+      "surfaceKey": "begat",
+      "targetComponentKey": "s9397:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 9396,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "4f6236e0401dae27ffd60ea7a421b72fdc934f6e238bfab1981e2de593525a04",
+          "sourceRange": {
+            "startOffset": 502,
+            "endOffset": 1633,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "e57aac3813f2bd83c26a3953532f21b3b260e338947be6111f2b190d73f1206c"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "besought",
+      "targetComponentKey": "s9855:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 9877,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "3a40745c0fa0bb6ce66c5ae7a20728b5edcf16539d66400b74c391081314641f",
+          "sourceRange": {
+            "startOffset": 506,
+            "endOffset": 1588,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "01e7a864dce03b932c80f1e7072dc83bea183f9aa0e6ef4712b073b33aab658e"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "bethought",
+      "targetComponentKey": "s9950:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 9952,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "b043033fc308d7bebe5e5e620fa391ec557f0f97ca57e86a2b29209f31a4c888",
+          "sourceRange": {
+            "startOffset": 507,
+            "endOffset": 1589,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "332244b194ce2bcc404f740fcd7401e7f085caa2efc9ebb2b41a823b9bdaa081"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "betook",
+      "targetComponentKey": "s9930:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 9961,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "90300a9e8beef3a809f694de0a8e3f9ac1d477c30c48b2f9c177a2293d62ea24",
+          "sourceRange": {
+            "startOffset": 503,
+            "endOffset": 1557,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "6edf4584605b0a99d61c5001907917ed9fafc07bcf9fc7570b9a8d13da22cf1c"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "clave",
+      "targetComponentKey": "s20194:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 20101,
+          "region": 1,
+          "componentOrder": 0,
+          "sourceRecordHash": "ec2978acabd2f2f70f2f88d916d7b1768c502af1994236603b80bac4b6234a3e",
+          "sourceRange": {
+            "startOffset": 1385,
+            "endOffset": 2519,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "d307527f5c4208fce4ba3ca656f3bd56d42e0b03c6ee67510a7b3d6cfb4fb615"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "clove",
+      "targetComponentKey": "s20194:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 20564,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "d51a5db6313020da2558e47caff26ab8c3884d5ec356a2c620b1508b8e08e861",
+          "sourceRange": {
+            "startOffset": 4388,
+            "endOffset": 5440,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "9ed8811247150a6a348a5731289d68c55e1f941fdae526e433cf4734662243db"
+        },
+        {
+          "sourceOrdinal": 20575,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "308311a89d888ad760c7fd5a448a476a5ac8beb564fdc5bf059417a3df09ce60",
+          "sourceRange": {
+            "startOffset": 4388,
+            "endOffset": 5404,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "ad80569cbb03ae32d121dc60a484448c445e169fbf39c38ae9b8e33c1909e88a"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "cloven",
+      "targetComponentKey": "s20194:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 20566,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "13a0280f7cbad01d74b843388aaa29d794f536d7aa99ef4c7c5b0b68142c7785",
+          "sourceRange": {
+            "startOffset": 540,
+            "endOffset": 1598,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "85f201d560dd7fa54aee2cbde59ba7a30af25707f30d488692a39c1d6f4b4439"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "forsook",
+      "targetComponentKey": "s42132:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 42136,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "d230ae5089c9547cb35590dc5de71bd38f46c47b9444b374d7947f8b6ce8b7f8",
+          "sourceRange": {
+            "startOffset": 504,
+            "endOffset": 1561,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "701f26f73cd3ff475da186b651253e07404df4aac3fb565f04979912fa04aa5c"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "gat",
+      "targetComponentKey": "s44900:r1:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 44257,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "b338808610c0b9a51c4ba5df86f0f2a98c6f2f30560b8b6f35bfd6b24473189b",
+          "sourceRange": {
+            "startOffset": 497,
+            "endOffset": 1622,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "b633ca6979b5bc9157b7277f885a44c277f9627ed21cb104e14de9e0313bed99"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "holden",
+      "targetComponentKey": "s50991:r1:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 50997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "78cbea3480cd4b6b026cee0e9275b013dc267b0c4ce791d1768a82da0d882e48",
+          "sourceRange": {
+            "startOffset": 505,
+            "endOffset": 1648,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "ea5052e98604c31951b12839538ffeb561550bf58dc10a2219ba6e2f92e90f01"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "methought",
+      "targetComponentKey": "s66708:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 66722,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "d16f69cd6f58ca44c12b16374f85558395254f6db5b2fccff0f6c428310d70c0",
+          "sourceRange": {
+            "startOffset": 507,
+            "endOffset": 1649,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "3ccd0fcfe03722993cbabc1e532fe68efbed0a7de30c74d5ad9934a4d11c278c"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "shrove",
+      "targetComponentKey": "s97531:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 97543,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "934676086c7be24c9f327abf2e3b4e6ad41258c25f958d3a09b66ce591041607",
+          "sourceRange": {
+            "startOffset": 502,
+            "endOffset": 1554,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "9a875314c494d688cd50bd95eb2ef0831bb6a3f70019b8fd51b1fdb854673436"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "slier",
+      "targetComponentKey": "s99306:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 99054,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "fcddf439e62a935fc925528671e6651440883dc05385f355cee0882d84c0e1ff",
+          "sourceRange": {
+            "startOffset": 502,
+            "endOffset": 1549,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "d3aa8ab8dc2c9cd17ad55cd1cd048e92c36bfe07b55b26341001479fce0102b0"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "sliest",
+      "targetComponentKey": "s99306:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 99055,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6e5d85db92a5200cec84bc63318a20e6d831a8838aeeabb3d55f7e7d9589b316",
+          "sourceRange": {
+            "startOffset": 505,
+            "endOffset": 1552,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "4b3b1c815ea60b7a7e48bf145cc1959c57cd93ad0564d95f1ec1ad616a968595"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "throve",
+      "targetComponentKey": "s109228:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 109285,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "ed4252a709e9d61e6f62c8cb88d14b6391597353d1ac48bd3090f56ef4b7ff68",
+          "sourceRange": {
+            "startOffset": 502,
+            "endOffset": 1554,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "e163ead1310810908c92e9514b6caa295f86b14470d9908b45cf5004bd43a42e"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "wrier",
+      "targetComponentKey": "s120584:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 120499,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "12ae4ba82b48855a9af1585a1782a68d31f818bbf31cc4f740b036e931b54e2f",
+          "sourceRange": {
+            "startOffset": 503,
+            "endOffset": 1552,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "a406ad3efc0c85795f10ab281967fcd43ea8e167af4a4eeb737a6069cd41595f"
+        },
+        {
+          "sourceOrdinal": 120586,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "8cdf5e5eb8017ac8415b08a61583ddc6674443eb454f96cd1e159c0b2ea18401",
+          "sourceRange": {
+            "startOffset": 503,
+            "endOffset": 1516,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "b6e52969ddd5e6bff4f82b4b04b1dff47c0a2703847e61f06a30795a51c8eb27"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "wriest",
+      "targetComponentKey": "s120584:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 120500,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "1c1edad1e120d3a1d379e29eed842572535d344b759663472ff5bb76f1a815fb",
+          "sourceRange": {
+            "startOffset": 505,
+            "endOffset": 1554,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "68ce20a835208a68a77df20f633d7a3cbfa08604aceaad6695c96633315ddd6d"
+        },
+        {
+          "sourceOrdinal": 120587,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "c26f7aff0109fd78fbd40c7f0f8a2018fd6f8c64b7b3910a9ce3a69cfa28b3e3",
+          "sourceRange": {
+            "startOffset": 505,
+            "endOffset": 1518,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "3c5a61c12cf080d828d78df8d9ab7b04b95694510edc3d7072b4b97d46ee59f7"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "writhen",
+      "targetComponentKey": "s120546:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 120548,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "4cf343adb07b041fdcd5b26c822f8e770d463ed3136fdb0aa674e7da1f7345c5",
+          "sourceRange": {
+            "startOffset": 539,
+            "endOffset": 1597,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "9ca51efafe8f2e0245af44361b8b31d4f1b3d2fd18bd915dc8db972c91910507"
+        }
+      ]
+    },
+    {
+      "surfaceKey": "yclept",
+      "targetComponentKey": "s20226:r0:c0",
+      "relation": "INFLECTION",
+      "evidence": [
+        {
+          "sourceOrdinal": 120862,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "3e4d5baf754911e4f4ee526d1475907e372199b7a8bd98d19934a894446a6a94",
+          "sourceRange": {
+            "startOffset": 539,
+            "endOffset": 1594,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceLabel": null,
+          "ruleId": "E03_EXPLICIT_ZH_RELATION",
+          "edgeId": "fcc4fe50c3b3bcc484adef31d4344d76204d285fa1f18629b465165001232536"
+        }
+      ]
+    }
+  ],
+  "fullDeltaSha256": "1f121ef5c4d72b9332b9f8171868b6f6318c89b633f7599289daccac23038965",
+  "removedDecisionProofSha256": "4bc43dc6778e4200529708df06d87292fcc8561e9439c7810cd6ce197eb77727",
+  "meaning": "All removed mapping keys have an automated proof category; full per-key deltas and decisions remain local; not all were manually semantically reviewed."
+}

@@ -1,0 +1,113 @@
+{
+  "nodeTests": {
+    "total": 195,
+    "passed": 195,
+    "failed": 0,
+    "newE03Tests": 39,
+    "logSha256": "0c20667f97e64d51503c5e198957b7902f80815d0459925095044ef888ed3fbc"
+  },
+  "sourceFingerprintsAtEnd": {
+    "dict/col/col.mdx": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "dict/col/col.mdd": {
+      "sizeBytes": 1853,
+      "sha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3"
+    },
+    "dict/col/result-min.css": {
+      "sizeBytes": 2537,
+      "sha256": "8e7df4686258fc5eae1e9e5c13aab8ba0a5afe39f8d35306f0625695b141316b"
+    }
+  },
+  "lockSha256": "69e1a74be3f15781059ff7dd17defc82ca5a6da68795db791b8b081db2fa041d",
+  "codeSha256": {
+    "tools/dictionary-import/src/bundle.mjs": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f",
+    "tools/dictionary-import/src/cli.mjs": "6b04c77ef071604f82da7e47bad9c261708ee0f9d9678d350003b2a15e5548d3",
+    "tools/dictionary-import/src/diagnose.mjs": "2aa90a08266a6bf20523f0d2977279680e2cbf73b74ebeb4950132c6d5e2b93b",
+    "tools/dictionary-import/src/evidence.mjs": "47a09ec2ec0a582fc31987689149095d31ba06febd4f661cbcfcfd7290ff2e76",
+    "tools/dictionary-import/src/experiment.mjs": "0fa921888f6d6a201bfbba82d1e22d4e81e3895f107a2c35ab454d761ca04380",
+    "tools/dictionary-import/src/extract.mjs": "a6aed88a272ad6cc704c6d0c90ffce841dc642a0c30bdeb2820fc63b04231a86",
+    "tools/dictionary-import/src/forms-e03.mjs": "deff50ff0b11ccaf256feb98dcf8f7126dc42feb3959c996ed53a0ac50476c3c",
+    "tools/dictionary-import/src/forms.mjs": "eb9989140b99bedd8ba1ead0d95613373c1dc609ecec1e8cbd98f28488122b14",
+    "tools/dictionary-import/src/identity.mjs": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0",
+    "tools/dictionary-import/src/lexical-identity.mjs": "8dda183664383d6443f7f0122a520c80f007b6a5f62c3463e59c3609e30d1ed4",
+    "tools/dictionary-import/src/mapping-audit.mjs": "45313e71932dd9b4cd954ce2f56e40a6aa3a1a25d00cdc96cd5706374b350321",
+    "tools/dictionary-import/src/normalize.mjs": "92ab13742be8da4a08ec576a3a764dd22bef895ca7508e90c811eb422459147e",
+    "tools/dictionary-import/src/parser-adapter.mjs": "46d98c11db2644b331f324cb9ef32dc1ee4b2f6d48f67ff868d52f3fc62b2abc",
+    "tools/dictionary-import/src/references.mjs": "c8cec3a9a9d3a024329c7761b3dad5fc096809859efe33b30d321d228a23e018",
+    "tools/dictionary-import/src/segment.mjs": "7726029c80e022f1c51f878ad542ef36af2e20dcbc3ef86a873c110492cb1774",
+    "tools/dictionary-import/src/shared-index.mjs": "eb2e3a93be103d08b2b1a2d052250fd7c39d7d7c11e015c2ae9a4039e92a6526",
+    "tools/dictionary-import/src/trace.mjs": "f4e381100bb37b6818b82d7324752e4edb51a528c1d08477f4084077b603abe3",
+    "tools/dictionary-import/test/bundle.test.mjs": "a132732e2a16db635bd4411225ce4353e8de0d5f4368823c1129f40d098e3b49",
+    "tools/dictionary-import/test/e01.test.mjs": "5903246ea4c86e5651499c65eefd00842decedfffc53a2e9a72af28fa785c09c",
+    "tools/dictionary-import/test/e02.test.mjs": "13748fe178b12bd0a7d0b49e4bca765ffc65458515b6b332578f02e3abded133",
+    "tools/dictionary-import/test/e03.test.mjs": "e46e095fa004c0e5269d768bdabd41af733da430d817ee05dabb285abcc6089c",
+    "tools/dictionary-import/test/extract.test.mjs": "c795af37369141a1bc2741f73c27cf7607afcdd16500282a5c772ee6b9bab877",
+    "tools/dictionary-import/test/mdx-fixture.mjs": "675f6286d9c75a0996e5fdf9eb7abd91aecb89518ed0b5888a24a488af50e7db",
+    "tools/dictionary-import/test/native-parser.test.mjs": "17c33a200c82e4f4e2efeb294fd47908e97b1701e4b13d261ea6c9c8df39d113",
+    "tools/dictionary-import/test/normalize.test.mjs": "f2bd6f38451a6122ade63f7be8966dbeb16da4fd74b2a1f0ac453154895eda44",
+    "tools/dictionary-import/test/parser-adapter.test.mjs": "1931cf61fb0c79c100b5e0cb3cd138b767e982880740c6d42389ef3d6f63f2ea",
+    "tools/dictionary-import/test/structure.test.mjs": "a58293c31c5bfd6b3151294156a5f0a7fb26fd3f1336e45a92a3c8f180f68904",
+    "tools/dictionary-import/test/trace.test.mjs": "3caeef12003f93e4d09a450edd70c77e95f9ac62c9181eb2b23963153dee4bab"
+  },
+  "databaseAccess": false,
+  "formalBundleGenerated": false,
+  "partialEntryEnabled": false,
+  "sourceTextsCommitted": false,
+  "fullDiagnosticAndMappingDeterministic": true,
+  "finalMappingSuffix": "-mappings-v2",
+  "reviewCorrection": "Added intermediate-alias identity guard after initial mapping repeat, final audits repeated twice. Initial files retained. 99 earlier review records converted to regression; final 71 records/69 connected groups disjoint from prior exposure.",
+  "documentLinks": {
+    "checked": 67,
+    "newMissing": [],
+    "preexistingMissing": [],
+    "additionalFinalReportLinkChecked": true
+  },
+  "noRawDefinitionsOrAbsoluteLocalPathsInEvidence": true,
+  "finalFrozenCodeMatched": true,
+  "evidenceFiles": 26,
+  "codeSha256Note": "codeSha256 records actual frozen Windows worktree bytes; normalizedCodeSha256 normalizes CRLF to LF for Git checkout comparison.",
+  "normalizedCodeSha256": {
+    "tools/dictionary-import/src/bundle.mjs": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f",
+    "tools/dictionary-import/src/cli.mjs": "d145183488bbe020c1d24d88b4d14e4a2bc756cb617486cd416cc0f21673c14d",
+    "tools/dictionary-import/src/diagnose.mjs": "7e6fa340a3d74b9c6d0aed42e920df7372a19e06c2a9b11f4f67966f80e099b3",
+    "tools/dictionary-import/src/evidence.mjs": "47a09ec2ec0a582fc31987689149095d31ba06febd4f661cbcfcfd7290ff2e76",
+    "tools/dictionary-import/src/experiment.mjs": "a888844c6ea0bf9775f92950643e74e7e7636bc6fbc37fefc9046e1b3b3c362c",
+    "tools/dictionary-import/src/extract.mjs": "40331e03518d145ac78cb77e2981e42490569d1a80c1c1be4d7c0476995233b2",
+    "tools/dictionary-import/src/forms-e03.mjs": "57bfc0fa5c856154346941de5791215504518e2aac85e540df170fc976ade12a",
+    "tools/dictionary-import/src/forms.mjs": "eb9989140b99bedd8ba1ead0d95613373c1dc609ecec1e8cbd98f28488122b14",
+    "tools/dictionary-import/src/identity.mjs": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0",
+    "tools/dictionary-import/src/lexical-identity.mjs": "9c9748a5630f767ffa92e1b9e885ee4d7997c4729ce9a7b3351fa4d05dc05bee",
+    "tools/dictionary-import/src/mapping-audit.mjs": "8372528a51bfd2041bcf251f5e15a957cfe77e1ed9a888de063efac75810c072",
+    "tools/dictionary-import/src/normalize.mjs": "1a08c372a98924cb0a9efc6b4d01c428bd9de071558fceb48b71ef1c9b82f1e2",
+    "tools/dictionary-import/src/parser-adapter.mjs": "ac99274a14bbe89f33a8f24907e620615e087575002bea0c39cfdd4b53088b63",
+    "tools/dictionary-import/src/references.mjs": "c8cec3a9a9d3a024329c7761b3dad5fc096809859efe33b30d321d228a23e018",
+    "tools/dictionary-import/src/segment.mjs": "7726029c80e022f1c51f878ad542ef36af2e20dcbc3ef86a873c110492cb1774",
+    "tools/dictionary-import/src/shared-index.mjs": "7573b4152e9424d74a11427f61262d3b5d8de1b4527c7093c296f381dbcc4121",
+    "tools/dictionary-import/src/trace.mjs": "c502ac77ca0981e0ac95ebc2fb908805f78f55e2cba96f4ec2ce4b395b15668d",
+    "tools/dictionary-import/test/bundle.test.mjs": "e02ea97b2b5a72bdd9041ec3a1c844bec6ff64e2ba307d826344ee529ac99b54",
+    "tools/dictionary-import/test/e01.test.mjs": "0c21a0f6d24d74ea01ce0454fcc3b2165ca1ba6e39b6e5d13cf9272ef113bd5e",
+    "tools/dictionary-import/test/e02.test.mjs": "0f5bb9bc45c61b0f7f153fd6b33f0d0c506cadd7f08011ce080843c40eb3a0a1",
+    "tools/dictionary-import/test/e03.test.mjs": "729fbc4d2ff834d42abcc82d51c33f720d908789a4849a27e60a95e09f3194bc",
+    "tools/dictionary-import/test/extract.test.mjs": "fdd97731b7b92d6e8126821823df1d13abdb72232839222c949d396333767fa3",
+    "tools/dictionary-import/test/mdx-fixture.mjs": "78cb0bbe24e168008c9ef5af9e094289e683fda074d5f08e1ce99c5b77a57dbc",
+    "tools/dictionary-import/test/native-parser.test.mjs": "771a1686447f729f8a9f02c376f26264e6297944acf9ebea9de6e816420ff79a",
+    "tools/dictionary-import/test/normalize.test.mjs": "48be4ea342b55611b89ce06497c90892d75dfc7c27aa5bcb609382184b774c06",
+    "tools/dictionary-import/test/parser-adapter.test.mjs": "b89973d3a2e2445c12be74d99e12fb040ba922753c981d67052dce51c47c2a68",
+    "tools/dictionary-import/test/structure.test.mjs": "db5d0926b0eff7783e834f573f298d6d9e9ab9a10bfb283ff0264234e7ee70c2",
+    "tools/dictionary-import/test/trace.test.mjs": "3caeef12003f93e4d09a450edd70c77e95f9ac62c9181eb2b23963153dee4bab"
+  },
+  "finalFrozenLegacyRecheck": {
+    "passed": true,
+    "modes": [
+      "r4",
+      "e01",
+      "e02",
+      "e01-e02"
+    ],
+    "filesPerMode": 9,
+    "evidence": "final-legacy-compatibility.json"
+  },
+  "applicationCommit": "a0d88dcf2e96ac84ed4830b79544d2cc1c01d9ed"
+}

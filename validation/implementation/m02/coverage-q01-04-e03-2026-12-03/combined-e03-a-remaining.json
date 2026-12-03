@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "failedSources": 5540,
+    "sourcesWithCandidateSenses": 1636,
+    "quarantinedComponents": 1911,
+    "quarantinedSenseCandidates": 6681
+  },
+  "warning": "quarantined presence is not proof of independence or approval for partial entry",
+  "fullDetailSha256": "7f7d8a89891648ed8339f9f802bf8fa1f286a87999c105707a798dbca6d4fab0",
+  "issueGroups": {
+    "MEANING_BOUNDARY_UNKNOWN": 402,
+    "SOURCE_TEXT_DEFECT": 1010,
+    "REFERENCE_OUT_OF_SCOPE_PHRASE": 254,
+    "SUBENTRY_STRUCTURE_UNKNOWN": 42,
+    "SUBENTRY_OWNER_UNRESOLVED": 28,
+    "REFERENCE_TARGET_QUARANTINED": 100,
+    "REFERENCE_STRUCTURE_UNKNOWN": 2,
+    "SENSE_MISSING": 27,
+    "HEADWORD_UNSUPPORTED": 1,
+    "REFERENCE_DANGLING": 2
+  }
+}

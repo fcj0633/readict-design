@@ -1,0 +1,19 @@
+{
+  "appHead": "8fffa33cd1bcd98f7a287a37e01283aa40480732",
+  "designHead": "80ae542c0ef17b2969fd949aaa26f81fa1698d61",
+  "inputs": {
+    "dict/col/col.mdx": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "dict/col/col.mdd": {
+      "sizeBytes": 1853,
+      "sha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3"
+    },
+    "dict/col/result-min.css": {
+      "sizeBytes": 2537,
+      "sha256": "8e7df4686258fc5eae1e9e5c13aab8ba0a5afe39f8d35306f0625695b141316b"
+    }
+  },
+  "lockSha256": "69e1a74be3f15781059ff7dd17defc82ca5a6da68795db791b8b081db2fa041d"
+}

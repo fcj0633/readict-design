@@ -1,0 +1,17 @@
+{
+  "old": 73624,
+  "new": 42538,
+  "addedCount": 0,
+  "removedCount": 31086,
+  "unexplainedCount": 0,
+  "removalReasons": {
+    "DECISION_LEDGER": 28607,
+    "TARGET_COMPONENT_OR_POS_SCOPE_CORRECTED": 2236,
+    "TARGET_COMPONENT_SOURCE_BLOCKED": 214,
+    "MAPPING_EVIDENCE_SOURCE_BLOCKED": 29
+  },
+  "added": [],
+  "fullDeltaSha256": "80d7524cbe817f6b4b5b8b7bb348f4413c4f360690bf78915ba20a45c73ea34c",
+  "removedDecisionProofSha256": "c71bdbce1cc473a6009a08f7db22564e0df668c8a8b0e20107cf32b0dd190411",
+  "meaning": "All removed mapping keys have an automated proof category; full per-key deltas and decisions remain local; not all were manually semantically reviewed."
+}
