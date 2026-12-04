@@ -1,0 +1,428 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "java": {
+    "surefire": {
+      "totals": {
+        "tests": 139,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "suites": [
+        {
+          "name": "com.readict.DatabaseEnvironmentGuardTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.564
+        },
+        {
+          "name": "com.readict.IdentityRulesTest",
+          "tests": 26,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 1.501
+        },
+        {
+          "name": "com.readict.lexical.application.LookupReceiptStoreTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.013
+        },
+        {
+          "name": "com.readict.lexical.application.LookupServiceTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 4.321
+        },
+        {
+          "name": "com.readict.lexical.application.LookupSourceValidatorTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.132
+        },
+        {
+          "name": "com.readict.lexical.application.NavigationFavoriteSafetyTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.444
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioBundleValidatorTest",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 1.118
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioCatalogTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.646
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioIoTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.078
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioRangeTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.051
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioStorageTest",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.595
+        },
+        {
+          "name": "com.readict.lexical.core.BundleValidatorTest",
+          "tests": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.695
+        },
+        {
+          "name": "com.readict.lexical.core.LocalDictionaryProviderTest",
+          "tests": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.844
+        },
+        {
+          "name": "com.readict.lexical.core.Oald10OfflineContractTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 12.19
+        },
+        {
+          "name": "com.readict.lexical.core.ProductionBundleContractTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 13.435
+        },
+        {
+          "name": "com.readict.lexical.tool.DictionaryQueryTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.041
+        },
+        {
+          "name": "com.readict.library.infrastructure.epub.EpubPipelineTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.491
+        },
+        {
+          "name": "com.readict.library.infrastructure.epub.EpubReaderTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.213
+        },
+        {
+          "name": "com.readict.library.infrastructure.epub.TextIndexerTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.01
+        },
+        {
+          "name": "com.readict.library.infrastructure.storage.BookStorageTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.18
+        },
+        {
+          "name": "com.readict.LocalOutboxSenderTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.959
+        },
+        {
+          "name": "com.readict.reading.application.ProgressCalculatorTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.005
+        },
+        {
+          "name": "com.readict.reading.application.ProgressValidationTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.0
+        },
+        {
+          "name": "com.readict.translation.infrastructure.LimitedBodyTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.009
+        },
+        {
+          "name": "com.readict.translation.QwenLiveTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 1,
+          "timestamp": null,
+          "seconds": 0.0
+        },
+        {
+          "name": "com.readict.translation.QwenTranslationProviderTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.069
+        },
+        {
+          "name": "com.readict.translation.TranslationDisabledTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.186
+        },
+        {
+          "name": "com.readict.translation.TranslationSourceResolverTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.153
+        },
+        {
+          "name": "com.readict.TypeHandlerTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 0.478
+        },
+        {
+          "name": "com.readict.WebContractTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 1.414
+        }
+      ]
+    },
+    "failsafe": {
+      "totals": {
+        "tests": 77,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "suites": [
+        {
+          "name": "com.readict.favorites.FavoriteIT",
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 30.708
+        },
+        {
+          "name": "com.readict.FoundationIT",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 24.956
+        },
+        {
+          "name": "com.readict.IdentityIT",
+          "tests": 20,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 25.428
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioHttpIT",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 5.936
+        },
+        {
+          "name": "com.readict.lexical.audio.AudioIT",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 13.643
+        },
+        {
+          "name": "com.readict.lexical.core.DictionaryIT",
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 12.538
+        },
+        {
+          "name": "com.readict.lexical.core.Oald10DatabaseIT",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 114.3
+        },
+        {
+          "name": "com.readict.library.LibraryIT",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 12.51
+        },
+        {
+          "name": "com.readict.library.LibraryRecoveryIT",
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 25.701
+        },
+        {
+          "name": "com.readict.reading.ReadingProgressIT",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 2.42
+        },
+        {
+          "name": "com.readict.translation.TranslationIT",
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "timestamp": null,
+          "seconds": 4.355
+        }
+      ]
+    }
+  },
+  "excludedStaleReports": [
+    {
+      "name": "com.readict.favorites.ContextKeyTest",
+      "reason": "Stale XML; corresponding test source no longer exists; preserved locally"
+    }
+  ],
+  "execution": "All-suite MySQL run (77 tests) followed by corrected FoundationIT and validator/favorite safety changes with full unit suite and FoundationIT/DictionaryIT/Oald10DatabaseIT re-run (21 IT); final per-suite union shown, not a single new 77-test run",
+  "frontend": {
+    "tests": 88,
+    "failures": 0,
+    "build": "PASS",
+    "existingWarning": "bundle chunk >500 kB"
+  },
+  "independentAudioTool": {
+    "tests": 13,
+    "failures": 0
+  },
+  "existingSkippedTest": "QwenLiveTest: live external service not enabled",
+  "initialFailuresResolved": [
+    "Windows short-name temp path: canonicalize owned staging and fixture paths, still reject external junctions",
+    "Preserve database callback exceptions instead of wrapping them as JSON errors",
+    "Provider test supplies source-order metadata for deterministic UUID tie-breaking",
+    "FoundationIT exact table baseline missing V11 translation tables: add existing two tables, do not weaken assertion",
+    "Navigation favorite test mock receipt lookup must return null for absence"
+  ],
+  "notRun": [
+    "dev activation or migration",
+    "historical favorite/COL cleanup",
+    "production HTTP/browser acceptance",
+    "audio normalization compatibility implementation"
+  ]
+}

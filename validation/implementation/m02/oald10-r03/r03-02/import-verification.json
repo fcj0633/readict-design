@@ -1,0 +1,69 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "database": "readict_test",
+  "mysqlVersion": "8.0.44",
+  "migration": "V12__oald10_dictionary_relations.sql",
+  "freshFullImportSeconds": 81.5978305,
+  "firstRepeatImportSeconds": 2.2578142,
+  "finalReadyReuseSeconds": 1.656314,
+  "counts": {
+    "entryCount": 67696,
+    "senseCount": 100910,
+    "formCount": 212037
+  },
+  "state": "READY",
+  "checkpoint": 0,
+  "jarRepeatImport": {
+    "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+    "status": "READY",
+    "import_phase": "DONE",
+    "checkpoint_line": 0,
+    "error_code": null,
+    "entryCount": 67696,
+    "senseCount": 100910,
+    "formCount": 212037,
+    "activeVersion": 26,
+    "activeDatasetId": null
+  },
+  "initialFullRunActive": {
+    "before": {
+      "datasetId": "NULL",
+      "version": 8
+    },
+    "after": {
+      "datasetId": "NULL",
+      "version": 10
+    }
+  },
+  "finalFullRunActive": {
+    "before": {
+      "version": 24,
+      "datasetId": "NULL"
+    },
+    "after": {
+      "version": 26,
+      "datasetId": "NULL"
+    }
+  },
+  "testStageInitialActive": {
+    "datasetId": null,
+    "version": 2
+  },
+  "restore": "CAS restores prior pointer; version always increases, never reset",
+  "syntheticScenarios": [
+    "transaction rollback before commit",
+    "lost acknowledgement after commit",
+    "resume ENTRIES/SENSES/FORMS",
+    "lease busy/expired takeover/stale owner fencing",
+    "immutable identity conflict",
+    "READY verification failure",
+    "active CAS competition",
+    "legacy READY activation rejection"
+  ],
+  "realDatasetRetained": true,
+  "devImportOrActivate": false,
+  "historicalDataDeleted": false
+}

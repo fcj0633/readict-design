@@ -1,0 +1,432 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "groups": {
+    "exact": {
+      "coldMapperCalls": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "applicationCold": {
+        "p95Ms": 3.9589,
+        "samples": 20,
+        "p50Ms": 2.3622
+      },
+      "warmMapperCalls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidateCounts": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "queries": [
+        "obscure",
+        "reluctant",
+        "apprehension",
+        "wistful"
+      ],
+      "rounds": 5,
+      "applicationWarm": {
+        "p95Ms": 0.6382,
+        "samples": 20,
+        "p50Ms": 0.6287
+      }
+    },
+    "inflection": {
+      "coldMapperCalls": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "applicationCold": {
+        "p95Ms": 4.7441,
+        "samples": 20,
+        "p50Ms": 3.5728
+      },
+      "warmMapperCalls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidateCounts": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "queries": [
+        "written",
+        "went",
+        "children",
+        "oxen"
+      ],
+      "rounds": 5,
+      "applicationWarm": {
+        "p95Ms": 0.8923,
+        "samples": 20,
+        "p50Ms": 0.5729
+      }
+    },
+    "multiple": {
+      "coldMapperCalls": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4
+      ],
+      "applicationCold": {
+        "p95Ms": 5.0576,
+        "samples": 20,
+        "p50Ms": 2.9203
+      },
+      "warmMapperCalls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidateCounts": [
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        2,
+        3
+      ],
+      "queries": [
+        "saw",
+        "left",
+        "lying",
+        "lie"
+      ],
+      "rounds": 5,
+      "applicationWarm": {
+        "p95Ms": 0.898,
+        "samples": 20,
+        "p50Ms": 0.2966
+      }
+    },
+    "navigation": {
+      "coldMapperCalls": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "applicationCold": {
+        "p95Ms": 4.1645,
+        "samples": 5,
+        "p50Ms": 3.3579
+      },
+      "warmMapperCalls": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidateCounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "queries": [
+        "verandah"
+      ],
+      "rounds": 5,
+      "applicationWarm": {
+        "p95Ms": 0.9869,
+        "samples": 5,
+        "p50Ms": 0.3323
+      }
+    },
+    "missing": {
+      "coldMapperCalls": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "applicationCold": {
+        "p95Ms": 2.8923,
+        "samples": 10,
+        "p50Ms": 1.4822
+      },
+      "warmMapperCalls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "candidateCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "queries": [
+        "an",
+        "zzzznonexistentword"
+      ],
+      "rounds": 5,
+      "applicationWarm": {
+        "p95Ms": 0.689,
+        "samples": 10,
+        "p50Ms": 0.25
+      }
+    }
+  },
+  "databaseBufferPool": "Not flushed; application cold is not database cold",
+  "source": "Real MySQL and production Java Provider",
+  "environment": {
+    "os": "Microsoft Windows 11 专业版",
+    "osVersion": "10.0.26100",
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13500HX",
+    "cores": 14,
+    "logicalProcessors": 20,
+    "visibleMemoryKiB": 16491000,
+    "jvmMaxHeap": "2 GiB",
+    "java": "21.0.10",
+    "mysql": "8.0.44",
+    "timezone": "UTC",
+    "database": "127.0.0.1:3306/readict_test"
+  },
+  "percentiles": "Nearest rank; each group has 5 rounds, exact sample counts in groups",
+  "mapperCalls": "One select per measured mapper call; includes active-pointer read even for warm cache, does not count connection-pool internal protocol traffic",
+  "limitations": [
+    "Small frozen example set, not population latency or SLA",
+    "Database buffer pool not flushed",
+    "Measured in integration-test process, not an exclusive production benchmark",
+    "Not HTTP or SQLite measurements"
+  ],
+  "freshImportSeconds": 81.5978305,
+  "queryPlans": {
+    "status": "PASS",
+    "exactUses": "ix_dictionary_lemma",
+    "formsUses": "PRIMARY dataset_id/surface_key prefix",
+    "explainRows": [
+      {
+        "id": "1",
+        "select_type": "SIMPLE",
+        "table": "dictionary_entry",
+        "partitions": "NULL",
+        "type": "ref",
+        "possible_keys": "PRIMARY,uk_dictionary_entry_key,ix_dictionary_lemma",
+        "key": "ix_dictionary_lemma",
+        "key_len": "530",
+        "ref": "const,const",
+        "rows": "2",
+        "filtered": "100.00",
+        "Extra": "Using where; Using index"
+      },
+      {
+        "id": "1",
+        "select_type": "SIMPLE",
+        "table": "dictionary_form_mapping",
+        "partitions": "NULL",
+        "type": "ref",
+        "possible_keys": "PRIMARY,ix_dictionary_form_entry",
+        "key": "PRIMARY",
+        "key_len": "530",
+        "ref": "const,const",
+        "rows": "2",
+        "filtered": "2.50",
+        "Extra": "Using where"
+      }
+    ]
+  },
+  "tableSizeEstimates": {
+    "source": "information_schema.tables; physical table estimates after synthetic test cleanup, not per-record exact allocation",
+    "tables": [
+      {
+        "table": "dictionary_entry",
+        "dataBytes": 77332480,
+        "indexBytes": 13697024
+      },
+      {
+        "table": "dictionary_form_mapping",
+        "dataBytes": 127926272,
+        "indexBytes": 25837568
+      },
+      {
+        "table": "dictionary_sense",
+        "dataBytes": 126861312,
+        "indexBytes": 11075584
+      }
+    ]
+  }
+}

@@ -6,6 +6,8 @@
 - 依据：[M02-R03设计](../../../../docs/technical/implementation/M02-R03-OALD10词典底座替换技术设计与执行计划.md)。
 - 工具：[应用仓库离线工具](../../../../../readict-app/tools/oald10-import/README.md)。
 
+> 后续阶段：R03-02 后端底座已完成，仅在 test 导入/临时激活验证，dev 未切换；见 [R03-02独立记录](r03-02/README.md)。本页保留 R03-01 历史结果。
+
 ## 实际产物
 
 真实 OALD10 的30个连续 term bank，共293550源行。语义输入为32文件（index、tag、30个term bank）；样式不参与语义指纹。包内版本声明按原样记录，不重新选型或研究授权。

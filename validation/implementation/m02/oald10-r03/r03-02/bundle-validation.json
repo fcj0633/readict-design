@@ -1,0 +1,30 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "counts": {
+    "sourceRows": 293550,
+    "rowsWithEntry": 67696,
+    "entries": 67696,
+    "senses": 100910,
+    "forms": 212037
+  },
+  "javaVersion": "21.0.10",
+  "seconds": 12.9367605,
+  "jar": {
+    "status": "PASS",
+    "result": {
+      "provider": "local-oald10",
+      "status": "VALIDATED",
+      "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b"
+    },
+    "workingDirectory": "private temporary directory outside Python tool",
+    "pythonRequired": false,
+    "springOrDatabaseStartedForValidate": false
+  },
+  "schemaResourceSha256": "39f1605c8ffbcc2ba6f76629250105bda72138e7b5e3e3e5be83323042d7bd85",
+  "resourceLockSha256": "8a87fc0af84a942158c20a9fc3ac9117a534e6b5977470d662fe16ea011b9cd1",
+  "resourceBytesEqualOfflineTool": true,
+  "scope": "Production validator including strict source ownership, types, hashes, budgets, POS/evidence and frozen import; no new source semantic audit"
+}

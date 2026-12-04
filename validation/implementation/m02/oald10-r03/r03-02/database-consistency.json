@@ -1,0 +1,26 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "dictionary_entry": {
+    "metadataAndColumnsCompared": 67696,
+    "differences": 0,
+    "records": 67696
+  },
+  "dictionary_sense": {
+    "metadataAndColumnsCompared": 100910,
+    "differences": 0,
+    "records": 100910
+  },
+  "dictionary_form_mapping": {
+    "metadataAndColumnsCompared": 212037,
+    "differences": 0,
+    "records": 212037
+  },
+  "status": "PASS",
+  "comparison": "Every record: structural JSON equality (object keys canonicalized, array order preserved) and all independent scalar/id columns; manifest structural equality; foreign keys and no empty entries",
+  "effectiveChineseSenses": 100910,
+  "trustedForms": 33622,
+  "navigationForms": 178415,
+  "differences": 0
+}
