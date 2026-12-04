@@ -1,0 +1,27 @@
+{
+  "denominator": 292,
+  "primary": {
+    "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET": 84,
+    "BOUNDARY_PARSING": 47,
+    "WHOLE_SOURCE_COLLATERAL": 3,
+    "SPECIAL_CONTRACTION": 32,
+    "SOURCE_ABSENT": 101,
+    "SCOPE_OR_IRREGULAR_RELATION_UNPROVEN": 12,
+    "REQUIRED_RELATION_OR_REFERENCE_ROLE": 7,
+    "OWNERSHIP_OR_IDENTITY": 6
+  },
+  "modeResults": {
+    "original-dev1": {
+      "recoveredKeys": 0,
+      "recoveredOccurrences": 0
+    },
+    "r1-complete": {
+      "recoveredKeys": 24,
+      "recoveredOccurrences": 18375
+    },
+    "r1-partial": {
+      "recoveredKeys": 119,
+      "recoveredOccurrences": 23613
+    }
+  }
+}

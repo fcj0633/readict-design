@@ -1,0 +1,14 @@
+{
+  "original-dev1": {
+    "INDEPENDENT": 152176,
+    "RELATION_ONLY": 321
+  },
+  "r1-complete": {
+    "INDEPENDENT": 152305,
+    "RELATION_ONLY": 543
+  },
+  "r1-partial": {
+    "INDEPENDENT": 157505,
+    "RELATION_ONLY": 543
+  }
+}

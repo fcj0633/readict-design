@@ -1,0 +1,24 @@
+{
+  "complete": {
+    "sourceTotal": 121872,
+    "sourceSucceeded": 91226,
+    "sourceSkipped": 25293,
+    "sourceFailed": 5353,
+    "candidateEntryCount": 93518,
+    "candidateSenseCount": 152848,
+    "sourceAliased": 3392,
+    "referenceCount": 10850,
+    "derivationNoteCount": 1005
+  },
+  "partial": {
+    "sourceTotal": 121872,
+    "sourceSucceeded": 91226,
+    "sourceSkipped": 25293,
+    "sourceFailed": 5353,
+    "candidateEntryCount": 93518,
+    "candidateSenseCount": 152848,
+    "sourceAliased": 3392,
+    "referenceCount": 10850,
+    "derivationNoteCount": 1005
+  }
+}

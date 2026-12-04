@@ -1,0 +1,54 @@
+{
+  "complete-a": {
+    "diagnostic": {
+      "peakRssBytes": 639852544,
+      "durationMs": 178592,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "durationMs": 61129,
+      "peakRssBytes": 675753984,
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "complete-b": {
+    "diagnostic": {
+      "peakRssBytes": 613859328,
+      "durationMs": 178348,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "durationMs": 62526,
+      "peakRssBytes": 677941248,
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "partial-a": {
+    "diagnostic": {
+      "peakRssBytes": 618020864,
+      "durationMs": 160134,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "durationMs": 47465,
+      "peakRssBytes": 688594944,
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "partial-b": {
+    "diagnostic": {
+      "peakRssBytes": 632745984,
+      "durationMs": 159264,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "durationMs": 47166,
+      "peakRssBytes": 691044352,
+      "nodeVersion": "v24.14.0"
+    }
+  }
+}

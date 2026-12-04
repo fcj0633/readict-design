@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "files": {
+    "/candidates.jsonl": {
+      "sha256": "724217f9ce4d1908a9ada5282c3ced84fb89e5c93d54fcff1772b19ef8d64994",
+      "equal": true,
+      "sizeBytes": 203837122
+    },
+    "/dispositions.jsonl": {
+      "sha256": "e91c00d8d4b009bc48a1551e9371ca60c69570d7be07248b53f458221df187df",
+      "equal": true,
+      "sizeBytes": 31904936
+    },
+    "/edges.jsonl": {
+      "sha256": "9a7ef18ef81fcdce035c15f32f8a5c4e5b87d86ae1f1a8fe7b7812e228c998fe",
+      "equal": true,
+      "sizeBytes": 7324728
+    },
+    "/issues.jsonl": {
+      "sha256": "1f15604d259be5e76a80e66950a3df7cdac99b1419a98fa7e39443c253400050",
+      "equal": true,
+      "sizeBytes": 4030539
+    },
+    "/partial-candidates.jsonl": {
+      "sha256": "2eda7c5053b8a4d9499772ce8434627a912b10477fd6ed4f24635465af1cfde0",
+      "equal": true,
+      "sizeBytes": 6242493
+    },
+    "/quality-report.json": {
+      "sha256": "9401545a0b700609cb09560e26093be68577a7c71059e2a015dec07c4f207b6a",
+      "equal": true,
+      "sizeBytes": 1923
+    },
+    "/quarantine.jsonl": {
+      "sha256": "09a905540e9f439d1fcfa67ecd7463e3a13a64eab44d06d8d34d60618b47c1fd",
+      "equal": true,
+      "sizeBytes": 11646403
+    },
+    "/references.jsonl": {
+      "sha256": "19b8b7742a5103baedad701d79e118817ca0dfd0f4b55d132fe0514ba47401d7",
+      "equal": true,
+      "sizeBytes": 12427931
+    },
+    "/representative-review.jsonl": {
+      "sha256": "c7c729ba445ffbec9c4a9b953258f10602a77a2345be7aa82c1fd400e8f3f5b3",
+      "equal": true,
+      "sizeBytes": 1644466
+    },
+    "/resolution-index.jsonl": {
+      "sha256": "bcd7da93e6c54a8add4f28c4d060c9cd54684749236bd337420ab7577a2fc95b",
+      "equal": true,
+      "sizeBytes": 45063616
+    },
+    "-maps/aliases.jsonl": {
+      "sha256": "487cbae4c297e2102b347deba79a8cb6bc6539d2b89bd426f4a969469791d406",
+      "equal": true,
+      "sizeBytes": 602086
+    },
+    "-maps/decisions.jsonl": {
+      "sha256": "349ce427de2402d158b55a1d91f984f66b66c89330334cb89f0a508f1115e1e3",
+      "equal": true,
+      "sizeBytes": 114611518
+    },
+    "-maps/forms.jsonl": {
+      "sha256": "a7a5206386b390d45757e488279ed1c158822fab046c4262ccaa6898a335d68f",
+      "equal": true,
+      "sizeBytes": 135703144
+    },
+    "-maps/identity-warnings.json": {
+      "sha256": "102296ece0232c7f9d0901360b93391b4d0b05a65a28e1e6ba3b133dace01511",
+      "equal": true,
+      "sizeBytes": 1645860
+    },
+    "-maps/rejected.json": {
+      "sha256": "5e9fb4e4ec64eb21d8d7d600d1ba24559fafaa9e9ecf19317e9ec663abec8aaa",
+      "equal": true,
+      "sizeBytes": 51
+    },
+    "mapping/complete.json": {
+      "equal": true,
+      "sha256": "29fb1764504dc8bb2c45d77a2859272acc6b8b060e0909d41d7f71959eb9fa1b",
+      "sizeBytes": 1986
+    }
+  }
+}

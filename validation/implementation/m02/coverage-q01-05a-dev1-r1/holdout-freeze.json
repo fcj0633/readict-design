@@ -1,0 +1,1163 @@
+{
+  "seed": "dev1-r1-holdout-9",
+  "frozenBeforeRuleChanges": true,
+  "excludedSources": 7321,
+  "excludedGroups": 5242,
+  "groups": [
+    {
+      "groupId": "18842d743dd34e5265a3080aab2f15d84de7f2dba25478d3f9a45e8868324188",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        92147
+      ]
+    },
+    {
+      "groupId": "fc19eeb4c809ae6ad71dc66049662a881af5d96c8fe364d1d9374588fd09ee1b",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        72721
+      ]
+    },
+    {
+      "groupId": "42fd0d513fe0ef59f75e2a02541fc9ef57af017e4d2d010dd74ef21aee9c29c2",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        96003
+      ]
+    },
+    {
+      "groupId": "6533eb4d06fa6bdf056094d6dd42ec212722b14ece3754afb99ef3adb3e029e7",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        107736
+      ]
+    },
+    {
+      "groupId": "93a4bbc50ea72579343309111fbd88710430259191a58aa305cd580dc4939e7d",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        98117
+      ]
+    },
+    {
+      "groupId": "9a3f1f00bedbdc2ee2984dcc0664d536a1f440ac5e5ca08658acbbe322b99ea0",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        46135
+      ]
+    },
+    {
+      "groupId": "5d0a03ef88fc36e3bf1d2488ee40b2278766c04d377a7028b6ff62cde3661c94",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        92089
+      ]
+    },
+    {
+      "groupId": "fce5c05a8afa4ef5887f70054678c1833b2ee96e2c598e77721dc9844cb24e5e",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        16855,
+        16857,
+        17099,
+        17103
+      ]
+    },
+    {
+      "groupId": "a1fd66c52cfd6928d45846a276b9ea99c592f4b4f6385dca1593375da3ad89ee",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        58819
+      ]
+    },
+    {
+      "groupId": "43656bb0454220e9847918f588f14698cd4d391f449a382ad524f63e03200f52",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        112878
+      ]
+    },
+    {
+      "groupId": "ba08d82beedb133420640f225163cd7f31d854603eaaa89ae4665fd7240a43ec",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        17267
+      ]
+    },
+    {
+      "groupId": "1360d2be0fc38b0b5007ae6e140f60971869513f6886ed92642e34b11c03529b",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        70252
+      ]
+    },
+    {
+      "groupId": "083b0f785802537f3865cb74a33e8f0e67a2dcadfb94ac8701a2a648d4a7c31b",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        50213
+      ]
+    },
+    {
+      "groupId": "a76d24a0c51ca19986109af075048bf4c96484b9c16f8308ece23ab0b0010dcb",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        77866
+      ]
+    },
+    {
+      "groupId": "2d3650ab144f7045372e4e15b7a4f7b365021c341a4f1040f55e4dba001f46d3",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        8301
+      ]
+    },
+    {
+      "groupId": "8385d78a5ca6a24c6ba2b8109c9154ed4030da9c55dc15ecb92d02c08bf48d24",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        75539
+      ]
+    },
+    {
+      "groupId": "d829bf05584b008ef86d14ce7ec50254eaab95392e7f2a6d3e51da89a22f2bd4",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        34443,
+        34445
+      ]
+    },
+    {
+      "groupId": "0f4fce9f4e6642cdddb1f585c526bcf5dc36772c6b71eb2ae743bb60808c08d0",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        80600
+      ]
+    },
+    {
+      "groupId": "080e1f725a62f7ef9091046549e9d858905793ed8a0c766351692e54942b7291",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        73549
+      ]
+    },
+    {
+      "groupId": "d6869b9a62e2caf0f2c4cd01aeb341bbbd213bfcedbae0d5f08faf96947ba89e",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        6749
+      ]
+    },
+    {
+      "groupId": "3c0466566b1ea935548610e5afef7f05131893c0ef3a2c6343890babc9491ef3",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        19928,
+        19937,
+        19938,
+        19954
+      ]
+    },
+    {
+      "groupId": "6c6213098e3299aaa7b768bbdb2d55fd7e76bea9821002ee5e9a6511ea2f8478",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        42764,
+        42767,
+        42770
+      ]
+    },
+    {
+      "groupId": "76abc60e3ed8d10008b123128ea82f3b17555f10c388edcb380618f5fc197bd3",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        102025
+      ]
+    },
+    {
+      "groupId": "66b3d72210d11fbf6358bd0d4a986459aa49ba1a671f5edbbcac2a77a13514e8",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        100324
+      ]
+    },
+    {
+      "groupId": "90dfffa4e129798f11c78fd8f1db1cd59700d8145dcf521c469594fca7cb3921",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        5144
+      ]
+    },
+    {
+      "groupId": "590df07709dc76841e1104324e00ce1beda6013def894d11d3719a0b2dcb13b9",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        111487,
+        111490,
+        111491,
+        111492
+      ]
+    },
+    {
+      "groupId": "6a6d483e001387457ba4856c9f4693ebae5e0aa41d9b2240204c017630d221e3",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        94724
+      ]
+    },
+    {
+      "groupId": "e7a6c18f0cb0d42de73c9e90e3e572a272a9c03a7934ce6ae6633f33c97813cd",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        14159,
+        14162
+      ]
+    },
+    {
+      "groupId": "f7b397c1bca087e6f451ec27baf429a09d98b8e9acbb1a3cefa8bdaec4fcb125",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        16438,
+        16439,
+        16452
+      ]
+    },
+    {
+      "groupId": "23757d212ac316870e34e84d135e8af76a276089c3e81827920db69c8898ede2",
+      "category": "BOUNDARY_ROLE",
+      "sourceOrdinals": [
+        102325
+      ]
+    },
+    {
+      "groupId": "92107e0db40f4365940e47e29275d6a70e68e4142b4960d800e05514b487c07d",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        38239,
+        38255,
+        38307
+      ]
+    },
+    {
+      "groupId": "70a1ddacc2581f9c906b25e06965fc8c0d4fd12967d4077883908815d90db4c6",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        20036,
+        20046,
+        20047,
+        20072
+      ]
+    },
+    {
+      "groupId": "dc259b844bf247980839bf3a0805a19576093dfe9a5ac794feb7c45ac65cbeed",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        14035
+      ]
+    },
+    {
+      "groupId": "8675ec71c28be440b4e488f9c8b97be0c08dcefb3ddcfc0890cd736d097046e0",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        51034,
+        51036,
+        51037,
+        51040
+      ]
+    },
+    {
+      "groupId": "d707d1e7a5c282aebd2d929374961f8762d9e6c482ffe016d3cb39c7f66a4f53",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        52740,
+        52746
+      ]
+    },
+    {
+      "groupId": "cb1b168638a8cff0b27c581bd97fe3e99bfbdcfa687092a2bfde559815b9c31b",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        109053
+      ]
+    },
+    {
+      "groupId": "1066497a852a83a819b52583e3e9eec22757f616ce536a2b92cc7501c2da6803",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        27977,
+        27978
+      ]
+    },
+    {
+      "groupId": "e31967823561b25c205bb20b8757623c25644c93c6cd511aff12c97cdd901e10",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        109064
+      ]
+    },
+    {
+      "groupId": "3510a18b2b6c6fc3e55258d43d2575b6828af337646d53e7d3969513127ff1bf",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        41830,
+        41831,
+        41834,
+        41836
+      ]
+    },
+    {
+      "groupId": "2b86225707cd8dd459005da6805cca8ca8762c47ece41fef64cc61d90eb1e509",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        5722,
+        5739
+      ]
+    },
+    {
+      "groupId": "28e3f7200433e9646dd5708f498339563647984fea52cceef5a0ed6831ccb6da",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        5289,
+        5291
+      ]
+    },
+    {
+      "groupId": "ff896f2167733ccdee866adb44b5bfdf8ccb25a8e9bbc6f9ff2fcb77f14b0c6c",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        66394
+      ]
+    },
+    {
+      "groupId": "67a7c2a5648519fc04081ce328aefda12ef0cc31cb1fa575bb9a5edd1d2a0728",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        115990
+      ]
+    },
+    {
+      "groupId": "f190d926e641d2319abc36a8d648e1d44077c117b39ebe6cea7c7b133944ba89",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        13794,
+        13799
+      ]
+    },
+    {
+      "groupId": "53150bf4f62d5d41bc3355ae28792f44107b52356d3a2240cf4b922b33e51ac0",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        48532
+      ]
+    },
+    {
+      "groupId": "0550e5799ecb3d5d92b2ef878f8a9fd582ea3bcf6ff27829bdee8f1f6d87166d",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        103746,
+        103753,
+        103774
+      ]
+    },
+    {
+      "groupId": "6fb40d02f346a8b7dfb9dad47df991d8689a8d0a2d934acf52948d9381871d91",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        107393,
+        107402
+      ]
+    },
+    {
+      "groupId": "c89128b20cffbbb7fb62fb9f67a21f8bc4383c2350376d447002e77f0e03a313",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        3936
+      ]
+    },
+    {
+      "groupId": "83be6dfa5f363ba921e41f9e108d9d21ace018dd33c1bd7ff3ecc19c0ceaf31c",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        64377
+      ]
+    },
+    {
+      "groupId": "9e09bb9ff74d2138a0aa8ced47750b1affcaa5930214952fd06e7d657cbd4487",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        18975
+      ]
+    },
+    {
+      "groupId": "387182f7b5aa5857d7f9693d3835131568f064c0d5f91055b89df291f8526f3f",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        3885
+      ]
+    },
+    {
+      "groupId": "3465eb9bdc6d0ed9ac0649d4cb38ab80e6d4e0b31fc20f9dd4fcd9cddb52fd3a",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        68131
+      ]
+    },
+    {
+      "groupId": "986209462e8858f7542a34651cda6dfd29fa4b884a2268f8014f84cf450518af",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        12838
+      ]
+    },
+    {
+      "groupId": "98e61e6157faee27e8872b9f8bbd347c2abf4327b9851caf845834bff27d5d99",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        109885,
+        109950
+      ]
+    },
+    {
+      "groupId": "197e24e0cc16818fc33754526b348caf090039ee304f9c437101aa2db7cfa6f3",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        105765,
+        105766
+      ]
+    },
+    {
+      "groupId": "8921d4d4aa17e87dc5cf8c5357163c3c9ae0ab46bf19478b94374c945b85b2a3",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        3130
+      ]
+    },
+    {
+      "groupId": "8210fe4ba68c7d3021881656e582db55fcc4394371f94cd3b3fe1bc3851bd516",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        90169,
+        90170,
+        90177
+      ]
+    },
+    {
+      "groupId": "181a2583b424e6eb12c632a21029f64011c686525377d9825d4cb2dfa72f6683",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        118068,
+        118073,
+        118103
+      ]
+    },
+    {
+      "groupId": "d107feb748c354f88ff2f109d6edb25e41eb2f403210a56b228c61d4e52372fd",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        103427
+      ]
+    },
+    {
+      "groupId": "9cd81fbe929fcc447b66971b27afda6da48c39f3355dd40caf08fc131a6f5bac",
+      "category": "REFERENCE_PARTIAL_NEGATIVE",
+      "sourceOrdinals": [
+        10719,
+        10743
+      ]
+    },
+    {
+      "groupId": "eeebf323b0548c9db2c09ebf156d28860b98be2020e52e7100c9c08361463c62",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        73087
+      ]
+    },
+    {
+      "groupId": "9f5aa60163b50fb9bce7917ccc7ac14e09f144d3ad80373efcd09aaa8c42b9eb",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        18368
+      ]
+    },
+    {
+      "groupId": "c9042592bc0ca638b82079a68eecd8e1a57d9c6d7f149ba1b9065d1e2d3a9b63",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        96492
+      ]
+    },
+    {
+      "groupId": "203d70f2fcd6de072a199a3b23ed8099628a2fe60a40dfe37a3a9814bdc7e8d9",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        63025
+      ]
+    },
+    {
+      "groupId": "f75614dc88402a08b19ede4e0ccfd4798c2bc5d755dcf7f7edb536fceb9acaf9",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        13135,
+        13139
+      ]
+    },
+    {
+      "groupId": "730cb21ffc415341aa7293008aba3011dc6fb2f048f29399f04be415ed766d24",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        99508
+      ]
+    },
+    {
+      "groupId": "522a82035b870ac4c8359977cc49da50c1463f63f1c09a97a4e41f84b9420966",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        114144
+      ]
+    },
+    {
+      "groupId": "1cac770efdffbf9582eddeea7287b883958357c8b5e1fb3c708069401b9a3f1c",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        118411
+      ]
+    },
+    {
+      "groupId": "31ccb1d1648cb18ac0861ce40ac4ad5b221788dd5f1db6240156fdface7c5054",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        34198
+      ]
+    },
+    {
+      "groupId": "6ee13fcd1cf7bcb19c438c3ee5f79b40df03af9a793195c839116f9cc13d5d4c",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        86503,
+        86506
+      ]
+    },
+    {
+      "groupId": "196ddc4e2536d5121f5def320371c3243b6177f7d70ca9cf4a4e7b63cea7a564",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        45052,
+        45053,
+        45054
+      ]
+    },
+    {
+      "groupId": "10204d35d21769566661f599658b366102ee0773fa93bc08d67c9970c7e1dbb3",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        117759
+      ]
+    },
+    {
+      "groupId": "b81b1c3405324088e4b9e9e88502b35a4b2c3e8decfc0a42744b1eea9113fe40",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        114376
+      ]
+    },
+    {
+      "groupId": "1cc81977c146d82079f5067e435f76cc04bb0ac00cce3e79c5d211ed9d388e21",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        48620
+      ]
+    },
+    {
+      "groupId": "2cd7783fe6b25d18043844bbe5c3198c8dd0cf6aca60da1ea5d1d7449ccf81dd",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        86457
+      ]
+    },
+    {
+      "groupId": "4423f47c266ab110028fd4cf1b2da4c99d766d5f2a6ea8cd240849ba8d3294c0",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        69655,
+        69656,
+        69668,
+        69669
+      ]
+    },
+    {
+      "groupId": "0a0d879ef6866a597c622553739e8fd45b16d39a6895f7d6463a77cf45bb6f7e",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        38967,
+        38973,
+        38989,
+        38996
+      ]
+    },
+    {
+      "groupId": "bbed4e24279feee8dc395e4fb6245b4c805c1b5c4546a47403e81056a132a880",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        47095
+      ]
+    },
+    {
+      "groupId": "56b4df8b544aa9f2bff5de1c2215cf9346ce87b69ee4a32440b7ada461fe93a0",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        98665
+      ]
+    },
+    {
+      "groupId": "bb6e7555434b0afa7a122e84b7b26d8aed0544b191e4af2d5fcbe3b8d7a61f6f",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        34280
+      ]
+    },
+    {
+      "groupId": "05e0b3d53ed08283604949fa52aa322db21240408cfaa5dde0cb367078522c9f",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        107453
+      ]
+    },
+    {
+      "groupId": "b346985784dbea692ab7fa7cb79ad4182aeb37e4fdaf52fe08927a1546b715a1",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        27572,
+        27577
+      ]
+    },
+    {
+      "groupId": "89e0abfbed299cd763c67fc9ad97f04c3ca58b1df530c902e99336c74bef2b0b",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        42488,
+        42501
+      ]
+    },
+    {
+      "groupId": "b942850aa410d2fcc3a691b572ef1e7d953fd3c881c77ce79aa12a6c356354b0",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        49472
+      ]
+    },
+    {
+      "groupId": "8d5aaf6756731baca894d5d2b4627b5af3e02179d5caa1f8706b5dee812db647",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        65528,
+        65529,
+        65530,
+        65532
+      ]
+    },
+    {
+      "groupId": "93905c46e5f459eebdfd990ec063060c98917da752891480e40ee32987dd70da",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        25516
+      ]
+    },
+    {
+      "groupId": "fbfb3cf5e8cf5ca2d729072f1256d84865c0e22bd6dae1cb486ea0ebbdb3518b",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        28075
+      ]
+    },
+    {
+      "groupId": "b9e07ad6c44b9ead82c2f79cacd5d6d538e1a1af3cf4200692784358df06a53f",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        57236
+      ]
+    },
+    {
+      "groupId": "5077c7007e482696fed9d6f9646018ce402c4a7ef2c58df385f7b5e8dd9dff09",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        85467
+      ]
+    },
+    {
+      "groupId": "95dc2cbf0721393d4f11f582c0a2457942bf6f8c4aeb7937c0d2429a15ddcf61",
+      "category": "COMPARISON",
+      "sourceOrdinals": [
+        101950
+      ]
+    },
+    {
+      "groupId": "70abbb931c17c9521d4bf4129f5644aa87d9085a4b2a1b897cfde440e5c2e2cc",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        70938
+      ]
+    },
+    {
+      "groupId": "6601f18600c9baac9d0c13d8d30fb2b464cff0f25d0f6bad805629721c8675a2",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        73560,
+        73561
+      ]
+    },
+    {
+      "groupId": "24c5aa58feee187e67876686f1aa86f97b5611d752199ee5d90f59ae9445b6ad",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        117552,
+        117554
+      ]
+    },
+    {
+      "groupId": "ecb1dc3ba8bcaafff64473cab41056fe8b949b666c2a43ea732985c37710dee3",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        31589,
+        31590
+      ]
+    },
+    {
+      "groupId": "026d3a8ce45ab04056fd856fb4779e8e31e61796713b9ca3839b13e5bf76c97a",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        28927,
+        28928
+      ]
+    },
+    {
+      "groupId": "a6b861dc9b087a407e70aca6afd7d8ea3ebb02a02db07758f886c5fb6bacbc69",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        96567
+      ]
+    },
+    {
+      "groupId": "9a629b530240006a759042f94b4a81df4bace6a44abc8acc0b2a55de3285f237",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        28452,
+        28453
+      ]
+    },
+    {
+      "groupId": "c2695118c941e50430d660b82c1d6b346d43592a706f500378ebfcf6a34abb59",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        14426,
+        14427
+      ]
+    },
+    {
+      "groupId": "a336ed9b27c367146a2e826e413939fc37acb36f3b6ff47178e52f53e4046205",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        4194,
+        4195
+      ]
+    },
+    {
+      "groupId": "73be405aaeeaf9e3ef887e3fcddba71746f32562d4a66507ce3918c18499d099",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        77413,
+        77414,
+        77415,
+        77416
+      ]
+    },
+    {
+      "groupId": "697a1b66eb0856b63dd78585bcc6acf2f856139740d0366a831ba4e7d732ef4f",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        59345,
+        59346,
+        59347,
+        59348,
+        59349
+      ]
+    },
+    {
+      "groupId": "e6ba739f7f156307f904ce68376fbc3b164291dbb26f761299612755a8eb1429",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        63426,
+        63431
+      ]
+    },
+    {
+      "groupId": "132805afe1d35eb02eba053146058aa6a2daee8ccc59c7a1e8f6506fa4286032",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        110080,
+        110083
+      ]
+    },
+    {
+      "groupId": "a2aaababdce065f4b391401540f951be7130a4ed3c824d1bc5d66f2db2a35368",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        58714,
+        58715
+      ]
+    },
+    {
+      "groupId": "92b4119e7168c081da2a7b486590f3570a3be99b498b02a88c4e62ac4e087236",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        36061,
+        36063
+      ]
+    },
+    {
+      "groupId": "7f27b78deffb32038eabb5dc7589f1234ed22f957bf88a5f2dbde11fa945a2ed",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        56187,
+        56188,
+        56189,
+        56190
+      ]
+    },
+    {
+      "groupId": "c887f5ccd7bd90fe758356af0da7d51f16ef184cb747cfd4b6547b37124fcb52",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        111449,
+        111450
+      ]
+    },
+    {
+      "groupId": "03f052eb03852f6690d5cfbaae947c68f235301c346e67b8316f58257f16905b",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        83073,
+        83074
+      ]
+    },
+    {
+      "groupId": "a8a672fa136cc5448dd76e433d6ae17acb1348d4f2143b19e049ab2bbda8ce9e",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        32565,
+        32566
+      ]
+    },
+    {
+      "groupId": "330f582d94f6b16801dcdc6bffb9634459006f772e155434f87f501e13449db8",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        31209,
+        31210,
+        31211,
+        31212
+      ]
+    },
+    {
+      "groupId": "61e2749dad85a20ed8466176079be12d623a143009124ccfe3f313cbb63a9c67",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        4019,
+        4020
+      ]
+    },
+    {
+      "groupId": "184fc709386a2b7789cd78a906e3131be0dc241445856182f74cacbdc7ae0fa4",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        93165,
+        93166
+      ]
+    },
+    {
+      "groupId": "6bb94761c392f6bfbaf15d9a7a448b8c7dea7b884f5921ea6c684d018dc32166",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        40815,
+        40816
+      ]
+    },
+    {
+      "groupId": "e44d49e46d91be65de0dc36e991e4d16a609ae9ef01f023e1617bcd6dc8be7ae",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        24929,
+        24935
+      ]
+    },
+    {
+      "groupId": "2b3b6328c5612ccf53f2b7696df69e1021e931fd967b987d6aba9c7365622c6e",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        30811,
+        30812
+      ]
+    },
+    {
+      "groupId": "74d4b395b3bad5fec09a2d0a6c52d3e29bca925ea4cff02ba578d768ba1e69ff",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        20173,
+        20178
+      ]
+    },
+    {
+      "groupId": "bd5d77862cf22153c67a8d479b3a564a59cc333f10c25a5ac6bd15af80af7ad7",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        119590,
+        119591
+      ]
+    },
+    {
+      "groupId": "e2599cdf96c85a7fc16978913183735dba226135f53f0a246ea98bfd3a4061a7",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        110035,
+        110036
+      ]
+    },
+    {
+      "groupId": "4d76fdf2cce049e30277e351295c585198bc08d67ba5bab481603043a70f85a5",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        51101,
+        51102
+      ]
+    },
+    {
+      "groupId": "8dec3ede4cd6ae6f111b894d0fdc7d08ff74482f9b20fab28cfcad1185f3feb4",
+      "category": "INFLECTION",
+      "sourceOrdinals": [
+        81801,
+        81802
+      ]
+    },
+    {
+      "groupId": "48f77058441219724990503b78bb403112518bc3b58aec13ba1f87098994787e",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        94695
+      ]
+    },
+    {
+      "groupId": "6c26dde0e0fc138ece59ddd7c9b6606f59028d000b0f30c143f487afb62c11a2",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        39270
+      ]
+    },
+    {
+      "groupId": "215f4eb640dd5be0e8da7c4f116129022560a88dc21c2e3d07a66ea8302b9dd9",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        76339
+      ]
+    },
+    {
+      "groupId": "8e8d23d761f36e5cdbd62338c55b6a469d0f965384a2db4b7116c4173c2acaaa",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        110148,
+        110149
+      ]
+    },
+    {
+      "groupId": "ff583d78eef4e4d193796063ec018a93720f8d479b355f8492ff14b3fd985819",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        52004,
+        52005,
+        52006
+      ]
+    },
+    {
+      "groupId": "2f9a884d3b859ee2dfe5143ee3ca2852576b49e82c037498715b38423c6dbab6",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        4616
+      ]
+    },
+    {
+      "groupId": "6fede955ff6b438e3c8515993c7c7991b14e21329fc4fe485cc2f578231b37ab",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        92653
+      ]
+    },
+    {
+      "groupId": "6605257c6604c23e7243c0022d4ff50608c5014229ba168ceb90f30f82ee6035",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        69992
+      ]
+    },
+    {
+      "groupId": "5187e8ca46b55cb342c45bc8cfeafbc886badb214e8db9576dfc5e8d55f29d97",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        109557
+      ]
+    },
+    {
+      "groupId": "6655579884e9a4516631bb32c126d2e8be5a5372c5e3fdb558cc097673e8b5e7",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        70553
+      ]
+    },
+    {
+      "groupId": "2e6af4ba8d17f30ff5fd39b16e1ca832f0ef5de1dbeec99c9037e27e63377923",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        92594
+      ]
+    },
+    {
+      "groupId": "985359ab2ae933ae91c51af3400f813a046b946e23fb07ea85623361de176915",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        95313
+      ]
+    },
+    {
+      "groupId": "93cea2a8f2f3dd5d5a692bce9376a9ac33be98b3fa068284a5b73a957ac4d991",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        80820
+      ]
+    },
+    {
+      "groupId": "a6e4c86d7ac28c406f8ea8d9f6fd3c840fe264cf1c263a55ed232126cdfb92b8",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        56823
+      ]
+    },
+    {
+      "groupId": "7014efd527ad64e464f92649d209e7ea1b28c59375a7b53883e5398338f7d12a",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        46212
+      ]
+    },
+    {
+      "groupId": "b188a37affd1a0dd390ac7329438c157a10b805866cd2e97dab5a7ca446771ba",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        97365
+      ]
+    },
+    {
+      "groupId": "6e259e0c25af5b49b8fe15b02309c7d865757b2ec4259f8019139150612a81c6",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        67726
+      ]
+    },
+    {
+      "groupId": "5a7dc9f36e87de6bca5b4727ce41a11d71dbcf903cd8e13991d9adc3290208f4",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        19726
+      ]
+    },
+    {
+      "groupId": "5bb9e25bbd8712bac6d7bb63e15a58ae0d689c8e164a6310f08c723acf1ea46b",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        93211
+      ]
+    },
+    {
+      "groupId": "7c778305ce92a72a329cd925162a80e8ba4d1abda852f91252f679dcb36672d6",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        82367
+      ]
+    },
+    {
+      "groupId": "77e4562cb65471f4a446eea80a6eab34e8de123b168d1a4a3c371d62a6e17023",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        67117
+      ]
+    },
+    {
+      "groupId": "38575a33b57fad3683ebd78055fb04fe67233f89cb7688d3f0f2377192dd9eda",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        117162
+      ]
+    },
+    {
+      "groupId": "ad48afb192c5b84532b6f242f28ad5b550ffb59bd49c27f9959787724d51a3c9",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        101395
+      ]
+    },
+    {
+      "groupId": "7bd0e2beb52aa24c7f1b9132260909cb03ba664892af7483e1a595eeb9e078e8",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        23240,
+        23241
+      ]
+    },
+    {
+      "groupId": "bc312d1c53f4de32f7c5a19a265e6bd1ee4cd77e5d72e38c0c0194bf7929abd5",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        71084
+      ]
+    },
+    {
+      "groupId": "05e6b53a168aee4c12a8c742d17a4499ac55614045b8ebb7fa0356f18999578e",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        80618
+      ]
+    },
+    {
+      "groupId": "6c0d6a93b106df6c9ad4c569eab787e2a12a49094dafae74fb0fe15866768432",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        30059
+      ]
+    },
+    {
+      "groupId": "3003818b5ccbd97b8c0d3991267b106c58588daa6860c27caf1f9fac2601fd03",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        4754
+      ]
+    },
+    {
+      "groupId": "e539d01517ebfa3e395b5ea11b161e6f7ae2eadb3a527ea1b9468e690b1a052c",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        42483
+      ]
+    },
+    {
+      "groupId": "4e1d83a086a96df0c804f363d0f0a372ba8ea41a1a0e7f12cd4f33030ce922b1",
+      "category": "FORM_COMPARISON_CONTROL",
+      "sourceOrdinals": [
+        15652
+      ]
+    }
+  ],
+  "counts": {
+    "BOUNDARY_ROLE": 30,
+    "REFERENCE_PARTIAL_NEGATIVE": 30,
+    "COMPARISON": 30,
+    "INFLECTION": 30,
+    "FORM_COMPARISON_CONTROL": 30
+  },
+  "limitations": "Classification from existing metadata only; actual rare relation subtypes must be reviewed and shortages stated."
+}

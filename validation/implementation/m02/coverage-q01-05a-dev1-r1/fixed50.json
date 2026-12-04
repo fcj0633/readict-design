@@ -1,0 +1,26 @@
+{
+  "original-dev1": {
+    "total": 50,
+    "statusCounts": {
+      "FOUND": 42,
+      "AMBIGUOUS": 7,
+      "NOT_FOUND": 1
+    }
+  },
+  "r1-complete": {
+    "total": 50,
+    "statusCounts": {
+      "FOUND": 40,
+      "AMBIGUOUS": 9,
+      "NOT_FOUND": 1
+    }
+  },
+  "r1-partial": {
+    "total": 50,
+    "statusCounts": {
+      "FOUND": 40,
+      "AMBIGUOUS": 9,
+      "NOT_FOUND": 1
+    }
+  }
+}

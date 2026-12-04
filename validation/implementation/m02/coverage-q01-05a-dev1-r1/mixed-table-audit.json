@@ -1,0 +1,365 @@
+{
+  "affectedAttempts": 10,
+  "records": [
+    {
+      "decisionId": "ce5737f0ae2a0b3891a77041fbf01c4442fe294025702a3c373b284433693aa1",
+      "sourceOrdinal": 59116,
+      "sourceRecordHash": "271af55e33961306aeee1e6201c75a93dff174cecd3cf0bf6ec7207cb99f5c4f",
+      "sourceRange": {
+        "startOffset": 523,
+        "endOffset": 1567,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "knifes",
+      "targetLiteral": "knife",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s59116:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "knives"
+          ]
+        }
+      ],
+      "accepted": [
+        "s59116:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s59116:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "c2770fc41f7c46a2f0ddd01b0b1fe95b53583a6bb348264cca11bb719da073a2"
+        }
+      ]
+    },
+    {
+      "decisionId": "92415f09c7ad0caa70ff66ee78aefb04d2058fc335adf58f41624148d8c1b9dc",
+      "sourceOrdinal": 59117,
+      "sourceRecordHash": "8be26238541002adc68fcddcdc4f341e10473b5119e00ce4dff8009096e2f224",
+      "sourceRange": {
+        "startOffset": 523,
+        "endOffset": 1567,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "knifes",
+      "targetLiteral": "knife",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s59117:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "knives"
+          ]
+        }
+      ],
+      "accepted": [
+        "s59117:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s59117:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "ea26220d8ec32d605226ae495601403f3f6c21e0ce3aa19cd5b1bb1a0cb6952e"
+        }
+      ]
+    },
+    {
+      "decisionId": "a3dec100edcd1337b8db35fab298d26b7af5b3fd98c3dccd715df315614e5d8e",
+      "sourceOrdinal": 59126,
+      "sourceRecordHash": "8be26238541002adc68fcddcdc4f341e10473b5119e00ce4dff8009096e2f224",
+      "sourceRange": {
+        "startOffset": 523,
+        "endOffset": 1567,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "knifes",
+      "targetLiteral": "knife",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s59126:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "knives"
+          ]
+        }
+      ],
+      "accepted": [
+        "s59126:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s59126:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "2fea915bfada63639389f016dd2e2fe317be422146f4be0c607d4fbad559f28a"
+        }
+      ]
+    },
+    {
+      "decisionId": "ee09544ee950a0c311e28ed52e257b73a0ef0d0e02cc40f6b78d38a6bcaf696b",
+      "sourceOrdinal": 62384,
+      "sourceRecordHash": "79a5f24c3f93d2ba875a6ada4a726ca6a92577caced1cb9976008bf5c5c64d23",
+      "sourceRange": {
+        "startOffset": 522,
+        "endOffset": 1565,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "loafs",
+      "targetLiteral": "loaf",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s62384:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "loaves"
+          ]
+        }
+      ],
+      "accepted": [
+        "s62384:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s62384:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "6f894fe6fab1717aad96a9ed56705567e544d6ba512b0af5b8ac37d3089530e1"
+        }
+      ]
+    },
+    {
+      "decisionId": "e275c5450a1fe39b85ac3a381c6a78e66731728d15dd3b997e2ebef570be5f29",
+      "sourceOrdinal": 62385,
+      "sourceRecordHash": "9424c9a25c2fadbea383b81181775bced3f51a386afadfe75e804d57e877dd20",
+      "sourceRange": {
+        "startOffset": 522,
+        "endOffset": 1565,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "loafs",
+      "targetLiteral": "loaf",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s62385:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "loaves"
+          ]
+        }
+      ],
+      "accepted": [
+        "s62385:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s62385:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "d57a2ae7ea480a64da8476ed9675e65ef5b6935018f5a4ed7fb14455aa86dd14"
+        }
+      ]
+    },
+    {
+      "decisionId": "706fa9bc6c329c86e1e9e0019b6876a42630e8188f66a1bdbac95e0b7d88df88",
+      "sourceOrdinal": 62387,
+      "sourceRecordHash": "9424c9a25c2fadbea383b81181775bced3f51a386afadfe75e804d57e877dd20",
+      "sourceRange": {
+        "startOffset": 522,
+        "endOffset": 1565,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "loafs",
+      "targetLiteral": "loaf",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s62387:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "loaves"
+          ]
+        }
+      ],
+      "accepted": [
+        "s62387:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s62387:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "f39e50104b4b5ca9bffe2260707fa717f66f93b7217594c98657d962659efc42"
+        }
+      ]
+    },
+    {
+      "decisionId": "3e29e6def0dbab1bed45d328387d3f36e404cbc74fbad9fcfd44b8d9be3cfe06",
+      "sourceOrdinal": 62388,
+      "sourceRecordHash": "9424c9a25c2fadbea383b81181775bced3f51a386afadfe75e804d57e877dd20",
+      "sourceRange": {
+        "startOffset": 522,
+        "endOffset": 1565,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "loafs",
+      "targetLiteral": "loaf",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s62388:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "loaves"
+          ]
+        }
+      ],
+      "accepted": [
+        "s62388:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s62388:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p1"
+          ],
+          "claimId": "0b6513203fee57d6aa28de19b387357659eb88c3739f86436b931de241798e63"
+        }
+      ]
+    },
+    {
+      "decisionId": "0fbed9d7ff96c1805fea610309570c94f58f49f1ee0624f94609f35f27f21648",
+      "sourceOrdinal": 64466,
+      "sourceRecordHash": "3628cfbe914c27a12c4fc2ed1afd3ceb81d1583ef90959665640ade46788ca21",
+      "sourceRange": {
+        "startOffset": 520,
+        "endOffset": 1559,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "mans",
+      "targetLiteral": "man",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s64466:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "men"
+          ]
+        }
+      ],
+      "accepted": [
+        "s64466:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s64466:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p7"
+          ],
+          "claimId": "16d2d754207dae71b8d925fd6ea0bf69a6a6226c5e746f6ae7c4c60c998a91d3"
+        }
+      ]
+    },
+    {
+      "decisionId": "497ea1d23de2274cdd66e1f3b00a97a06895c6bccc2a92edb80d13af1516e235",
+      "sourceOrdinal": 64692,
+      "sourceRecordHash": "28ee5b29b5fd3e8be463b1aaa5286d7054ce9ed1d01236343825767acf18b017",
+      "sourceRange": {
+        "startOffset": 520,
+        "endOffset": 1559,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "mans",
+      "targetLiteral": "man",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s64692:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "men"
+          ]
+        }
+      ],
+      "accepted": [
+        "s64692:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s64692:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p7"
+          ],
+          "claimId": "c29698e9916c8985c7e49669a572c55bfd0e4291300d1f7106655b8c3225cf88"
+        }
+      ]
+    },
+    {
+      "decisionId": "e512157388138a8ee4fa1f15ae7ee1c1504d9b704190f481f78e9512df96f1e6",
+      "sourceOrdinal": 64720,
+      "sourceRecordHash": "28ee5b29b5fd3e8be463b1aaa5286d7054ce9ed1d01236343825767acf18b017",
+      "sourceRange": {
+        "startOffset": 520,
+        "endOffset": 1559,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "surfaceKey": "mans",
+      "targetLiteral": "man",
+      "featureRejections": [
+        {
+          "targetComponentKey": "s64720:r0:c0",
+          "feature": "PLURAL",
+          "reason": "R1_MIXED_TABLE_IRREGULAR_PLURAL_REQUIRES_DIRECT_PROOF",
+          "alternateListedForms": [
+            "men"
+          ]
+        }
+      ],
+      "accepted": [
+        "s64720:r0:c0"
+      ],
+      "scopeDecisions": [
+        {
+          "targetComponentKey": "s64720:r0:c0",
+          "feature": "THIRD_PERSON",
+          "senseKeys": [
+            "p7"
+          ],
+          "claimId": "31f0680776724fe014582930a8c3764c2f167b6be664ed5bbd0f55b42e5df0bb"
+        }
+      ]
+    }
+  ],
+  "review": "ALL_AFFECTED_TARGET_TYPES_AGENT_REVIEWED;SOURCE_NAMED_ALTERNATE_PLURAL_BLOCKS_SUFFIX_SCOPE;NO_WORD_RULE",
+  "partialAffectedAttempts": 10,
+  "partialTargetTypes": [
+    "knife",
+    "loaf",
+    "man"
+  ],
+  "uniqueSemanticTypes": 3,
+  "independentUnexposedGroups": 0,
+  "holdoutScopeChanges": 0
+}

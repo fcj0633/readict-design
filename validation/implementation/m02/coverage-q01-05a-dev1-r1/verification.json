@@ -1,0 +1,14 @@
+{
+  "tests": 378,
+  "passed": 378,
+  "failed": 0,
+  "testLogSha256": "c76e0d709e93dfe076afe02d710ce3f64a8d46a0309f0a8d43ef726e63548cb4",
+  "completeDeterminism": true,
+  "partialDeterminism": true,
+  "scopeMembershipValidatedByNodeForEveryGeneratedRow": true,
+  "knownOrdinalValueConflict": "Ordinal value conflict in demoted-v7; unknown ORD excluded globally, source coordinates in lifecycle and regression records; no word-specific rule.",
+  "partialProjectionSourceFailsPreserved": true,
+  "formalPackagesGenerated": 0,
+  "databaseConnections": 0,
+  "nextDevelopmentStagesExecuted": []
+}

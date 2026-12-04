@@ -1,0 +1,22 @@
+[
+  {
+    "corpusId": "candidate-1",
+    "sourceSha256": "81bc079841a38e91a02a7776d04786a2fc311cfd300064e9fc533ce7c54cf7b4",
+    "matchesFrozen": true
+  },
+  {
+    "corpusId": "candidate-2",
+    "sourceSha256": "163acf8336a4b01048bf360b3bdac7420a7b96148a857dd9871295512ce42316",
+    "matchesFrozen": true
+  },
+  {
+    "corpusId": "candidate-3",
+    "sourceSha256": "7dac9b37d5316c84f41b4bd8598c2eaed2aae06fb5bf05d4986bad281fdaeb8c",
+    "matchesFrozen": true
+  },
+  {
+    "corpusId": "candidate-4",
+    "sourceSha256": "ea91abacde2b41ee0469bb1787265f3e1b88bfef03decbe47a7fa9e1168531b5",
+    "matchesFrozen": true
+  }
+]

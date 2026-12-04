@@ -1,0 +1,147 @@
+[
+  {
+    "mode": "r4",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "e01",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "e02",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "combined",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "e03",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "edges.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "resolution-index.jsonl": true,
+      "mapping/aliases.jsonl": true,
+      "mapping/decisions.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "combined-e03",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "edges.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "resolution-index.jsonl": true,
+      "mapping/aliases.jsonl": true,
+      "mapping/decisions.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  },
+  {
+    "mode": "dev1",
+    "diagnoseExitCode": 3,
+    "mappingExitCode": 0,
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "edges.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "resolution-index.jsonl": true,
+      "mapping/aliases.jsonl": true,
+      "mapping/decisions.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/rejected.json": true,
+      "mapping/complete.json": true
+    },
+    "passed": true
+  }
+]

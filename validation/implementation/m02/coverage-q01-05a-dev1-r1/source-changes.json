@@ -1,0 +1,6362 @@
+[
+  {
+    "sourceOrdinal": 423,
+    "indexKey": "AC",
+    "sourceRecordHash": "1ecef8552601401aebfededc81e92c362a7cf005073516ccbcb88a4d15a58ff0",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 1139,
+    "indexKey": "ADD",
+    "sourceRecordHash": "64ff482f8196c0b019979e94a1228fdd95c6dd9df3e8440a4b2fa723d6cb3abd",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 1225,
+    "indexKey": "ADHD",
+    "sourceRecordHash": "e6f8d52bd1eada9a14254cc3a0b23aaa18d99b181826852aea0fc4f76cc59578",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 2167,
+    "indexKey": "AI",
+    "sourceRecordHash": "0faa3b1b8e79d7df8741704c52fdd9de7fb3b989ee34c643fb39342b9a122d3e",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 2182,
+    "indexKey": "AIDS",
+    "sourceRecordHash": "b93840782aa99660004b39eab988942b554b7eacc0bf8373dc6bd9b33b208b34",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 2810,
+    "indexKey": "all-in-one",
+    "sourceRecordHash": "888f5dfa94ea86a48d9ce4a779d7102928a911ef69eb51626bbf79fa87cf7d39",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 3138,
+    "indexKey": "am",
+    "sourceRecordHash": "a1a5a45a47e065099d6dc1ca27be39076e8060740494dc1406e1df45ac84e7bf",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 3392,
+    "indexKey": "AMM",
+    "sourceRecordHash": "69628feff9a277f81dd0d3fb01c51e52e4940b4e369ad1e1719a2fd4d760c47d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 3885,
+    "indexKey": "ane",
+    "sourceRecordHash": "aefb5aff0d4fa4a79d695f902881b9009c0e1c2638ad874c89f9840793be5d07",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 4682,
+    "indexKey": "anyways",
+    "sourceRecordHash": "478b36e7d274a60b651f8a909af062be333feca38ed3e55aad575e69823aa54e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 4728,
+    "indexKey": "APB",
+    "sourceRecordHash": "a4edc1a3a566b78eefcde08bb76759538c7be6247543068ddb6504c766897396",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 4729,
+    "indexKey": "apbs",
+    "sourceRecordHash": "2e61f977f862270636b298558f3e2578eb39c6191e96874b45d99b0955476ae9",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 5441,
+    "indexKey": "are",
+    "sourceRecordHash": "f6ba0c35b836ef0efe5ed8c2b8da40af9660bb7be00e56832a3bf73b75dcfdd1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 5647,
+    "indexKey": "arose",
+    "sourceRecordHash": "30c9f518609c8757506e34c6bacda50144de317eb0f47a98cd0f9faa022bc37c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 5880,
+    "indexKey": "as",
+    "sourceRecordHash": "23dc7d5cb502dd1194ed39ba45d42547489112aa74d2f29def112250ac4bc712",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 6389,
+    "indexKey": "ate",
+    "sourceRecordHash": "8e6ab15bfce799f1a56d9bfd52322d625ebf845f4d0456041a244fe82aca0d28",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 6396,
+    "indexKey": "ates",
+    "sourceRecordHash": "2a40104bb6b4110c445698c30faa02a20345bcee2463605a8a57faca25a3732e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 7211,
+    "indexKey": "awoke",
+    "sourceRecordHash": "a2189e801a45807ec40bf4af04a8674fceca11fe6608d3c26d43cddc92fa9932",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 7212,
+    "indexKey": "awoken",
+    "sourceRecordHash": "aff6a9d2f6cb6958ace7c95d0f59df1c51322789be94d149b8136c7f73f83738",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 7228,
+    "indexKey": "axes",
+    "sourceRecordHash": "d0ec4ded9235a846b00e5c8f2bcd9fe51f09a41e07fafad394449245dd48a0cd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 7329,
+    "indexKey": "BA",
+    "sourceRecordHash": "1ad5da74b1544f970705d36afea2a8d0e9a4886f7b96b592cd4e26c40e53a75b",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 8628,
+    "indexKey": "bases",
+    "sourceRecordHash": "936acfa03ea2b27fc7b17daa55fa4f9bacb807c022d88919e415b66e77019928",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 8968,
+    "indexKey": "BBQ",
+    "sourceRecordHash": "0a0922519535564cf1e87fe6caeff766a6356bbd39e8a921d8566420736e811b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9129,
+    "indexKey": "beaten",
+    "sourceRecordHash": "682c4d468676748c0d982221643b1a3063eec68c81c7fc782a359a68e821e2a0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9190,
+    "indexKey": "became",
+    "sourceRecordHash": "cc7365456c60d320fb9e939fc53dc6fc5859d30054fd7f0d95237d1f9d859290",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9328,
+    "indexKey": "been",
+    "sourceRecordHash": "3a99927a21498aff990677a1c87d162bd7c12082d7991e2bf5787883f922c84c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9395,
+    "indexKey": "began",
+    "sourceRecordHash": "766cdc01408d55ee8ff1c6a87c60a99c3760b849a1643d602314e576e48c616d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9446,
+    "indexKey": "begun",
+    "sourceRecordHash": "f5656b3dce157572f953165b896855ecc347ade5e1e6efbcd3f7bdcf42e99229",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 9740,
+    "indexKey": "bent",
+    "sourceRecordHash": "96f972bc689d8609ef16bba2287b89779a94e704ab94519b62f120c240b993b5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 10111,
+    "indexKey": "bicarb",
+    "sourceRecordHash": "552d56a46b4477cedd0d6fe5bdb6e058ca7be1e00ce1d28fad7d1ecd9d856502",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 10831,
+    "indexKey": "bitten",
+    "sourceRecordHash": "2cc3b52f0189bd5a2a582cf6c020f14aba8a92fb2f657982a758a608d299a02b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 11203,
+    "indexKey": "bldg",
+    "sourceRecordHash": "9b53a2737766c5f9ded992a05ccea7e9d0441819a0ed22f5ef34774f16277c28",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 11204,
+    "indexKey": "bldgs",
+    "sourceRecordHash": "3d0d92c51a6600126cd4a219f9e84b9d5b205bbbe64fa8e70e6f1e77ae896766",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 11342,
+    "indexKey": "blinking",
+    "sourceRecordHash": "b8377714e8d84002e82db2a3d4d6c54e2f3970198242f2f8563121fbc9b15c4d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 11753,
+    "indexKey": "Blvd",
+    "sourceRecordHash": "5505cc489e2b4ef50cd99223745de672501f4f5329630406f309334b731fcb9f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 11758,
+    "indexKey": "BMI",
+    "sourceRecordHash": "445605e1428314a2dfa7c32185c4650abd9f2cf5bece75d08c4c4e4e4cd25b8b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 12685,
+    "indexKey": "bought",
+    "sourceRecordHash": "b7966f0b8ba55a326fd51c77bf10b68aaeebc59339d99c7791bc5abad96c1459",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 12908,
+    "indexKey": "Bq",
+    "sourceRecordHash": "f73bc80aa79d5bcd174bd6b55c5008e515142a00868151ffe4eac3ea22009ca1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 13802,
+    "indexKey": "brought",
+    "sourceRecordHash": "66d71a4dc3097997b67b7cbbb8f7ce4510acb0a1974e19c415b23f7d51fdbdcd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 13951,
+    "indexKey": "BS",
+    "sourceRecordHash": "1314e4929d4d059ff1b3efe5ec18a30a15a5df33e8809b23b08a690ea5c05615",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 14193,
+    "indexKey": "built",
+    "sourceRecordHash": "e70c1d85b4afb6c2a9357494903500324f45dc9d84f2f1190853fee7fe2435c2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 14571,
+    "indexKey": "burnt",
+    "sourceRecordHash": "1302915e77fcf11aff9952411d4c95bd2213bd96f1eba86914e697264670550c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 14873,
+    "indexKey": "buyout",
+    "sourceRecordHash": "8f61cf4bfb8c1570cc7f56c5bdb2d37c6d4b8f1af544594e737cf21d97145d13",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [],
+    "newCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 14971,
+    "indexKey": "Bé",
+    "sourceRecordHash": "4670606ba34d9a921f9ae6a1c574d32b4b0c16165531139dcbabdc2c19d5d685",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 15521,
+    "indexKey": "came",
+    "sourceRecordHash": "d1c2d58821a9580dbc3016cd9889950301d2f62b2f9de1755691be7da766b479",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 15590,
+    "indexKey": "camper",
+    "sourceRecordHash": "9f41ffc34aebf67344d111c215420a90eb61dbe69e1aeadc91e4918935000652",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 15591,
+    "indexKey": "campers",
+    "sourceRecordHash": "bf4a657ca082f02a98d4527034618eb614c884066c2146e566e7a068c03ed23c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 17622,
+    "indexKey": "CEO",
+    "sourceRecordHash": "6d4fedac4b4d9af7e74f5bdf0d6dbe38745044247a8070413de6011491ec5d8c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 17815,
+    "indexKey": "CFS",
+    "sourceRecordHash": "fe79e6431f8e1db7ddb2d8a40ad9d221d3109ede1b43ad52e46c40bc37ab864e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 19234,
+    "indexKey": "chose",
+    "sourceRecordHash": "11638a1c06a72f0839cdcbb8c6055f0e94e5fec4bf7b01d9bbdfd17d289f23cc",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 19235,
+    "indexKey": "chosen",
+    "sourceRecordHash": "18699dbb44ca0a73679608b8b165f23567bcc86a45f255a59461fb97271afb78",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 19436,
+    "indexKey": "chuffing",
+    "sourceRecordHash": "3fc5f03d66553194b213ca3d3a2152d4a9060af631cef2bec298c49b48e1b553",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 19893,
+    "indexKey": "cl",
+    "sourceRecordHash": "9d8dc0feb3d3e56fd177bcfece871b8fa9b0ab54b0126458ddd5b79d7ae7155e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 20630,
+    "indexKey": "clung",
+    "sourceRecordHash": "138157b5d6d84a458d3ba275ae7daa06c206b9416277f96ac7f440b5a0798d12",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 22005,
+    "indexKey": "comp",
+    "sourceRecordHash": "63d938869d1e595a01e90426e7ab14cadbc913bffda11f215725a2e8ba125e11",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 22073,
+    "indexKey": "comped",
+    "sourceRecordHash": "cb6fd4d581cd37548cbb3f40d5a6204762c16f0cbe7c2375b9a3deb6da5c37c3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 22124,
+    "indexKey": "comping",
+    "sourceRecordHash": "cb6fd4d581cd37548cbb3f40d5a6204762c16f0cbe7c2375b9a3deb6da5c37c3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 22295,
+    "indexKey": "comps",
+    "sourceRecordHash": "cb6fd4d581cd37548cbb3f40d5a6204762c16f0cbe7c2375b9a3deb6da5c37c3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 24956,
+    "indexKey": "CPA",
+    "sourceRecordHash": "92a2d65cdbe8817b5c69c428a6aebb41abb86799866172d6caae4ebe24b5ca86",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 25369,
+    "indexKey": "crept",
+    "sourceRecordHash": "0c5b4da5e554f83f058c626aa8e9d7b0ee1ece043da65afa69dd721ff5506afd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 26683,
+    "indexKey": "cwt",
+    "sourceRecordHash": "f8568ee118769690cabaf7a2b08b2bd5469e1b1cbaa6ac3ba49816d4c46efe3d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27013,
+    "indexKey": "dal",
+    "sourceRecordHash": "4268c9f29cdf4e9cf112cc1cd5b99597086690810c09dbd9c8a1ee3ba406ba43",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27042,
+    "indexKey": "dam",
+    "sourceRecordHash": "8b258f8db2bdcae791eed8992f5f37527eefcd20167449de2066231c32e47fad",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27064,
+    "indexKey": "dammed",
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27065,
+    "indexKey": "damming",
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27098,
+    "indexKey": "dams",
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27282,
+    "indexKey": "DAT",
+    "sourceRecordHash": "4df0db0cf229fdb99072ae4adb9084866d1d3805e61065d663e46a596cc17e27",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27445,
+    "indexKey": "DC",
+    "sourceRecordHash": "574d0cf89fdee62fb6d45417b6775adbc6b4719981912f5bd54b11b32f5b3351",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 27561,
+    "indexKey": "dealt",
+    "sourceRecordHash": "5be3d90dda481307734cce04f4768e6e86dbd0ec184c68dc3c53f56c09206ce5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 29033,
+    "indexKey": "dept",
+    "sourceRecordHash": "f2f9d52d2115942c5e2b3b8ed9e6a8987ea93b9ac8d268927eb7f928abab0b71",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 29041,
+    "indexKey": "depts",
+    "sourceRecordHash": "d51a0703aa5e6d04298bd276c7063a0b8b4d6d009815e3e0e513474b57398fd1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 29957,
+    "indexKey": "did",
+    "sourceRecordHash": "7d87b8d7de0b7abf886ce283b1f396d446596b0d0599c919c76686570c9bca03",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 29978,
+    "indexKey": "die",
+    "sourceRecordHash": "a6f948f37302fce1582a3efbef9105ccd6733f879132ff7424ff95c796156053",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 29983,
+    "indexKey": "died",
+    "sourceRecordHash": "639c21de7c2ce4daa5d5d9d9a95e0f17defcf3fb5d6e7383352309c74f9ebb46",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 31605,
+    "indexKey": "DIY",
+    "sourceRecordHash": "27f792d75f374cf506c72e65adc691008a99fac6993fc3dd377f7d030c5c6454",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 31621,
+    "indexKey": "dl",
+    "sourceRecordHash": "be1d0ae9ae8d4dba8f9be89893df0623ce2b95f730732ddc9610da7b6329d52a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 31661,
+    "indexKey": "DOB",
+    "sourceRecordHash": "bf155cff67089e8b5ebd72cd6911c60194a09ef86c65bd30366726ebe83eb79e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 31759,
+    "indexKey": "does",
+    "sourceRecordHash": "139d872ab3e09675cd38c348393cdb88c82530059a7af7f17bb8f19ae221e403",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 31998,
+    "indexKey": "done",
+    "sourceRecordHash": "6bf29c8a50cbc8102072641ca9172a83d660879bbafdd4a3195b4e23b15c99bb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 32004,
+    "indexKey": "doning",
+    "sourceRecordHash": "95ecd09c69a5ec4381017e7a89c7410068b460dcb1ce3e1b1eab4265f9a07e09",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 32665,
+    "indexKey": "drank",
+    "sourceRecordHash": "63e49e73a094e172cb48ba74c9af21965980aeccaaf29a751242ac671a28188e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 32712,
+    "indexKey": "drawn",
+    "sourceRecordHash": "5eb1133eddd9e5e592ac92e02fd2c3ddfb8b2310a3927e6a2da5c659728da86a",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 32898,
+    "indexKey": "driven",
+    "sourceRecordHash": "e65ea661bc8b950b092703cf9650d02ae936348e7b68494a4bf9f1c0580d1166",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33012,
+    "indexKey": "drove",
+    "sourceRecordHash": "81bebae7082eabdf6781a03afc58bd5e0fb402df47bc3366db8d78b49f0636fc",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33078,
+    "indexKey": "drunk",
+    "sourceRecordHash": "52ecc6831967920392ef917210540dc518e035c56ef118a77a939b77e2254200",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33084,
+    "indexKey": "drunks",
+    "sourceRecordHash": "c292aa291e8706ee23e73a3f0bb1faab3401d6d16e3876a5b96afc6741538da8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33153,
+    "indexKey": "DTP",
+    "sourceRecordHash": "4fd07c653ad1b1259c51dcaba52828369223fb8d44d80829d4d4e05422f921a1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33254,
+    "indexKey": "dug",
+    "sourceRecordHash": "eef1046858bb75b5d9f56a9716e0625e91e1aa676ce3298c88979a535cee09be",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33315,
+    "indexKey": "dum-dum",
+    "sourceRecordHash": "65154007884d031c1e5fa02874075ad29496724b5c2b2cfcc9e509ca1dba006c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33557,
+    "indexKey": "DVT",
+    "sourceRecordHash": "de6770272c3685e97ab9ac153d10ce858866d16fe5f1c219ff7754bf9f26cb15",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33590,
+    "indexKey": "dwelt",
+    "sourceRecordHash": "cc8c0d2408ceb5fe1abb9a2740bfe87f275e862b007c305d98b172a7cf156355",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33619,
+    "indexKey": "dying",
+    "sourceRecordHash": "8d0acbda619cfa913870bf90ccb933d5be0206f7318d19b0757f1f979956fdf6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33758,
+    "indexKey": "earlier",
+    "sourceRecordHash": "a82b8c3a5f02c8f49cfe0310e06a70808f5e6bec0d392432677274dd51c074eb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33759,
+    "indexKey": "earliest",
+    "sourceRecordHash": "37137430d0fb20e5349e0bf553a81e27d67362fac2d16eac79c2cf890b7b9fb7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 33965,
+    "indexKey": "e-book",
+    "sourceRecordHash": "3bb490285f573354af1548cc1f9ead3c0ad195e784fec7ff9739c405fd510a72",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34013,
+    "indexKey": "ECG",
+    "sourceRecordHash": "04a09592a47588a4923ea548960defb13254b21a7cae18ddd2ea25f58a15cf7c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34014,
+    "indexKey": "ecgs",
+    "sourceRecordHash": "60ce596299dc8bc2100ea2ce7f7704e871a8cdc5704ddb1b1991dcc9d9ff0597",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34279,
+    "indexKey": "e'er",
+    "sourceRecordHash": "7d23efc2d4476ce6196afaf62bc8043d10162d7981cf269429ad69e6b71c8513",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34437,
+    "indexKey": "eight",
+    "sourceRecordHash": "c9fc2e8651915de8c1d92335bd662e5fd4118f923456570051c7ce6c2cb7a95b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34439,
+    "indexKey": "eighteen",
+    "sourceRecordHash": "06f75fce7491aebd86c21c2666678f24e23600cfb4dc3a6bdde73fbb31fd73eb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34448,
+    "indexKey": "eights",
+    "sourceRecordHash": "f9912374fb5e9720343974344b8992253761f259b11f22798b20e263966c3527",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34485,
+    "indexKey": "EKG",
+    "sourceRecordHash": "0e7cb9ea8b3c7f878e8f192cea62ceb4a1cc899865d053c5378b25776e012b4b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34486,
+    "indexKey": "ekgs",
+    "sourceRecordHash": "3e82afd0f8103c276215a8446348c3fdfa178bdaaaa6c3314bac9ac546272fc1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34835,
+    "indexKey": "eleven",
+    "sourceRecordHash": "fbae88e2e1450ccc66dfe7948df18549c7912e56088f163b49281a567802e950",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 34837,
+    "indexKey": "elevens",
+    "sourceRecordHash": "7ae856ebd6049e67141562f5e333173f73bac087c69e458c24045eb7248eb683",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 36775,
+    "indexKey": "ESP",
+    "sourceRecordHash": "49cbba478809a8e08cf1f17c9542980e75ca15383af6ce30a8218931d1785b4f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 36940,
+    "indexKey": "ethanol",
+    "sourceRecordHash": "c6d1c514c70b8e209ed18a4b0e92b54999be128bd692f7b9f38ac1da8495ab97",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 37028,
+    "indexKey": "EU",
+    "sourceRecordHash": "0ea76dce4d9ef48c3a4d5df43d368594e08cccb7bd6fc3e2dae154c5bd7a7857",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 37281,
+    "indexKey": "ever",
+    "sourceRecordHash": "2ba6c928839a3e2543953e1a9c44c57c2bb715f6007116a992da55acfbb2552b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 37564,
+    "indexKey": "exec",
+    "sourceRecordHash": "0c1f2e66e89166e7254fe36f76ccd03c2f18d78ed574255939f9a9687f1f9e82",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 37567,
+    "indexKey": "execs",
+    "sourceRecordHash": "285fbff449c3e26c5c6f4381d16efdcb2067887ae924f4d66f706f3a69891470",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 37774,
+    "indexKey": "exp",
+    "sourceRecordHash": "0df102e68d06bd6d506fd46d4f52add22467a10a2dacfec37a44a3338dd2690a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 38635,
+    "indexKey": "fallen",
+    "sourceRecordHash": "708759aacaf1593bc9975026cd41a6961bf73b575735eeaa2dc47fb55d09399f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39173,
+    "indexKey": "FDA",
+    "sourceRecordHash": "815a4bcb8109164bf493dd9ca006e7187911271a411f0278be3b422d03da890e",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39247,
+    "indexKey": "feckin",
+    "sourceRecordHash": "2c3fcd86c3f04027ba241bcbddc0a38d3eaec6dc48d459eab86e16aee1ca5f46",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39248,
+    "indexKey": "fecking",
+    "sourceRecordHash": "104f81cccc15703886f054d8f77a52dfc48af3f4dad66e3505e1c642515823b3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39255,
+    "indexKey": "fed",
+    "sourceRecordHash": "0297ed9425d8fad88302bf19dcfb947b1bc4b760a0f99400c16e2a9320b3eb5e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39346,
+    "indexKey": "fell",
+    "sourceRecordHash": "6ed1a6a239ccdac01e7c819e915f41ccb50648c8cb145dd10edf2740e843e816",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39351,
+    "indexKey": "felled",
+    "sourceRecordHash": "69988aca49ef185d2f776f715ffbb7752dc84cbea0d73a0d81616e0505071136",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39353,
+    "indexKey": "felling",
+    "sourceRecordHash": "69988aca49ef185d2f776f715ffbb7752dc84cbea0d73a0d81616e0505071136",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39365,
+    "indexKey": "fells",
+    "sourceRecordHash": "69988aca49ef185d2f776f715ffbb7752dc84cbea0d73a0d81616e0505071136",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39378,
+    "indexKey": "felt",
+    "sourceRecordHash": "603b964b7079b84d1963bff6f8b553f355e3e7e33d02a371794f6acfe1520bc8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39851,
+    "indexKey": "fifteen",
+    "sourceRecordHash": "0af18d3f452fa8526eefe778693ff9318f5711bcdb89e3cb1c3bd4ab7e31e1df",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 39852,
+    "indexKey": "fifteens",
+    "sourceRecordHash": "e3c0218a827627f033ff9c092c00cac9eed685add81210bdb08f0c92433e6874",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 40505,
+    "indexKey": "five",
+    "sourceRecordHash": "244d16ef511158c37e967caaeedeafa5589f3ce16c4a869e34984f380751a975",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 40581,
+    "indexKey": "flack",
+    "sourceRecordHash": "1298cb2fe5d700207d207620dbb6094b8f3f240524a82ff4d83115f62ac7ee55",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 40870,
+    "indexKey": "fled",
+    "sourceRecordHash": "54bdcbfbd2136bb82769d455a85641ae7c5dfba4c7112aa9caa107b3d49f11e6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 41010,
+    "indexKey": "flipping",
+    "sourceRecordHash": "fee20b9c909e6a8d34cf5df8a3642a3a310164e60fdff94e4d643371ae563e64",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 41272,
+    "indexKey": "flung",
+    "sourceRecordHash": "37f1f0f6763678fc3ec0d21f1f1195633c70d5489efd9f584a3f38b7899bd022",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 41864,
+    "indexKey": "foregone",
+    "sourceRecordHash": "2de7ee0e02f941232702557970088e2f9c6e768fb5534924de5d53549f418878",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 41997,
+    "indexKey": "forewent",
+    "sourceRecordHash": "0227ad38290d25841a535242015d4d91e2d276a0337b1f2c786a8d905da84823",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42003,
+    "indexKey": "forex",
+    "sourceRecordHash": "f728b5fe4dc5ec3f87c3ec39b778084468343ed4e4a964cd2b25f77fb2eced59",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42018,
+    "indexKey": "forgave",
+    "sourceRecordHash": "519d851abc70697d01f6b7d8a6b526b96ff5b3b94758b4cff205a72ca8887498",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42039,
+    "indexKey": "forgot",
+    "sourceRecordHash": "75f63dea8841b5f85393934772d7bf4f7d51b24d842ab7553f455e171d485d55",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42040,
+    "indexKey": "forgotten",
+    "sourceRecordHash": "60779a25e9e496aad2bcf484606132abd422dfb20d396e0075ab81fe5f2eecc9",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42252,
+    "indexKey": "fought",
+    "sourceRecordHash": "ab69812b6064f98b02ec42e0615ebe1052a61f3c25f38fdc8be70ece96278e09",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42300,
+    "indexKey": "four",
+    "sourceRecordHash": "5f1a45b67a0dc42f3aaa3c217de7769f0f91cbdee80b643daa8ebb2a77f67949",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42334,
+    "indexKey": "fours",
+    "sourceRecordHash": "109451f63c8d3d023da1e395c2a1450e6088fa7c7c55641f0202a2e07ca4d2c2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42340,
+    "indexKey": "fourteen",
+    "sourceRecordHash": "e2d6b482137bf7f7295c931724d314a7cf5c35cfc26bc21be70715b443eeef97",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42342,
+    "indexKey": "fourteens",
+    "sourceRecordHash": "61a923dcba23cddfbcfa1f45773ab5e8f70ce31a5c9a8b21b4542137db372f9d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42547,
+    "indexKey": "freaking",
+    "sourceRecordHash": "36f53dd61103308b1d42efbeb29e502d8d1196c37da55138242171c80cd95e74",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42751,
+    "indexKey": "fresher",
+    "sourceRecordHash": "8797ddf34c33d9ac663a1b6e65138367147679642f3859bc577958fdb782bd5f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 42752,
+    "indexKey": "freshers",
+    "sourceRecordHash": "6e37ad7a2649e2b98575766f2c5346e05d01180d7fcb1aa9fa7933a083d66814",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 43037,
+    "indexKey": "froze",
+    "sourceRecordHash": "c31c153f407669cbcb909eb2e1d9c8aa428f0721e30e2624ffb96d550dbbdb39",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 44336,
+    "indexKey": "gave",
+    "sourceRecordHash": "837fe56c01b65bf0264f871aef94c9613c65c934d5309a84c1e39e62b18d84b4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 44438,
+    "indexKey": "geese",
+    "sourceRecordHash": "96fcc0b425894cd1e23cd33f080da057078eaeeecae423659ececb7dfcb08b43",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 44538,
+    "indexKey": "genera",
+    "sourceRecordHash": "cafd8d404e9c50fb5c0367330c7f0903cded1505239d114fb300caf16c0b295e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 44668,
+    "indexKey": "gent",
+    "sourceRecordHash": "54ab8ac7f95e707c91efcfaa08eb17ecdc6d1726798d1ffe3aee5d536688a8af",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45239,
+    "indexKey": "given",
+    "sourceRecordHash": "ef27ab66a11a9fb4ff7c949db872e1bcb35296473a74c823237736aa50dced65",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45666,
+    "indexKey": "gm",
+    "sourceRecordHash": "92348e003f75dcb42d7cb5877a0b0a3b7e4205ed40f1463bc7b80b044f139ead",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45667,
+    "indexKey": "GM",
+    "sourceRecordHash": "d98d61b1d1ab97cd281fd7086c067f7294a6f520b11aa0cddc692b710fd2e1c0",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45675,
+    "indexKey": "gms",
+    "sourceRecordHash": "2c8ec9d9abdf694d58c97bdfcfd545286f884f6b2b572a76c48b2bc47692194f",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45676,
+    "indexKey": "GMT",
+    "sourceRecordHash": "bc655345e8c98a67caca9a29d91ca4dbfb602f964946ffe2e13d218aa3c7f37f",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45727,
+    "indexKey": "go",
+    "sourceRecordHash": "2dd8d6d59299955b784185dce1b39ecf3afab992888ec2389ba42748a54fd1f1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 45861,
+    "indexKey": "goes",
+    "sourceRecordHash": "098043b8e45e0e07fee93a12d264d6dcb499f6e1e73b7491859aa55c33b06621",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 46036,
+    "indexKey": "gone",
+    "sourceRecordHash": "6ef4b8c5334c06b8d75ab94f38dc68b88b8b40728838f61f20b3b3a99b4c155b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 46312,
+    "indexKey": "GPA",
+    "sourceRecordHash": "36f236b1c86a1b21f3e9b525f5445524f75b6055b319c9a7d0ad9a786179c3ce",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 46317,
+    "indexKey": "GPS",
+    "sourceRecordHash": "640737af8ef84e5cbe435ccf812c4aea5f397f6dd9f751f7b26c3773a0dd473e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 46985,
+    "indexKey": "grew",
+    "sourceRecordHash": "e0f19bd4d4eea8dab85483491ccad42a63e6bf9a34ceb1602f163f26e8a9ef1b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 47632,
+    "indexKey": "gumbo",
+    "sourceRecordHash": "9df92ce6fc9ee6a26bb78a8403bcc39fa46b2bd3b28b87a2f0c02d99cf28b841",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 47912,
+    "indexKey": "ha",
+    "sourceRecordHash": "b4e1938e97f2050225bb3a450203e4cae08c50883cabd3892afe3c1c6c2390a2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 47977,
+    "indexKey": "had",
+    "sourceRecordHash": "57927d2ad20e1fd1ca0cc0fbff3aa3a78387120a95081a7fad115929fa520669",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 48424,
+    "indexKey": "halve",
+    "sourceRecordHash": "bb3c2659930356608e4a58000b126d03b84973be2773dd8a4802affb6ccf664c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 48425,
+    "indexKey": "halved",
+    "sourceRecordHash": "a1855cac21f2c217fefedfbcacd3cc42b150b9b204889ec8abdf3fb4860f7dc2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 48427,
+    "indexKey": "halving",
+    "sourceRecordHash": "a1855cac21f2c217fefedfbcacd3cc42b150b9b204889ec8abdf3fb4860f7dc2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 49134,
+    "indexKey": "have",
+    "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 49153,
+    "indexKey": "having",
+    "sourceRecordHash": "80549d4388ca49e6a667ec3efb4c70e915b175f5815163bf1791d734f7e2ab2a",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 49244,
+    "indexKey": "he",
+    "sourceRecordHash": "2b9ee3568bfa89018650d7dbebcee1936e79bd921fbcdb13192dff093ce557c1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50348,
+    "indexKey": "HGH",
+    "sourceRecordHash": "f96f4a93d46131e650662e3af9e4e599b13d8075070a35a10a84dde8b09779ba",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50384,
+    "indexKey": "hid",
+    "sourceRecordHash": "de8cb138cbfb9d26b51ffcb62231eb5b96abbd0ec7ed9a21851268b37aad6772",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50386,
+    "indexKey": "hidden",
+    "sourceRecordHash": "c199bda7783a1bec3c4f25c5a66ae33d2ff0516546dae36c110fe80a06cf239e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50390,
+    "indexKey": "hide",
+    "sourceRecordHash": "eadab35d2c5fb0e71bd4d9b523a0fa9d3d24e306ba93854155d6333e0bb21037",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50399,
+    "indexKey": "hides",
+    "sourceRecordHash": "7ebd87970e926ccc59767a121baefa4cec8b51ba9b5a86894078949ba7c4f8e7",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 50854,
+    "indexKey": "HMO",
+    "sourceRecordHash": "f32f2b80ed0116b2858cc3d8a910e5f209db8435517e642a28f00bb87ee383bb",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 51509,
+    "indexKey": "hooves",
+    "sourceRecordHash": "7d755ad5003d504b9e91bf0f00600b96c9c75b747f8e63cc177bdbe48c74dfb1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52006,
+    "indexKey": "hp",
+    "sourceRecordHash": "984ec434648191709337656c7815cb22aaf94d5b62291cf0ccefe9297ae1e4f5",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52008,
+    "indexKey": "HQ",
+    "sourceRecordHash": "30759507badc48944fb01782d9ca7e9033e43800a07a0e45918c4ae581f127cc",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52009,
+    "indexKey": "hr",
+    "sourceRecordHash": "71d530e94ad987d1c05915c9b4a488d74cd19d35fb46e9dc5cae80367cf23623",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52012,
+    "indexKey": "HRT",
+    "sourceRecordHash": "26ec98de2d534bd82e5b500bcee9d9df539b53dc96dc1afe3ffceb5bdd51c1cd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52232,
+    "indexKey": "hung",
+    "sourceRecordHash": "c50c223cfa423ea3563729a2ba503d8118f7494adb1b712eea3cec0aa65330c2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "R1_RELATION_CROSS_EVIDENCE_MISSING",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 52363,
+    "indexKey": "hwan",
+    "sourceRecordHash": "79508eb8964ead4260e88868d3c81458d13b52865b3a8e6e6a494ed70b8f267e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 53259,
+    "indexKey": "IG",
+    "sourceRecordHash": "25175ddf49739fcc8df900c71bca3a1c89c29898f8269625b0b10804a3b4bc48",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 54437,
+    "indexKey": "indices",
+    "sourceRecordHash": "d914d4727e7ecab9e212c6bcb171b78478633c0393350092e0f9e01a2d1e9332",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 56622,
+    "indexKey": "IRS",
+    "sourceRecordHash": "3cb43c08cd1527c6b0eee956cc6c2447feccdc7307c78d39fa326091356a10e6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 56624,
+    "indexKey": "is",
+    "sourceRecordHash": "06e81c5e7d53ad8a781ea1637087aaa543e6398ce2b8924d71bd9ef4a6453c9f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 56921,
+    "indexKey": "IV",
+    "sourceRecordHash": "050e41c4de2f5dd2b06426fc0caeeccea9448f57b4d8cdd986794faf05564677",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 56939,
+    "indexKey": "ivs",
+    "sourceRecordHash": "51089930324bda1c78c96dc011034194b10b275344d5631d491e16a1f79e319d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 57089,
+    "indexKey": "jai",
+    "sourceRecordHash": "ab72041e3b004cfd283032cdc8fa84cddf4e90903a760b404d5dfbe296f7c1c7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 58659,
+    "indexKey": "kHz",
+    "sourceRecordHash": "b6f50e252f04528c13f4380d279ef995d4c50028b1ce587ca7792e4d16a9eb24",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59011,
+    "indexKey": "KKK",
+    "sourceRecordHash": "af4dfb6013c48f300626e26c6ce622ae3c9b69f68630a129f72fca9dda3056fb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59049,
+    "indexKey": "km",
+    "sourceRecordHash": "66fab851ef5524402c9fd350a27ff5d41d1cded46290f04ec3011629a02bb274",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59052,
+    "indexKey": "kms",
+    "sourceRecordHash": "220f9b7c777b7a478bd7604c5fa30dc501ae01a465b1c396e8e43165739225c1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59155,
+    "indexKey": "knives",
+    "sourceRecordHash": "449717c33ccfd43cce89c1062a820396f658ad2dd8da844476217cac2211a63d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59236,
+    "indexKey": "KO",
+    "sourceRecordHash": "c143c9236d5ea1fc5c4c5a9c374aa705b1978fec957e4a627e662734c903f32b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 59943,
+    "indexKey": "LAN",
+    "sourceRecordHash": "542f5611e6438918d5b50190b85b21af43e7fd2fd3fce3d5090a100315b3dd94",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60340,
+    "indexKey": "later",
+    "sourceRecordHash": "f88c17dec612ed25e7cf0de310c0088f31595f1903611f97e2c5e0820072a8d2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60349,
+    "indexKey": "latest",
+    "sourceRecordHash": "5a539d12afd3b8f9265e9b34a0c5332963eaef8324e7b629485ed06ddd3c4f0c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60613,
+    "indexKey": "lb",
+    "sourceRecordHash": "8123c0ec38618fa6cede92e05f934610f5da5b84019f4571437cb802051d4341",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60616,
+    "indexKey": "lbs",
+    "sourceRecordHash": "00d1302393734610011eaaf8dc9c86fb8332f38a7985cc8eb0f2b823dfa77d28",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60622,
+    "indexKey": "LCD",
+    "sourceRecordHash": "e289354fee6021f8cb45fc1ff0ec003bbc908490b2893fd2ea711ca8d8d51541",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 60814,
+    "indexKey": "leaves",
+    "sourceRecordHash": "623097b4b2622601728b196ced895f4983e199edff1adf76aa3f742a7248ad96",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61051,
+    "indexKey": "lend",
+    "sourceRecordHash": "3a8e85934df4a4cac5da4d538063492f22ab7edbbcf20443dc6730c015895288",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61055,
+    "indexKey": "lending",
+    "sourceRecordHash": "3a8e85934df4a4cac5da4d538063492f22ab7edbbcf20443dc6730c015895288",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61059,
+    "indexKey": "lends",
+    "sourceRecordHash": "e526dbf54a5f7b5173d2f2523ff2167c2d34f4b55d1c1340abad7b6928292c46",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61085,
+    "indexKey": "lent",
+    "sourceRecordHash": "68f62e5616aa19022456b4a4852cd3a02b94aa7278d269129f8713c649a054fc",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61101,
+    "indexKey": "lents",
+    "sourceRecordHash": "9eb59d12b203212b61b9de327433a2771bd14454629d3f5808d5272782db3046",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 61470,
+    "indexKey": "lice",
+    "sourceRecordHash": "83afba625db09d3e825d8c7d863c61c5a5e861ad349771fa6e3a2d36b71ed0e6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 62314,
+    "indexKey": "lives",
+    "sourceRecordHash": "c200755d6c4df4779c4161132247f96d3df57ef13ae71cd163dee6dca2c04598",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 62410,
+    "indexKey": "loaves",
+    "sourceRecordHash": "fc728a39115600ad5058dc23fcf14221ee65227986a02ab7f4c0693442796b07",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 62697,
+    "indexKey": "long",
+    "sourceRecordHash": "40029e34d970c4acd6d333d3f1c02e8f797a89ab94d5d1e87a921b38e403e7d4",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 62718,
+    "indexKey": "longed",
+    "sourceRecordHash": "4afea26e522c429de909c493aa50a60c576409efb8f01cdc7b9a92783ecdc46e",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 62995,
+    "indexKey": "lost",
+    "sourceRecordHash": "987c06a64518a2031bbf3731bf03996cedfdd2e2ec6f15ce6249e53fb1d7917a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 63556,
+    "indexKey": "LW",
+    "sourceRecordHash": "c622d229d7f32150987625b53cccd6c11bb08b3f744daacbba9b0680a4b67a7d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 63683,
+    "indexKey": "MA",
+    "sourceRecordHash": "7fe516bf5e4a8c6ada57c413b9bed9e220b1f057c387de16ce1e0ecc1266b726",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 63841,
+    "indexKey": "made",
+    "sourceRecordHash": "2076e369ba0c3689494b5fdab1bc1804859776cccdd90eb514fc0e6e1148e5cd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 65675,
+    "indexKey": "MBO",
+    "sourceRecordHash": "65426c9f8dcc3fb95dbc35577721c6499601275d37dd5f716bf5ee5765881aa8",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 65852,
+    "indexKey": "media",
+    "sourceRecordHash": "62e3a021f489c926de300c5936ab7cba4779b6513d82e0612ef6ff5b3bfad0e0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 65924,
+    "indexKey": "medium",
+    "sourceRecordHash": "f8720027182b6b16bd9542d3b8d5ff97fc7bc8a139e5d02f01ac2bf5e9c2c4d2",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 66180,
+    "indexKey": "men",
+    "sourceRecordHash": "7d795ccfd5035af69a4fda942f5cbd855e268930a024f78ed3ebf399e9b78fb8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 66537,
+    "indexKey": "met",
+    "sourceRecordHash": "6a5151cdd97384b55a65355e97dc6ed37b358ad8909aed50076c18c0e3ec55bc",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 66849,
+    "indexKey": "MHz",
+    "sourceRecordHash": "b2606a151037183efefa0f9618db4756f008c5d8adda6d70400a99620eed9ffd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 66868,
+    "indexKey": "mice",
+    "sourceRecordHash": "7ec51091c4b09eb70f89ee96ce07a09358014fe7089970e74bfb9c9b4963d637",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 67896,
+    "indexKey": "misled",
+    "sourceRecordHash": "65c007d580ec074cb973d7fd2f476a5ea761faa3c52d74ae8131b1300615988a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 68027,
+    "indexKey": "mistook",
+    "sourceRecordHash": "36cf1b3a3952f7c9678c18d8e985edcb19b424d930bc93ad29009d6463982d52",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 68047,
+    "indexKey": "misunderstand",
+    "sourceRecordHash": "8246b07a21b8de70feb4aaec624f7cfb75ba386b0dea923c18ef7bda771b63b6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 68050,
+    "indexKey": "misunderstands",
+    "sourceRecordHash": "7a30c2fae4755f7bae7a30b982cbe12e89032f5fff0bb759915e798b8a0e09f5",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 68051,
+    "indexKey": "misunderstood",
+    "sourceRecordHash": "3428b58fc1ff972235809930dce7eaa338879af7a50847251f8d912c28ed1c78",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 68408,
+    "indexKey": "mol",
+    "sourceRecordHash": "e0f80927b4bd0e8651d87022236dd8c771cf16e65fe3675c7286bdbb9f979be8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 69580,
+    "indexKey": "MS",
+    "sourceRecordHash": "f17076bfaeaa4a7698fcb9f532a7ce20b27d8b896e2e32c4fbf94824d95bd51c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 69588,
+    "indexKey": "MSG",
+    "sourceRecordHash": "c256f92d4f5469d980c864708dbd5571b3b230ee5151d3ef3c09e50a22be0024",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 70252,
+    "indexKey": "MW",
+    "sourceRecordHash": "cad240c6bfac3c28a9f0a1ee88e8a473f90e900231dbb8ad29430f9ff260be2b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 70426,
+    "indexKey": "na",
+    "sourceRecordHash": "7de41d448e97f8132b329949a9c1c863ed15d977cc1ce2c11cac6278c1b8968e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 70458,
+    "indexKey": "nae",
+    "sourceRecordHash": "989248628bdcc092118955a7d0ed6e0dd30e9a73545f5759e29e6a36e1ddb90f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 70950,
+    "indexKey": "NE",
+    "sourceRecordHash": "b78a82d55df53f798635ec5a172b1f0c3ae92d3b856d336941e83f20eb557d3c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71681,
+    "indexKey": "NGO",
+    "sourceRecordHash": "2ac7fab8423c1387d195e8e58134dfdba9e24b4af0d1b98f7319a1ba34d7460e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71905,
+    "indexKey": "nine",
+    "sourceRecordHash": "bab20cc1b09c0b027346dc407739edd42864fb5fa8301213031cd5a5565b7b06",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71909,
+    "indexKey": "nines",
+    "sourceRecordHash": "a5e4eae6d9dccf6c3a6e0743e6b4a69ed15042c72dbb370783910d6128f82dd8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71910,
+    "indexKey": "nineteen",
+    "sourceRecordHash": "308b6a96984399f8922ac1990e788c3a9cbc8a27310359c4160fdcc2d6209304",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71911,
+    "indexKey": "nineteens",
+    "sourceRecordHash": "eb81c2d3b7644e512cfa602f54e045b6ffba59dfe04e2bc436b45929d76bddb4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71915,
+    "indexKey": "nineties",
+    "sourceRecordHash": "b685563bcd04fad2bee9e16f21d3a2c66354b0f6afbc6d7e86a980c31ba541a1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71918,
+    "indexKey": "ninety",
+    "sourceRecordHash": "691f27115cc788f06d8ad865c6ab6951dfb7ee8f6ee6f9c76f206cc79e45bfb7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71959,
+    "indexKey": "nite",
+    "sourceRecordHash": "041a63f4382bad754b1fbe3c7ec41d77beaac4bffb8b499de0d37ece91eda229",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 71962,
+    "indexKey": "nites",
+    "sourceRecordHash": "88360db47b433546d5ca1b258ffd9dd419e340d57af286a4b158dd2ebba1cd83",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 72646,
+    "indexKey": "not",
+    "sourceRecordHash": "0688a58fdeaae1ddcfa203b57e7508d5782aa07ec3b86b8ea054d32aaff847a6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 73098,
+    "indexKey": "NW",
+    "sourceRecordHash": "3d975eb0b390317b3ac7ddcc81deac91c88212f94425e4151569e3b38f643e42",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 73477,
+    "indexKey": "OCD",
+    "sourceRecordHash": "93b89530bb51cee5ad1f47965a02ff529eb1a8b9410d2cf2be0a93cba41801e5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 74186,
+    "indexKey": "one",
+    "sourceRecordHash": "eaec86cc45a591d2a7a19479705944b0879262573302f3633d525a941564e809",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 74207,
+    "indexKey": "one's",
+    "sourceRecordHash": "5545ebcf8f6af9188da109a7a730a0a01cf3239372c45aad608bd6fa6b5eb046",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 74208,
+    "indexKey": "ones",
+    "sourceRecordHash": "2e232417ae47d92f077c331cd89871a7d01a24631c912612cbae68e8503b3c36",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 74247,
+    "indexKey": "only",
+    "sourceRecordHash": "fdb1fafbb696f7e18aba8ea42579ccc135a814837ea341ff9c2139dc061688ac",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75190,
+    "indexKey": "OT",
+    "sourceRecordHash": "af252b65fffa4e02d1f563bb6fbbfb90eca0c7c6b30cbc50e5e370d57f5266e7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75192,
+    "indexKey": "OTC",
+    "sourceRecordHash": "d029ec7cbd0d3103de6faf0d789375b320e1a14633111cebbcc1b3b7e4e75e15",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75216,
+    "indexKey": "ots",
+    "sourceRecordHash": "334f0249421750bf25e2191d82a975fae2022e58feeb6bec88a1860dff247e94",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75645,
+    "indexKey": "overcame",
+    "sourceRecordHash": "355b086e96892b99cd662d2629f891dc853b7b949beae9df1d32433c38d1742d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75773,
+    "indexKey": "overhung",
+    "sourceRecordHash": "04137060646e57588a6963b0ef50578222ca06fdba4ef34c91a3ba18591ee7f3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75848,
+    "indexKey": "overran",
+    "sourceRecordHash": "1a963c6c7b44fac75a840792657a6728610e80c7022713672d0501ff6d38b890",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 75978,
+    "indexKey": "overtook",
+    "sourceRecordHash": "d3198de16216ba1867d93a197ecca48cb5625d6339fc4ea6e31ffe1d33e12be3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 76176,
+    "indexKey": "oz",
+    "sourceRecordHash": "6eedbb74a6481875704777bd12e5a97b5e130b071b6d5be698c93018b180673d",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 76207,
+    "indexKey": "PAC",
+    "sourceRecordHash": "169f890e2321e3668f32e235f2b434840c6dc13360a88eafe9c4746a4d24994f",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 76283,
+    "indexKey": "pacs",
+    "sourceRecordHash": "119c85fc31f10adb82961c0fbf9404ac29c7ca6dab30190c0803dbf5deca23ec",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 76381,
+    "indexKey": "paid",
+    "sourceRecordHash": "6661aa512d4a2e27dff98087f2a8a61a8d09600aaa3d494a77c3d390755f8234",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77908,
+    "indexKey": "paw-paw",
+    "sourceRecordHash": "3e6743a4ff822bd7978d12da160bdb2d68a906ba90934e311f26281ff59f93d4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77909,
+    "indexKey": "pawpaw",
+    "sourceRecordHash": "95e79dda92c0f621f99fccfd31bf0b1565a7fcdd29d5fdfe61eadba6a90bed36",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77915,
+    "indexKey": "pay",
+    "sourceRecordHash": "f2637c66a2bdb5121aca43cfb5e7bd9ee4b9427500baf23e8372f69a1b1782f6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77940,
+    "indexKey": "paying",
+    "sourceRecordHash": "2c76429e527455211c5062cbd297366d5d506ccda2d0697b9e3d86390efed412",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77965,
+    "indexKey": "pays",
+    "sourceRecordHash": "2c76429e527455211c5062cbd297366d5d506ccda2d0697b9e3d86390efed412",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77981,
+    "indexKey": "PC",
+    "sourceRecordHash": "0f716078e9cbb0e8b622b11fa38e37db5a03ce5342814c863bf433430db0fe90",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 77995,
+    "indexKey": "PDA",
+    "sourceRecordHash": "271fa71718b150193247a0b6561f5098419ad0c096e62fb6730f3b518f926b6a",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 78005,
+    "indexKey": "PE",
+    "sourceRecordHash": "0ef959763353f085f59f98370df71d97eff4d145af8e51eaa016962c8aa3b426",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 78585,
+    "indexKey": "people",
+    "sourceRecordHash": "b6b969940736701f10b3691e289a70e62b46e009d0b2e75de4d8e57db69dcd89",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 78587,
+    "indexKey": "peopled",
+    "sourceRecordHash": "99c3437c5eadb6edd2343d1ca103acbbbcf98881b069e12128d5d195db8df324",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 78589,
+    "indexKey": "peoples",
+    "sourceRecordHash": "99c3437c5eadb6edd2343d1ca103acbbbcf98881b069e12128d5d195db8df324",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 78597,
+    "indexKey": "peopling",
+    "sourceRecordHash": "99c3437c5eadb6edd2343d1ca103acbbbcf98881b069e12128d5d195db8df324",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 80225,
+    "indexKey": "pie-eyed",
+    "sourceRecordHash": "74d3cfa535ef946689208dd9dcdacc5f331cb049451997aae420ee00668d8a06",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 81598,
+    "indexKey": "PMS",
+    "sourceRecordHash": "88204d89ace2cfd56b33a9a95213057660bac7b445810e9e6600845e9892cbfa",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 82545,
+    "indexKey": "POS",
+    "sourceRecordHash": "26ad37bbd423f319dc954c19b7fe2d0ddc867727709a38d1c1902d80c91316c8",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 82554,
+    "indexKey": "poses",
+    "sourceRecordHash": "af95e137f6dd9ac5b722793b2fb2e1de331e2a105951702b6d543ae03f08145d",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 83058,
+    "indexKey": "PPV",
+    "sourceRecordHash": "3eaff327713dd77d914e8d8ff663c27df0c8f11f1e4f19fd3b22845cc36622b5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 83063,
+    "indexKey": "PR",
+    "sourceRecordHash": "567dd29def04c5f600268d85e131909d4c2aff9d49f8060b4a9e8c1739a136f1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 85291,
+    "indexKey": "pt",
+    "sourceRecordHash": "44239ab78a7234c0ed2966eb5c0903b069b01194bd8f7ea125c58c70023a95fa",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 85294,
+    "indexKey": "PTA",
+    "sourceRecordHash": "3f4030d27acafb571c745a17f6dafcdfcaf91c4d57b98f0993b7f578489bf3d2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 85328,
+    "indexKey": "PTSD",
+    "sourceRecordHash": "5f45496fbf533ad2b84a054eb072d7d41790470ff5325a68d235a00885fdf07b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 86932,
+    "indexKey": "radii",
+    "sourceRecordHash": "67287dc1f4be9e2c1ea8177e47c3182781c27fe48541d8e705cf327a871b66d0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 87669,
+    "indexKey": "RC",
+    "sourceRecordHash": "b0224736eac99beedcfba50fb46c909b7738e97d31d36c7fba2395416e40d239",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 89526,
+    "indexKey": "rep",
+    "sourceRecordHash": "974f0d7b20fe7a3bf79c66c531afc7dab3446216360cea29c6aa98ba6b43975d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 89529,
+    "indexKey": "repaid",
+    "sourceRecordHash": "7f77c97c03982a7a6223156c95dbdfb68d569354ed288408841e4683a9e31778",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 89744,
+    "indexKey": "reps",
+    "sourceRecordHash": "8ea190183829159a33b6e3a528e5ed30ecb8b57f00fec7f380d4a7b126f63e8b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 90413,
+    "indexKey": "Revd",
+    "sourceRecordHash": "b1db22c5863ee6324f63a611e9c3d28d2da4579e239be01de6627cd85856b4ea",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 90899,
+    "indexKey": "ridden",
+    "sourceRecordHash": "59e1d4a2040eab8bc5576c4b3b229af1849f9aecdf40bb937d111ee7c7bc54a7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 91287,
+    "indexKey": "RN",
+    "sourceRecordHash": "8c1c512862f5f05eb0a6f60d9ed5d91b2412232cd32d30a5efb66753cd3872c4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 91800,
+    "indexKey": "ro-ro",
+    "sourceRecordHash": "6ad2b5fc5507774a7d1686742614bd7abe04ec4b454ac6a1b23f5b4e4c53706c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 92138,
+    "indexKey": "RP",
+    "sourceRecordHash": "ec2e1e85e358007cbc56248838bfdc43520d57a57b80f6c10af1f026fd008356",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 92147,
+    "indexKey": "RR",
+    "sourceRecordHash": "4db42c8c6de125224dde4110272ef32654fbc82af6ecdb9e5d852a204da0e032",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 92159,
+    "indexKey": "RSI",
+    "sourceRecordHash": "09f68b762e656fe4dbe1d59c9f20f4c1f1a87fd4fbb691a2940491c6179f5d8a",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 92588,
+    "indexKey": "RV",
+    "sourceRecordHash": "29ecdfa8aa0f74c8a74d12e7fab306a944ef0bca909807fc07abd3a44bbc5a74",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 92750,
+    "indexKey": "SAD",
+    "sourceRecordHash": "0db7b1cb18ad692ea4f26f14195dae2e1a08dfb280605044a25972ac8e8c8135",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 93346,
+    "indexKey": "sang",
+    "sourceRecordHash": "4017184c6e21d1e6f34442a7c7148c598a76fcb56d5b95e8ec71ee9816169544",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 93386,
+    "indexKey": "sank",
+    "sourceRecordHash": "cc8873a30e265f4e970966432dc66d660e189c10e867eb2a87ebfe61b28fd707",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 93565,
+    "indexKey": "sat",
+    "sourceRecordHash": "29c8bd9bc6dc4c71a8f27d54e4c256edf3b24aa0dc60bf232ce1e1c452722b4a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 93766,
+    "indexKey": "sawn",
+    "sourceRecordHash": "4c539b97264b420c999aa901d9bbcbeab869312b07dd7d0708f4920dc337ecb4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 94002,
+    "indexKey": "scarves",
+    "sourceRecordHash": "cbdbbeb78bd7fd73aee69f918c0398d7ab754576227005ddebd53050fbd27fb9",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 94269,
+    "indexKey": "sci-fi",
+    "sourceRecordHash": "d85b4472757ef3121d4533476258e257f2d97b849003b90cf4716052515a3c08",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 94849,
+    "indexKey": "SE",
+    "sourceRecordHash": "c4451143d8fb29b6b5ed6f746f91ebe681f780aed21a5628a5af0a171cc3b8d6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96378,
+    "indexKey": "sewn",
+    "sourceRecordHash": "da561024683fe99cfb9c9a759d163885641ead4c5ff3d6c7eb957c0f0709ba50",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96587,
+    "indexKey": "shall",
+    "sourceRecordHash": "6d70635553cee45227606211ec684a932b50606d2e004dff85d28916abfb3f56",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96595,
+    "indexKey": "shalt",
+    "sourceRecordHash": "ecab39659f92524361463e6fb43a8e3fb404a9adbb49754864c915e4b38988d5",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96730,
+    "indexKey": "shat",
+    "sourceRecordHash": "0d5bc314af367629dfe562a9231eae3bf6a3cbed65158e2dd4845c906f267fed",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96896,
+    "indexKey": "shelve",
+    "sourceRecordHash": "32147dca0f232e0310c31666c4c6dbf274f05e0de8bb4411e7056317089ce87d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 96897,
+    "indexKey": "shelved",
+    "sourceRecordHash": "32405ca408da2fe085979d5d2f1e00049e513b9cc19fa6e8a49e07d83aa3c2cb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97205,
+    "indexKey": "shone",
+    "sourceRecordHash": "25bab43e8cf60f8003db83c6308efda915b28335b507a536ed59452360e76b21",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97215,
+    "indexKey": "shook",
+    "sourceRecordHash": "e41d777d2bc3e4ae1971e96836c55129fc4812a5753aecf2b39ca9838dd13839",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97220,
+    "indexKey": "shoot",
+    "sourceRecordHash": "bacc14ebb35113262deed20fb51e4d6351644cd1bf56a84579e9e6c6fe08c516",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97239,
+    "indexKey": "shoots",
+    "sourceRecordHash": "287c243e77f29cfc95bbe49e5e9701c6edd2bb8ecdc0b4cd6a1063a928bad766",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97287,
+    "indexKey": "shorn",
+    "sourceRecordHash": "8c5d5c257d9ad731b26dd9e3754a8d80ee5cfe57eacccac5e13b80bb88485b4b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97379,
+    "indexKey": "shot",
+    "sourceRecordHash": "6c433935d38efb51dc2f7bd5f6406b73447da4f0c9318062f0871a8e8de54844",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97389,
+    "indexKey": "shots",
+    "sourceRecordHash": "4f3c17608bec28ca4142ab137070e6ec63bd19f51508b66e262dd43115e0a77a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97391,
+    "indexKey": "shotted",
+    "sourceRecordHash": "4f3c17608bec28ca4142ab137070e6ec63bd19f51508b66e262dd43115e0a77a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97393,
+    "indexKey": "shotting",
+    "sourceRecordHash": "4f3c17608bec28ca4142ab137070e6ec63bd19f51508b66e262dd43115e0a77a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97408,
+    "indexKey": "shouldest",
+    "sourceRecordHash": "2cd0c35919046c5c5277684dd2f3750b3bd5b3d1c68e0a8656f495a5ac11f0a3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97410,
+    "indexKey": "shouldst",
+    "sourceRecordHash": "74c2dcd3f1abc263552476641da49721e363c6e57279bdd54527dc979266263e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97472,
+    "indexKey": "shown",
+    "sourceRecordHash": "d4d31a978cc36aacb44bad686893d95aafac567de49374676a39b442f83469ad",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97493,
+    "indexKey": "shrank",
+    "sourceRecordHash": "53de8d3e62c3c71fe279f36f92701a8cd911341cc10d0f7f535f11d2390b9142",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 97556,
+    "indexKey": "shrunk",
+    "sourceRecordHash": "2f846f973ad19ee49594f52b69efb78271cc4254a0cbd6d95e9ae4a5228519a4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 98283,
+    "indexKey": "sink",
+    "sourceRecordHash": "ffbf053e80da797abfd3bcb7020a716a00c7cda892c8cfaf819fa7d94057448a",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 98290,
+    "indexKey": "sinks",
+    "sourceRecordHash": "59a687b8bf98600fdb779a31b163a9d36f0afe050fbb0589e14420e556ef1d99",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 98378,
+    "indexKey": "sitcom",
+    "sourceRecordHash": "8019871fd4be3111538e28eeb9876339c4c9b2d3ef9d3081c0fc213df1da9314",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 98379,
+    "indexKey": "sitcoms",
+    "sourceRecordHash": "b84109b2a6a09e97ac720f4718f17c17a0daac89fb9427d9498e9c92ee6bf4a3",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 99016,
+    "indexKey": "slept",
+    "sourceRecordHash": "92e7035f3fff785aee133623b69efdb1438f431e1cff0d5131e4f0b454124d30",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 99287,
+    "indexKey": "slung",
+    "sourceRecordHash": "fcff6cf18d5fc437d8f0f19942b6bd7af11f12e03f704511b55e997d93f04fcc",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 99882,
+    "indexKey": "snuck",
+    "sourceRecordHash": "762b7f2e6a228ae943dbed8aecf08b135802e1434b405d6d7314c7cd68136e06",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 100284,
+    "indexKey": "sold",
+    "sourceRecordHash": "651e1bbeb549d1fc5d81e236728074143c818b0dc0fb986483af592f6927857e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 100675,
+    "indexKey": "sought",
+    "sourceRecordHash": "85deb7a7929bbdab7a745895e5e2e10480d0d47412e65191a910677c13b357be",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 100875,
+    "indexKey": "sozzled",
+    "sourceRecordHash": "d6429281247d3fad350a257d0ea579c5c783391eadeaf72bc38799bf9e6ef99c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101072,
+    "indexKey": "spat",
+    "sourceRecordHash": "a6485943501ae4c55fe43b8b6e653d7e0217477ac1a196497d7f139b32345928",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101082,
+    "indexKey": "spatted",
+    "sourceRecordHash": "a081e5c8fe55b13c810b8ad6b64bfac2f22f77f0c5c71f2fc9fb3affb897621b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101090,
+    "indexKey": "spatting",
+    "sourceRecordHash": "a081e5c8fe55b13c810b8ad6b64bfac2f22f77f0c5c71f2fc9fb3affb897621b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101272,
+    "indexKey": "sped",
+    "sourceRecordHash": "ae043f6fac078a2bcc3d963b7bdfc8f2a1ee5268000dae5bb01472ae8cb201ee",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101347,
+    "indexKey": "spelt",
+    "sourceRecordHash": "8dcac72ffabce6ceecb6260cb644c915d036c685ac3d026168cb3444f8c419d3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101365,
+    "indexKey": "spent",
+    "sourceRecordHash": "ec6b9c5daeeae89fb8a12c16177ab4d6a5dc20ccc51354a938bb37dcb02378e1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101794,
+    "indexKey": "spoilt",
+    "sourceRecordHash": "ce1a64c3b85fd598305eb7d45ff12cd9a32cd429f6b669afbf0c009eaa7d6975",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101795,
+    "indexKey": "spoke",
+    "sourceRecordHash": "c653a9a96f01965772a2c8d2cc77347d9dea6e57cd9c9ae781b62141da66775f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101796,
+    "indexKey": "spoken",
+    "sourceRecordHash": "29e50cde33a7fc87b599575328f45defb4804544818a1ed682a07430b43958de",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 101968,
+    "indexKey": "sprang",
+    "sourceRecordHash": "cbae618920ee1a4606cedaa0170469c719b8199021e6766d0da2f26b27928e90",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102087,
+    "indexKey": "sprung",
+    "sourceRecordHash": "0d698c1dfc5105dac214b6641d75d69a4828578371ab2bfe6c10099ace65d42b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102107,
+    "indexKey": "spun",
+    "sourceRecordHash": "d640b3edfc076ca4b481a2d217ff1653c9e815aea213f4ad140d58554d28df57",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102317,
+    "indexKey": "Sra",
+    "sourceRecordHash": "763eb00ac1098508aa1e2fd40d681fbdb3f77d1667896dc2a225ff5b7d967826",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102324,
+    "indexKey": "Srta",
+    "sourceRecordHash": "b6f00e1fab0480728d8ba1faa2cff26667ffcad978f462879ccb61058cf6424d",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102325,
+    "indexKey": "SS",
+    "sourceRecordHash": "f718aea33210f5955e2ff45ac06b2012e94121df77f6edbb79421f64816022b0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102641,
+    "indexKey": "stank",
+    "sourceRecordHash": "fe5d59ff0fe6191580d3a7ec6a67c1e06f1aa9f263c5a851f8c792df0bcfaf21",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 102943,
+    "indexKey": "Ste",
+    "sourceRecordHash": "0119261c49c6998274a94e22cc493d9fcd96231b68d4681b643a643e934d8914",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103296,
+    "indexKey": "stick",
+    "sourceRecordHash": "fbc5caea6a3896c76108c516d04824f48b2b7ac16d6922e008942449a8028046",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103309,
+    "indexKey": "sticking",
+    "sourceRecordHash": "c2d542fe0059bc594e63c54a7dd21559e3220cd0c902acd69220bf0198dcd7cb",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103323,
+    "indexKey": "sticks",
+    "sourceRecordHash": "c2d542fe0059bc594e63c54a7dd21559e3220cd0c902acd69220bf0198dcd7cb",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103427,
+    "indexKey": "stinko",
+    "sourceRecordHash": "cdb940eace7536962cd534ec443c412e3266f04f7685a6ca018bfb8f6a30d6f4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103580,
+    "indexKey": "stole",
+    "sourceRecordHash": "40c80717927504133291aa85e759cd0d8b2893d9855c65f757fe358a10893ac0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103581,
+    "indexKey": "stoled",
+    "sourceRecordHash": "8476b49c614242719be7188415a19e743d90ab4a9664836c6cca0127488bf608",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103582,
+    "indexKey": "stolen",
+    "sourceRecordHash": "4f382f578e85f5094b7432aff984de312bf5089fe441def0ecfcabb8fc11608b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 103682,
+    "indexKey": "stood",
+    "sourceRecordHash": "c1342cd17d847051149def0672d98472ffb4b54e96efee4f3d8b1b0631fe34e4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104124,
+    "indexKey": "stricken",
+    "sourceRecordHash": "9d71ffc2f0a8abc9f2e9523151e23687938646aef157ea4d6660fd5af51d6da6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104143,
+    "indexKey": "strike",
+    "sourceRecordHash": "bc01b2c84fd97bac60cf011c9d5de5b60c027cb5aecaf93bd2f1fc7ebd2c87c8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104155,
+    "indexKey": "strikes",
+    "sourceRecordHash": "c86c6f684d7785e3a73327005dd42d5aa7e6f84b5409e2337bccd4201e0fd2d5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "newCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "SOURCE_TEXT_DEFECT",
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104239,
+    "indexKey": "strode",
+    "sourceRecordHash": "e118390d6b9e512b098fa2baf4d5ec6051028fc956d1228a52fcea783f39d873",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104295,
+    "indexKey": "strove",
+    "sourceRecordHash": "be142f4b8d5031d74009c3b9772240fc1f317bec9502019272f5219f28cb0459",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104298,
+    "indexKey": "struck",
+    "sourceRecordHash": "005a362b442c3f6c00c96cb5be1a9b46d3654b019a94230fb81d8a1b976d66c6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104326,
+    "indexKey": "strung",
+    "sourceRecordHash": "fd36f6cd52c17573c36962fa60151a5011f01be063c5dfb93be1a13636d604e9",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104353,
+    "indexKey": "stuck",
+    "sourceRecordHash": "11e43066ec713887460b830ceab1cb71003ce32a06c2d137ee860a637a6e2b18",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104432,
+    "indexKey": "stung",
+    "sourceRecordHash": "eca9cc16d77cf23beeed3bcbc8b6fe58fcae5b75f6307f0256db97f82197b5ef",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 104434,
+    "indexKey": "stunk",
+    "sourceRecordHash": "5bd2927809ecd2dba13fcad03a2ca197d1af4f6c0fecdee6728fd57b91ac55dd",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105321,
+    "indexKey": "sung",
+    "sourceRecordHash": "e894999ad0b89e2eafca3caba3af1d4e7a6c965afcd3d9c8052384d2be899f4b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105329,
+    "indexKey": "sunk",
+    "sourceRecordHash": "3673f750cb64b4c5b10c8faf96f3ac534203690cbc6de7672fb0d02690e65ec7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105617,
+    "indexKey": "suppletion",
+    "sourceRecordHash": "771e81c37f8df70a8e646fd65213f771732ce550a13a2be35b18f4a9e6365d89",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105698,
+    "indexKey": "Supt",
+    "sourceRecordHash": "2dce7739939e188de7835d0a09bb904645c2a0383c1cbdb5de7c752fc98eacc0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105921,
+    "indexKey": "SUV",
+    "sourceRecordHash": "69993db60813cd0e1f78196d1607a823dfa1d8c122b656eea8de36366874e93d",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105922,
+    "indexKey": "suvs",
+    "sourceRecordHash": "f1dcb9d064766265cf3a32fb78aee09fc46a1c06549696646d6c3d086972e488",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105932,
+    "indexKey": "SW",
+    "sourceRecordHash": "7e02c23a56b0cf48ef0ef1f54b5efc0efd47ac57dc4f3fc21499d80dfc81273e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 105978,
+    "indexKey": "swam",
+    "sourceRecordHash": "6dc2a2c7b19d9ccb958adca580317584714e6adb65c0207097c7c4356fca17c4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106056,
+    "indexKey": "swear",
+    "sourceRecordHash": "85b8ad80c4449f558841044f912f2a3f7af87c3d7c9297af8bdee63de987ed8c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106059,
+    "indexKey": "swearing",
+    "sourceRecordHash": "1bdfa5ff2c4f08717a61e840a9d2130efc606ed6f082dfd07f0963c2b92ca141",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106063,
+    "indexKey": "swears",
+    "sourceRecordHash": "1bdfa5ff2c4f08717a61e840a9d2130efc606ed6f082dfd07f0963c2b92ca141",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106189,
+    "indexKey": "swept",
+    "sourceRecordHash": "b5620bcb575bf172cde8cdcdd17cfd490f3147f2395a43d4163714588fe212f0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106337,
+    "indexKey": "swollen",
+    "sourceRecordHash": "cfc7c46688416b2e3ffc927dfc65d47c431e6dff903c8387b1f9b6894ec4f14b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106372,
+    "indexKey": "swore",
+    "sourceRecordHash": "6bc0f5618d6cd1529f23840ee81e565d8d27bc7f66abdd953505d13711063f6a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106373,
+    "indexKey": "sworn",
+    "sourceRecordHash": "7baf12b9fd7c9d63aad3ebf51de8cdbc0f0b8e850c9284475db74f5d5e007796",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106382,
+    "indexKey": "swum",
+    "sourceRecordHash": "8d92e3154c64db03bee5bc6e854cbf2fc45abc205df079d0a19f8325e8fd1588",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106383,
+    "indexKey": "swung",
+    "sourceRecordHash": "966241c1e488ff29baea9b0bd4a345baf5f509ed745d2aed22103442f8dd4c93",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106868,
+    "indexKey": "ta'en",
+    "sourceRecordHash": "ecc96796cd1c735a8c537e2e0de46f86460668586df20dd2eb430e2f808f9bc6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 106990,
+    "indexKey": "taken",
+    "sourceRecordHash": "a3f729b0a99d6e11cd53e35a32977d650a2f870a817d909ed0e70f0485a65230",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107180,
+    "indexKey": "tango",
+    "sourceRecordHash": "21bc9e4f3289b00f3e8a305081323a9407e6397438da9f1309d75f63447548de",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107181,
+    "indexKey": "tangoed",
+    "sourceRecordHash": "f1c9dab4ed4c158ab2b0041b7767525bfe884a19bb000b68b881ba2b3a3ec379",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107182,
+    "indexKey": "tangoing",
+    "sourceRecordHash": "f1c9dab4ed4c158ab2b0041b7767525bfe884a19bb000b68b881ba2b3a3ec379",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107487,
+    "indexKey": "taught",
+    "sourceRecordHash": "62d8731da0fbb41b62466dd5bf8a988d2a74caf1254bb8b8de97ef4d3620f416",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107601,
+    "indexKey": "TB",
+    "sourceRecordHash": "3786baa1b2f200941c6f2aa09a7f56ddee8291a624c6feb16cc79f51e5860fe6",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107829,
+    "indexKey": "teeth",
+    "sourceRecordHash": "5edf227ee819d3edb04a503e041edd251feab672f54009011cbe47f941844dda",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107865,
+    "indexKey": "telecom",
+    "sourceRecordHash": "a2dd308629c81aaef6b1663d2bfc0c4ed91c0ee1e913825c003182040e54b3d5",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 107871,
+    "indexKey": "telecoms",
+    "sourceRecordHash": "aaa43725661b48ef30172701b3dc82dc40d91a39ee3559402d19c030f891c7e1",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 108570,
+    "indexKey": "TGIF",
+    "sourceRecordHash": "1c92bb4718657061b823894118d14b7e963ef94a5df650f70c9b5a3fd87dcab6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 108687,
+    "indexKey": "then",
+    "sourceRecordHash": "cac730c9566068acc5dc07a789c4accb8bf3593c2acd31a2d40a29b129f58702",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109036,
+    "indexKey": "thirteen",
+    "sourceRecordHash": "7d44e88416fad8d15e36db5003dad739da8b688ca02b3f546b841452a9df0615",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109037,
+    "indexKey": "thirteens",
+    "sourceRecordHash": "434a37bc33fa61d9d9d66d51ee3afe42d3547c2f0c3122528763e9cbf4892800",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109122,
+    "indexKey": "thousand",
+    "sourceRecordHash": "c76c34b10dc8ce36a49c346a9a48b6249c355a599747fa4e9b0d09cbe413b1c5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109127,
+    "indexKey": "thousands",
+    "sourceRecordHash": "9f21cbce7d9e80159341116df2dbc1e9096328eef557d8221743a10678fcc593",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109165,
+    "indexKey": "three",
+    "sourceRecordHash": "25cb4263411a82ae762dd0a1d0d3cfcc56c240c38b8cdeb86f9c9fac14297597",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109192,
+    "indexKey": "threes",
+    "sourceRecordHash": "735cb8ea9b83413f8337d750b2d16671fe1fa69980b4fb1e49290bc72c180708",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109214,
+    "indexKey": "threw",
+    "sourceRecordHash": "b0b49c21531ec5b1d39a04673eda23fe60c1cb2296bcb80f6700014a2bd0f0c2",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109297,
+    "indexKey": "thrown",
+    "sourceRecordHash": "63b28d0f7e4daa0bdb42bf721a1137b84e333b005210061b89ca29eedcad16f6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109307,
+    "indexKey": "thru",
+    "sourceRecordHash": "5fef9ce398fc169a9f76f51ba352335be9616bcf1bed8037e889346670cffc78",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 109978,
+    "indexKey": "TM",
+    "sourceRecordHash": "0246ea42598808c1fd13a6b73aeba67be8d579af80e9376c2c2ce5f7e7c5f561",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110153,
+    "indexKey": "told",
+    "sourceRecordHash": "9e5e840f54a1eb0e564d317fa10a566143ceb5e2af77cd7243e755767377ead1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110312,
+    "indexKey": "took",
+    "sourceRecordHash": "985c5bc0d5474d18dd88cd7dc62adb6bc3ed53b97e785d32b39b99ed39b22cff",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110480,
+    "indexKey": "tore",
+    "sourceRecordHash": "1b287e2edc0b5365d4d1b25586355b88ceb5abdafe26f512632dfa8fa6c124b1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110497,
+    "indexKey": "torn",
+    "sourceRecordHash": "c6de897626d29e8816b56fb90098a7b4f3c96a4596e6514c05016d34fd7be352",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110823,
+    "indexKey": "TQM",
+    "sourceRecordHash": "af13ee72c99168b09d7d5f00ae9dd643ac69b40e515f7b1654761ea26933ce7c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110858,
+    "indexKey": "track",
+    "sourceRecordHash": "08f7491be2a9d3b708d9fe3e7c07b054dd5a1b36142e1c2bf51bd76454cd9b10",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110862,
+    "indexKey": "tracked",
+    "sourceRecordHash": "7ae8198447931b9efdbcd86565e6a05454409f120886ac300ff61003f406fc55",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 110881,
+    "indexKey": "tracks",
+    "sourceRecordHash": "7ae8198447931b9efdbcd86565e6a05454409f120886ac300ff61003f406fc55",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112050,
+    "indexKey": "trod",
+    "sourceRecordHash": "238ecb15610180332b60312c5a1e30dd22d4d41efdde2fb982f76c85f54e7e07",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112051,
+    "indexKey": "trodden",
+    "sourceRecordHash": "12ac7574891d935e9f5c02e4f2f5de42fe41cb125282a729c58c2ea19cdeeb63",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112832,
+    "indexKey": "twa",
+    "sourceRecordHash": "3575cdfabf48656b44eca1d6becf3448f1b54ae3e8bd0ab95db4c387682839db",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112834,
+    "indexKey": "twae",
+    "sourceRecordHash": "1a161a14cb08f7f51c840cab67545f0c94bc1bbe91f294dbe48dac5172c3c629",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112835,
+    "indexKey": "twain",
+    "sourceRecordHash": "c1e13498835713de8de7d66f63fe5b02bb4d5bb53482178f3ee644439ecaa267",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ALIAS",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112872,
+    "indexKey": "twelve",
+    "sourceRecordHash": "60070c1e56da1d9d53a7edf2e503da032508fdb4c13144d18035a3d6688f9ad5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112878,
+    "indexKey": "twelves",
+    "sourceRecordHash": "6b53e04b858a8c243947eefe79ef4808894f642c8109f2f08965b27ba0b06ac1",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 112972,
+    "indexKey": "two",
+    "sourceRecordHash": "9d5fce23ab17e46f51e2db2898a57c7fe2114757d0561ed0a3334d5c9464756f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 113872,
+    "indexKey": "understood",
+    "sourceRecordHash": "9377ffbfd1e1222f8084ddd481408575542241bd7fef125574f28fa513beba16",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 113892,
+    "indexKey": "undertook",
+    "sourceRecordHash": "fa64ac8508db3070396353e71e153dce83be715de9522b07f2b16c01da1a8f37",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 113899,
+    "indexKey": "underutilized",
+    "sourceRecordHash": "77db874d6c730c50e99b70870574d3f95f78f9d13190c38a06cd93414d0b5c75",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 113910,
+    "indexKey": "underwent",
+    "sourceRecordHash": "4dad3d6c318b0dc42118802f3a45c7bcf902d50fd645be62b1539af26efffee5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 113934,
+    "indexKey": "undid",
+    "sourceRecordHash": "903d278bd77adf7c51afe80c5c5917b4512f8670a57e64df23d83c0b1933a914",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 114927,
+    "indexKey": "unwound",
+    "sourceRecordHash": "76a26f391066068bc629728202ab7b6dde3f2d2b012abef9362ee3fa74118852",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 114928,
+    "indexKey": "unwounded",
+    "sourceRecordHash": "8a556db917bb6532fef6ef17b518b591c72a7ffb0588cffeaddf9e9c34ebc9a7",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 114992,
+    "indexKey": "upheld",
+    "sourceRecordHash": "aa8f10d314b7648bd27694e8d39140e91ea863ae15df3c484f1fc97c71cee743",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 115347,
+    "indexKey": "ute",
+    "sourceRecordHash": "dcf00dc8e75edec2d199966471458eb5896fce2926a69a1e9bdaa14d0c8636dc",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 115353,
+    "indexKey": "utes",
+    "sourceRecordHash": "eb26b3c4b063cf0b727dab822daefd891c8738527b96ba3ad79f1c1f487e54ac",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 115853,
+    "indexKey": "vb",
+    "sourceRecordHash": "4ecb387b0843da4c7281f7142284e601f6835fb1a132260b7d0f2ed1a46cbc55",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 115860,
+    "indexKey": "VD",
+    "sourceRecordHash": "5100784bc7dc08065f7a51587497fcc7c434b07b3b9b3510637334999c50cbbd",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 116319,
+    "indexKey": "vet",
+    "sourceRecordHash": "2d0ad51762c5567926e39715caa53af6b1ef489c8d8747cd3f0780d1604d09f4",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 116339,
+    "indexKey": "vets",
+    "sourceRecordHash": "8e87bce2cdd232f5186ef8d1e0134a67c6721cf6445a707d98c9f1bd11e2c370",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 116340,
+    "indexKey": "vetted",
+    "sourceRecordHash": "8e87bce2cdd232f5186ef8d1e0134a67c6721cf6445a707d98c9f1bd11e2c370",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 116341,
+    "indexKey": "vetting",
+    "sourceRecordHash": "2d0ad51762c5567926e39715caa53af6b1ef489c8d8747cd3f0780d1604d09f4",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 117279,
+    "indexKey": "vying",
+    "sourceRecordHash": "77d165c162fc3f8b155ef91d9e3d7e85a2551ab1707ccdf2fc6ca0ee267d8276",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 117615,
+    "indexKey": "WAP",
+    "sourceRecordHash": "1b8be385b0f01e52d5977e10fb96efd6c7c0274ab6edb9ef1bc9cebeb2395813",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 117762,
+    "indexKey": "was",
+    "sourceRecordHash": "d8e546255ba776fb726f738eb43612becc6ac55d5d12a22ed8d1cf664e621fef",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 118652,
+    "indexKey": "went",
+    "sourceRecordHash": "b40a205acd51873601b58c6f581137d5d7d6c9f130afdc5c20be655e8b6d0091",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 118655,
+    "indexKey": "wept",
+    "sourceRecordHash": "9ae572e2896f4561879095c11d3e8dff8f1bb654a6ab349701b888b6cd8ce1d6",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 118657,
+    "indexKey": "were",
+    "sourceRecordHash": "6292a9eeba44e3e6a8097cc233a67ae505ae50735946699ac71d284fdec7411e",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119865,
+    "indexKey": "withdrawn",
+    "sourceRecordHash": "b65a7bfc09bf827949a48ffef0497edbc597d38d5fb7a247ccff0d3cb5bbf01a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119867,
+    "indexKey": "withdrew",
+    "sourceRecordHash": "108c92aa422595d760c89fdc02955cf2d72177de0e55b924fa54705e34b7fd35",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119913,
+    "indexKey": "wives",
+    "sourceRecordHash": "6ed332bf6e3f4b500342151bf8f7bc7c50d605a6684d6fe64756d55615d5fb6b",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119920,
+    "indexKey": "wk",
+    "sourceRecordHash": "323ea313944e22f3aca6f808ae1d33368c921f6362c560f36119a8e5477211e8",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119923,
+    "indexKey": "wks",
+    "sourceRecordHash": "1f8163ca244cb3471cdbe30c7712b0d452ed08b8ca299403de185c551cb12bdf",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119927,
+    "indexKey": "WMD",
+    "sourceRecordHash": "65343db498f0d844a2d8f4e27f7810892c29ed15b9b34e5b7abec31652880b8a",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119957,
+    "indexKey": "woke",
+    "sourceRecordHash": "8835635971f76d4ccd639866560540ce5e09034175302934f7124dfcac31ccf3",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119958,
+    "indexKey": "woken",
+    "sourceRecordHash": "5afb284293694c7444200539369645b3405dc7314c9243172dbed7f7528de148",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 119959,
+    "indexKey": "woking",
+    "sourceRecordHash": "d643a5ad97cba631c741ef2ae82605ea4bb92ae5b3357cafa1aec4f65aa6987f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING",
+      "INFLECTION_TARGET_QUARANTINED"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120007,
+    "indexKey": "women",
+    "sourceRecordHash": "67a6b489ee5e5428c1e654f34fcfb00e399e0c5af66602c2d651aded4ba95eb4",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120022,
+    "indexKey": "won",
+    "sourceRecordHash": "7acef24dd0ff9639f0af906317868ea1e8fb00d1c7f4bc9ed76b13c106d5e3db",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120037,
+    "indexKey": "wonned",
+    "sourceRecordHash": "05356e8f427a44c24e2b270466da8b3496fe0c0e2cb8257016ea9959bc61e935",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120038,
+    "indexKey": "wonning",
+    "sourceRecordHash": "05356e8f427a44c24e2b270466da8b3496fe0c0e2cb8257016ea9959bc61e935",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120211,
+    "indexKey": "wore",
+    "sourceRecordHash": "1731a12eb4012d955b19095fcc19e0e16cdcb4047332496601ec92aa23e972b8",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120359,
+    "indexKey": "worn",
+    "sourceRecordHash": "3fc9b21b5e0aa9073a2288c16038de10ee59826790990e13887d41d002d82c4c",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120375,
+    "indexKey": "worse",
+    "sourceRecordHash": "764d6bba6e4aab4d6afc1c1c0ab5a5e8f476588aa558072802c17c44c030e9b5",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120384,
+    "indexKey": "worst",
+    "sourceRecordHash": "180936969cefdeac74a93626d378645e86ba8042dad3a9c553050c6365d5d059",
+    "oldOutcome": "FAIL",
+    "newOutcome": "FAIL",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT",
+      "R1_RELATION_CROSS_EVIDENCE_MISSING"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120405,
+    "indexKey": "wound",
+    "sourceRecordHash": "0fb941b834e27c3775bd4e7879d2c426be51c3b956ce93c9f841b52ad88d95cb",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120407,
+    "indexKey": "wounding",
+    "sourceRecordHash": "e593c8a1ba6ca7342f717f5a9843e6c4e1920f29ea083ec0b86da9efdd9ca271",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120408,
+    "indexKey": "wounds",
+    "sourceRecordHash": "e593c8a1ba6ca7342f717f5a9843e6c4e1920f29ea083ec0b86da9efdd9ca271",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120411,
+    "indexKey": "wove",
+    "sourceRecordHash": "242eff65e39daeb1ab056710bab4074c0513758ef02a4102331dce65c35bcbac",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120412,
+    "indexKey": "woven",
+    "sourceRecordHash": "fee148c1cb261e2ffde188d917de4c66853c70154890c05d467393ca3aca3f57",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120530,
+    "indexKey": "write",
+    "sourceRecordHash": "b45af4b5e33879bae0b302d2cb89b3ed1e4c8483773bfca6f673bc5954c9b767",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120543,
+    "indexKey": "writes",
+    "sourceRecordHash": "d0b5ec13c5b999146f85e199177b5fff5f4580f65ed830d77df2ca87fe843682",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120559,
+    "indexKey": "written",
+    "sourceRecordHash": "de9f1e61850cc88c212acedf216425037a54c0eee357219dc3063fea785e4435",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120576,
+    "indexKey": "wrote",
+    "sourceRecordHash": "448d883746bc115ee6e7ec57f20f45a1b4f6a74c64dca19b37d77cc908ad8cf0",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120582,
+    "indexKey": "wrung",
+    "sourceRecordHash": "895fcb996e1e63c459b3a116d52ef3b3162dd479298b1d27f818d72965a66860",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120616,
+    "indexKey": "WWW",
+    "sourceRecordHash": "04937a2152833e0b41099209aa16a53b602bc694867271bf262f1b4c523aa97c",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 120862,
+    "indexKey": "yclept",
+    "sourceRecordHash": "3e4d5baf754911e4f4ee526d1475907e372199b7a8bd98d19934a894446a6a94",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 121155,
+    "indexKey": "Yule",
+    "sourceRecordHash": "10bc56b5ac1b92e149e189e1d2796aa9a5765552f9782cd853922b6f31b65bcb",
+    "oldOutcome": "ENTRY",
+    "newOutcome": "FAIL",
+    "oldCodes": [],
+    "newCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  },
+  {
+    "sourceOrdinal": 121374,
+    "indexKey": "Zl",
+    "sourceRecordHash": "a014ef0973281db401666f36b8b12e5d421a798b1c15d660c7b10365a33ef28f",
+    "oldOutcome": "FAIL",
+    "newOutcome": "ENTRY",
+    "oldCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "newCodes": [],
+    "engineeringReason": "R1_EXPLICIT_BOUNDARY_ROLE_OR_CROSS_EVIDENCE_AND_REQUIRED_FIXED_POINT"
+  }
+]

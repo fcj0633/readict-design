@@ -1,0 +1,42 @@
+[
+  {
+    "name": "frequency-freeze.json",
+    "sha256": "4dfb939837882a25ce81c7d4722dc4d4410c6ac079aec3612e333e39f898dbb7",
+    "sizeBytes": 246258
+  },
+  {
+    "name": "high-frequency-misses.json",
+    "sha256": "879f8a5b81b2c6893994f974aa993ed64b4f106281361bc824403bab6fb8057c",
+    "sizeBytes": 102536
+  },
+  {
+    "name": "coverage-regressions.json",
+    "sha256": "3fdd75b9c04b5aa8fb422f31d4266a22c27c3fd821811f8da09042a1c551b81b",
+    "sizeBytes": 14384
+  },
+  {
+    "name": "new-source-regressions.json",
+    "sha256": "3eb1ae656c99c7969c6f07f3aa5e99baeafc74d25defb8f6e837e027cca6d7f0",
+    "sizeBytes": 9357
+  },
+  {
+    "name": "col.mdx",
+    "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611",
+    "sizeBytes": 24594337
+  },
+  {
+    "name": "candidate-1/index.json",
+    "sha256": "49bb3f7303d3e6aa946736849c3c22b387b541f8820f7279c6db1986303bcdb6",
+    "sizeBytes": 2737503
+  },
+  {
+    "name": "candidate-2/index.json",
+    "sha256": "172b9e62907c5c6c640adfa35b6464a521d165aae23211dd32389d991a26cd0e",
+    "sizeBytes": 1904357
+  },
+  {
+    "name": "candidate-3/index.json",
+    "sha256": "1126d8357d6144cb4073c0c5a12d79f2418cfe2220274930191431c5506e79ff",
+    "sizeBytes": 1182044
+  }
+]
