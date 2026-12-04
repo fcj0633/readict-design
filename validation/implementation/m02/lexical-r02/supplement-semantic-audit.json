@@ -1,0 +1,542 @@
+{
+  "n": 30,
+  "uniqueQueryWords": 23,
+  "selection": "fixed seed, main offline miss + ECDICT structural hit, frequency >=2, alphabetic key and at least one lowercase occurrence; raw coverage denominator remains unfiltered",
+  "usefulPairs": 24,
+  "notUsefulOrOutsideOrdinaryScope": 6,
+  "alreadyHasMainNavigation": 22,
+  "ordinaryCategories": [
+    "ORDINARY",
+    "ORDINARY_COMPOUND",
+    "ORDINARY_DERIVED_ADVERB",
+    "ORDINARY_VULGAR"
+  ],
+  "limitations": "30 source/query pairs include repeated words across main dictionaries; not a prevalence or global precision estimate; main navigation may make some supplementation unnecessary",
+  "results": [
+    {
+      "main": "oald10",
+      "query": "unexplainable",
+      "count": 2,
+      "band": "low",
+      "contextId": "d245a7e8efc3540ab39e",
+      "reference": "无法解释的",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "hygrometer",
+      "count": 2,
+      "band": "low",
+      "contextId": "e00593e37590be7adcaa",
+      "reference": "湿度计",
+      "category": "TECHNICAL",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "whiney",
+      "count": 3,
+      "band": "middle",
+      "contextId": "fd14aab4a7e25de6e640",
+      "reference": "抱怨不停的；牢骚的",
+      "category": "SPELLING_VARIANT",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "whiny"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "analog",
+      "count": 2,
+      "band": "middle",
+      "contextId": "d19aaf87220472adb10e",
+      "reference": "模拟的；与数字信号相对",
+      "category": "TECHNICAL",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "analogue"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "vibe",
+      "count": 2,
+      "band": "low",
+      "contextId": "cad1d977f1254658dfa6",
+      "reference": "气氛；情绪氛围",
+      "category": "ORDINARY",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [
+        "vibes",
+        "vibration"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "仅感应不能解释此处气氛",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "granddad",
+      "count": 34,
+      "band": "high",
+      "contextId": "51f1d8c6395a18541d8d",
+      "reference": "爷爷；外公",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "grandad"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "neighborly",
+      "count": 4,
+      "band": "middle",
+      "contextId": "a462526bfcf839c88deb",
+      "reference": "友好互助的；睦邻的",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "neighbourly"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "turds",
+      "count": 2,
+      "band": "low",
+      "contextId": "fbb04ca718331a29d155",
+      "reference": "粪便；屎",
+      "category": "ORDINARY_VULGAR",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "turd"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "amyl",
+      "count": 3,
+      "band": "middle",
+      "contextId": "d451fab9ce136f0167ac",
+      "reference": "戊基；属于亚硝酸戊酯词组",
+      "category": "TECHNICAL",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "amyl-nitrite"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "makeup",
+      "count": 4,
+      "band": "middle",
+      "contextId": "b5cdc60d61fbad06308a",
+      "reference": "性格或心理构成",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "make-up"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "dinnertime",
+      "count": 2,
+      "band": "low",
+      "contextId": "685d81ff9487622fb364",
+      "reference": "晚饭时间",
+      "category": "ORDINARY_COMPOUND",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "dinner-time"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "amongst",
+      "count": 6,
+      "band": "middle",
+      "contextId": "b83223ec72724e8afc2d",
+      "reference": "在某群体中间",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "among"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "cryin",
+      "count": 2,
+      "band": "low",
+      "contextId": "45d0573dcfb3fe8cad83",
+      "reference": "crying的口语省略；所在习语表达恼火或不耐烦",
+      "category": "ELISION_PHRASE",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "哭泣不能解释for crying out loud的恼火习语",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "harpercollins",
+      "count": 12,
+      "band": "middle",
+      "contextId": "e4dcfcbe1d043aeca388",
+      "reference": "出版社网站域名成分",
+      "category": "PROPER_NAME_DOMAIN",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "出版社域名，不纳入普通词收益",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "oald10",
+      "query": "hors",
+      "count": 5,
+      "band": "middle",
+      "contextId": "ad5e562b22786eafe23a",
+      "reference": "法语前菜词组的片段，不能单独当作完整英文词义",
+      "category": "FOREIGN_PHRASE_FRAGMENT",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "词组片段，独立释义不解释前菜",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "conscientiously",
+      "count": 2,
+      "band": "middle",
+      "contextId": "763ac2a646b6d4676537",
+      "reference": "认真负责地；审慎地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "conscientious"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "angrily",
+      "count": 9,
+      "band": "middle",
+      "contextId": "773c1249df105c5349bc",
+      "reference": "生气地；愤怒地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "angry"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "uk",
+      "count": 2,
+      "band": "low",
+      "contextId": "d468ebecf6171c460395",
+      "reference": "英国域名后缀",
+      "category": "DOMAIN_ABBREVIATION",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [
+        "UK, the"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "域名后缀，可识别英国但不纳入普通词收益",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "unexplainable",
+      "count": 2,
+      "band": "low",
+      "contextId": "d245a7e8efc3540ab39e",
+      "reference": "无法解释的",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "hygrometer",
+      "count": 2,
+      "band": "low",
+      "contextId": "e00593e37590be7adcaa",
+      "reference": "湿度计",
+      "category": "TECHNICAL",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "whiney",
+      "count": 3,
+      "band": "middle",
+      "contextId": "fd14aab4a7e25de6e640",
+      "reference": "抱怨不停的；牢骚的",
+      "category": "SPELLING_VARIANT",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "whine"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "analog",
+      "count": 2,
+      "band": "middle",
+      "contextId": "d19aaf87220472adb10e",
+      "reference": "模拟的；与数字信号相对",
+      "category": "TECHNICAL",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "analogue"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "vibe",
+      "count": 2,
+      "band": "low",
+      "contextId": "cad1d977f1254658dfa6",
+      "reference": "气氛；情绪氛围",
+      "category": "ORDINARY",
+      "usefulChineseForContext": false,
+      "mainNavigationTargets": [],
+      "navigationMayAlreadyRecoverCandidate": false,
+      "navigationMeaningVerified": false,
+      "notes": "仅感应不能解释此处气氛",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "apologetically",
+      "count": 2,
+      "band": "middle",
+      "contextId": "881fb0e8362b4c5da4a6",
+      "reference": "带歉意地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "apologetic"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "doubtfully",
+      "count": 10,
+      "band": "middle",
+      "contextId": "0459ef5b675e8991e558",
+      "reference": "迟疑地；怀疑地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "doubtful"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "restlessly",
+      "count": 4,
+      "band": "middle",
+      "contextId": "131bef22443e3455b271",
+      "reference": "焦躁不安地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "restless"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "briskly",
+      "count": 3,
+      "band": "middle",
+      "contextId": "c8d230569dfe1854d226",
+      "reference": "轻快利落地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "brisk"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "methodically",
+      "count": 3,
+      "band": "middle",
+      "contextId": "f6c71bcdac8bb0f2a0cd",
+      "reference": "有条不紊地",
+      "category": "ORDINARY_DERIVED_ADVERB",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "methodical"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "neighborly",
+      "count": 4,
+      "band": "middle",
+      "contextId": "a462526bfcf839c88deb",
+      "reference": "友好互助的；睦邻的",
+      "category": "ORDINARY",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "neighbourly"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    },
+    {
+      "main": "ldoce",
+      "query": "turds",
+      "count": 2,
+      "band": "low",
+      "contextId": "fbb04ca718331a29d155",
+      "reference": "粪便；屎",
+      "category": "ORDINARY_VULGAR",
+      "usefulChineseForContext": true,
+      "mainNavigationTargets": [
+        "turd"
+      ],
+      "navigationMayAlreadyRecoverCandidate": true,
+      "navigationMeaningVerified": false,
+      "notes": "AI初审认为中文核心含义可用；不证明整个词条全部义项正确",
+      "humanReviewed": false,
+      "reviewStatus": "AI_PRELIMINARY"
+    }
+  ]
+}

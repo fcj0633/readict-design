@@ -1,0 +1,248 @@
+{
+  "strategy": "T4 contextual candidate pool; no contextual sense ranking implemented",
+  "sources": {
+    "ecdict": {
+      "n": 300,
+      "senseRecall": {
+        "yes": 260,
+        "no": 11,
+        "unknown": 29,
+        "knownRate": 0.959409594095941,
+        "conservativeRate": 0.8666666666666667
+      },
+      "firstAccuracy": {
+        "yes": 153,
+        "no": 146,
+        "unknown": 1,
+        "knownRate": 0.5117056856187291,
+        "conservativeRate": 0.51
+      },
+      "understandable": {
+        "yes": 260,
+        "no": 0,
+        "unknown": 40,
+        "knownRate": 1.0,
+        "conservativeRate": 0.8666666666666667
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 300,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    },
+    "ldoce": {
+      "n": 300,
+      "senseRecall": {
+        "yes": 285,
+        "no": 5,
+        "unknown": 10,
+        "knownRate": 0.9827586206896551,
+        "conservativeRate": 0.95
+      },
+      "firstAccuracy": {
+        "yes": 161,
+        "no": 138,
+        "unknown": 1,
+        "knownRate": 0.5384615384615384,
+        "conservativeRate": 0.5366666666666666
+      },
+      "understandable": {
+        "yes": 285,
+        "no": 0,
+        "unknown": 15,
+        "knownRate": 1.0,
+        "conservativeRate": 0.95
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 300,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    },
+    "oald10": {
+      "n": 300,
+      "senseRecall": {
+        "yes": 277,
+        "no": 5,
+        "unknown": 18,
+        "knownRate": 0.9822695035460993,
+        "conservativeRate": 0.9233333333333333
+      },
+      "firstAccuracy": {
+        "yes": 152,
+        "no": 147,
+        "unknown": 1,
+        "knownRate": 0.5083612040133779,
+        "conservativeRate": 0.5066666666666667
+      },
+      "understandable": {
+        "yes": 277,
+        "no": 0,
+        "unknown": 23,
+        "knownRate": 1.0,
+        "conservativeRate": 0.9233333333333333
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 300,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    }
+  },
+  "cleanHoldout": {
+    "ecdict": {
+      "n": 30,
+      "senseRecall": {
+        "yes": 28,
+        "no": 1,
+        "unknown": 1,
+        "knownRate": 0.9655172413793104,
+        "conservativeRate": 0.9333333333333333
+      },
+      "firstAccuracy": {
+        "yes": 22,
+        "no": 8,
+        "unknown": 0,
+        "knownRate": 0.7333333333333333,
+        "conservativeRate": 0.7333333333333333
+      },
+      "understandable": {
+        "yes": 28,
+        "no": 0,
+        "unknown": 2,
+        "knownRate": 1.0,
+        "conservativeRate": 0.9333333333333333
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 30,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    },
+    "ldoce": {
+      "n": 30,
+      "senseRecall": {
+        "yes": 30,
+        "no": 0,
+        "unknown": 0,
+        "knownRate": 1.0,
+        "conservativeRate": 1.0
+      },
+      "firstAccuracy": {
+        "yes": 21,
+        "no": 9,
+        "unknown": 0,
+        "knownRate": 0.7,
+        "conservativeRate": 0.7
+      },
+      "understandable": {
+        "yes": 30,
+        "no": 0,
+        "unknown": 0,
+        "knownRate": 1.0,
+        "conservativeRate": 1.0
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 30,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    },
+    "oald10": {
+      "n": 30,
+      "senseRecall": {
+        "yes": 30,
+        "no": 0,
+        "unknown": 0,
+        "knownRate": 1.0,
+        "conservativeRate": 1.0
+      },
+      "firstAccuracy": {
+        "yes": 19,
+        "no": 11,
+        "unknown": 0,
+        "knownRate": 0.6333333333333333,
+        "conservativeRate": 0.6333333333333333
+      },
+      "understandable": {
+        "yes": 30,
+        "no": 0,
+        "unknown": 0,
+        "knownRate": 1.0,
+        "conservativeRate": 1.0
+      },
+      "severeError": {
+        "yes": 0,
+        "no": 0,
+        "unknown": 30,
+        "knownRate": null,
+        "conservativeRate": null
+      }
+    }
+  },
+  "protocol": {
+    "model": "GPT-6 session model family; exact snapshot not exposed",
+    "gold": "300 independently authored references frozen before candidate extraction",
+    "candidateStrategy": "T4; full candidate evidence stays local; concise view shows first and two lexically located candidates, never auto-passes semantics",
+    "status": "AI_PRELIMINARY; humanReviewed=false",
+    "cleanHoldoutIndices": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "contamination": "Original 60-item holdout split contained indices 0..29 already viewed when discovering grammatical-notice classification error. Those 30 are excluded from clean holdout claims. Indices 150..179 remain untouched until extraction rules are fixed; no further adapter or retrieval rule changes based on them. Clean holdout is 30 cases from Flipped only, not claimed as original 60-item independent test.",
+    "senseRecall": "true only with an identifiable candidate supporting reference meaning; false only after inspecting all plausible candidates; otherwise null",
+    "firstAccuracy": "first displayed independent Chinese meaning after exact-first and original sense ordering; entry-level blobs use their first gloss unit, not any later matching gloss",
+    "understandable": "Chinese expression is intelligible at its declared granularity; not proof of contextual correctness",
+    "severeError": "confidently wrong source meaning/ownership or incorrect morphology; mere out-of-context first sense is ranked incorrect, not severe dictionary corruption",
+    "reviewEvidence": "candidate indices and source addresses retained in redacted decisions; no EPUB or commercial dictionary text published",
+    "qualityReview": "200 samples receive structural audit; qualitative findings from inspected candidate evidence; do not infer semantic pass from structural flags"
+  },
+  "limitations": [
+    "AI gold and AI review share the session model; not independent human validation",
+    "Blind labels reduce brand cues; structural formatting can reveal a source",
+    "Compact review confirms identified matching candidates; uncertainty does not become a pass",
+    "understandable is confirmed only for explicitly reviewed matching Chinese candidates, not inferred from nonempty text; this selected subset is not an independent full-dictionary readability score",
+    "No exhaustive severe-error audit: severeError remains unknown unless explicitly established",
+    "Clean holdout reduced to 30 cases not used for rule adjustment after a disclosed contamination; all from one book; later development/source-format corrections leave their Chinese candidate view unchanged"
+  ],
+  "semanticJudgmentsSha256": "b55cf5f87d68a602647d76c13fd4be78688b9ba5b7a6079fc0b8f975b4c2a9b5",
+  "blindEvidenceSha256": "dbaaff50a8df3733460019716b622d7e84367e894cc252a43c08a671cd3d93da"
+}

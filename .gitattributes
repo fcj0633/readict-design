@@ -1,3 +1,10 @@
 # 保留迁移基线的原始字节，避免 Git 自动转换换行符。
 # -text 仅禁用换行规范化，不禁用文本差异比较。
 * -text
+
+# M02-R02 keeps byte-exact evidence; CRLF is an end-of-line, not trailing data.
+lexical-lab/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+validation/implementation/m02/lexical-r02/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/technical/research/M02-R02-* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Empty final TSV columns are meaningful fields and intentionally end with a tab.
+lexical-lab/*.tsv whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

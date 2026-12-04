@@ -1,0 +1,47 @@
+{
+  "inputHeadwords": 65118,
+  "formEdges": 78865,
+  "distinctSurfaces": 55251,
+  "bytes": 4726784,
+  "buildSeconds": 2.4068303999956697,
+  "query": "SELECT lemma, tag, provenance FROM form_index WHERE surface = ?",
+  "scope": "dictionary-backed forward inflections of single-token learning-dictionary headwords; not OOV; no permanent lexical identity",
+  "javaRuntime": "SQLite/JDBC can use the resulting index; no Python process required",
+  "contractions": "not supplied by this inflection lexicon; separate context/tokenizer handling still required",
+  "reverseComparison": {
+    "scope": "8485 corpus forms; non-self LemmInflect reverse lemmas with independent learning-dictionary targets; excludes ECDICT-only targets",
+    "expectedPairs": 2969,
+    "coveredPairs": 2965,
+    "pairRecall": 0.9986527450319973,
+    "formsWithNonSelfTarget": 2956,
+    "formsWithAllExpectedTargets": 2952,
+    "allTargetFormRecall": 0.9986468200270636,
+    "missing": [
+      {
+        "surface": "okay",
+        "missingExpectedLemmas": [
+          "ok"
+        ]
+      },
+      {
+        "surface": "real",
+        "missingExpectedLemmas": [
+          "rial"
+        ]
+      },
+      {
+        "surface": "willing",
+        "missingExpectedLemmas": [
+          "will"
+        ]
+      },
+      {
+        "surface": "daring",
+        "missingExpectedLemmas": [
+          "dare"
+        ]
+      }
+    ],
+    "notice": "small forward-index proof may differ from full getAllLemmas semantics; production export should include reverse dictionary tables or pass this equivalence check"
+  }
+}

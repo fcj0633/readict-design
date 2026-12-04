@@ -1,0 +1,10 @@
+{
+  "bookSha256": "ea91abacde2b41ee0469bb1787265f3e1b88bfef03decbe47a7fa9e1168531b5",
+  "pipelineError": "EPUB_INVALID_XHTML",
+  "diagnostic": "Production XmlSupport rejects every DOCTYPE before parsing; independent standard-library XML scan for additional failures; no repair or alternate corpus used",
+  "doctypeResourceCount": 1,
+  "doctypeResourceExamples": [
+    "OEBPS/html/9781433840340-nav.xhtml"
+  ],
+  "xmlParseFailures": []
+}

@@ -1,0 +1,65 @@
+{
+  "samples": 200,
+  "sourceQueryPairs": 600,
+  "method": "AI first-gloss screening from locally displayed package projection; global blind source order; structural failures explicit",
+  "allTenDimensionsExhaustivelyReviewed": false,
+  "manualReviewed": false,
+  "issues": [
+    {
+      "index": 60,
+      "source": "ecdict",
+      "issue": "渴望的不足以保留wistful的惆怅色彩",
+      "status": "AI_PRELIMINARY"
+    },
+    {
+      "index": 73,
+      "source": "ecdict",
+      "issue": "exquisite的强烈快感义未在词条级中文中体现；另见真实语境58/122",
+      "status": "AI_PRELIMINARY"
+    },
+    {
+      "index": 45,
+      "source": "ecdict",
+      "issue": "evening含平坦/相等等其他词形或词性内容，需要核对归属；不把整条判为无效",
+      "status": "REQUIRES_REVIEW"
+    },
+    {
+      "index": 170,
+      "source": "ecdict",
+      "issue": "wasn’t标为prep，与缩约的语法身份不符",
+      "status": "AI_IDENTIFIED_POS_ERROR"
+    },
+    {
+      "index": 182,
+      "source": "ecdict",
+      "issue": "well-being的a.标签与常用名词身份不符",
+      "status": "AI_IDENTIFIED_POS_ERROR"
+    },
+    {
+      "index": 79,
+      "source": "ldoce",
+      "issue": "acquiescence导航至acquiesce/acquiescent，不能把动词/形容词释义自动当成名词义项",
+      "status": "NAVIGATION_ONLY"
+    },
+    {
+      "index": 145,
+      "source": "ldoce",
+      "issue": "make up默认先出现化妆品；同形或路由合并需保留词性并改善展示顺序",
+      "status": "ORDERING_OR_ROUTE_AMBIGUITY"
+    },
+    {
+      "index": 146,
+      "source": "oald10",
+      "issue": "look after导航至look-after；不能把路由键不同当作词典没有短语",
+      "status": "NAVIGATION_CANDIDATE_AVAILABLE"
+    }
+  ],
+  "remaining": [
+    "all common senses completeness",
+    "all English-Chinese definition alignment",
+    "source MDX conversion loss (MDX absent)",
+    "phonetic correctness and real audio playback",
+    "large-scale severe error prevalence"
+  ],
+  "noAutomaticStructurePassAsSemantics": true
+}

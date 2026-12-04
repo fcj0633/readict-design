@@ -1,0 +1,7 @@
+{
+  "keys": 9652,
+  "changedRows": 37,
+  "addedSourceFormEdges": 35,
+  "policy": "final adapter over all queried candidate closure; raw source structure scan has earlier classification and is not semantic coverage",
+  "adapterSha256": "9d3ae0e1fc4ed57498a73929e9c8fe8224b28a2646ab1c4f421318e23bb3dde5"
+}

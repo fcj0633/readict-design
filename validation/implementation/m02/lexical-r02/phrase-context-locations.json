@@ -1,0 +1,225 @@
+{
+  "scope": "20 frozen phrase queries, distinct from single-word click coverage",
+  "locations": [
+    {
+      "query": "make up",
+      "status": "LOCATED",
+      "occurrenceId": "facfed0b140a953db15d",
+      "bookId": "7dac9b37d5316c84",
+      "spineHref": "FLIPPED_split_012.html",
+      "blockId": "b-18",
+      "sentenceHash": "42711e5a9b1e3293cf3f2147bf9a0b725a4f78daa4ad50752a2b282a28ec5ee7",
+      "startInSentence": 130,
+      "endInSentence": 137,
+      "startInBlock": 172,
+      "endInBlock": 179
+    },
+    {
+      "query": "look after",
+      "status": "NO_FROZEN_LITERAL_CONTEXT",
+      "occurrenceId": null
+    },
+    {
+      "query": "take for granted",
+      "status": "NO_FROZEN_LITERAL_CONTEXT",
+      "occurrenceId": null
+    },
+    {
+      "query": "give up",
+      "status": "LOCATED",
+      "occurrenceId": "93fce67e17675dfd4305",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0016.html",
+      "blockId": "b-295",
+      "sentenceHash": "97d42b74ca9a44cf888e532231c4dc0e3d9e7487f530ac96d7ed6f3285f73b99",
+      "startInSentence": 20,
+      "endInSentence": 27,
+      "startInBlock": 20,
+      "endInBlock": 27
+    },
+    {
+      "query": "find out",
+      "status": "LOCATED",
+      "occurrenceId": "b346951de10387f4a9cf",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-431",
+      "sentenceHash": "9f7dc2e1303e546bfdd6c5c025e5c375a0465929e3890edd6d4dbe081e998867",
+      "startInSentence": 18,
+      "endInSentence": 26,
+      "startInBlock": 158,
+      "endInBlock": 166
+    },
+    {
+      "query": "come back",
+      "status": "LOCATED",
+      "occurrenceId": "e3a041a2e4288dba0f4d",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0007.html",
+      "blockId": "b-331",
+      "sentenceHash": "d57790b7ea864010c57db98137b8f38c3704a3764b5c8b65f08fbb7a77f7ae02",
+      "startInSentence": 5,
+      "endInSentence": 14,
+      "startInBlock": 128,
+      "endInBlock": 137
+    },
+    {
+      "query": "go on",
+      "status": "LOCATED",
+      "occurrenceId": "69085c493ee0eade47f3",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-21",
+      "sentenceHash": "d82227045ee3c0909eff6edb321797a16b71dc193cab0c8743c67806132ed0e7",
+      "startInSentence": 36,
+      "endInSentence": 41,
+      "startInBlock": 36,
+      "endInBlock": 41
+    },
+    {
+      "query": "look at",
+      "status": "LOCATED",
+      "occurrenceId": "1b25c0b46c92c4fcca1b",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0012.html",
+      "blockId": "b-181",
+      "sentenceHash": "e2b712969717301386783ad1037b1d562040bdb8c79ea6d1cef243dd6485977b",
+      "startInSentence": 19,
+      "endInSentence": 26,
+      "startInBlock": 19,
+      "endInBlock": 26
+    },
+    {
+      "query": "get up",
+      "status": "LOCATED",
+      "occurrenceId": "b73037109726656b3289",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0008.html",
+      "blockId": "b-129",
+      "sentenceHash": "695673991453a7f46e7e2e41a639b807814d412f64f0b388a0c3af2bede8e6a0",
+      "startInSentence": 6,
+      "endInSentence": 12,
+      "startInBlock": 68,
+      "endInBlock": 74
+    },
+    {
+      "query": "turn out",
+      "status": "NO_FROZEN_LITERAL_CONTEXT",
+      "occurrenceId": null
+    },
+    {
+      "query": "put down",
+      "status": "LOCATED",
+      "occurrenceId": "c346756d0e9358bde5e3",
+      "bookId": "7dac9b37d5316c84",
+      "spineHref": "FLIPPED_split_011.html",
+      "blockId": "b-348",
+      "sentenceHash": "fdb472560fb297f9b763ca50f588fb42dab95238231a41930c3f41d0733a150f",
+      "startInSentence": 3,
+      "endInSentence": 11,
+      "startInBlock": 3,
+      "endInBlock": 11
+    },
+    {
+      "query": "take off",
+      "status": "NO_FROZEN_LITERAL_CONTEXT",
+      "occurrenceId": null
+    },
+    {
+      "query": "at once",
+      "status": "LOCATED",
+      "occurrenceId": "9a8967780b45f409181a",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-167",
+      "sentenceHash": "f4cf1ea13dbaf99a6fc6c2c54888465611d8c0986fbf9f0fe6f2a872f0f878f9",
+      "startInSentence": 143,
+      "endInSentence": 150,
+      "startInBlock": 438,
+      "endInBlock": 445
+    },
+    {
+      "query": "in fact",
+      "status": "LOCATED",
+      "occurrenceId": "de8eef05c6000049393f",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0003.html",
+      "blockId": "b-7",
+      "sentenceHash": "be793ed2568c8ef1bfdabc65ad26e56a6910e32945cd7214880ce23eeba4cf89",
+      "startInSentence": 89,
+      "endInSentence": 96,
+      "startInBlock": 366,
+      "endInBlock": 373
+    },
+    {
+      "query": "of course",
+      "status": "LOCATED",
+      "occurrenceId": "4388e7fa1000b4b242ff",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-99",
+      "sentenceHash": "9ec4d81c290c6d7dd80b9eb0a7bc5e365690869b8477976b980e8c6525277b21",
+      "startInSentence": 44,
+      "endInSentence": 53,
+      "startInBlock": 44,
+      "endInBlock": 53
+    },
+    {
+      "query": "after all",
+      "status": "LOCATED",
+      "occurrenceId": "33405334edfdf40568dd",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-43",
+      "sentenceHash": "1e1774ccf76663eb64dd6a7dc36fa399d5da790226effbaa0dc3ff50ca0c61fa",
+      "startInSentence": 0,
+      "endInSentence": 9,
+      "startInBlock": 94,
+      "endInBlock": 103
+    },
+    {
+      "query": "as well",
+      "status": "NO_FROZEN_LITERAL_CONTEXT",
+      "occurrenceId": "b6a5ad9ac9e8c55d846f"
+    },
+    {
+      "query": "a little",
+      "status": "LOCATED",
+      "occurrenceId": "910974c798444cc84a59",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-143",
+      "sentenceHash": "bc785917907cad54a604da54a68fde07a68f325e5d8aa05bd61621f8bae8a99b",
+      "startInSentence": 27,
+      "endInSentence": 35,
+      "startInBlock": 151,
+      "endInBlock": 159
+    },
+    {
+      "query": "in front of",
+      "status": "LOCATED",
+      "occurrenceId": "f2b476d18fab00f2e5df",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-355",
+      "sentenceHash": "4991e9595632f80f43db9ab1c0a20d3f438069c423e5cd149508fe04d8ed325d",
+      "startInSentence": 10,
+      "endInSentence": 21,
+      "startInBlock": 10,
+      "endInBlock": 21
+    },
+    {
+      "query": "by the way",
+      "status": "LOCATED",
+      "occurrenceId": "c09067d77c2306c55191",
+      "bookId": "163acf8336a4b010",
+      "spineHref": "text/part0021.html",
+      "blockId": "b-119",
+      "sentenceHash": "a5d0d72ba0a5c04007ec9d6c885261f2af26511d9521ecca4ef0ff7facfcfb2f",
+      "startInSentence": 1,
+      "endInSentence": 11,
+      "startInBlock": 1,
+      "endInBlock": 11
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "readict-lexical-lab"
+version = "0.1.0"
+requires-python = ">=3.10,<3.11"
+dependencies = ["lemminflect==0.2.3", "spacy==3.8.11", "thinc==8.3.6", "confection==0.1.5", "click==8.1.8", "psutil==7.1.3"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

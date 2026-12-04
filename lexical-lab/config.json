@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "lexical-r02-1",
+  "seed": "M02-R02-20261204",
+  "frequency": {"highFraction": 0.1, "middleFraction": 0.3, "tieBreak": "UTF-8 bytes"},
+  "qualityQuotas": {"high_polysemy":25,"middle":35,"low_literary":35,"inflection":30,"homograph":20,"phrase":20,"contraction_grammar":15,"complex":20},
+  "contextPerBook": 100,
+  "holdoutFraction": 0.2,
+  "weights": {"chineseQuality":25,"middleLowCoverage":20,"contextSense":15,"structure":15,"maintenance":10,"performance":5,"authorizationUpdates":10},
+  "ratingScale": {"0":"unusable or no evidence", "1":"major limitations", "2":"material gaps", "3":"usable with restrictions", "4":"strong with minor gaps", "5":"verified meets target"},
+  "gates": ["severe semantic errors addressed", "reliable reproducible data", "public product content authorization"],
+  "ranking": "exact entries first; candidate evidence order; retain original source sense order",
+  "review": "AI preliminary; no human verification; uncertainty remains explicit",
+  "model": "en_core_web_sm==3.8.0",
+  "performanceRounds": 5
+}

@@ -1,0 +1,7 @@
+{
+  "sourceInputsSha256": "659c0d3fd1b389e861ab8d77fb8262a025f4788588cfdc93721a0a350f6ff081",
+  "chineseCandidatesSha256": "c985e16dd4edf2fa589d6f7320c018c7b9d7244ef1d364a6798af58f1bc34b98",
+  "referenceSha256": "394f15a59d3d6096b8bd470683cb63d671253b4b2567976d1039a3e292efd483",
+  "judgmentsSha256": "b55cf5f87d68a602647d76c13fd4be78688b9ba5b7a6079fc0b8f975b4c2a9b5",
+  "policy": "changed sources, candidate order/content, references or judgments require a new explicitly reviewed baseline"
+}
