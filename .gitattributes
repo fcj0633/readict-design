@@ -8,3 +8,6 @@ validation/implementation/m02/lexical-r02/** whitespace=blank-at-eol,blank-at-eo
 docs/technical/research/M02-R02-* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 # Empty final TSV columns are meaningful fields and intentionally end with a tab.
 lexical-lab/*.tsv whitespace=-blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+validation/implementation/m02/oald10-r03/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/technical/implementation/M02-R03-* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
