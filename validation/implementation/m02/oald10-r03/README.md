@@ -57,3 +57,8 @@ an、特殊缩约、功能词POS兼容及复杂原生变体仍是显式缺口，
 [输入](input-manifest.json)、[两次构建与包摘要](build-summary.json)、[独立校验](bundle-validation.json)、[规范化](normalization-parity.json)、[词形差异](morphology-summary.json)、[结构诊断](source-structure-summary.json)、[冻结说明](sample-freeze.json)、[质量审核](quality-audit.json)、[覆盖](coverage-summary.json)、[R02差异](r02-baseline-comparison.json)、[构建成本](performance-summary.json)、[回归](regression-summary.json)、[复现](reproduction.md)。
 
 运行标识、代码与成果摘要见[运行清单](run-manifest.json)。
+
+
+## R03-03 后续执行入口（2026-12-05）
+
+[查词界面、收藏及独立音频适配](r03-03/README.md) 已完成隔离test阶段验证，记录31项真实查询、浏览器收藏/取消/录音/翻译、完整回执、HTTP五轮测量和全量词形回归；test活动指针已恢复、dev未切换。原R03-01与R03-02历史结果保持，dev切换及历史清理留给R03-04。

@@ -1,0 +1,17 @@
+{
+  "correctedAtUtc": "2026-12-05T06:02:19.611907+00:00",
+  "reason": "The first browser runner incorrectly assumed men/geese/knives were reference-only. Existing R03-02 release evidence already records their native trusted man/goose/knife entries. No dictionary, form rule or Provider change.",
+  "originalFreeze": "sample-freeze.json",
+  "httpNavigationQuery": "okay",
+  "referenceScenarios": [
+    "okay",
+    "verandah"
+  ],
+  "nativeTrustedScenarios": [
+    "men",
+    "geese",
+    "knives"
+  ],
+  "performanceMeasurementsBeforeCorrection": 0,
+  "basis": "R03-02 frozen real-package queryComparison.examples; task attachment explicitly lists okay -> ok and verandah -> porch/veranda"
+}

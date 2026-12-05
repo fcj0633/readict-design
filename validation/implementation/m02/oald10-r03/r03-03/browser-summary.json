@@ -1,0 +1,639 @@
+{
+  "functionalChecksPassed": 87,
+  "queryCases": 31,
+  "checks": [
+    "real login",
+    "self-authored EPUB uploaded through real API",
+    "book: complete receipt",
+    "write: complete receipt",
+    "see: complete receipt",
+    "leave: complete receipt",
+    "read: complete receipt",
+    "written: complete receipt",
+    "went: complete receipt",
+    "children: complete receipt",
+    "people: complete receipt",
+    "oxen: complete receipt",
+    "saw: complete receipt",
+    "left: complete receipt",
+    "lie: complete receipt",
+    "lying: complete receipt",
+    "okay: no identity receipt",
+    "verandah: no identity receipt",
+    "an: no identity receipt",
+    "can't: complete receipt",
+    "men: complete receipt",
+    "geese: complete receipt",
+    "knives: complete receipt",
+    "run: complete receipt",
+    "runs: complete receipt",
+    "take: complete receipt",
+    "takes: complete receipt",
+    "better: complete receipt",
+    "obscure: complete receipt",
+    "reluctant: complete receipt",
+    "apprehension: complete receipt",
+    "wistful: complete receipt",
+    "zzzznonexistentword: no identity receipt",
+    "run: all 52 real HTTP drafts accessible",
+    "runs: all 52 real HTTP drafts accessible",
+    "take: all 46 real HTTP drafts accessible",
+    "takes: all 46 real HTTP drafts accessible",
+    "better: all 44 real HTTP drafts accessible",
+    "okay: reference only",
+    "verandah: reference only",
+    "men: native trusted morphology without navigation",
+    "geese: native trusted morphology without navigation",
+    "knives: native trusted morphology without navigation",
+    "see candidate never inherits saw favorite",
+    "source-only refuses ambiguous saw despite one saved lemma",
+    "navigation sense cannot use trusted receipt",
+    "run/runs normalize to same favorite",
+    "favorite detail retains every run sense",
+    "source-only uses trusted run/runs morphology",
+    "written trusted write candidate recognizes saved write",
+    "OALD favorite uses independent real audio dataset",
+    "favorite list keeps two senses",
+    "duplicate save keeps first example only",
+    "other account cannot read favorite",
+    "first favorite example retains real translation snapshot",
+    "Oxford badge rendered",
+    "default three senses",
+    "all run senses expandable",
+    "expansion keeps anchor",
+    "see heading selected",
+    "see cannot cancel saw",
+    "candidate state failure never falls back to source-only",
+    "real browser saves selected see candidate",
+    "browser cancels see without cancelling saw",
+    "real recording progresses and ends",
+    "candidate switch stops previous recording",
+    "browser fetched real media",
+    "real recording Range",
+    "left candidate switches to leave",
+    "leave recording belongs to leave",
+    "lying exposes exactly the actual response candidates",
+    "reference uses selected surface",
+    "reference has related label",
+    "reference has no favorite control",
+    "navigation never calls state-source",
+    "Escape closes card",
+    "reader translation interaction uses real result",
+    "close button closes card",
+    "page change closes dictionary",
+    "real reading progress persisted",
+    "real favorites page reachable",
+    "browser favorite detail keeps all run senses",
+    "favorite plays real recording to completion",
+    "returns to real reader",
+    "late response cannot reopen a closed card",
+    "no browser runtime errors",
+    "real cancellation"
+  ],
+  "queries": [
+    {
+      "word": "book",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "book"
+      ],
+      "entries": 2,
+      "senses": 12,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "write",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "write"
+      ],
+      "entries": 1,
+      "senses": 7,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "see",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "see"
+      ],
+      "entries": 2,
+      "senses": 19,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "leave",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "leave"
+      ],
+      "entries": 2,
+      "senses": 15,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "read",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "read"
+      ],
+      "entries": 3,
+      "senses": 17,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "written",
+      "status": "AMBIGUOUS",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "written",
+        "write"
+      ],
+      "entries": 2,
+      "senses": 10,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "went",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "go"
+      ],
+      "entries": 1,
+      "senses": 38,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "children",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "child"
+      ],
+      "entries": 1,
+      "senses": 4,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "people",
+      "status": "AMBIGUOUS",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "people",
+        "person"
+      ],
+      "entries": 4,
+      "senses": 16,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "oxen",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "ox"
+      ],
+      "entries": 1,
+      "senses": 2,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "saw",
+      "status": "AMBIGUOUS",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "saw",
+        "see"
+      ],
+      "entries": 3,
+      "senses": 22,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "left",
+      "status": "AMBIGUOUS",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "left",
+        "leave"
+      ],
+      "entries": 4,
+      "senses": 20,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "lie",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "lie"
+      ],
+      "entries": 3,
+      "senses": 9,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "lying",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "lie"
+      ],
+      "entries": 2,
+      "senses": 8,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "okay",
+      "status": "NOT_FOUND",
+      "resultKind": "REFERENCE_ONLY",
+      "candidates": [
+        "ok"
+      ],
+      "entries": 4,
+      "senses": 8,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": false
+    },
+    {
+      "word": "verandah",
+      "status": "NOT_FOUND",
+      "resultKind": "REFERENCE_ONLY",
+      "candidates": [
+        "porch",
+        "veranda"
+      ],
+      "entries": 2,
+      "senses": 4,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": false
+    },
+    {
+      "word": "an",
+      "status": "NOT_FOUND",
+      "resultKind": "NONE",
+      "candidates": [],
+      "entries": 0,
+      "senses": 0,
+      "audioStatuses": [],
+      "receipt": false
+    },
+    {
+      "word": "can't",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "can"
+      ],
+      "entries": 1,
+      "senses": 2,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "men",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "man"
+      ],
+      "entries": 1,
+      "senses": 16,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "geese",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "goose"
+      ],
+      "entries": 1,
+      "senses": 4,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "knives",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "knife"
+      ],
+      "entries": 1,
+      "senses": 1,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "run",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "run"
+      ],
+      "entries": 2,
+      "senses": 52,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "runs",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "run"
+      ],
+      "entries": 2,
+      "senses": 52,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "take",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "take"
+      ],
+      "entries": 2,
+      "senses": 46,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "takes",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "take"
+      ],
+      "entries": 2,
+      "senses": 46,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "better",
+      "status": "AMBIGUOUS",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "better",
+        "good",
+        "well"
+      ],
+      "entries": 7,
+      "senses": 44,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "obscure",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "obscure"
+      ],
+      "entries": 2,
+      "senses": 3,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "reluctant",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "reluctant"
+      ],
+      "entries": 1,
+      "senses": 1,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "apprehension",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "apprehension"
+      ],
+      "entries": 1,
+      "senses": 2,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "wistful",
+      "status": "FOUND",
+      "resultKind": "TRUSTED",
+      "candidates": [
+        "wistful"
+      ],
+      "entries": 1,
+      "senses": 1,
+      "audioStatuses": [
+        "available"
+      ],
+      "receipt": true
+    },
+    {
+      "word": "zzzznonexistentword",
+      "status": "NOT_FOUND",
+      "resultKind": "NONE",
+      "candidates": [],
+      "entries": 0,
+      "senses": 0,
+      "audioStatuses": [],
+      "receipt": false
+    }
+  ],
+  "mainTranslations": [
+    {
+      "kind": "WORD_SENTENCE",
+      "status": 200,
+      "provider": "qwen",
+      "model": "qwen-mt-flash"
+    },
+    {
+      "kind": "PASSAGE",
+      "status": 200,
+      "provider": "qwen",
+      "model": "qwen-mt-flash"
+    },
+    {
+      "kind": "FAVORITE_EXAMPLE",
+      "status": 409,
+      "code": "FAVORITE_EXAMPLE_ALREADY_TRANSLATED"
+    }
+  ],
+  "supplementalFavoriteExample": {
+    "status": "PASS",
+    "unconfiguredAudioWithChinese": true,
+    "exampleTranslationStatus": 200,
+    "provider": "qwen",
+    "model": "qwen-mt-flash",
+    "cacheHitOnVerification": true,
+    "actualPriorUpstream": {
+      "providerMs": 934,
+      "inputTokens": 42,
+      "outputTokens": 12
+    },
+    "favoriteExampleInstantOnly": true,
+    "existingSnapshotRemainsNull": true,
+    "firstSaveSnapshotSeparatelyVerified": true,
+    "alreadyTranslatedGuardSeparatelyVerified409": true,
+    "source": "self-authored natural sentence",
+    "humanReview": false
+  },
+  "media": {
+    "realNetworkRequests": [
+      {
+        "status": 206,
+        "path": "/api/v1/dictionary/audio/c7e76c7f-8171-89e6-83dc-ca74bfb025c9"
+      },
+      {
+        "status": 206,
+        "path": "/api/v1/dictionary/audio/5e404016-a024-815c-995e-8965947f385b"
+      }
+    ],
+    "lookupEvents": [
+      {
+        "event": "playing",
+        "time": 0
+      },
+      {
+        "event": "timeupdate",
+        "time": 0.106203
+      },
+      {
+        "event": "timeupdate",
+        "time": 0.368523
+      },
+      {
+        "event": "timeupdate",
+        "time": 0.627797
+      },
+      {
+        "event": "timeupdate",
+        "time": 0.663991
+      },
+      {
+        "event": "pause",
+        "time": 0.663991
+      },
+      {
+        "event": "ended",
+        "time": 0.663991
+      },
+      {
+        "event": "timeupdate",
+        "time": 0
+      },
+      {
+        "event": "playing",
+        "time": 0
+      },
+      {
+        "event": "timeupdate",
+        "time": 0
+      }
+    ],
+    "favoritePlaybackCompleted": true,
+    "range206Verified": true,
+    "humanListeningReview": false
+  },
+  "errorsDuringAssertions": [],
+  "teardownWarning": "After functional assertions, Vite reported ResizeObserver loop completed with undelivered notifications. Retained as WARN, not counted as a passing assertion.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "exitCode": 1
+    },
+    {
+      "attempt": 2,
+      "exitCode": 1
+    },
+    {
+      "attempt": 3,
+      "exitCode": 0
+    }
+  ]
+}
