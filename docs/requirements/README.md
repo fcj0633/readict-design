@@ -38,7 +38,8 @@ UX 修订是既有确认登记；本次明确批准的新增变更单独登记 C
 
 ## 后续版本需求草案（非 V1.1 基线）
 
-- [单词学习与复习功能 PRD（vNext Draft 0.1）](prd/PRD-vNext-vocabulary-study-review-DRAFT.md)：以词义识别、独立复习、渐进式学习和用户原句为核心，覆盖流程、功能、异常、边界与条件性验收。
-- [待决策事项与验收场景](prd/PRD-vNext-vocabulary-review-decisions-and-cases.md)：D-01～D-10 业务决策和 AC-RV-01～18 场景，用于正式批准前评审。
+- [单词学习与复习功能 PRD（vNext Draft 0.2）](prd/PRD-vNext-vocabulary-study-review-DRAFT.md)：2026-12-06 修订。先读此文了解单词级学习、新旧词流程、每组 10 词、卡片、例句、纠错、组内调度及异常规则。
+- [决策、验证与验收清单](prd/PRD-vNext-vocabulary-review-decisions-and-cases.md)：区分已确认方向与建议默认；记录选择题验证、长期调度待决策和 35 条候选验收用例。
+- [复习研究资料](../ux/research/vocabulary-review/README.md)：历史竞品实测与学习科学研究，不作为最新业务规则来源。
 
-**状态：待评审。** 两份草案不批准复习功能进入 V1.1，不变更已确认的收藏模型，不自动启动开发；需要改变 V1.1 基线时须另行登记并批准 CR。
+**状态：核心方向已确认，具体规则待评审与验证，未批准实施。** Draft 0.2 替代旧草案，按 CR-0006/0008 更新收藏前提；不改变 V1.1 基线，不自动启动开发。选择题须通过实际词典实验才纳入首版，长期调度尚待选型。
