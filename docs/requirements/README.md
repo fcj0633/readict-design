@@ -38,8 +38,7 @@ UX 修订是既有确认登记；本次明确批准的新增变更单独登记 C
 
 ## 后续版本需求草案（非 V1.1 基线）
 
-- [单词学习与复习功能 PRD（vNext Draft 0.3）](prd/PRD-vNext-vocabulary-study-review-DRAFT.md)：2026-12-08 第一批完成第 1～5 章（背景、用户旅程、范围、概念与状态）；第 6～15 章保留编写安排。核心规则改为固定三阶段、失败清空、旧词两级自评及遗忘先选择再自主；无优先复习弹窗提醒。旧 Draft 0.2 仅供 Git 历史追溯。
-- [决策、验证与验收清单](prd/PRD-vNext-vocabulary-review-decisions-and-cases.md)：同步用户批准的推荐产品默认，修正与新核心机制冲突的候选用例；完整验收仍待后续章节。
-- [复习研究资料](../ux/research/vocabulary-review/README.md)：历史竞品实测与学习科学研究，不作为最新业务规则来源。
+- [单词学习与复习模块导读](modules/vocabulary-review/README.md)：vNext Draft 0.3 已完成第一批背景、旅程、范围和概念，现迁移为总体 PRD、六份详细功能规格、公共规则、决策与验收文档；详细规格尚未编写完成。
+- [模块总体 PRD](modules/vocabulary-review/PRD.md) · [决策记录](modules/vocabulary-review/decisions.md) · [候选验收](modules/vocabulary-review/acceptance.md) · [复习研究资料](../ux/research/vocabulary-review/README.md)。
 
-**状态：第一批需求正文完成，核心机制已确认，尚未冻结或批准开发。** 选择题必须基于真实目标词典验证；长期调度尚待专项研究。不改变 V1.1 基线，不自动启动开发。
+**状态：文档结构迁移完成，核心机制已确认，尚未冻结或批准开发。** 选择题必须基于真实目标词典验证；长期调度尚待专项研究。旧 PRD 和配套清单路径保留为导航；V1.1 基线不变。

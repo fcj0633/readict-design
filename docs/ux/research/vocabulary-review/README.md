@@ -7,9 +7,9 @@
 
 本主题服务于 Readict 后续功能探索，不改变 [PRD V1.1](../../../requirements/prd/PRD-v1.1.md) 的收藏范围；研究结论、候选机制不等于需求批准或技术决定。
 
-## 当前需求入口（2026-12-06）
+## 当前需求入口（2026-12-08）
 
-- [复习 PRD Draft 0.2](../../../requirements/prd/PRD-vNext-vocabulary-study-review-DRAFT.md)
-- [决策、验证与验收清单](../../../requirements/prd/PRD-vNext-vocabulary-review-decisions-and-cases.md)
+- [复习模块导读](../../../requirements/modules/vocabulary-review/README.md)：Draft 0.3 模块化需求文档。
+- [模块总体 PRD](../../../requirements/modules/vocabulary-review/PRD.md) · [决策记录](../../../requirements/modules/vocabulary-review/decisions.md) · [候选验收](../../../requirements/modules/vocabulary-review/acceptance.md)。
 
-历史研究中的多义项独立调度、例句轮换、通用撤回等属于历史候选，不代表当前产品范围。以 Draft 0.2 的已确认规则和待评审事项为准；研究证据保留原状。
+历史研究中的多义项独立调度、例句轮换、通用撤回等属于历史候选，不代表当前产品范围。以当前模块规格及已确认决策为准；研究证据保留原状。
