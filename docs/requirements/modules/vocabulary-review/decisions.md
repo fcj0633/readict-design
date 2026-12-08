@@ -40,3 +40,7 @@
 ## 3. 历史及迁移说明
 
 原始批准记录见 [Draft 0.3 清单](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-review-decisions-and-cases.md)。本次仅拆分文档、建立引用关系，不更改确认状态、不授权实施或数据删除。
+
+## 4. FRS-RV-05 精确默认（候选，尚未单独批准）
+
+D-06 已确认的两题间隔、独立推进、缩短与暂停保持不变。[组内调度规格第 12 节](specifications/FRS-RV-05-组内调度与进度.md) 登记候选先进先出轮转、正式练习间隔口径、未提交恢复、错误计数、移除分母与暂不可练处理。候选细则须评审，不能自动覆盖正式决策。保留原 D-01～10 编号；本次不宣布候选批准或应用验证通过。
