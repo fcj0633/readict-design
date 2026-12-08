@@ -221,7 +221,7 @@ flowchart TD
 | [FRS-RV-01](specifications/FRS-RV-01-学习任务管理.md) | 首页、选词、分组入口、结算与提醒 | 规则迁入，详细待编写 |
 | [FRS-RV-02](specifications/FRS-RV-02-新词学习.md) | 新词三阶段与失败重置 | 详细正文已编写，待整体评审 |
 | [FRS-RV-03](specifications/FRS-RV-03-旧词复习.md) | 旧词首次回忆及遗忘强化 | 详细正文已编写，待整体评审 |
-| [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 规则迁入，详细待编写；出题待验证 |
+| [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 详细正文已编写，待评审；出题待验证 |
 | [FRS-RV-05](specifications/FRS-RV-05-组内调度与进度.md) | 组内顺序、重现、进度及恢复 | 规则迁入，详细待编写 |
 | [FRS-RV-06](specifications/FRS-RV-06-长期复习计划.md) | 到期条件、复习结果与长期计划 | 规则迁入，算法待研究 |
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
