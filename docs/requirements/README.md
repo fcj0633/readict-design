@@ -38,7 +38,7 @@ UX 修订是既有确认登记；本次明确批准的新增变更单独登记 C
 
 ## 后续版本需求草案（非 V1.1 基线）
 
-- [单词学习与复习模块导读](modules/vocabulary-review/README.md)：vNext Draft 0.3 已完成第一批背景、旅程、范围和概念，现迁移为总体 PRD、六份详细功能规格、公共规则、决策与验收文档；已完成 FRS-RV-02 新词学习、FRS-RV-03 旧词复习、FRS-RV-04 题型与卡片交互、FRS-RV-05 组内调度与进度详细正文；精确调度默认待评审，FRS-RV-01、06 尚待完善。
+- [单词学习与复习模块导读](modules/vocabulary-review/README.md)：vNext Draft 0.3 已完成第一批背景、旅程、范围和概念，现迁移为总体 PRD、六份详细功能规格、公共规则、决策与验收文档；已完成 FRS-RV-02 新词学习、FRS-RV-03 旧词复习、FRS-RV-04 题型与卡片交互、FRS-RV-05 组内调度与进度详细正文；另已完成 FRS-RV-01 学习任务管理详细正文；精确调度与任务统计默认待评审，FRS-RV-06 尚待专项研究。
 - [模块总体 PRD](modules/vocabulary-review/PRD.md) · [决策记录](modules/vocabulary-review/decisions.md) · [候选验收](modules/vocabulary-review/acceptance.md) · [复习研究资料](../ux/research/vocabulary-review/README.md)。
 
-**状态：文档结构迁移及四份核心规格正文完成，核心机制已确认，尚未冻结或批准开发。** 选择题必须基于真实目标词典验证；长期调度尚待专项研究。旧 PRD 和配套清单路径保留为导航；V1.1 基线不变。
+**状态：文档结构迁移及五份功能规格正文完成，核心机制已确认，尚未冻结或批准开发。** 选择题必须基于真实目标词典验证；长期调度尚待专项研究。旧 PRD 和配套清单路径保留为导航；V1.1 基线不变。

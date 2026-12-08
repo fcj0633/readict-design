@@ -218,7 +218,7 @@ flowchart TD
 | 文档 | 权威职责 | 当前状态 |
 | --- | --- | --- |
 | [PRD.md](PRD.md) | 模块背景、目标、用户旅程、范围 | 第一批内容已迁入 |
-| [FRS-RV-01](specifications/FRS-RV-01-学习任务管理.md) | 首页、选词、分组入口、结算与提醒 | 规则迁入，详细待编写 |
+| [FRS-RV-01](specifications/FRS-RV-01-学习任务管理.md) | 首页、选词、分组入口、结算与提醒 | 详细正文已编写，统计默认待评审 |
 | [FRS-RV-02](specifications/FRS-RV-02-新词学习.md) | 新词三阶段与失败重置 | 详细正文已编写，待整体评审 |
 | [FRS-RV-03](specifications/FRS-RV-03-旧词复习.md) | 旧词首次回忆及遗忘强化 | 详细正文已编写，待整体评审 |
 | [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 详细正文已编写，待评审；出题待验证 |
