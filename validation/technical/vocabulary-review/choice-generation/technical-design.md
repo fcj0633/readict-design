@@ -226,7 +226,7 @@ Jaccard 度量的是文字重叠，不是语义相似度。“终止”和“停
 
 ### 5.5 完整出题例子（自编）
 
-假定目标 charge 的完整真实含义为“收费；要价”“充电”“指控；控告”，为简化展示假设其中前两组可容纳，第三组未展示。正确选项为“收费；要价 / 充电”。
+假定目标 charge 的完整真实含义为“收费；要价”“充电”“指控；控告”，为演示未展示义项排除，临时假设显示预算为 10 字，前两组可容纳，第三组未展示。正确选项为“收费；要价 / 充电”。
 
 | 其他词候选组合 | A | B | 原因 |
 | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ A/B 共享候选 lemma 的同一固定排列，不能各挑对自己最有利的
 
 ### 6.1 样本与执行
 
-保留 20 词开发集和独立 100 词正式集，五层分别为普通名词、动词、形容词/副词、多义词、困难词。开发集各 4，正式集各 20。仅根据真实包数据抽样，不从已生成题中反向选样。先冻结样本与种子，再调开发集参数，冻结规则后运行正式集。边界探针 saw、lie、run、charge、okay、went 等独立报告。模拟收藏身份探针不需要原句；如果使用 EPUB 来源，只记录词头来源，不将语境匹配作为通过条件。
+保留 20 词开发集和独立 100 词正式集，五层分别为普通名词、动词、形容词/副词、多义词、困难词。开发集各 4，正式集各 20。仅根据真实包数据抽样，不从已生成题中反向选样。先冻结目标身份与种子，再调开发集参数；冻结规则后才按最终预算构造正式集正确选项并记录其组 ID，随后运行正式集。边界探针 saw、lie、run、charge、okay、went 等独立报告。模拟收藏身份探针不需要原句；如果使用 EPUB 来源，只记录词头来源，不将语境匹配作为通过条件。
 
 A、B 各运行 100 次正式尝试。另在正式集预先选 30 词，每层 6，用两个额外种子复测 B（60 次）；若 A 被推荐，使用相同子集和额外种子复测 A 后才给完整推荐结论。额外复测分别统计，不混入 100 词主指标。样本、种子及输出命令见执行计划。
 
@@ -292,7 +292,7 @@ A、B 各运行 100 次正式尝试。另在正式集预先选 30 词，每层 6
 | [V5](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/resources/db/migration/V5__dictionary_foundation.sql)、[V12](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/resources/db/migration/V12__oald10_dictionary_relations.sql)、[DictionaryMapper.xml](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/resources/mapper/lexical/DictionaryMapper.xml) | entry、sense、form 结构化入库；INFLECTION 与 NAVIGATION 区分 | 离线包与正式数据库同源，不新增 SQL 或读写 DB |
 | [LocalDictionaryProvider](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/java/com/readict/lexical/core/LocalDictionaryProvider.java) | 精确词头+可信屈折；无可信候选时才查普通导航；保留各 region 和义项；hint 只排序 | 根据包重建必要身份索引；不把首条或 POS hint 当作语境消歧 |
 | [LookupService](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/java/com/readict/lexical/application/LookupService.java) | 为可信 region 的各义项创建 FavoriteDraft | 明确收藏可追溯身份 |
-| [DictionaryCard.tsx](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/frontend/src/features/dictionary/DictionaryCard.tsx)、[FavoriteService](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/java/com/readict/favorites/application/FavoriteService.java)、[V9](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/resources/db/migration/V9__favorites.sql) | UI 将 groups[0]?.senseId 作为收藏参数；保存 lemma、entry_key、sense_key、pos_snapshot、meaning_snapshot、dataset 等 | 该收藏首义是可追溯的选择，不保证是原句义；实验分别评价选项正确与目标学习义一致 |
+| [DictionaryCard.tsx](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/frontend/src/features/dictionary/DictionaryCard.tsx)、[FavoriteService](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/java/com/readict/favorites/application/FavoriteService.java)、[V9](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/resources/db/migration/V9__favorites.sql) | UI 将 groups[0]?.senseId 作为收藏参数；保存 lemma、entry_key、sense_key、pos_snapshot、meaning_snapshot、dataset 等 | 收藏首义仅用于引用身份核验，不限制正确选项展示组；本轮不评价原句义项匹配 |
 | [FavoriteLexicalView](https://github.com/fcj0633/readict-app/blob/8bf7854e4a78aac08d252bbf702286301216c726/backend/src/main/java/com/readict/favorites/application/FavoriteLexicalView.java) | 当前词典 lookup(lemma,null)，按相同 lemmaKey、可信、可收藏、非导航筛 region；输出有 limit，失败回快照 | 不从 UI 默认三组或收藏摘要抽取排除集；不能把 snapshot 当作完整当前义项 |
 
 附录中收藏首义的源码事实仍有效，但不再作为本轮正确选项选择算法。旧版单义项实验和语境目标匹配口径已被本版替代。

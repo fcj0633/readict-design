@@ -83,7 +83,7 @@ try {
 
 正式样本以真实 lemmaKey 为主，可将每层部分样本构造为 simulated-favorite 引用，用于验证身份一致性；收藏首义只作引用证据，不限制展示组，不要求模拟原句或真实用户操作。不研究语境消歧，不设置语境目标匹配指标。
 
-冻结样本私有 CSV/JSONL 字段 sampleId、split、stratum、lemmaKey、surface（可选）、datasetId、entryKey、senseKey、senseId（按输入类型）、sourceKind、context（可选）、tags。冻结正确选项为目标 lemma 按词典原序组合的完整 senseId 列表；A/B 及随机种子共享，不按结果更换义项。源资料缺失导致目标无法确定也保留分母。
+冻结样本私有 CSV/JSONL 字段 sampleId、split、stratum、lemmaKey、surface（可选）、datasetId、entryKey、senseKey、senseId（按输入类型）、sourceKind、context（可选）、tags。样本冻结时只固定目标身份；开发集调参结束、正式配置冻结后，才按最终预算构造正式集的正确选项并保存完整 senseId 列表。A/B 及随机种子共享，不按结果更换义项。源资料缺失导致目标无法确定也保留分母。
 
 ### 4.2 独立边界探针（不混入 100 分母）
 
@@ -128,7 +128,8 @@ python choice_exp.py generate --bundle $bundle --config config.json --samples .l
 python choice_exp.py inventory --bundle $bundle --config config.json --out .local/run-01/inventory-final
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/eval.jsonl --variants A B --seeds 20261209 --out .local/run-01/eval
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/repeat.jsonl --variants B --seeds 20261210 20261211 --out .local/run-01/repeat
-# 若最终推荐 A，以相同 repeat 样本及两种子另运行 A，并把该 run 加入审核与汇总
+# 若主实验推荐 A，额外执行下行（并将 repeat-a 加入审核、汇总的 --runs）
+# python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/repeat.jsonl --variants A --seeds 20261210 20261211 --out .local/run-01/repeat-a
 python choice_exp.py probe --bundle $bundle --config config.json --out .local/run-01/probes
 python choice_exp.py review-export --runs .local/run-01/eval .local/run-01/repeat --out .local/run-01/review
 # 人工填写 ratings.csv 并保留审核者/日期
