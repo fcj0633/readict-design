@@ -20,7 +20,7 @@
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
 | [decisions.md](decisions.md) | 已确认决策、依据及待研究事项 | 原 D-01～D-10 保留 |
 | [acceptance.md](acceptance.md) | 跨功能验收、候选用例及发布准入 | 原 35 项候选用例保留，未执行 |
-| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据体检、纯规则出题与人工评价 | 技术设计已编写，未执行 |
+| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、精确规则 A / 增强文字过滤 B、人工评价 | v0.3 设计已更新，未执行 |
 
 ## 3. 按任务阅读
 
@@ -46,4 +46,4 @@ PRD 负责背景、目标、整体旅程和范围；详细行为由对应 FRS �
 
 原 [主 PRD](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-study-review-DRAFT.md) 和 [配套清单](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-review-decisions-and-cases.md) 保留于 Git 历史；旧文件路径改为导航页。原第 1～4 章主体进入 PRD，第 5 章公共概念和生命周期进入公共规则，具体功能规则归入六份规格；原第 6～15 章尚未编写的安排已迁入各文档的后续编写范围。原选择题实验方案独立存放，35 项候选验收与 10 项决策保持原编号。
 
-FRS-RV-01～05 已完成详细正文；下一步开展 FRS-RV-06 长期复习计划专项研究，并完善公共异常、跨规格一致性及完整验收。FRS-RV-01、05 的精确组织、排序、恢复及统计默认待评审。选择题实验、长期调度研究和原型试用均未完成；没有任何应用代码、数据库或正式 V1.1 需求变更。
+FRS-RV-01～05 已完成详细正文；下一步开展 FRS-RV-06 长期复习计划专项研究，并完善公共异常、跨规格一致性及完整验收。FRS-RV-01、05 的精确组织、排序、恢复及统计默认待评审。选择题实验、长期调度研究和原型试用均未完成；2026-12-09 已同步 vNext 选择题多义项组合需求；没有修改应用代码、数据库或正式 V1.1 需求。
