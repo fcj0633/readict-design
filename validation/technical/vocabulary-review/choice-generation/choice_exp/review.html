@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>RV-EXP-01 本机盲审</title>
+<style>body{font:18px/1.6 system-ui;max-width:900px;margin:30px auto;padding:0 20px}button,input,select,textarea{font:inherit;margin:5px}button{cursor:pointer}article{border:1px solid #bbb;border-radius:12px;padding:24px}label{display:block}pre{white-space:pre-wrap;overflow-wrap:anywhere}textarea{width:90%}.option{padding:10px;background:#f3f4f1;margin:5px}small{color:#555}</style>
+<h1>词义选择题人工审核</h1>
+<p>先独立判断所有可接受选项，再揭晓核对来源。这里的盲审仅隐藏界面信息，文件源码含答案。请勿提前查看源码或其他材料。</p>
+<p><small>未填写审核者、日期、来源确认与最终结论的题目不会计为通过。浏览器可能无法持久保存本地文件状态，请定期导出审核记录；可重新导入继续。</small></p>
+<label>审核者 <input id="reviewer"></label><button id="export">导出 JSONL</button><button id="csv">导出 CSV</button>
+<label>导入已导出记录 <input type="file" id="import" accept=".jsonl"></label>
+<button id="prev">上一题</button><span id="progress"></span><button id="next">下一题</button>
+<article><h2 id="word"></h2><div id="options"></div>
+<label>可接受选项（可多选）：<span id="letters"></span></label>
+<label>可读性 <select id="readability"><option value="">待判断</option><option value="GOOD">清楚</option><option value="BAD">有问题</option></select></label>
+<label>难度 <select id="difficulty"><option value="">待判断</option><option>容易</option><option>适中</option><option>困难</option></select></label>
+<label>独立判断、线索与问题备注 <textarea id="notes"></textarea></label>
+<button id="reveal">已完成独立判断，揭晓来源</button><p id="message" role="status"></p>
+<section id="revealed" hidden><h3 id="correct"></h3><div id="checks"></div>
+<label>问题代码（用分号分隔；见评价标准）<input id="severityCodes" placeholder="S02_MULTI_ANSWER;Q04_CLUE"></label>
+<label>来源核查说明 <textarea id="evidenceNote"></textarea></label>
+<label>最终结论 <select id="reviewStatus"><option value="PENDING">待复核</option><option value="PASS">合格</option><option value="FAIL">不合格</option></select></label>
+<details><summary>系统答案、目标完整义项及所有选项来源</summary><pre id="sources"></pre></details></section></article>
+<script id="data" type="application/json">__QUESTIONS__</script>
+<script>
+'use strict';
+const questions=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);
+let index=0, ratings={};
+const fields=['readability','difficulty','notes','severityCodes','evidenceNote','reviewStatus'];
+const checks=['answerTraceable','allOptionsTraceable','posConsistent','allGroupsTraceable'];
+for(const [key,label] of [['answerTraceable','正确项来源真实'],['allOptionsTraceable','全部选项来源真实'],['posConsistent','锚点词性符合规则'],['allGroupsTraceable','每组完整、未截断且可追溯']]){
+ const l=document.createElement('label'), c=document.createElement('input');c.type='checkbox';c.id=key;l.append(c,document.createTextNode(label));$('checks').append(l);
+}
+for(const letter of ['A','B','C','D','NONE','UNCERTAIN']){
+ const l=document.createElement('label'),c=document.createElement('input');l.style.display='inline';c.type='checkbox';c.value=letter;c.className='accept';l.append(c,document.createTextNode(letter));$('letters').append(l);
+}
+function save(){if(!questions.length)return;const q=questions[index],r=ratings[q.blindId]||{};
+ Object.assign(r,{blindId:q.blindId,attemptId:q.source.attemptId,displayHeadword:q.headword,reviewer:$('reviewer').value,reviewedAt:new Date().toISOString()});
+ for(const k of fields)r[k]=$(k).value;for(const k of checks)r[k]=$(k).checked?'YES':'NO';
+ r.acceptableOptionLetters=Array.from(document.querySelectorAll('.accept:checked')).map(x=>x.value).join('');
+ for(const k of ['A','B','C','D'])r['option'+k]=q.options[k];r.systemCorrect=r.revealed?q.correct:'';ratings[q.blindId]=r;
+}
+function render(){if(!questions.length){$('word').textContent='本批无生成题';return;}
+ const q=questions[index],r=ratings[q.blindId]||{};$('progress').textContent=`${index+1} / ${questions.length}`;$('word').textContent=q.headword;
+ $('options').replaceChildren();for(const k of ['A','B','C','D']){const p=document.createElement('div');p.className='option';p.textContent=k+'. '+q.options[k];$('options').append(p);}
+ for(const k of fields)$(k).value=r[k]||(k==='reviewStatus'?'PENDING':'');for(const k of checks)$(k).checked=r[k]==='YES';
+ document.querySelectorAll('.accept').forEach(c=>{const v=r.acceptableOptionLetters||'';c.checked=['NONE','UNCERTAIN'].includes(v)?v===c.value:v.includes(c.value);c.disabled=!!r.revealed;});
+ $('revealed').hidden=!r.revealed;$('correct').textContent=r.revealed?'系统正确项：'+q.correct:'';
+ $('sources').textContent=r.revealed?JSON.stringify(q.source,null,2):'';$('message').textContent='';
+}
+$('prev').onclick=()=>{save();index=Math.max(0,index-1);render();};$('next').onclick=()=>{save();index=Math.min(questions.length-1,index+1);render();};
+$('reveal').onclick=()=>{save();const r=ratings[questions[index].blindId];if(!/^(?:[ABCD]+|NONE|UNCERTAIN)$/.test(r.acceptableOptionLetters)||!r.readability||!r.notes.trim()){$('message').textContent='请先标记可接受选项（无/不确定不能与字母混选）、可读性并填写独立判断备注。';return;}r.revealed=true;render();};
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+$('export').onclick=()=>{save();download('ratings.jsonl',Object.values(ratings).map(r=>JSON.stringify(r)).join('\n')+'\n','application/x-ndjson');};
+$('csv').onclick=()=>{save();const keys=['blindId','attemptId','displayHeadword','optionA','optionB','optionC','optionD','acceptableOptionLetters','readability','difficulty','notes','systemCorrect',...checks,'severityCodes','reviewStatus','reviewer','reviewedAt','evidenceNote'];
+ const cell=v=>{let s=String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};download('ratings.csv','\uFEFF'+[keys,...Object.values(ratings).map(r=>keys.map(k=>r[k]))].map(row=>row.map(cell).join(',')).join('\r\n'),'text/csv;charset=utf-8');};
+$('import').onchange=async e=>{try{const lines=(await e.target.files[0].text()).trim().split('\n').filter(Boolean).map(JSON.parse),next={};
+ for(const r of lines){const q=questions.find(q=>q.blindId===r.blindId);if(!q||q.source.attemptId!==r.attemptId||next[r.blindId])throw Error('记录不属于本批或重复');next[r.blindId]=r;}ratings=next;render();}catch(err){$('message').textContent='导入失败：'+err.message;}};
+render();
+</script></html>
