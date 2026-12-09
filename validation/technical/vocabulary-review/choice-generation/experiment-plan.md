@@ -1,8 +1,10 @@
 # RV-EXP-01 实验实施与执行计划
 
-2026-12-09｜待实施；本文件用于指导开发 Agent 在设计仓库完成实验，不是运行报告。
+2026-12-09｜修订 v0.2｜待实施；本文件用于指导开发 Agent 在设计仓库完成实验，不是运行报告。
 
 ## 1. 实施目标与目录
+
+先阅读[技术设计](technical-design.md)第 1～2 节理解背景和选型，第 3～5 节理解数据与算法，第 6～7 节理解验证与参数。本文负责落地步骤，不另立算法规则。
 
 只在 readict-design/validation/technical/vocabulary-review/choice-generation 下开发。输入为同级 readict-app 现成的 OALD10 正式包。优先 Python 标准库，Python 3.10+；Windows PowerShell 7。独立命令行程序，不新增正式应用依赖或数据库操作。
 
@@ -61,7 +63,7 @@ try {
 - 可提交 inventory-summary.json：版本、总数、不同 lemma、POS 分布、长度分布、质量原因、候选池大小、身份歧义统计；
 - material-review.csv（本机）：至少 20 个真实义项的 ID、源定位、人工映射检查结果。若真实原始源缺失，标记 SOURCE_REPLAY_NOT_AVAILABLE，仍能检查正式包内引用，但不能宣称重放源已验证。
 
-阶段门槛：输入完整、关联无错、目标主要词性池有可用候选；若数据体检发现严重源义项问题，先报告，不能继续用错误数据宣称成功。小词性池不足可保留为真实降级，不要求所有 POS 都能出题。
+初始体检与出题使用同一配置文件；开发集调参后用冻结配置重新生成候选池统计，分别保存初始和最终摘要。阶段门槛：输入完整、关联无错、目标主要词性池有可用候选；若数据体检发现严重源义项问题，先报告，不能继续用错误数据宣称成功。小词性池不足可保留为真实降级，不要求所有 POS 都能出题。
 
 ## 4. P2：冻结样本与目标选择
 
@@ -79,7 +81,7 @@ try {
 
 先固定困难、多义类，再从未选 lemma 中抽普通三类；同一 lemma 只能归一主层，但可附加标签。抽样从真实包候选集合出发，使用稳定排序+固定种子；不能从已成功生成题目的词反向抽样。若本地已有 EPUB，允许按固定采样策略提供一部分实际阅读词头，记录书目/提取版本及来源标签；否则用包内抽样，不伪称真实阅读数据。不要重复以历史 M02 100/300 开发探针作为独立随机验证；其常见边界词放入独立探针集。
 
-每类建议 10 个使用真实包构造的 simulated-favorite 引用（保存同 dataset 的 entryKey/senseKey），10 个仅 lemma 输入；形态探针另列。构造收藏按源顺序首义保存，复现现有 UI 选择，不人工挑选更容易出题的义项。若已有经用户授权的本地真实收藏导出，可另做补充集，不是必需，不读取用户账户 DB。区分“目标可追溯”“目标适合阅读语境”两指标；有原句的样本人工在看生成结果前记录可接受义项/不确定，不能假设首义已消歧。
+每类建议 10 个使用真实包构造的 simulated-favorite 引用（保存同 dataset 的 entryKey/senseKey），10 个仅 lemma 输入；形态探针另列。构造收藏按源顺序首义保存，近似模拟无词性提示的 UI 首义选择（不声称完整复现实际原句查词与用户操作），不人工挑选更容易出题的义项。若已有经用户授权的本地真实收藏导出，可另做补充集，不是必需，不读取用户账户 DB。区分“目标可追溯”“目标适合阅读语境”两指标；有原句的样本人工在看生成结果前记录可接受义项/不确定，不能假设首义已消歧。
 
 冻结样本私有 CSV/JSONL 字段 sampleId、split、stratum、lemmaKey、surface（可选）、datasetId、entryKey、senseKey、senseId（按输入类型）、sourceKind、context（可选）、tags。生成目标义项在运行 A/B 前一次决定并保存，不按方案或种子改动。源资料缺失导致目标无法确定也保留分母。
 
@@ -89,11 +91,11 @@ try {
 
 ## 5. P3：实现规则并对比
 
-按技术设计实现 A（随机基线）和 B（同词性+全义项+重叠+长度过滤）。先做开发集，允许对 F04/F05、长度窗、最大候选数调参一次或少量有记录的迭代；冻结 config.json 后再运行正式集。A 只用于对照，不能作为发布候选。
+按技术设计第 4～5 节实现共享目标解析与答案冻结、A（随机基线）和 B（同词性+全义项+重叠+长度过滤）。A/B 均排除重复来源 lemma；B 的显示歧义降级单列，不能把全部 A/B 差异归因于单一过滤规则。先做开发集，允许对 F04/F05、长度窗、最大候选数调参一次或少量有记录的迭代；冻结 config.json 后再运行正式集。A 只用于对照，不能作为发布候选。
 
 主种子建议 20261209；开发样本抽样种子 20261201，正式抽样 20261202。正式 100 词各生成 A、B 一次（200 个尝试）。另从正式样本预先冻结 30 词（每层6），以第二、第三种子 20261210、20261211 重复 B（60 个额外尝试）；评估稳定性，不能只展示效果最好的一组。全部生成成功题需人工审核；若资源不足先完成主实验并标明重复实验未完成，不给完整通过结论。
 
-每次尝试均记录 status、失败原因、耗时、实际候选检查数、每类过滤数量；无论是否生成，不静默丢弃。相同输入同规则同种子重跑应产生相同目标、选项 ID、顺序及原因；耗时、时间戳和 runId 可不同。无可靠释义与无合格干扰项要有不同输出。
+每次尝试均记录 status、失败原因、耗时、候选池规模、不同候选数 uniqueCandidatesExamined、含重复访问次数 candidateVisits、每类过滤数量（主原因与多原因分开）；无论是否生成，不静默丢弃。相同输入同规则同种子重跑应产生相同目标、选项 ID、顺序及原因；耗时、时间戳和 runId 可不同。无可靠释义与无合格干扰项要有不同输出。
 
 ### 5.1 仅保留必要测试
 
@@ -119,10 +121,11 @@ try {
 ~~~powershell
 Set-Location $exp
 python -m unittest discover -s tests
-python choice_exp.py inventory --bundle $bundle --out .local/run-01/inventory
+python choice_exp.py inventory --bundle $bundle --config config.json --out .local/run-01/inventory-initial
 python choice_exp.py freeze --bundle $bundle --config config.json --out .local/run-01/samples
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/dev.jsonl --variants A B --seeds 20261209 --out .local/run-01/dev
 # 开发集审查、规则调整后冻结 config，记录 SHA256；正式集未用于调参
+python choice_exp.py inventory --bundle $bundle --config config.json --out .local/run-01/inventory-final
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/eval.jsonl --variants A B --seeds 20261209 --out .local/run-01/eval
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/repeat.jsonl --variants B --seeds 20261210 20261211 --out .local/run-01/repeat
 python choice_exp.py probe --bundle $bundle --config config.json --out .local/run-01/probes
@@ -137,7 +140,7 @@ python choice_exp.py summarize --runs .local/run-01/eval .local/run-01/repeat --
 
 | 任务 | 交付物与完成条件 |
 |---|---|
-| EXP-01 输入与体检 | validate 真实通过；实际 hash/counts；体检统计及源检查边界 |
+| EXP-01 输入与体检 | validate 真实通过；实际 hash/counts；初始及冻结配置的体检统计、源检查边界 |
 | EXP-02 样本冻结 | 20/100/30 重复子集及探针清单、分层方法、hash；开发/正式不重叠 |
 | EXP-03 生成实现 | CLI、配置、必要单测；A/B 同输入运行和固定种子复现 |
 | EXP-04 审核 | 每道生成题的真实人工判定，保留不确定；全样本覆盖率及错误归因 |
