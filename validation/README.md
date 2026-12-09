@@ -18,3 +18,5 @@ UI 新输出默认在原型 .artifacts/ux 中，确认归档时复制选定证�
 - [正式工程 M06 实施记录](implementation/m06/2026-11-25-local/README.md)：收藏事务、回执、并发、删书保留及浏览器流程；自建词条／样书，与真实词典质量验收区分。
 
 - [M07 翻译组件真实 API 选型验证](technical/translation/README.md)：阿里云通用翻译、Qwen-MT-Flash、Hy-MT3-Pro；20条固定语料、真实调用、匿名评审、延迟与计费，当前仅设计待执行。
+
+- [RV-EXP-01 牛津词典数据可用性与纯规则选择题实验](technical/vocabulary-review/choice-generation/README.md)：基于正式 OALD10 包的独立实验；技术设计、实施计划、评估规则已编写，尚未运行及人工审核。

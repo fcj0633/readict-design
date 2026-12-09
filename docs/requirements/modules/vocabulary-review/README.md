@@ -20,7 +20,7 @@
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
 | [decisions.md](decisions.md) | 已确认决策、依据及待研究事项 | 原 D-01～D-10 保留 |
 | [acceptance.md](acceptance.md) | 跨功能验收、候选用例及发布准入 | 原 35 项候选用例保留，未执行 |
-| [选择题验证计划](../../../../validation/technical/vocabulary-review/choice-question-plan.md) | 真实目标词典出题实验 | 未执行 |
+| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据体检、纯规则出题与人工评价 | 技术设计已编写，未执行 |
 
 ## 3. 按任务阅读
 
@@ -29,7 +29,7 @@
 | 第一次了解模块 | PRD → 公共规则 → 本页文档地图 |
 | 新词学习开发设计 | FRS-RV-02 → 04 → 05 → 01、06 的相关依赖 → 公共规则及验收 |
 | 旧词复习开发设计 | FRS-RV-03 → 04 → 05 → 01、06 → 公共规则及验收 |
-| 选择题可行性 | FRS-RV-04 → 选择题验证计划 → 相关决策 |
+| 选择题可行性 | FRS-RV-04 → RV-EXP-01 技术设计与执行计划 → 相关决策 |
 | 长期调度研究 | FRS-RV-06 → D-09 → 学习科学研究 |
 | 首页、结算与提醒 | FRS-RV-01 → 05、06 → 验收 |
 | 全流程验收 | acceptance.md → 各规格的对应需求 → 实际验证证据 |
