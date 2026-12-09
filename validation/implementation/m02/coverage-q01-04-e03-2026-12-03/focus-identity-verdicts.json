@@ -1,0 +1,23 @@
+{
+  "status": "EXPERIMENTAL_REVIEW_NOT_FORMAL_IDENTITY_MIGRATION",
+  "verdicts": {
+    "reading": "有独立名词义项；read 的现在分词关系不应吞掉 reading。read 混合词性映射待契约支持。",
+    "ran": "源组件只有 run 的过去式说明，不是已证明的独立 lemma。保留说明证据，可信屈折目标为 run 的动词组件。",
+    "running": "有独立形容词、副词和名词内容，也有 run 的词形关系；不能全部归并到 run。",
+    "saw": "有锯、格言及锯的动作等独立内容，同时有 see 的过去式关系；必须保留真实多候选。",
+    "seen": "源组件仅为 see 的过去分词说明，结构候选的 seen 不应直接作为独立 lemma 结论。",
+    "better": "有独立词义及动词 better，还对应 good/well 比较级。good 的混合词性目标待解决，不能把当前少了一个映射写成歧义已解决。",
+    "best": "有独立名词、副词等内容，同时对应 good/well 最高级；多原型应保留，good 的作用域问题仍阻断。",
+    "feet": "原独立记录只有 foot 的复数说明；feet 与 foot 两个查询键不等于两个独立 lemma。",
+    "thought": "有独立名词义项及 think 的联合时态说明；think 映射待词性范围解决，当前 FOUND 不代表关系完整。",
+    "left": "剩余、方向、左派等独立内容与 leave 的时态关系并存，保留合法多候选。",
+    "lay": "有放置等动词义项及世俗、非专业、叙事诗等内容；lie 的过去式关系仍须保留证据，相关目标作用域待解决。",
+    "lying": "lie 内有独立 lying 名词子组件，另一个 lying 记录只有现在分词说明；不能整体归并，也不能把缺少 lie 映射视为消除歧义。",
+    "can't/cannot": "can't 是原文明确的口语缩约形式；cannot 英文目标确实缺失，继续 FAIL，禁止用中文括注补目标。",
+    "quick/quickly": "quickly 保留三个独立 ADV 子组件，不映射归并 quick。",
+    "read": "保留 read 独立词义与同形过去式/过去分词证据，不生成无意义 self redirect，不误判纯别名循环。",
+    "give-and-take": "纯根部 SEE 至 give 不证明 lemma 等价；通用未知身份规则阻断，不使用单词特判。",
+    "leave/drawn": "继续保留原始中英文语义风险。drawn 的时态冲突有实验标记；不补写原义，不阻断来自其他独立正确词形表的证据。"
+  },
+  "queryProjectionWarning": "FOUND/AMBIGUOUS counts are structural lemmaKey projections. Relation-only components remain as source evidence, not approved independent lexical identities. Pending paths can hide legitimate ambiguity; never treat lower ambiguity as success."
+}

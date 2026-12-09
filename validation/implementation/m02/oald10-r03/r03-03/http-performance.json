@@ -1,0 +1,516 @@
+{
+  "method": "real Java HTTP client -> test Spring application -> MySQL; five warmup requests excluded; five measured rounds per category",
+  "quantile": "nearest rank ceil(n*p)-1",
+  "coldDefinition": "Only existing LocalDictionaryProvider cache cleared before each request; no production cache endpoint",
+  "databaseBufferPool": "Not cleared; warmed by import and prior probes, NOT database cold start",
+  "audioCache": "Not cleared; prior probes warmed the catalog; fixed real audio dataset active",
+  "excludes": [
+    "media transfer",
+    "external translation",
+    "page rendering"
+  ],
+  "queryClasses": {
+    "book": "exact",
+    "written": "inflection (can retain exact and other lemmas)",
+    "saw": "multiple",
+    "okay": "reference/navigation",
+    "zzzznonexistentword": "none"
+  },
+  "summary": {
+    "dictionaryCacheCold": {
+      "n": 25,
+      "p50Ms": 38.4598,
+      "p95Ms": 65.0716
+    },
+    "dictionaryCacheWarm": {
+      "n": 25,
+      "p50Ms": 23.8629,
+      "p95Ms": 81.662
+    }
+  },
+  "byQuery": {
+    "book": {
+      "dictionaryCacheCold": {
+        "n": 5,
+        "p50Ms": 37.4065,
+        "p95Ms": 65.0716,
+        "regions": 2,
+        "senses": 12
+      },
+      "dictionaryCacheWarm": {
+        "n": 5,
+        "p50Ms": 19.5471,
+        "p95Ms": 32.4975,
+        "regions": 2,
+        "senses": 12
+      }
+    },
+    "written": {
+      "dictionaryCacheCold": {
+        "n": 5,
+        "p50Ms": 38.028,
+        "p95Ms": 72.6708,
+        "regions": 2,
+        "senses": 10
+      },
+      "dictionaryCacheWarm": {
+        "n": 5,
+        "p50Ms": 31.3594,
+        "p95Ms": 92.8523,
+        "regions": 2,
+        "senses": 10
+      }
+    },
+    "saw": {
+      "dictionaryCacheCold": {
+        "n": 5,
+        "p50Ms": 40.7735,
+        "p95Ms": 62.1893,
+        "regions": 3,
+        "senses": 22
+      },
+      "dictionaryCacheWarm": {
+        "n": 5,
+        "p50Ms": 24.9582,
+        "p95Ms": 36.7163,
+        "regions": 3,
+        "senses": 22
+      }
+    },
+    "okay": {
+      "dictionaryCacheCold": {
+        "n": 5,
+        "p50Ms": 44.1985,
+        "p95Ms": 57.2569,
+        "regions": 4,
+        "senses": 8
+      },
+      "dictionaryCacheWarm": {
+        "n": 5,
+        "p50Ms": 20.3628,
+        "p95Ms": 30.3808,
+        "regions": 4,
+        "senses": 8
+      }
+    },
+    "zzzznonexistentword": {
+      "dictionaryCacheCold": {
+        "n": 5,
+        "p50Ms": 33.269,
+        "p95Ms": 50.9313,
+        "regions": 0,
+        "senses": 0
+      },
+      "dictionaryCacheWarm": {
+        "n": 5,
+        "p50Ms": 21.2828,
+        "p95Ms": 81.662,
+        "regions": 0,
+        "senses": 0
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 0,
+      "senses": 12,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 65.0716,
+      "query": "book"
+    },
+    {
+      "round": 0,
+      "senses": 10,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 36.7716,
+      "query": "written"
+    },
+    {
+      "round": 0,
+      "senses": 22,
+      "coldDictionaryCache": true,
+      "regions": 3,
+      "ms": 38.4598,
+      "query": "saw"
+    },
+    {
+      "round": 0,
+      "senses": 8,
+      "coldDictionaryCache": true,
+      "regions": 4,
+      "ms": 55.6027,
+      "query": "okay"
+    },
+    {
+      "round": 0,
+      "senses": 0,
+      "coldDictionaryCache": true,
+      "regions": 0,
+      "ms": 38.016,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 1,
+      "senses": 12,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 37.4065,
+      "query": "book"
+    },
+    {
+      "round": 1,
+      "senses": 10,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 72.6708,
+      "query": "written"
+    },
+    {
+      "round": 1,
+      "senses": 22,
+      "coldDictionaryCache": true,
+      "regions": 3,
+      "ms": 40.7735,
+      "query": "saw"
+    },
+    {
+      "round": 1,
+      "senses": 8,
+      "coldDictionaryCache": true,
+      "regions": 4,
+      "ms": 32.657,
+      "query": "okay"
+    },
+    {
+      "round": 1,
+      "senses": 0,
+      "coldDictionaryCache": true,
+      "regions": 0,
+      "ms": 33.269,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 2,
+      "senses": 12,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 47.9112,
+      "query": "book"
+    },
+    {
+      "round": 2,
+      "senses": 10,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 38.028,
+      "query": "written"
+    },
+    {
+      "round": 2,
+      "senses": 22,
+      "coldDictionaryCache": true,
+      "regions": 3,
+      "ms": 38.5671,
+      "query": "saw"
+    },
+    {
+      "round": 2,
+      "senses": 8,
+      "coldDictionaryCache": true,
+      "regions": 4,
+      "ms": 57.2569,
+      "query": "okay"
+    },
+    {
+      "round": 2,
+      "senses": 0,
+      "coldDictionaryCache": true,
+      "regions": 0,
+      "ms": 50.9313,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 3,
+      "senses": 12,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 18.5366,
+      "query": "book"
+    },
+    {
+      "round": 3,
+      "senses": 10,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 49.8314,
+      "query": "written"
+    },
+    {
+      "round": 3,
+      "senses": 22,
+      "coldDictionaryCache": true,
+      "regions": 3,
+      "ms": 42.1352,
+      "query": "saw"
+    },
+    {
+      "round": 3,
+      "senses": 8,
+      "coldDictionaryCache": true,
+      "regions": 4,
+      "ms": 44.1985,
+      "query": "okay"
+    },
+    {
+      "round": 3,
+      "senses": 0,
+      "coldDictionaryCache": true,
+      "regions": 0,
+      "ms": 27.0613,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 4,
+      "senses": 12,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 23.1382,
+      "query": "book"
+    },
+    {
+      "round": 4,
+      "senses": 10,
+      "coldDictionaryCache": true,
+      "regions": 2,
+      "ms": 25.1287,
+      "query": "written"
+    },
+    {
+      "round": 4,
+      "senses": 22,
+      "coldDictionaryCache": true,
+      "regions": 3,
+      "ms": 62.1893,
+      "query": "saw"
+    },
+    {
+      "round": 4,
+      "senses": 8,
+      "coldDictionaryCache": true,
+      "regions": 4,
+      "ms": 19.8047,
+      "query": "okay"
+    },
+    {
+      "round": 4,
+      "senses": 0,
+      "coldDictionaryCache": true,
+      "regions": 0,
+      "ms": 23.7708,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 0,
+      "senses": 12,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 19.5471,
+      "query": "book"
+    },
+    {
+      "round": 0,
+      "senses": 10,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 23.9317,
+      "query": "written"
+    },
+    {
+      "round": 0,
+      "senses": 22,
+      "coldDictionaryCache": false,
+      "regions": 3,
+      "ms": 17.0707,
+      "query": "saw"
+    },
+    {
+      "round": 0,
+      "senses": 8,
+      "coldDictionaryCache": false,
+      "regions": 4,
+      "ms": 20.3628,
+      "query": "okay"
+    },
+    {
+      "round": 0,
+      "senses": 0,
+      "coldDictionaryCache": false,
+      "regions": 0,
+      "ms": 81.662,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 1,
+      "senses": 12,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 19.2463,
+      "query": "book"
+    },
+    {
+      "round": 1,
+      "senses": 10,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 32.5183,
+      "query": "written"
+    },
+    {
+      "round": 1,
+      "senses": 22,
+      "coldDictionaryCache": false,
+      "regions": 3,
+      "ms": 24.9582,
+      "query": "saw"
+    },
+    {
+      "round": 1,
+      "senses": 8,
+      "coldDictionaryCache": false,
+      "regions": 4,
+      "ms": 23.8629,
+      "query": "okay"
+    },
+    {
+      "round": 1,
+      "senses": 0,
+      "coldDictionaryCache": false,
+      "regions": 0,
+      "ms": 21.2828,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 2,
+      "senses": 12,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 18.0235,
+      "query": "book"
+    },
+    {
+      "round": 2,
+      "senses": 10,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 92.8523,
+      "query": "written"
+    },
+    {
+      "round": 2,
+      "senses": 22,
+      "coldDictionaryCache": false,
+      "regions": 3,
+      "ms": 29.0439,
+      "query": "saw"
+    },
+    {
+      "round": 2,
+      "senses": 8,
+      "coldDictionaryCache": false,
+      "regions": 4,
+      "ms": 20.2706,
+      "query": "okay"
+    },
+    {
+      "round": 2,
+      "senses": 0,
+      "coldDictionaryCache": false,
+      "regions": 0,
+      "ms": 29.7558,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 3,
+      "senses": 12,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 32.4975,
+      "query": "book"
+    },
+    {
+      "round": 3,
+      "senses": 10,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 31.3594,
+      "query": "written"
+    },
+    {
+      "round": 3,
+      "senses": 22,
+      "coldDictionaryCache": false,
+      "regions": 3,
+      "ms": 36.7163,
+      "query": "saw"
+    },
+    {
+      "round": 3,
+      "senses": 8,
+      "coldDictionaryCache": false,
+      "regions": 4,
+      "ms": 30.3808,
+      "query": "okay"
+    },
+    {
+      "round": 3,
+      "senses": 0,
+      "coldDictionaryCache": false,
+      "regions": 0,
+      "ms": 13.6696,
+      "query": "zzzznonexistentword"
+    },
+    {
+      "round": 4,
+      "senses": 12,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 28.4484,
+      "query": "book"
+    },
+    {
+      "round": 4,
+      "senses": 10,
+      "coldDictionaryCache": false,
+      "regions": 2,
+      "ms": 19.3875,
+      "query": "written"
+    },
+    {
+      "round": 4,
+      "senses": 22,
+      "coldDictionaryCache": false,
+      "regions": 3,
+      "ms": 12.2913,
+      "query": "saw"
+    },
+    {
+      "round": 4,
+      "senses": 8,
+      "coldDictionaryCache": false,
+      "regions": 4,
+      "ms": 15.3012,
+      "query": "okay"
+    },
+    {
+      "round": 4,
+      "senses": 0,
+      "coldDictionaryCache": false,
+      "regions": 0,
+      "ms": 10.4843,
+      "query": "zzzznonexistentword"
+    }
+  ],
+  "capacityClaim": false
+}

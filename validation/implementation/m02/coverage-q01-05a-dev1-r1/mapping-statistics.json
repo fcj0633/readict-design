@@ -1,0 +1,188 @@
+{
+  "original-dev1": {
+    "statistics": {
+      "aliasTotal": 3381,
+      "aliasResolved": 3379,
+      "aliasMapped": 346,
+      "aliasUnmapped": 3035,
+      "formCandidates": 72241,
+      "formAccepted": 65807,
+      "formPending": 6434,
+      "scopeKinds": {
+        "ENTRY_ALL": 43927,
+        "SENSE_SET": 21847
+      }
+    },
+    "inputFingerprints": {
+      "candidates.jsonl": {
+        "sizeBytes": 187786784,
+        "sha256": "d4cff4ffe5ab9a298682fb4f3fbf04cded60ad973d468b6b5307f99dddcd81a8"
+      },
+      "dispositions.jsonl": {
+        "sizeBytes": 28521274,
+        "sha256": "310bf0b8dc4650a8cb6229af9a269b1a15cd15715e4040f1f4af7215927261cc"
+      },
+      "references.jsonl": {
+        "sizeBytes": 12425507,
+        "sha256": "d16a3ca0365ae8861867c029891dd782957ccda22f1eff59d3e4b8d2f986c42b"
+      },
+      "resolution-index.jsonl": {
+        "sizeBytes": 44953013,
+        "sha256": "5da16b8602cee81f705f9077b50c6feb728aa952888d32b7fdc893b986c5e7c4"
+      }
+    },
+    "schema": "readict-col-mapping-audit-1",
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "rulesVersion": "col-extract-r5-identity-scope-1-dev1",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "entries": 93388,
+    "generated": 72241,
+    "formCount": 65774,
+    "rejectedAttempts": 6434,
+    "identityWarnings": 0
+  },
+  "r1-complete": {
+    "statistics": {
+      "attemptStates": {
+        "PENDING": 6299,
+        "ACCEPTED": 66018,
+        "EVIDENCE_ONLY": 120
+      },
+      "identityStates": {
+        "UNRESOLVED_IDENTITY": 2395,
+        "NON_IDENTITY": 748,
+        "PROVEN_IDENTITY": 69294
+      },
+      "scopeStates": {
+        "NOT_AUTHORIZED": 3143,
+        "PROVEN_SCOPE": 66018,
+        "SCOPE_INSUFFICIENT": 3156,
+        "EVIDENCE_ONLY": 120
+      },
+      "contributions": {
+        "NO_VALID_PROOF": 6419,
+        "NEW_CLAIM": 66016,
+        "REPEATED_VALID_PROOF": 2
+      },
+      "aliasPartial": 2,
+      "aliasTotal": 3392,
+      "aliasResolved": 3390,
+      "aliasMapped": 345,
+      "aliasUnmapped": 3047,
+      "formCandidates": 72437,
+      "formAccepted": 66018,
+      "formPending": 6419,
+      "scopeKinds": {
+        "ENTRY_ALL": 43885,
+        "SENSE_SET": 21918
+      }
+    },
+    "inputFingerprints": {
+      "candidates.jsonl": {
+        "sizeBytes": 203837122,
+        "sha256": "724217f9ce4d1908a9ada5282c3ced84fb89e5c93d54fcff1772b19ef8d64994"
+      },
+      "dispositions.jsonl": {
+        "sizeBytes": 31880030,
+        "sha256": "1421e76c4bd01846d5eec8d94a2c50b3b4c8d5fbe593787e98fe51d16167d8d5"
+      },
+      "references.jsonl": {
+        "sizeBytes": 12427931,
+        "sha256": "19b8b7742a5103baedad701d79e118817ca0dfd0f4b55d132fe0514ba47401d7"
+      },
+      "resolution-index.jsonl": {
+        "sizeBytes": 45063616,
+        "sha256": "bcd7da93e6c54a8add4f28c4d060c9cd54684749236bd337420ab7577a2fc95b"
+      }
+    },
+    "schema": "readict-col-mapping-audit-1",
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "rulesVersion": "col-extract-r5-identity-scope-2-dev1-r1",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "entries": 93518,
+    "generated": 72437,
+    "formCount": 65803,
+    "rejectedAttempts": 6419,
+    "identityWarnings": 6419
+  },
+  "r1-partial": {
+    "statistics": {
+      "attemptStates": {
+        "PENDING": 6432,
+        "ACCEPTED": 68586,
+        "EVIDENCE_ONLY": 125
+      },
+      "identityStates": {
+        "UNRESOLVED_IDENTITY": 2395,
+        "NON_IDENTITY": 748,
+        "PROVEN_IDENTITY": 72000
+      },
+      "scopeStates": {
+        "NOT_AUTHORIZED": 3143,
+        "PROVEN_SCOPE": 68586,
+        "SCOPE_INSUFFICIENT": 3289,
+        "EVIDENCE_ONLY": 125
+      },
+      "contributions": {
+        "NO_VALID_PROOF": 6557,
+        "NEW_CLAIM": 68584,
+        "REPEATED_VALID_PROOF": 2
+      },
+      "aliasPartial": 2,
+      "aliasTotal": 3392,
+      "aliasResolved": 3390,
+      "aliasMapped": 345,
+      "aliasUnmapped": 3047,
+      "formCandidates": 75143,
+      "formAccepted": 68586,
+      "formPending": 6557,
+      "scopeKinds": {
+        "ENTRY_ALL": 44829,
+        "SENSE_SET": 23542
+      }
+    },
+    "inputFingerprints": {
+      "candidates.jsonl": {
+        "sizeBytes": 203837122,
+        "sha256": "724217f9ce4d1908a9ada5282c3ced84fb89e5c93d54fcff1772b19ef8d64994"
+      },
+      "dispositions.jsonl": {
+        "sizeBytes": 31904936,
+        "sha256": "e91c00d8d4b009bc48a1551e9371ca60c69570d7be07248b53f458221df187df"
+      },
+      "references.jsonl": {
+        "sizeBytes": 12427931,
+        "sha256": "19b8b7742a5103baedad701d79e118817ca0dfd0f4b55d132fe0514ba47401d7"
+      },
+      "resolution-index.jsonl": {
+        "sizeBytes": 45063616,
+        "sha256": "bcd7da93e6c54a8add4f28c4d060c9cd54684749236bd337420ab7577a2fc95b"
+      },
+      "partial-candidates.jsonl": {
+        "sizeBytes": 6242493,
+        "sha256": "2eda7c5053b8a4d9499772ce8434627a912b10477fd6ed4f24635465af1cfde0"
+      }
+    },
+    "schema": "readict-col-mapping-audit-1",
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "rulesVersion": "col-extract-r5-identity-scope-2-dev1-r1-partial",
+    "source": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "entries": 94927,
+    "generated": 75143,
+    "formCount": 68371,
+    "rejectedAttempts": 6557,
+    "identityWarnings": 6557
+  }
+}

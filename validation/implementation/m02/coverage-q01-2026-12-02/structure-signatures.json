@@ -1,0 +1,2434 @@
+{
+  "counts": {
+    "sourceTotal": 121872,
+    "roots": 123412,
+    "directParagraphs": 199996,
+    "arrowLinkParagraphs": 13903,
+    "phraseReferenceParagraphs": 1680,
+    "phraseReferenceRecords": 905,
+    "seeAlsoParagraphs": 3368,
+    "seeAlsoRecords": 3261,
+    "englishParenHanParagraphs": 2265,
+    "englishParenHanRecords": 2181,
+    "patterns": 54071,
+    "nonSimplePatterns": 15859,
+    "nonSimplePatternRecords": 15286,
+    "noRegionRecords": 13,
+    "failRecords": 5311,
+    "localOutcomes": {
+      "FAIL": 4917,
+      "ENTRY": 87626,
+      "SKIP": 25293,
+      "ALIAS": 4036
+    }
+  },
+  "association": "SOURCE_ISSUE_X_PRESENT_DOM_SIGNATURE_NOT_PARAGRAPH_CAUSALITY",
+  "signatures": [
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 524,
+      "paragraphCount": 583,
+      "samples": [
+        {
+          "sourceOrdinal": 70425,
+          "indexKey": "'n'",
+          "rank": "00130eeb0ccddd66e0b7308cc42621590928dc802bbcfe3054729b927a97bb63"
+        },
+        {
+          "sourceOrdinal": 92795,
+          "indexKey": "s.a.e.",
+          "rank": "00196b34e46ff339a53d98729d51a0549802d188845aad02f88331886e0c7dbc"
+        },
+        {
+          "sourceOrdinal": 107001,
+          "indexKey": "-taker",
+          "rank": "007dc64ac42f8dc0edb3a8bdd8b224e218c3086ebb1b6055f4e1a42d1deb3cd3"
+        },
+        {
+          "sourceOrdinal": 40237,
+          "indexKey": "-fired",
+          "rank": "028ec6dbaba510a8e25f54738d77480c5d69d24386ba4b4cc7720933f156193a"
+        },
+        {
+          "sourceOrdinal": 46361,
+          "indexKey": "-grader",
+          "rank": "02b6d1035534650530ec8f9077ea82d9c5a485d63b58ec7bba201594e3969155"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 522,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 22,
+      "paragraphCount": 23,
+      "samples": [
+        {
+          "sourceOrdinal": 52611,
+          "indexKey": "hyp-",
+          "rank": "058c358ba8fba0d512b1f5c47783d6f7bc7a662901b02b095dd23d59c791a37e"
+        },
+        {
+          "sourceOrdinal": 16514,
+          "indexKey": "-carpic",
+          "rank": "14e2dc20169efa31de9e1de8d2382e721d77ec66ea30a47c9b41cdd8e4c99d24"
+        },
+        {
+          "sourceOrdinal": 105700,
+          "indexKey": "sur-",
+          "rank": "317ce0f4f6ab6e5d7a40932243bbeecdb79670ce3440778bbdb23780cb8a6acd"
+        },
+        {
+          "sourceOrdinal": 68626,
+          "indexKey": "'mongst",
+          "rank": "38b32edc5f592c58ba692dc9fdd2a43db55b26e668c61e46b47e38eb48d7f214"
+        },
+        {
+          "sourceOrdinal": 36175,
+          "indexKey": "ep-",
+          "rank": "3e4c82d89cf51f7a8f2ec040b0a87b5dc5567933d250eedae8ab8f6b0b1f2570"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 21,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 299,
+      "paragraphCount": 3830,
+      "samples": [
+        {
+          "sourceOrdinal": 41692,
+          "indexKey": "footer",
+          "rank": "06ab3626dc3c0250e616be0ea76bf0872bcf816512c846464acb3e2ca0c08e59"
+        },
+        {
+          "sourceOrdinal": 69463,
+          "indexKey": "mouthed",
+          "rank": "0704c4953a110f7c9fd1d500c67c33c03c27d509105d73ef6661ae240f072869"
+        },
+        {
+          "sourceOrdinal": 16579,
+          "indexKey": "carrying",
+          "rank": "076e012ef50aa419e21d5b8e30342b3daf498b9b91c1f10064649806ab90509a"
+        },
+        {
+          "sourceOrdinal": 39290,
+          "indexKey": "feeding",
+          "rank": "08dfc322a530cee77abb82a528682c78eba69ba8eeda0eedabf4c54ac424905d"
+        },
+        {
+          "sourceOrdinal": 13439,
+          "indexKey": "bridgework",
+          "rank": "09422807a1360c6bb3782b728e082784caf7bb52233bea5e6d26da41f49befd6"
+        }
+      ],
+      "candidateRecords": 298,
+      "distinctKeys": 299,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 140,
+      "paragraphCount": 143,
+      "samples": [
+        {
+          "sourceOrdinal": 120380,
+          "indexKey": "worser",
+          "rank": "052c8597def0180383a12a6789af86ff6e3d8adffb5236587a25ac01268153ac"
+        },
+        {
+          "sourceOrdinal": 95669,
+          "indexKey": "selkie",
+          "rank": "07a5484c21532cafb490165d5a2435fa9116e8761274ba732e1ffee44a579d67"
+        },
+        {
+          "sourceOrdinal": 112778,
+          "indexKey": "tussis",
+          "rank": "08ba2b138fcec3c62278dacd4d112308855c6329b02846d0274a0851102de542"
+        },
+        {
+          "sourceOrdinal": 38328,
+          "indexKey": "fa'",
+          "rank": "0b4e182a9055704639a81108eda0208bbf176be470f6959b81aaa4e1cea8dca3"
+        },
+        {
+          "sourceOrdinal": 65646,
+          "indexKey": "mayst",
+          "rank": "0b65aedbebc61a721011a9a13fad51627bc302c778d8caded82c6bcc658f0cc0"
+        }
+      ],
+      "candidateRecords": 28,
+      "distinctKeys": 140,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 19,
+      "paragraphCount": 29,
+      "samples": [
+        {
+          "sourceOrdinal": 10,
+          "indexKey": "a",
+          "rank": "2f556f03f0638b06aeaa44750b97a0081faefbac6e1e7828a01694082f6766d6"
+        },
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 68185,
+          "indexKey": "mo",
+          "rank": "40abb3e34242834582f00399eb1c317edf718b0bdfd411f8d677032189b81fb3"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 38643,
+          "indexKey": "falling",
+          "rank": "54670a1c453d5cf9480f2b145433cf12fee76f070b132cfbb4218454a9c3b59f"
+        }
+      ],
+      "candidateRecords": 19,
+      "distinctKeys": 19,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 1396,
+      "paragraphCount": 1459,
+      "samples": [
+        {
+          "sourceOrdinal": 112683,
+          "indexKey": "turko-",
+          "rank": "0072aa74ce902d61b6b18b46612d4f0e3343aa248183cdc7201f0c379ad2ca87"
+        },
+        {
+          "sourceOrdinal": 29499,
+          "indexKey": "deutero-",
+          "rank": "00945d841e760f42280f333adf4b5dcc8b35164874db37528a1930c34b6ce168"
+        },
+        {
+          "sourceOrdinal": 29892,
+          "indexKey": "dicho-",
+          "rank": "00f283442d4eac00e24dd88ff0c84c01779b8bb2159568bf81e522aa4f065361"
+        },
+        {
+          "sourceOrdinal": 81557,
+          "indexKey": "pluri-",
+          "rank": "00f66bf3f153e0e8f180cf980f4cf53a852b76a3aad34afefc65909df0380707"
+        },
+        {
+          "sourceOrdinal": 95993,
+          "indexKey": "sept-",
+          "rank": "0138939c3ed2986926aaa11679250dda860296c10aaaee92aa54efacf3edbc0a"
+        }
+      ],
+      "candidateRecords": 1,
+      "distinctKeys": 1353,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 97,
+      "paragraphCount": 109,
+      "samples": [
+        {
+          "sourceOrdinal": 11203,
+          "indexKey": "bldg",
+          "rank": "01280662d8c7c3f7b53f9cd9170aa14f1646eea0a4bbe859022598577d12cabc"
+        },
+        {
+          "sourceOrdinal": 21,
+          "indexKey": "AA",
+          "rank": "030a2bc75978ff94dd199652b3152f6d5d42fd347399938e4abbdf9cb5caf9a8"
+        },
+        {
+          "sourceOrdinal": 119275,
+          "indexKey": "whooshed",
+          "rank": "0aa52b9bff3bb49319cf5ade3d8760fec31470808ec9823716247939d050aa72"
+        },
+        {
+          "sourceOrdinal": 105698,
+          "indexKey": "Supt",
+          "rank": "0f56a113a2353941ec35054d7fb13d15776d522b80bdb66acc07024e81a6cb30"
+        },
+        {
+          "sourceOrdinal": 26683,
+          "indexKey": "cwt",
+          "rank": "108af09e901435834a08c1b1aec853995e9382519e8b746517f03acb0a8d1219"
+        }
+      ],
+      "candidateRecords": 34,
+      "distinctKeys": 97,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 9,
+      "paragraphCount": 9,
+      "samples": [
+        {
+          "sourceOrdinal": 21,
+          "indexKey": "AA",
+          "rank": "030a2bc75978ff94dd199652b3152f6d5d42fd347399938e4abbdf9cb5caf9a8"
+        },
+        {
+          "sourceOrdinal": 75911,
+          "indexKey": "oversimplifies",
+          "rank": "03e1795ab5b59ae70edeb52235f8a5b27eeb36ecf78ec4573030be9132fef387"
+        },
+        {
+          "sourceOrdinal": 113077,
+          "indexKey": "typeset",
+          "rank": "1ab64f3e76a13e37922ccc23264a68ea228a278466202aeb356a90445628bf95"
+        },
+        {
+          "sourceOrdinal": 75913,
+          "indexKey": "oversimplifying",
+          "rank": "267bd8e91234ab9b95d55b37e5d757df4a3643ce24827d0074516169990bc747"
+        },
+        {
+          "sourceOrdinal": 75912,
+          "indexKey": "oversimplify",
+          "rank": "373ca2de51db5ace3a47391b9982382e08b10fd797ff68542ae0ff34545e5f96"
+        }
+      ],
+      "candidateRecords": 8,
+      "distinctKeys": 9,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 1445,
+      "paragraphCount": 6231,
+      "samples": [
+        {
+          "sourceOrdinal": 61906,
+          "indexKey": "lineup",
+          "rank": "00190885103154770329fb26571538073650ba685bde630252cbeaecd971098a"
+        },
+        {
+          "sourceOrdinal": 32135,
+          "indexKey": "dorm",
+          "rank": "0019a018e97c497b21957ab61d412a8b401be4a9046e95377e49bfb097bd06bf"
+        },
+        {
+          "sourceOrdinal": 112817,
+          "indexKey": "tux",
+          "rank": "00239121ae06af90c1b8741a9f1e747a71daefe1d2d62934ac4be0b6bbe2791a"
+        },
+        {
+          "sourceOrdinal": 57748,
+          "indexKey": "jots",
+          "rank": "0059c954cd8cbe884276e659439d0f578da32fe54c89eb1ce1363c86cc6b92d2"
+        },
+        {
+          "sourceOrdinal": 110285,
+          "indexKey": "toning",
+          "rank": "00875675401114ea26942d199d05d6593b98875510ec97307f90bab866ab823a"
+        }
+      ],
+      "candidateRecords": 1003,
+      "distinctKeys": 1445,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 438,
+      "paragraphCount": 461,
+      "samples": [
+        {
+          "sourceOrdinal": 109285,
+          "indexKey": "throve",
+          "rank": "0127de18aa99f9f5476ddb7d567160002a39774a3ac68bb105af5e0fdf533283"
+        },
+        {
+          "sourceOrdinal": 100324,
+          "indexKey": "sol-fa",
+          "rank": "01d3ea30a20b704a4d90518bb5f40db992401c96ecb5dc733ba6a9fd3d9c5398"
+        },
+        {
+          "sourceOrdinal": 62440,
+          "indexKey": "lobs",
+          "rank": "020ff313828f2f54ecb6baba0515cf16fc51950b6a6603be77526f9dd55bd7d8"
+        },
+        {
+          "sourceOrdinal": 22924,
+          "indexKey": "conning",
+          "rank": "0259687235f14e1a4dc8093c225ad0aba1800867c8175543a43ca0d3c3da7be1"
+        },
+        {
+          "sourceOrdinal": 119829,
+          "indexKey": "wist",
+          "rank": "0275f05556fec187c74ed5eb56b7bbcde9526c06d5a36a3214cd38582c19bc10"
+        }
+      ],
+      "candidateRecords": 222,
+      "distinctKeys": 434,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 50,
+      "paragraphCount": 69,
+      "samples": [
+        {
+          "sourceOrdinal": 100324,
+          "indexKey": "sol-fa",
+          "rank": "01d3ea30a20b704a4d90518bb5f40db992401c96ecb5dc733ba6a9fd3d9c5398"
+        },
+        {
+          "sourceOrdinal": 4682,
+          "indexKey": "anyways",
+          "rank": "07769b97edeb5920a5c3e037dcc1aa5ddbd044ac4f26638b3a95e2577a201bc0"
+        },
+        {
+          "sourceOrdinal": 56422,
+          "indexKey": "iPod",
+          "rank": "1b90d10717e73624d71a5985216af02478a4186200e6c92fb1bb27689c85fbe0"
+        },
+        {
+          "sourceOrdinal": 71068,
+          "indexKey": "needed",
+          "rank": "1ca1e5886b355fa4e61e2e6efe6c974b223301a84b4e9882ccf2411f639ec5cf"
+        },
+        {
+          "sourceOrdinal": 18133,
+          "indexKey": "char",
+          "rank": "21c641928fc5c5d836615146305ed0bc3dbb50145688044f280287ed07d9f1cb"
+        }
+      ],
+      "candidateRecords": 45,
+      "distinctKeys": 50,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 642,
+      "paragraphCount": 1909,
+      "samples": [
+        {
+          "sourceOrdinal": 62440,
+          "indexKey": "lobs",
+          "rank": "020ff313828f2f54ecb6baba0515cf16fc51950b6a6603be77526f9dd55bd7d8"
+        },
+        {
+          "sourceOrdinal": 22924,
+          "indexKey": "conning",
+          "rank": "0259687235f14e1a4dc8093c225ad0aba1800867c8175543a43ca0d3c3da7be1"
+        },
+        {
+          "sourceOrdinal": 115678,
+          "indexKey": "vans",
+          "rank": "0308ab1640eaa90877720cbc6a9cecc20398ab13aca37b87ad72351fb2658429"
+        },
+        {
+          "sourceOrdinal": 25404,
+          "indexKey": "crew",
+          "rank": "0315b05d27547ca3e7d65c492b1f21b366965f7bcb2fc766e4264e64852b9910"
+        },
+        {
+          "sourceOrdinal": 75911,
+          "indexKey": "oversimplifies",
+          "rank": "03e1795ab5b59ae70edeb52235f8a5b27eeb36ecf78ec4573030be9132fef387"
+        }
+      ],
+      "candidateRecords": 460,
+      "distinctKeys": 640,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 276,
+      "paragraphCount": 784,
+      "samples": [
+        {
+          "sourceOrdinal": 41692,
+          "indexKey": "footer",
+          "rank": "06ab3626dc3c0250e616be0ea76bf0872bcf816512c846464acb3e2ca0c08e59"
+        },
+        {
+          "sourceOrdinal": 69463,
+          "indexKey": "mouthed",
+          "rank": "0704c4953a110f7c9fd1d500c67c33c03c27d509105d73ef6661ae240f072869"
+        },
+        {
+          "sourceOrdinal": 16579,
+          "indexKey": "carrying",
+          "rank": "076e012ef50aa419e21d5b8e30342b3daf498b9b91c1f10064649806ab90509a"
+        },
+        {
+          "sourceOrdinal": 39290,
+          "indexKey": "feeding",
+          "rank": "08dfc322a530cee77abb82a528682c78eba69ba8eeda0eedabf4c54ac424905d"
+        },
+        {
+          "sourceOrdinal": 9690,
+          "indexKey": "bends",
+          "rank": "0980a7eafe0d980f27e41fa8ee9fa31d57aca98bd43a885a7d7f71390f86506d"
+        }
+      ],
+      "candidateRecords": 260,
+      "distinctKeys": 276,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 53,
+      "paragraphCount": 53,
+      "samples": [
+        {
+          "sourceOrdinal": 75000,
+          "indexKey": "Orth.",
+          "rank": "03b4a60f3d1f8e1bce88548d6d48925e03e83d2651451dd3f1aeeb912948045a"
+        },
+        {
+          "sourceOrdinal": 47157,
+          "indexKey": "gro.",
+          "rank": "13ee1cb4797a90675cb75de63ef170b317650b15e9b5fb24ef0f3ce2a1fbe850"
+        },
+        {
+          "sourceOrdinal": 62349,
+          "indexKey": "ll.",
+          "rank": "197c446d7c9b75e8f6b7ea30c3c80e8c11695c94a39be130a7c4c390efdcae08"
+        },
+        {
+          "sourceOrdinal": 52944,
+          "indexKey": "i/c",
+          "rank": "21afef19eab2b13686482f14ed0d9d522e3c6002bc4af773f389afed7ab35ab6"
+        },
+        {
+          "sourceOrdinal": 44740,
+          "indexKey": "geol.",
+          "rank": "248b747d9879cc39373cb0e88c180f9da85cbcb1a21c190fd7c646d58fd57240"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 53,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 101,
+      "paragraphCount": 103,
+      "samples": [
+        {
+          "sourceOrdinal": 73576,
+          "indexKey": "OD",
+          "rank": "04ee7dd585e282395e6a5556c2f2a7ff3c3b842ac55791c0a3fe80803b6237a7"
+        },
+        {
+          "sourceOrdinal": 42292,
+          "indexKey": "founds",
+          "rank": "05203e3d09ca63c5de44190df14fa8ffd2b8a5c08ad33e547de2f7241d817de1"
+        },
+        {
+          "sourceOrdinal": 37292,
+          "indexKey": "everybody",
+          "rank": "05a923122df6f786354ea303c39f1bb3e6e14f59290e5a645f3f448c07ba3fe3"
+        },
+        {
+          "sourceOrdinal": 34941,
+          "indexKey": "elves",
+          "rank": "0766651b431c19a6754b4c092664307c6ae6b4e9737c719e6f57b843c2e8f46e"
+        },
+        {
+          "sourceOrdinal": 113485,
+          "indexKey": "unbound",
+          "rank": "0b294547af9e82094b10740eac59b1c81ce4fc70c9162cd504d7e5d5230254dc"
+        }
+      ],
+      "candidateRecords": 41,
+      "distinctKeys": 101,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_CYCLE",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 5,
+      "paragraphCount": 5,
+      "samples": [
+        {
+          "sourceOrdinal": 1411,
+          "indexKey": "Adrenalin",
+          "rank": "508abf04821af863e8eb02d720a8664b05cef7532516fe4d708ff98e88fd612c"
+        },
+        {
+          "sourceOrdinal": 36305,
+          "indexKey": "epinephrine",
+          "rank": "665e27cf59bac9ab0aaaf6ed32f4bb525705c2d3b9a47d1290f37602c91cc2be"
+        },
+        {
+          "sourceOrdinal": 62340,
+          "indexKey": "lixiviate",
+          "rank": "8f359e98cd737cf59a8a1538a97fda2c27819681dad0c951424c1a454472d5b4"
+        },
+        {
+          "sourceOrdinal": 112485,
+          "indexKey": "tum",
+          "rank": "cc2952e9c6d7556ce48a1135d095205e8c4b74a20ae23e54b4053adf97beaf50"
+        },
+        {
+          "sourceOrdinal": 36304,
+          "indexKey": "epinephrin",
+          "rank": "e8b4a6a6211dc23881528f0e1cb840379f9c7454cd515fa1a053047dcbe15d2b"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 5,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 85,
+      "paragraphCount": 85,
+      "samples": [
+        {
+          "sourceOrdinal": 121378,
+          "indexKey": "zo-",
+          "rank": "0ad2edad04bf3118f0a1db71d748955840de92730fe08ac5512d71b18ba52298"
+        },
+        {
+          "sourceOrdinal": 81325,
+          "indexKey": "pleio-",
+          "rank": "1337be740d36bebef23253f215e50da0518bb1818813c59396f0dfdfc25bd156"
+        },
+        {
+          "sourceOrdinal": 91065,
+          "indexKey": "-rimmed",
+          "rank": "157aa53b352ad0ccdbdb58c70d328a124ab818d001d1f1d0777d8b7facf9c629"
+        },
+        {
+          "sourceOrdinal": 84615,
+          "indexKey": "-proofs",
+          "rank": "1b5783e332e7a5a7cdbc2d0b5068e870e9f2e6aa23341978134449c6f35db4d8"
+        },
+        {
+          "sourceOrdinal": 52400,
+          "indexKey": "hydr-",
+          "rank": "1e7a42ed056aeb6eb4cc066fb3bd35a49fcb02f861fc1cada50f935c6d84291f"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 85,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 42,
+      "paragraphCount": 262,
+      "samples": [
+        {
+          "sourceOrdinal": 69463,
+          "indexKey": "mouthed",
+          "rank": "0704c4953a110f7c9fd1d500c67c33c03c27d509105d73ef6661ae240f072869"
+        },
+        {
+          "sourceOrdinal": 62042,
+          "indexKey": "lip-read",
+          "rank": "0d9cce6ecc075454d623e5c6c084ffd9ab797c1536caa8dd56c2bc476e5587e7"
+        },
+        {
+          "sourceOrdinal": 69664,
+          "indexKey": "muddles",
+          "rank": "0e706f4220cd9e744b6172be5ed6f40bcd013c96ecef1f137bcd30b1bb00a67a"
+        },
+        {
+          "sourceOrdinal": 110609,
+          "indexKey": "toted",
+          "rank": "14776581f14208e018934247fc0af9b5fed3b8fd960c5fd8bd120d4dd3b03da0"
+        },
+        {
+          "sourceOrdinal": 111025,
+          "indexKey": "trained",
+          "rank": "1be9f0adfaabbe9f3bdcecfcf2f48548e08e8fca7a11d5ba07baa9496803ef9a"
+        }
+      ],
+      "candidateRecords": 42,
+      "distinctKeys": 42,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 17,
+      "paragraphCount": 36,
+      "samples": [
+        {
+          "sourceOrdinal": 69463,
+          "indexKey": "mouthed",
+          "rank": "0704c4953a110f7c9fd1d500c67c33c03c27d509105d73ef6661ae240f072869"
+        },
+        {
+          "sourceOrdinal": 111025,
+          "indexKey": "trained",
+          "rank": "1be9f0adfaabbe9f3bdcecfcf2f48548e08e8fca7a11d5ba07baa9496803ef9a"
+        },
+        {
+          "sourceOrdinal": 69460,
+          "indexKey": "mouth",
+          "rank": "31950b77ed3d74a583ca325fe52ddf1510fe28c7d0626a3c05a86aca63f6be7e"
+        },
+        {
+          "sourceOrdinal": 69467,
+          "indexKey": "mouthing",
+          "rank": "3c15d78b67f60cc5433b91312baddd9757521382be8aee101939a0ea4d61f708"
+        },
+        {
+          "sourceOrdinal": 111036,
+          "indexKey": "trains",
+          "rank": "5a182d518770159ca168e62865257441068bfd2f67f1da3c1db0e2b442c65cd9"
+        }
+      ],
+      "candidateRecords": 17,
+      "distinctKeys": 17,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 115,
+      "paragraphCount": 127,
+      "samples": [
+        {
+          "sourceOrdinal": 118313,
+          "indexKey": "we'd",
+          "rank": "0116507024a891bac91dd41c683a2e4e955974e4404d10dde39195c939fcbd9e"
+        },
+        {
+          "sourceOrdinal": 119257,
+          "indexKey": "who'll",
+          "rank": "089ed902f2d9c49dfd3874665c1ff677d1e00c1ef396d687cd87059656d19f3f"
+        },
+        {
+          "sourceOrdinal": 118748,
+          "indexKey": "we've",
+          "rank": "186e68be14758a75cb127aa5f1cd56183819d044b861c604502783b9ac831ec9"
+        },
+        {
+          "sourceOrdinal": 38927,
+          "indexKey": "farthest",
+          "rank": "1ac3a7be71d9daeaf02d2e77461bc5c7853e2b11cbe5a5fc036c9fea1ec7581f"
+        },
+        {
+          "sourceOrdinal": 108897,
+          "indexKey": "they'd",
+          "rank": "1d6a808b99d54bc33b739bf1a159c780737de053005559b0e00d19a98bb1e70b"
+        }
+      ],
+      "candidateRecords": 27,
+      "distinctKeys": 115,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 216,
+      "paragraphCount": 323,
+      "samples": [
+        {
+          "sourceOrdinal": 21333,
+          "indexKey": "collecting",
+          "rank": "00a8b60c8a6f41635611041f6aaa74f8a41b5d734f096aca63202f2adf2e1a5c"
+        },
+        {
+          "sourceOrdinal": 16265,
+          "indexKey": "card",
+          "rank": "01d688c0750d62c7580178108987f4bae883b571d9493571d7212211a1abd681"
+        },
+        {
+          "sourceOrdinal": 100078,
+          "indexKey": "soda",
+          "rank": "03d588aa50f38bddab0946924a05a1786b48ccfbc3b543d6880cd66133e6639b"
+        },
+        {
+          "sourceOrdinal": 102732,
+          "indexKey": "start",
+          "rank": "044130bb943890fe24f20e2c2a9e1bdf38870719a4dd9cd5857c1b838d8f492e"
+        },
+        {
+          "sourceOrdinal": 42292,
+          "indexKey": "founds",
+          "rank": "05203e3d09ca63c5de44190df14fa8ffd2b8a5c08ad33e547de2f7241d817de1"
+        }
+      ],
+      "candidateRecords": 213,
+      "distinctKeys": 216,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DISPLAY_CONFLICT",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 6,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 75424,
+          "indexKey": "out-of-court",
+          "rank": "238817b36a41cc1216af8ba4215cf4bef3c1ffef78b504c414389978f4d93452"
+        },
+        {
+          "sourceOrdinal": 2638,
+          "indexKey": "alia",
+          "rank": "7cede1c382d23178d00f604bd436ad91010503dd5eca8329716bd6b6b6080f07"
+        },
+        {
+          "sourceOrdinal": 49150,
+          "indexKey": "haves",
+          "rank": "af1589d76b2ed60accda1b2a9fee36a8b0b6fef5d06810b9a7e2f107cca2a90d"
+        },
+        {
+          "sourceOrdinal": 70863,
+          "indexKey": "nauseam",
+          "rank": "c3a446ec81913ffbba425947fca389c994daafa95f2a343e9463114294977d66"
+        },
+        {
+          "sourceOrdinal": 60300,
+          "indexKey": "last-minute",
+          "rank": "e22d8028520ba25c6b8b53ff49b877ca70c94f208f23946a2e5180425b3f549c"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 6,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 14,
+      "paragraphCount": 14,
+      "samples": [
+        {
+          "sourceOrdinal": 3795,
+          "indexKey": "-ance",
+          "rank": "0813e6d020c9b536f86bfb663814de0651ff58c6af96f5bf55227c6021c2bd43"
+        },
+        {
+          "sourceOrdinal": 104087,
+          "indexKey": "-stress",
+          "rank": "1be01ad9329313b4fe40a06e58b50c2288ba18433f7bc117f2351d5b3cd7c5c1"
+        },
+        {
+          "sourceOrdinal": 51260,
+          "indexKey": "homo-",
+          "rank": "1bf873824479a07cf03d2017868d5e062e5d0f9c16c077944bed2223500c022f"
+        },
+        {
+          "sourceOrdinal": 52901,
+          "indexKey": "-i-",
+          "rank": "3bc7723bcd5a19b27487ecf04cf9da74187e9a742b751271c8a7fb0545203e8a"
+        },
+        {
+          "sourceOrdinal": 117234,
+          "indexKey": "v.s.",
+          "rank": "3d724e003cb685c3ff01df03e65d77fe01d8dc48a5b9fda8e62d3cbee9e19d32"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 14,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_CYCLE",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 11,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 109500,
+          "indexKey": "tidbit",
+          "rank": "0fdf5138ad3e4c8dea7a999ca3a9f57d447d1d9591e26b0e359f9df40af09d3d"
+        },
+        {
+          "sourceOrdinal": 109501,
+          "indexKey": "tidbits",
+          "rank": "13d8fe68325c16c662be521804447e9f8e3a466ddb8349ba592e5f305d828e01"
+        },
+        {
+          "sourceOrdinal": 31083,
+          "indexKey": "disorients",
+          "rank": "201ad460d3bf6c24e0f34e58936009a4bad9f304c1269ce105d30b0cc07f66bb"
+        },
+        {
+          "sourceOrdinal": 98556,
+          "indexKey": "skeptic",
+          "rank": "58b6846369a43ddb35c59c83e7907921fee89e551e7b1121b89604db8288a531"
+        },
+        {
+          "sourceOrdinal": 43183,
+          "indexKey": "fulfill",
+          "rank": "618481f2864fcd0128adf99b8552c7563abbabbf512f8d0d512ebed830066c17"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 11,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 31,
+      "paragraphCount": 31,
+      "samples": [
+        {
+          "sourceOrdinal": 17301,
+          "indexKey": "C.difficile",
+          "rank": "0cbd2ecc16b4bdcc0590ff58c6040709d435c001e706d349022a7a386167c279"
+        },
+        {
+          "sourceOrdinal": 5041,
+          "indexKey": "-appointed",
+          "rank": "10da6d0ba5b4fcf0b93bcd61fc8451513fe8a584370e7f734a201fb09bcf9808"
+        },
+        {
+          "sourceOrdinal": 49875,
+          "indexKey": "hemi-",
+          "rank": "24edfc34fcd6bd7f5f46c2f74de65206605d0afede76de261d3b753451c6dea5"
+        },
+        {
+          "sourceOrdinal": 39489,
+          "indexKey": "-ferous",
+          "rank": "2a7c763b82ce05ae3957cf8ddab6d9af48db6a4e1a3c0addb428658f35a8455f"
+        },
+        {
+          "sourceOrdinal": 52922,
+          "indexKey": "-iatrics",
+          "rank": "2fc1fcfa5d670c0c7ce3b1703362c0f8da2ba2f2abc353206d1425763fe0ca2f"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 30,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 200,
+      "paragraphCount": 206,
+      "samples": [
+        {
+          "sourceOrdinal": 107487,
+          "indexKey": "taught",
+          "rank": "0145a87075297c6e0c21982a986cc2269467c9fd4e7e3fe09359f25c65482cec"
+        },
+        {
+          "sourceOrdinal": 110153,
+          "indexKey": "told",
+          "rank": "01d11a3eb2c168cf60fca93b03f37b69968edecbdb38736d93e50b9ae609b5c5"
+        },
+        {
+          "sourceOrdinal": 42018,
+          "indexKey": "forgave",
+          "rank": "01fe303893c1d86dcbce80e9d95dc2a13cd0785ef92a675fb77b230269b2ed1b"
+        },
+        {
+          "sourceOrdinal": 44336,
+          "indexKey": "gave",
+          "rank": "02ce79c2bb2a575f5fadb5c96b5f12b31f5285271a463c20f0b4e37bbaea9a34"
+        },
+        {
+          "sourceOrdinal": 40870,
+          "indexKey": "fled",
+          "rank": "03c67cebba33e944cab7352234d40985d1e92b2803a9f31bca9a8c6f079859db"
+        }
+      ],
+      "candidateRecords": 75,
+      "distinctKeys": 200,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_STRUCTURE_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 5713,
+          "indexKey": "arrowed",
+          "rank": "63ec9d50abcfdc620685f8e8bc11edd9b7cc68aa8210b8c85734d0a8a03edbd2"
+        },
+        {
+          "sourceOrdinal": 5712,
+          "indexKey": "arrow",
+          "rank": "97f851204be346310cfeb9e0d4a2aea5a0cdffbba769a417adf2df9400683950"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_STRUCTURE_UNKNOWN",
+      "signature": "POS|ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 5713,
+          "indexKey": "arrowed",
+          "rank": "63ec9d50abcfdc620685f8e8bc11edd9b7cc68aa8210b8c85734d0a8a03edbd2"
+        },
+        {
+          "sourceOrdinal": 5712,
+          "indexKey": "arrow",
+          "rank": "97f851204be346310cfeb9e0d4a2aea5a0cdffbba769a417adf2df9400683950"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DISPLAY_CONFLICT",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 4,
+      "paragraphCount": 4,
+      "samples": [
+        {
+          "sourceOrdinal": 42913,
+          "indexKey": "fro",
+          "rank": "6910e12944cf5d10e28cc7f563bdfc5a3135698e8cee300c5574d48b92dfd893"
+        },
+        {
+          "sourceOrdinal": 5718,
+          "indexKey": "arrows",
+          "rank": "d4486cc3572c7fd358e585c75bcde48ee6eb4c95dfc46cacbb5007a9e9261b13"
+        },
+        {
+          "sourceOrdinal": 42914,
+          "indexKey": "'fro",
+          "rank": "f1d17b96107235363e094da76264fd2a88770c8b59ae13d4fbbe981e566e77b7"
+        },
+        {
+          "sourceOrdinal": 65476,
+          "indexKey": "matric",
+          "rank": "fb429ef98ae1000c1a69db4a1321b64063b3f2e70f14817e7c561e35a9a22c65"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 57,
+      "paragraphCount": 63,
+      "samples": [
+        {
+          "sourceOrdinal": 41692,
+          "indexKey": "footer",
+          "rank": "06ab3626dc3c0250e616be0ea76bf0872bcf816512c846464acb3e2ca0c08e59"
+        },
+        {
+          "sourceOrdinal": 13439,
+          "indexKey": "bridgework",
+          "rank": "09422807a1360c6bb3782b728e082784caf7bb52233bea5e6d26da41f49befd6"
+        },
+        {
+          "sourceOrdinal": 12273,
+          "indexKey": "boogers",
+          "rank": "0c1e90af113a050df10d763e294ed8d51ca776fd7515bf4ba803ddffe7f62945"
+        },
+        {
+          "sourceOrdinal": 47119,
+          "indexKey": "grip",
+          "rank": "0c288bb0704458e9962152027b7af53fa94791c04e7025655d02a1065e9ad28b"
+        },
+        {
+          "sourceOrdinal": 78514,
+          "indexKey": "pent",
+          "rank": "17d4118b4eafaab0b194a2b437014acc44e713df490585b6ecea8fafcad8b32f"
+        }
+      ],
+      "candidateRecords": 35,
+      "distinctKeys": 57,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 75,
+      "paragraphCount": 125,
+      "samples": [
+        {
+          "sourceOrdinal": 22924,
+          "indexKey": "conning",
+          "rank": "0259687235f14e1a4dc8093c225ad0aba1800867c8175543a43ca0d3c3da7be1"
+        },
+        {
+          "sourceOrdinal": 41692,
+          "indexKey": "footer",
+          "rank": "06ab3626dc3c0250e616be0ea76bf0872bcf816512c846464acb3e2ca0c08e59"
+        },
+        {
+          "sourceOrdinal": 9690,
+          "indexKey": "bends",
+          "rank": "0980a7eafe0d980f27e41fa8ee9fa31d57aca98bd43a885a7d7f71390f86506d"
+        },
+        {
+          "sourceOrdinal": 81817,
+          "indexKey": "poke",
+          "rank": "0b005775a0d1c9d94b67e33ba513cb687d705c2f3b0b42bab50ad1319ead7a1c"
+        },
+        {
+          "sourceOrdinal": 17099,
+          "indexKey": "catted",
+          "rank": "0d12201cd390371a65505c94da522966314344ac0792c6f4517afe4e14ccfe88"
+        }
+      ],
+      "candidateRecords": 75,
+      "distinctKeys": 74,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 126,
+      "paragraphCount": 133,
+      "samples": [
+        {
+          "sourceOrdinal": 11514,
+          "indexKey": "bloom",
+          "rank": "04ef14adb97414b9528c45ae85170f609b03b32f702770b13277f34f209ae1d1"
+        },
+        {
+          "sourceOrdinal": 109037,
+          "indexKey": "thirteens",
+          "rank": "059f30f84120dee32bcffa8bf19f520d7951ea857a7d62e98af7608239cd9d89"
+        },
+        {
+          "sourceOrdinal": 42340,
+          "indexKey": "fourteen",
+          "rank": "05b53429a378199272b513ae9a32afe0df01450a51441a3b1144f5fa70e46834"
+        },
+        {
+          "sourceOrdinal": 9690,
+          "indexKey": "bends",
+          "rank": "0980a7eafe0d980f27e41fa8ee9fa31d57aca98bd43a885a7d7f71390f86506d"
+        },
+        {
+          "sourceOrdinal": 13167,
+          "indexKey": "bray",
+          "rank": "0c76aa364c583c053c46aa1a5a5dab690fd909796cb22394319a540f5927cedb"
+        }
+      ],
+      "candidateRecords": 101,
+      "distinctKeys": 125,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 11,
+      "paragraphCount": 11,
+      "samples": [
+        {
+          "sourceOrdinal": 9690,
+          "indexKey": "bends",
+          "rank": "0980a7eafe0d980f27e41fa8ee9fa31d57aca98bd43a885a7d7f71390f86506d"
+        },
+        {
+          "sourceOrdinal": 109127,
+          "indexKey": "thousands",
+          "rank": "1920ae9824b0e886bac18b3df734a4fa2d3453438379ee086ce4749901783ff1"
+        },
+        {
+          "sourceOrdinal": 109122,
+          "indexKey": "thousand",
+          "rank": "1d232c93599639c58970eb92bba439c2271ab6cf5d9afaf74d0e9fc181841054"
+        },
+        {
+          "sourceOrdinal": 40958,
+          "indexKey": "flies",
+          "rank": "245be1ed71903fd01f6736a02a710c009f414abc9eb4c3d356cd433cefc30050"
+        },
+        {
+          "sourceOrdinal": 7450,
+          "indexKey": "back",
+          "rank": "4950804af08fc1ec02881eacbb564824f07df7057728876361f64bcca4523074"
+        }
+      ],
+      "candidateRecords": 11,
+      "distinctKeys": 11,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 20,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 99875,
+          "indexKey": "Snr",
+          "rank": "0f8560685e906b9782dda6d007d0d1d85c760a867d2fd6978c2de2105fde44bd"
+        },
+        {
+          "sourceOrdinal": 102122,
+          "indexKey": "spur-of-the-moment",
+          "rank": "25813414d02d750c8bff1ce2cccbcce09f02cff711aefb0d8bb3c483c23a6496"
+        },
+        {
+          "sourceOrdinal": 71381,
+          "indexKey": "nett",
+          "rank": "565f90484787d0699cced18017afd7ed23321f2b2f57afd979ca209bb1f50eee"
+        },
+        {
+          "sourceOrdinal": 74267,
+          "indexKey": "on-site",
+          "rank": "585c7678d0b3f04d0e0ec4f407fc598381611088b505e23f35c04b4140e05b6d"
+        },
+        {
+          "sourceOrdinal": 36914,
+          "indexKey": "etcetera",
+          "rank": "6555732585c5728b49c700a8f2d512df4b24833c390725a5c22d400f19edd8d9"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 20,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 20,
+      "paragraphCount": 20,
+      "samples": [
+        {
+          "sourceOrdinal": 95646,
+          "indexKey": "self-starter",
+          "rank": "11498a37054e469d6638a329c8ef2c30a9b3613fa7edaf75a9fff59c13c99923"
+        },
+        {
+          "sourceOrdinal": 50206,
+          "indexKey": "het",
+          "rank": "119f6c48af89a44718434ad8fb534d566a4ec191c47973fbfbb619571820f7de"
+        },
+        {
+          "sourceOrdinal": 63328,
+          "indexKey": "lugging",
+          "rank": "1a1439493fbaf788de66f0dc5acd5dfa290e413f52460b4c62d1e5a442ce681a"
+        },
+        {
+          "sourceOrdinal": 8712,
+          "indexKey": "bass",
+          "rank": "3bd3937c73aaf6482754ff943727e8c654cfe9797f775b6f08ba3b3cfb09f989"
+        },
+        {
+          "sourceOrdinal": 8715,
+          "indexKey": "basses",
+          "rank": "576b19eed31faa168f5f2e2fda933f4513c7073efce132215fb4169317318f02"
+        }
+      ],
+      "candidateRecords": 10,
+      "distinctKeys": 20,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 18,
+      "paragraphCount": 33,
+      "samples": [
+        {
+          "sourceOrdinal": 72691,
+          "indexKey": "nothing",
+          "rank": "361b20460b6d5470644c44fe546796b37b3de8c798e64e8b8193c2b97a39b9fe"
+        },
+        {
+          "sourceOrdinal": 118066,
+          "indexKey": "waulk",
+          "rank": "36f0072f618fd166f950e3167b6f25bf47b1d36ba5e7a11c7eaa42418363d183"
+        },
+        {
+          "sourceOrdinal": 71504,
+          "indexKey": "never",
+          "rank": "39d0596db0a994c37e2468fd5c39206db6a67294d9520aa72ddeea0a9807944d"
+        },
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 58077,
+          "indexKey": "just",
+          "rank": "3fcc12a2909b326f0b8743cf090ca9dcb338233100dcde1ac82e73ab26e8b1c3"
+        }
+      ],
+      "candidateRecords": 18,
+      "distinctKeys": 18,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "INFLECTION_TARGET_QUARANTINED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 5,
+      "paragraphCount": 10,
+      "samples": [
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 9975,
+          "indexKey": "bettered",
+          "rank": "613c18ee5f3de96d5b5778e9161ac512c99a87e040828f764426cd0a71a02a06"
+        },
+        {
+          "sourceOrdinal": 9891,
+          "indexKey": "best",
+          "rank": "809f3033a819690c70ccacf8b3423fe0ac4a28a1b55348c4b5da4782aff197ba"
+        },
+        {
+          "sourceOrdinal": 9977,
+          "indexKey": "bettering",
+          "rank": "b2c64b018f6e7ec5535a5d6d986d5d26fa7d4101e2848bd4a3d69dc40a7d80ab"
+        }
+      ],
+      "candidateRecords": 5,
+      "distinctKeys": 5,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "INFLECTION_TARGET_QUARANTINED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 14,
+      "paragraphCount": 114,
+      "samples": [
+        {
+          "sourceOrdinal": 13696,
+          "indexKey": "broke",
+          "rank": "2bcc9a94b6cee77ac657bc145aed9395da14746ec77adae390107c2c92be90f3"
+        },
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 93763,
+          "indexKey": "sawing",
+          "rank": "46d5abfbb4d948fb10f051894486e59d6b58c6daeeeeb067bbef660f2b18ffaa"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 9975,
+          "indexKey": "bettered",
+          "rank": "613c18ee5f3de96d5b5778e9161ac512c99a87e040828f764426cd0a71a02a06"
+        }
+      ],
+      "candidateRecords": 14,
+      "distinctKeys": 14,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "INFLECTION_TARGET_QUARANTINED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 18,
+      "paragraphCount": 18,
+      "samples": [
+        {
+          "sourceOrdinal": 13696,
+          "indexKey": "broke",
+          "rank": "2bcc9a94b6cee77ac657bc145aed9395da14746ec77adae390107c2c92be90f3"
+        },
+        {
+          "sourceOrdinal": 59106,
+          "indexKey": "knew",
+          "rank": "2dc354efa96c8a3d2631d7d1df883efee278134fdf36ed011108b2fa5527ce06"
+        },
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 93763,
+          "indexKey": "sawing",
+          "rank": "46d5abfbb4d948fb10f051894486e59d6b58c6daeeeeb067bbef660f2b18ffaa"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        }
+      ],
+      "candidateRecords": 14,
+      "distinctKeys": 18,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "INFLECTION_TARGET_QUARANTINED",
+      "signature": "NO_POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 7,
+      "paragraphCount": 12,
+      "samples": [
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 9975,
+          "indexKey": "bettered",
+          "rank": "613c18ee5f3de96d5b5778e9161ac512c99a87e040828f764426cd0a71a02a06"
+        },
+        {
+          "sourceOrdinal": 12494,
+          "indexKey": "bores",
+          "rank": "734ea98f45037f525495f50c3cc4a9796da27a4c085e4b63fcdff298b05b4c67"
+        },
+        {
+          "sourceOrdinal": 9891,
+          "indexKey": "best",
+          "rank": "809f3033a819690c70ccacf8b3423fe0ac4a28a1b55348c4b5da4782aff197ba"
+        }
+      ],
+      "candidateRecords": 7,
+      "distinctKeys": 7,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 5,
+      "paragraphCount": 6,
+      "samples": [
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 9975,
+          "indexKey": "bettered",
+          "rank": "613c18ee5f3de96d5b5778e9161ac512c99a87e040828f764426cd0a71a02a06"
+        },
+        {
+          "sourceOrdinal": 9977,
+          "indexKey": "bettering",
+          "rank": "b2c64b018f6e7ec5535a5d6d986d5d26fa7d4101e2848bd4a3d69dc40a7d80ab"
+        },
+        {
+          "sourceOrdinal": 118657,
+          "indexKey": "were",
+          "rank": "da0e93b2a16a08297e0c403ff18f1d3850f198fcfa7115d198ec086ab691126f"
+        }
+      ],
+      "candidateRecords": 5,
+      "distinctKeys": 5,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "INFLECTION_TARGET_QUARANTINED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 4,
+      "paragraphCount": 4,
+      "samples": [
+        {
+          "sourceOrdinal": 9974,
+          "indexKey": "better",
+          "rank": "3d9712519b63987e6c10e2dcfdae7c2dbb94b1cd3430fb8508e3db24761efbd7"
+        },
+        {
+          "sourceOrdinal": 9979,
+          "indexKey": "betters",
+          "rank": "47d1b98217c077d91245f9b7982a003aa83e0e440d78899c0e36a212a904a3e4"
+        },
+        {
+          "sourceOrdinal": 9975,
+          "indexKey": "bettered",
+          "rank": "613c18ee5f3de96d5b5778e9161ac512c99a87e040828f764426cd0a71a02a06"
+        },
+        {
+          "sourceOrdinal": 9977,
+          "indexKey": "bettering",
+          "rank": "b2c64b018f6e7ec5535a5d6d986d5d26fa7d4101e2848bd4a3d69dc40a7d80ab"
+        }
+      ],
+      "candidateRecords": 4,
+      "distinctKeys": 4,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 17,
+      "paragraphCount": 17,
+      "samples": [
+        {
+          "sourceOrdinal": 14159,
+          "indexKey": "buggies",
+          "rank": "054f3d109e7433c5461fd2626024f6b376d50baddb26afa016f0604c5a381abe"
+        },
+        {
+          "sourceOrdinal": 111011,
+          "indexKey": "trailers",
+          "rank": "2c3615fc0550ffee1704632c01159a1edf31ae0248bb475695254b1528cb4e7a"
+        },
+        {
+          "sourceOrdinal": 14162,
+          "indexKey": "buggy",
+          "rank": "53b09513343ffeab334e233da6c75787fe1f6e0af83ce335148ec5a40a402d1c"
+        },
+        {
+          "sourceOrdinal": 89502,
+          "indexKey": "rents",
+          "rank": "5ba77431382ce42c56cd5fef1a4bfedc816538e010e7c0d07db40ff682b5e7e1"
+        },
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        }
+      ],
+      "candidateRecords": 16,
+      "distinctKeys": 17,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 12,
+      "paragraphCount": 12,
+      "samples": [
+        {
+          "sourceOrdinal": 39365,
+          "indexKey": "fells",
+          "rank": "0e23c041c4fb7cf52553f1fa958f5eac3972843c5cc466d73cf048d382c68cc8"
+        },
+        {
+          "sourceOrdinal": 12401,
+          "indexKey": "boot",
+          "rank": "237e7d8af2b42a6eca67de226481a74e982a3636460d3d01750379348fe1db34"
+        },
+        {
+          "sourceOrdinal": 10825,
+          "indexKey": "bits",
+          "rank": "30fda0e49b7a842b3f096debd998773cbaf69af4d2a5cc64ef012a5214810bd8"
+        },
+        {
+          "sourceOrdinal": 10800,
+          "indexKey": "bit",
+          "rank": "55f6f6e0780b8da73ddf2419d126b00f1b2af6d34f9f6b4dba576a029a172a90"
+        },
+        {
+          "sourceOrdinal": 80102,
+          "indexKey": "pick",
+          "rank": "686ec90bae94117608545be1fec7008b36c6ce72be05405d64d7cf971d81d408"
+        }
+      ],
+      "candidateRecords": 12,
+      "distinctKeys": 12,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 26,
+      "paragraphCount": 142,
+      "samples": [
+        {
+          "sourceOrdinal": 17179,
+          "indexKey": "cauterant",
+          "rank": "03f52ae0135d0233fe2730a876a0d43dd0f520e4be4a0f4a9f0b1aec5ce64b73"
+        },
+        {
+          "sourceOrdinal": 42829,
+          "indexKey": "Friesian",
+          "rank": "04b290671a0d1249cfe4ffdc950bf4a5c94fdcc47cf041a12ed41d922e39331a"
+        },
+        {
+          "sourceOrdinal": 50069,
+          "indexKey": "herds",
+          "rank": "065f47fb4b5862162f1d94dbc6eb831f323bc78933d8b1fccc5d2146f7341352"
+        },
+        {
+          "sourceOrdinal": 12004,
+          "indexKey": "bogeys",
+          "rank": "07d4e44d4eab306b23b52dd77bcf22e5638c7f3f8e62b32093094da9777719e0"
+        },
+        {
+          "sourceOrdinal": 50062,
+          "indexKey": "herd",
+          "rank": "24dabde6572d018d1a5fe89f2ce2035d7227b19f8bcf037ed001164ce0357939"
+        }
+      ],
+      "candidateRecords": 26,
+      "distinctKeys": 26,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 25,
+      "paragraphCount": 25,
+      "samples": [
+        {
+          "sourceOrdinal": 17179,
+          "indexKey": "cauterant",
+          "rank": "03f52ae0135d0233fe2730a876a0d43dd0f520e4be4a0f4a9f0b1aec5ce64b73"
+        },
+        {
+          "sourceOrdinal": 50069,
+          "indexKey": "herds",
+          "rank": "065f47fb4b5862162f1d94dbc6eb831f323bc78933d8b1fccc5d2146f7341352"
+        },
+        {
+          "sourceOrdinal": 12004,
+          "indexKey": "bogeys",
+          "rank": "07d4e44d4eab306b23b52dd77bcf22e5638c7f3f8e62b32093094da9777719e0"
+        },
+        {
+          "sourceOrdinal": 50062,
+          "indexKey": "herd",
+          "rank": "24dabde6572d018d1a5fe89f2ce2035d7227b19f8bcf037ed001164ce0357939"
+        },
+        {
+          "sourceOrdinal": 106593,
+          "indexKey": "synergetic",
+          "rank": "32098ebf77ddc33f3f5ae3d56fb2b0c5e65219961c750a5d3e5e5297a4c736b3"
+        }
+      ],
+      "candidateRecords": 18,
+      "distinctKeys": 25,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 17,
+      "paragraphCount": 17,
+      "samples": [
+        {
+          "sourceOrdinal": 99232,
+          "indexKey": "slow-mo",
+          "rank": "08823a07f7668df2891e9f65e047fb96f0d9f6156f122a9dd41169202512eaaa"
+        },
+        {
+          "sourceOrdinal": 39117,
+          "indexKey": "fave",
+          "rank": "34700ed1a325e2e222260db4aad3290d228f251608b22a84e8267fcd1b7d9cf7"
+        },
+        {
+          "sourceOrdinal": 70709,
+          "indexKey": "natch",
+          "rank": "393d4ceb11063aa538e7ae21f37faaf98a4efdf43992cc8a3892d9747ce5ec40"
+        },
+        {
+          "sourceOrdinal": 87093,
+          "indexKey": "rah",
+          "rank": "3c97e25905dc58fc07dd7f968a01ecfbab7c2c1ad2e479ce1eedd94c865c0d53"
+        },
+        {
+          "sourceOrdinal": 50213,
+          "indexKey": "hetero",
+          "rank": "5184f890e207f4317609052f986b305152948ac5f67d93ef8a121b12d9ad3795"
+        }
+      ],
+      "candidateRecords": 4,
+      "distinctKeys": 17,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 11,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 69773,
+          "indexKey": "mulligan",
+          "rank": "01c1264f51b9c8c35c2aa779184d88eaf0218051d8bb87217816de7d7e1542c1"
+        },
+        {
+          "sourceOrdinal": 29922,
+          "indexKey": "dickeybird",
+          "rank": "1670d212dfee820e3d73b1200fcde4f3621e86ddd703d9e648b4dade1e94dffc"
+        },
+        {
+          "sourceOrdinal": 53981,
+          "indexKey": "inanga",
+          "rank": "2b166130681a53e30ad85f11c60948544096f9df520518ecb2b5de03b829d525"
+        },
+        {
+          "sourceOrdinal": 58832,
+          "indexKey": "kinetics",
+          "rank": "2b23baa8ac580999c33e075859f10494abf8e724de4872f434e1487904272ca0"
+        },
+        {
+          "sourceOrdinal": 87549,
+          "indexKey": "rat-tail",
+          "rank": "368ebcdeabda731640263b3aaa31c6f6237d8243232d55712c650a5baa91f5fd"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 11,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 5,
+      "paragraphCount": 5,
+      "samples": [
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        },
+        {
+          "sourceOrdinal": 104143,
+          "indexKey": "strike",
+          "rank": "739e7c5090e6f58a502f4fe6fdcd81a971efcf7c06223d3680ccdeeecdebdfb2"
+        },
+        {
+          "sourceOrdinal": 104155,
+          "indexKey": "strikes",
+          "rank": "9b840eb9a0bb4f198bcb6b48f965eee7d116f5cb3a36728c0e71dfa2b60bdf1c"
+        },
+        {
+          "sourceOrdinal": 12725,
+          "indexKey": "bounding",
+          "rank": "bd1065e57f34fc000f17e553958491a955a8b4ef5e6224db950b6c1a536bf628"
+        },
+        {
+          "sourceOrdinal": 12716,
+          "indexKey": "bound",
+          "rank": "d35d453bb8bcbcd39af93a8777ccd58d2f91f5e649cb4cf17c911639bb7d5649"
+        }
+      ],
+      "candidateRecords": 5,
+      "distinctKeys": 5,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|ARROW|LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        },
+        {
+          "sourceOrdinal": 12725,
+          "indexKey": "bounding",
+          "rank": "bd1065e57f34fc000f17e553958491a955a8b4ef5e6224db950b6c1a536bf628"
+        },
+        {
+          "sourceOrdinal": 12716,
+          "indexKey": "bound",
+          "rank": "d35d453bb8bcbcd39af93a8777ccd58d2f91f5e649cb4cf17c911639bb7d5649"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        },
+        {
+          "sourceOrdinal": 12725,
+          "indexKey": "bounding",
+          "rank": "bd1065e57f34fc000f17e553958491a955a8b4ef5e6224db950b6c1a536bf628"
+        },
+        {
+          "sourceOrdinal": 12716,
+          "indexKey": "bound",
+          "rank": "d35d453bb8bcbcd39af93a8777ccd58d2f91f5e649cb4cf17c911639bb7d5649"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        },
+        {
+          "sourceOrdinal": 12725,
+          "indexKey": "bounding",
+          "rank": "bd1065e57f34fc000f17e553958491a955a8b4ef5e6224db950b6c1a536bf628"
+        },
+        {
+          "sourceOrdinal": 12716,
+          "indexKey": "bound",
+          "rank": "d35d453bb8bcbcd39af93a8777ccd58d2f91f5e649cb4cf17c911639bb7d5649"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "POS|ARROW|LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 12727,
+          "indexKey": "bounds",
+          "rank": "607da00ca5b3ef179f151dff9ee1016e0e57cbdc0f703dec1b541e922c7345dc"
+        },
+        {
+          "sourceOrdinal": 12725,
+          "indexKey": "bounding",
+          "rank": "bd1065e57f34fc000f17e553958491a955a8b4ef5e6224db950b6c1a536bf628"
+        },
+        {
+          "sourceOrdinal": 12716,
+          "indexKey": "bound",
+          "rank": "d35d453bb8bcbcd39af93a8777ccd58d2f91f5e649cb4cf17c911639bb7d5649"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 39133,
+          "indexKey": "-favoured",
+          "rank": "750d77376b3e5dd9b602eb23407e95eb5e68a891a12ff94e74495ef5c9eb81b9"
+        },
+        {
+          "sourceOrdinal": 17165,
+          "indexKey": "'cause",
+          "rank": "ec362f215dbf5a7c8089e93a05908e43d02b790e401f5b41f133a6d43b0cb2a2"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 18,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 103772,
+          "indexKey": "-storied",
+          "rank": "008f6addf7f60c05879e7b59a95e81df80bf7188589a052c45b2273a57dea50e"
+        },
+        {
+          "sourceOrdinal": 62615,
+          "indexKey": "-logist",
+          "rank": "0687a621f8409cbcbc86eb2af1d0468e43bf16879e7e9d238e34ae6d7c50b563"
+        },
+        {
+          "sourceOrdinal": 52912,
+          "indexKey": "-ian",
+          "rank": "2160bbf9727a73900c26899227555d3ef3f0f924294254afaae88e783813b91f"
+        },
+        {
+          "sourceOrdinal": 62593,
+          "indexKey": "-logical",
+          "rank": "280a2b328656991f36c56244e40d6fbe0495ced51b5c042550412404ba09853e"
+        },
+        {
+          "sourceOrdinal": 56377,
+          "indexKey": "-ion",
+          "rank": "3d434e5483789cbc7295dacb126c1baa9c4f8fc744356014e183946e7e00f60d"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 18,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "signature": "POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 16,
+      "paragraphCount": 16,
+      "samples": [
+        {
+          "sourceOrdinal": 62042,
+          "indexKey": "lip-read",
+          "rank": "0d9cce6ecc075454d623e5c6c084ffd9ab797c1536caa8dd56c2bc476e5587e7"
+        },
+        {
+          "sourceOrdinal": 110609,
+          "indexKey": "toted",
+          "rank": "14776581f14208e018934247fc0af9b5fed3b8fd960c5fd8bd120d4dd3b03da0"
+        },
+        {
+          "sourceOrdinal": 20045,
+          "indexKey": "class-conscious",
+          "rank": "1ed17766544d49538e52ad297dadd749841f122ad12890978d266e54b69835a6"
+        },
+        {
+          "sourceOrdinal": 62043,
+          "indexKey": "lip-reading",
+          "rank": "2c436bf4b118074bb3758556e9cdcc4869a73c2ec542693fa79d52a431c01eba"
+        },
+        {
+          "sourceOrdinal": 53858,
+          "indexKey": "impregnate",
+          "rank": "4e77d508b6550532db3b60bf8fa63b023855f75fcf918e1b30d11bb52372476d"
+        }
+      ],
+      "candidateRecords": 16,
+      "distinctKeys": 16,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 1,
+      "paragraphCount": 1,
+      "samples": [
+        {
+          "sourceOrdinal": 31653,
+          "indexKey": "do",
+          "rank": "8324ea705ca85994c1e402c678db58d9bfc5e1c921c76b599dbebcef013c200f"
+        }
+      ],
+      "candidateRecords": 1,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 13,
+      "paragraphCount": 13,
+      "samples": [
+        {
+          "sourceOrdinal": 110265,
+          "indexKey": "tongs",
+          "rank": "126d483c6fbd66eda108153e4984a0f482b36a5e2c83269b0d2a6fa28f8cbae5"
+        },
+        {
+          "sourceOrdinal": 41995,
+          "indexKey": "forewarning",
+          "rank": "49d7b69d85f88be7f500b7de518d753f31bb7523e363568e3c771d9eb22931cc"
+        },
+        {
+          "sourceOrdinal": 80953,
+          "indexKey": "plain clothes",
+          "rank": "64397163a49ea6ef2d88368cf5710774876cf017734e134d6aa3b7fa773d4460"
+        },
+        {
+          "sourceOrdinal": 80954,
+          "indexKey": "plainclothes",
+          "rank": "802df22be602a7653a2be56449a7a90626907510b549189608e12b17aa3dd82e"
+        },
+        {
+          "sourceOrdinal": 41996,
+          "indexKey": "forewarns",
+          "rank": "833e531a97beec338e9ab7cb78cc74c9cbe15a466df59259241d524664c35c79"
+        }
+      ],
+      "candidateRecords": 4,
+      "distinctKeys": 13,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DISPLAY_CONFLICT",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 7,
+      "paragraphCount": 7,
+      "samples": [
+        {
+          "sourceOrdinal": 115156,
+          "indexKey": "uranism",
+          "rank": "06e493a997a4f0f26fbf4779e23900825153e04ab4c1e9eb6ddb193dd4fd4923"
+        },
+        {
+          "sourceOrdinal": 74164,
+          "indexKey": "onanism",
+          "rank": "5e4abbcb2810c56a2e940d8618539f8f1b2ad7502a3ebdf3c87eca2a3a8cac87"
+        },
+        {
+          "sourceOrdinal": 121821,
+          "indexKey": "ˌintroˈmission",
+          "rank": "a2c7ec5dcb0d7a4bc67ce7c36664459e3a0632c4833e9f72d8cf28ca47d0761f"
+        },
+        {
+          "sourceOrdinal": 56143,
+          "indexKey": "intromission",
+          "rank": "a6ba8fdff2e904032ba522e5a6eaf2eb551591d89d87abe8cc0d316b219a44ef"
+        },
+        {
+          "sourceOrdinal": 101284,
+          "indexKey": "speech-reading",
+          "rank": "b23ea34ef8b1f6561a9fd55696f710eb55a777b2806a3575059af28d7720e537"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 7,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 5,
+      "paragraphCount": 5,
+      "samples": [
+        {
+          "sourceOrdinal": 48479,
+          "indexKey": "hams",
+          "rank": "36ea18818a6a11f24a12878bdb1fe07235ab3be4ff2acf2074befbe2549a2665"
+        },
+        {
+          "sourceOrdinal": 80392,
+          "indexKey": "pilled",
+          "rank": "5cb91c20618f898d9980c7757c2b3f936854bccbdbd7110d5b57a69264f5bcc8"
+        },
+        {
+          "sourceOrdinal": 109138,
+          "indexKey": "thrasher",
+          "rank": "6660e057b4c92983879f55034c67933efffec747c53f548dbb02d00bb7a8e80d"
+        },
+        {
+          "sourceOrdinal": 80379,
+          "indexKey": "pill",
+          "rank": "a40d2a5f8813dc38b7f4bc9d007f6ef9904cf6d14f1fe1f608b1b77ad45b7d62"
+        },
+        {
+          "sourceOrdinal": 48429,
+          "indexKey": "ham",
+          "rank": "d956b62dcba8fc31cf89cb3d8234a761dbe7bb6378ca00d06ee3b4d84c3264e8"
+        }
+      ],
+      "candidateRecords": 5,
+      "distinctKeys": 5,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 65088,
+          "indexKey": "marrows",
+          "rank": "50f11b41165a33dd94d41868d8d88d9831fc8db02ea93df773252191f679c1ac"
+        },
+        {
+          "sourceOrdinal": 65082,
+          "indexKey": "marrow",
+          "rank": "8b2b35a5e68f689aa418b19c3ec72030c4ec53b82325377297bde0e0210d279a"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SENSE_MISSING",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 65088,
+          "indexKey": "marrows",
+          "rank": "50f11b41165a33dd94d41868d8d88d9831fc8db02ea93df773252191f679c1ac"
+        },
+        {
+          "sourceOrdinal": 65082,
+          "indexKey": "marrow",
+          "rank": "8b2b35a5e68f689aa418b19c3ec72030c4ec53b82325377297bde0e0210d279a"
+        },
+        {
+          "sourceOrdinal": 70915,
+          "indexKey": "nay",
+          "rank": "fda462d20bbfb855f3eb106ce00ea7879362aefa28f1ceb21eaa7851ee0f6559"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DANGLING",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 1,
+      "paragraphCount": 1,
+      "samples": [
+        {
+          "sourceOrdinal": 65476,
+          "indexKey": "matric",
+          "rank": "fb429ef98ae1000c1a69db4a1321b64063b3f2e70f14817e7c561e35a9a22c65"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REGION_STRUCTURE_UNKNOWN",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 13,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 106788,
+          "indexKey": "tabulated",
+          "rank": "0a1e446371701e8ccb2ba45529e427a9de8c93f56ac12487d17d84f01dd36342"
+        },
+        {
+          "sourceOrdinal": 70211,
+          "indexKey": "mutt",
+          "rank": "21abb2803f13803e3031368fdb8ab4c9db5866392e2c7ee58ed9764354a78474"
+        },
+        {
+          "sourceOrdinal": 71032,
+          "indexKey": "neckwear",
+          "rank": "2453f07cae02bdc253641d33a2815957e602fdb2f9f3c7625337034650ad1d1b"
+        },
+        {
+          "sourceOrdinal": 69484,
+          "indexKey": "moved",
+          "rank": "264788b750bd19c158165635c67abc13d441a1b183374c7e32d1fa057068e0a7"
+        },
+        {
+          "sourceOrdinal": 70237,
+          "indexKey": "muzz",
+          "rank": "3fa0eafcb8cee1db7301eccbaa6916532baa6a972fd3cf1c71eeaf9238080909"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 13,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 3,
+      "paragraphCount": 3,
+      "samples": [
+        {
+          "sourceOrdinal": 71945,
+          "indexKey": "nips",
+          "rank": "6ce2a73af8a4d40c472b7ea6d318088481b89dfe66c8c1fdde0e323e72bd5048"
+        },
+        {
+          "sourceOrdinal": 71937,
+          "indexKey": "nipped",
+          "rank": "b39125f11bca9a7beefaa0454f6f8417a88e2590f855d3fd6254b8090a3cfc53"
+        },
+        {
+          "sourceOrdinal": 71934,
+          "indexKey": "nip",
+          "rank": "c108271b264efb355cb1f957683cff964045fae01700288af87ee2396f5635dd"
+        }
+      ],
+      "candidateRecords": 3,
+      "distinctKeys": 3,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+      "signature": "NO_POS|ARROW|LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 4,
+      "paragraphCount": 4,
+      "samples": [
+        {
+          "sourceOrdinal": 120407,
+          "indexKey": "wounding",
+          "rank": "55fec63c1d7d0fa8c473ecefa395ef3d65696fcc9bf3ad5dcc1157bc268ddc94"
+        },
+        {
+          "sourceOrdinal": 120405,
+          "indexKey": "wound",
+          "rank": "6342e86190f8f64371207c1858ce91c2d47a57259311b5d9e53d97d650e282b7"
+        },
+        {
+          "sourceOrdinal": 120408,
+          "indexKey": "wounds",
+          "rank": "6d5bade6d121c9877672343361f8b55d8a3d8d382f7fcb166446918831df6b68"
+        },
+        {
+          "sourceOrdinal": 74207,
+          "indexKey": "one's",
+          "rank": "aa8c75ba5c9512cbbcbe0c5f68026cb55e6fd971dd65c2f26e65465d6aed3a91"
+        }
+      ],
+      "candidateRecords": 4,
+      "distinctKeys": 4,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_POS|ARROW|LINK|HAN|EN_PAREN_HAN",
+      "sourceCount": 1,
+      "paragraphCount": 1,
+      "samples": [
+        {
+          "sourceOrdinal": 74207,
+          "indexKey": "one's",
+          "rank": "aa8c75ba5c9512cbbcbe0c5f68026cb55e6fd971dd65c2f26e65465d6aed3a91"
+        }
+      ],
+      "candidateRecords": 1,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "HEADWORD_UNSUPPORTED",
+      "signature": "NO_POS|NO_ARROW|NO_LINK|NO_HAN|OTHER",
+      "sourceCount": 1,
+      "paragraphCount": 1,
+      "samples": [
+        {
+          "sourceOrdinal": 78204,
+          "indexKey": "pedi-",
+          "rank": "7349ea20ed838bca242dfd078c90ec17ac29716820383f5050286564661d5224"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 9,
+      "paragraphCount": 9,
+      "samples": [
+        {
+          "sourceOrdinal": 85093,
+          "indexKey": "pruning",
+          "rank": "50236bb6b8bf0015abfca763f32dac5df0b261024212e15974e881a897da61e5"
+        },
+        {
+          "sourceOrdinal": 85090,
+          "indexKey": "pruned",
+          "rank": "b203145b3076e18f8d5ec39fd753f9205ade9228e6f416991840505220e2daf5"
+        },
+        {
+          "sourceOrdinal": 85092,
+          "indexKey": "prunes",
+          "rank": "ca06c8da983b298b43fd44344e66bcb76f45483dba50ff884a6d405e0f10890f"
+        },
+        {
+          "sourceOrdinal": 84729,
+          "indexKey": "propping",
+          "rank": "d27ccfd954bef93f2dc4eaed793e3917d37ed693e4b3c98e8e53ce99e6b27bd9"
+        },
+        {
+          "sourceOrdinal": 86191,
+          "indexKey": "quad",
+          "rank": "db0907c20bf4fc3c887bfad59ee93561701c2de34573dd56c4a89052a443938c"
+        }
+      ],
+      "candidateRecords": 9,
+      "distinctKeys": 9,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_CYCLE",
+      "signature": "POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 1,
+      "paragraphCount": 1,
+      "samples": [
+        {
+          "sourceOrdinal": 85439,
+          "indexKey": "pudgy",
+          "rank": "9904a330f72fd4ef5ca62a8fcdfc80189fbcf2d485d3d575337435e8126eb1ee"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "SOURCE_TEXT_DEFECT",
+      "signature": "NO_POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 86191,
+          "indexKey": "quad",
+          "rank": "db0907c20bf4fc3c887bfad59ee93561701c2de34573dd56c4a89052a443938c"
+        },
+        {
+          "sourceOrdinal": 86246,
+          "indexKey": "quads",
+          "rank": "ffc6dbc7ff74d77ef6cf5666cd97d155cd6bd248855644113a1c62ebf520be21"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DANGLING",
+      "signature": "POS|NO_ARROW|NO_LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 8,
+      "samples": [
+        {
+          "sourceOrdinal": 86191,
+          "indexKey": "quad",
+          "rank": "db0907c20bf4fc3c887bfad59ee93561701c2de34573dd56c4a89052a443938c"
+        },
+        {
+          "sourceOrdinal": 86246,
+          "indexKey": "quads",
+          "rank": "ffc6dbc7ff74d77ef6cf5666cd97d155cd6bd248855644113a1c62ebf520be21"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DANGLING",
+      "signature": "POS|ARROW|LINK|NO_HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 86191,
+          "indexKey": "quad",
+          "rank": "db0907c20bf4fc3c887bfad59ee93561701c2de34573dd56c4a89052a443938c"
+        },
+        {
+          "sourceOrdinal": 86246,
+          "indexKey": "quads",
+          "rank": "ffc6dbc7ff74d77ef6cf5666cd97d155cd6bd248855644113a1c62ebf520be21"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DANGLING",
+      "signature": "NO_POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 86191,
+          "indexKey": "quad",
+          "rank": "db0907c20bf4fc3c887bfad59ee93561701c2de34573dd56c4a89052a443938c"
+        },
+        {
+          "sourceOrdinal": 86246,
+          "indexKey": "quads",
+          "rank": "ffc6dbc7ff74d77ef6cf5666cd97d155cd6bd248855644113a1c62ebf520be21"
+        }
+      ],
+      "candidateRecords": 2,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_TARGET_QUARANTINED",
+      "signature": "NO_POS|ARROW|LINK|HAN|OTHER",
+      "sourceCount": 2,
+      "paragraphCount": 2,
+      "samples": [
+        {
+          "sourceOrdinal": 99164,
+          "indexKey": "slo-mo",
+          "rank": "65692cdaad6dd7bec7323fa00fcc4400d47c8bc97204a53e74078d5686107fb2"
+        },
+        {
+          "sourceOrdinal": 97816,
+          "indexKey": "sies",
+          "rank": "67b155f1a6eac3cda41b852ed03b5f0ce95a4d3f88851d738dbf1489741a3a76"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 2,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    },
+    {
+      "issueCode": "REFERENCE_DANGLING",
+      "signature": "NO_DIRECT_PARAGRAPH",
+      "sourceCount": 1,
+      "paragraphCount": 0,
+      "samples": [
+        {
+          "sourceOrdinal": 98618,
+          "indexKey": "skillful",
+          "rank": "a7a1a07877f49c0ab95e02bb5e5af46928c583b62abbee0a0a6f2d4bceeafcd6"
+        }
+      ],
+      "candidateRecords": 0,
+      "distinctKeys": 1,
+      "reviewStatus": "MACHINE_SELECTED_NOT_REVIEWED"
+    }
+  ]
+}

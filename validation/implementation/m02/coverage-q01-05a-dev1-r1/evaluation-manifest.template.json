@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "readict-coverage-evaluation-1",
+  "sampleSize": 2000,
+  "evaluationCatalog": "./private/evaluation-catalog.json",
+  "evaluationCatalogSha256": "c2b753b074c90d46c35c46129ceff76345ff29f3a216aef31524da315f8ca84f",
+  "corpora": [
+    {
+      "corpusId": "candidate-1",
+      "sourceSha256": "81bc079841a38e91a02a7776d04786a2fc311cfd300064e9fc533ce7c54cf7b4",
+      "index": "./private/candidate-1/index.json",
+      "indexSha256": "49bb3f7303d3e6aa946736849c3c22b387b541f8820f7279c6db1986303bcdb6"
+    },
+    {
+      "corpusId": "candidate-2",
+      "sourceSha256": "163acf8336a4b01048bf360b3bdac7420a7b96148a857dd9871295512ce42316",
+      "index": "./private/candidate-2/index.json",
+      "indexSha256": "172b9e62907c5c6c640adfa35b6464a521d165aae23211dd32389d991a26cd0e"
+    },
+    {
+      "corpusId": "candidate-3",
+      "sourceSha256": "7dac9b37d5316c84f41b4bd8598c2eaed2aae06fb5bf05d4986bad281fdaeb8c",
+      "index": "./private/candidate-3/index.json",
+      "indexSha256": "1126d8357d6144cb4073c0c5a12d79f2418cfe2220274930191431c5506e79ff"
+    },
+    {
+      "corpusId": "candidate-4",
+      "status": "FAILED",
+      "reason": "EPUB_INVALID_XHTML",
+      "sourceSha256": "ea91abacde2b41ee0469bb1787265f3e1b88bfef03decbe47a7fa9e1168531b5"
+    }
+  ],
+  "baselines": [
+    {
+      "name": "original-dev1",
+      "diagnostic": "./private/original-dev1-diagnostic",
+      "mappings": "./private/original-dev1-mappings"
+    },
+    {
+      "name": "r1-complete",
+      "diagnostic": "./private/r1-complete-diagnostic",
+      "mappings": "./private/r1-complete-mappings"
+    }
+  ],
+  "roleDiagnostic": "./private/original-dev1-diagnostic",
+  "frozenFrequency": "../coverage-q01-05a-dev1-2026-12-03/frequency-freeze.json",
+  "frozenFrequencySha256": "4dfb939837882a25ce81c7d4722dc4d4410c6ac079aec3612e333e39f898dbb7"
+}

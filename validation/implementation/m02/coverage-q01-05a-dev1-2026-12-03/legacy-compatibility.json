@@ -1,0 +1,124 @@
+[
+  {
+    "mode": "r4",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  },
+  {
+    "mode": "e01",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  },
+  {
+    "mode": "e02",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  },
+  {
+    "mode": "combined",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  },
+  {
+    "mode": "e03",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "edges.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "resolution-index.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/decisions.jsonl": true,
+      "mapping/aliases.jsonl": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  },
+  {
+    "mode": "combined-e03",
+    "files": {
+      "candidates.jsonl": true,
+      "dispositions.jsonl": true,
+      "edges.jsonl": true,
+      "issues.jsonl": true,
+      "quality-report.json": true,
+      "quarantine.jsonl": true,
+      "references.jsonl": true,
+      "representative-review.jsonl": true,
+      "resolution-index.jsonl": true,
+      "mapping/forms.jsonl": true,
+      "mapping/rejected.json": true,
+      "mapping/identity-warnings.json": true,
+      "mapping/decisions.jsonl": true,
+      "mapping/aliases.jsonl": true
+    },
+    "passed": true,
+    "mappingExitCode": 0,
+    "diagnoseExitCode": null,
+    "exitCodeNote": "diagnostic completion checked by subprocess assertion (3) when run; resumed completed inputs have no separately retained exit code; previous field reused the mapping exit code; deterministic output equality is the retained evidence"
+  }
+]

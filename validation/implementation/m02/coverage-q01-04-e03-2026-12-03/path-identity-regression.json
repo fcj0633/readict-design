@@ -1,0 +1,198 @@
+{
+  "finalGuardCases": [
+    {
+      "decisionId": "91c313c6dba672bead1ed21bc9acaae0081bae0e40e9819a495ac09e5fbc72c2",
+      "surface": "benempt",
+      "surfaceKey": "benempt",
+      "targetLiteral": "bename",
+      "relation": "INFLECTION",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去分词"
+      },
+      "sourceOrdinal": 9718,
+      "sourceRecordHash": "eac742d6a0ca8b070bfb72cdf1102c610662e873354f57f345facba12d62d0d9",
+      "sourceRange": {
+        "startOffset": 506,
+        "endOffset": 1646,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "evidence": {
+        "sourceOrdinal": 9718,
+        "region": 0,
+        "componentOrder": 0,
+        "sourceRecordHash": "eac742d6a0ca8b070bfb72cdf1102c610662e873354f57f345facba12d62d0d9",
+        "sourceRange": {
+          "startOffset": 506,
+          "endOffset": 1646,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "sourceLabel": null,
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "edgeId": "a0280d6c022b20df02651ad0330ca6b4ee695140a177432137692f9801370cf7"
+      },
+      "resolutions": [
+        {
+          "status": "TARGET_PRESENT",
+          "sourceOrdinal": 70523,
+          "targetComponentKey": "s70523:r0:c0",
+          "headword": "name",
+          "pos": [
+            "noun",
+            "verb",
+            "unknown"
+          ],
+          "path": [
+            "source:9670",
+            "source:70523",
+            "s70523:r0:c0"
+          ]
+        }
+      ],
+      "targetComponentKeys": [
+        "s70523:r0:c0"
+      ],
+      "alias": false,
+      "accepted": [],
+      "rejected": [],
+      "reason": "UNPROVEN_REDIRECT_IDENTITY_PATH",
+      "unprovenPath": [
+        {
+          "sourceOrdinal": 9670,
+          "targetLiteral": "name",
+          "classification": {
+            "category": "UNKNOWN",
+            "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+            "identityProven": false
+          }
+        }
+      ],
+      "outcome": "REJECTED"
+    },
+    {
+      "decisionId": "6435eaad8c39a83e312c6e776e5c3f01c0e8eddefd63ed8bf447a75ad9d0f03e",
+      "surface": "gane",
+      "surfaceKey": "gane",
+      "targetLiteral": "gae",
+      "relation": "INFLECTION",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去分词"
+      },
+      "sourceOrdinal": 43961,
+      "sourceRecordHash": "f4acd9929440705e5440d88ced5f6f5d60436a9ecb0b8ef9a5f779163be528a1",
+      "sourceRange": {
+        "startOffset": 498,
+        "endOffset": 1549,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "evidence": {
+        "sourceOrdinal": 43961,
+        "region": 0,
+        "componentOrder": 0,
+        "sourceRecordHash": "f4acd9929440705e5440d88ced5f6f5d60436a9ecb0b8ef9a5f779163be528a1",
+        "sourceRange": {
+          "startOffset": 498,
+          "endOffset": 1549,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "sourceLabel": null,
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "edgeId": "f66c120711273fcbdc05cf6ead85918ff8283bb348459063afcdd89d4465a2a8"
+      },
+      "resolutions": [
+        {
+          "status": "TARGET_PRESENT",
+          "sourceOrdinal": 45727,
+          "targetComponentKey": "s45727:r0:c0",
+          "headword": "go",
+          "pos": [
+            "verb"
+          ],
+          "path": [
+            "source:43613",
+            "source:45727",
+            "s45727:r0:c0"
+          ]
+        },
+        {
+          "status": "TARGET_PRESENT",
+          "sourceOrdinal": 45727,
+          "targetComponentKey": "s45727:r1:c0",
+          "headword": "go",
+          "pos": [
+            "verb"
+          ],
+          "path": [
+            "source:43613",
+            "source:45727",
+            "s45727:r1:c0"
+          ]
+        },
+        {
+          "status": "TARGET_PRESENT",
+          "sourceOrdinal": 45727,
+          "targetComponentKey": "s45727:r2:c0",
+          "headword": "go",
+          "pos": [
+            "verb",
+            "noun",
+            "unknown",
+            "adjective"
+          ],
+          "path": [
+            "source:43613",
+            "source:45727",
+            "s45727:r2:c0"
+          ]
+        }
+      ],
+      "targetComponentKeys": [
+        "s45727:r0:c0",
+        "s45727:r1:c0",
+        "s45727:r2:c0"
+      ],
+      "alias": false,
+      "accepted": [],
+      "rejected": [],
+      "reason": "UNPROVEN_REDIRECT_IDENTITY_PATH",
+      "unprovenPath": [
+        {
+          "sourceOrdinal": 43613,
+          "targetLiteral": "go",
+          "classification": {
+            "category": "UNKNOWN",
+            "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+            "identityProven": false
+          }
+        },
+        {
+          "sourceOrdinal": 43613,
+          "targetLiteral": "go",
+          "classification": {
+            "category": "UNKNOWN",
+            "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+            "identityProven": false
+          }
+        },
+        {
+          "sourceOrdinal": 43613,
+          "targetLiteral": "go",
+          "classification": {
+            "category": "UNKNOWN",
+            "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+            "identityProven": false
+          }
+        }
+      ],
+      "outcome": "REJECTED"
+    }
+  ],
+  "note": "Intermediate reference reachability is not identity proof; case is not hardcoded by word."
+}

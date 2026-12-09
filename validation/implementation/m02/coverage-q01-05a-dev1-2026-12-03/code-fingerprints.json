@@ -1,0 +1,166 @@
+[
+  {
+    "path": "tools/dictionary-import/src/audio/cli.mjs",
+    "sha256": "050ad5a80c1647a3b9bba2c49b6a83a4668437a75185ee45fbde6a2df0d8c9ca"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/convert.mjs",
+    "sha256": "acd2d7671fe23e4854f86d0e28f74f922f0cd44b05675a5a4600db38c14f25fc"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/inspect.mjs",
+    "sha256": "2591569ed5ea28fe44dfd3004e844f9f8ec4e313defeb3bec485ebb6b77419e9"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/mapping.mjs",
+    "sha256": "3cd8fb1c7ef89b97ced0413024c09b1272bd5b241ed0db6a2aeca10e551133a6"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/policy.mjs",
+    "sha256": "1de2d57ad46d1a5d2c729be9feaf8515301c295eeb1f314acf99baedc9bcc764"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/probe.mjs",
+    "sha256": "7d896e59d1594f2c82b5f47c9e1017bac99027213006728c7f3927e005cf8906"
+  },
+  {
+    "path": "tools/dictionary-import/src/audio/validate.mjs",
+    "sha256": "b3aeee8ff663e09882e31103e8a27a7e2595fa83e13971d8f77f0bee9bf0d044"
+  },
+  {
+    "path": "tools/dictionary-import/src/bundle.mjs",
+    "sha256": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f"
+  },
+  {
+    "path": "tools/dictionary-import/src/cli.mjs",
+    "sha256": "a9caa6a3f962604e772b216b3b0319b2c3ad5c77e049d32e034d4ec52acd2291"
+  },
+  {
+    "path": "tools/dictionary-import/src/coverage.mjs",
+    "sha256": "9fab9ab25a8c71cd0b12b70a8ecb6190a344604323e3e0eaca72a6ae7b9be2bd"
+  },
+  {
+    "path": "tools/dictionary-import/src/diagnose.mjs",
+    "sha256": "2aa90a08266a6bf20523f0d2977279680e2cbf73b74ebeb4950132c6d5e2b93b"
+  },
+  {
+    "path": "tools/dictionary-import/src/evidence.mjs",
+    "sha256": "47a09ec2ec0a582fc31987689149095d31ba06febd4f661cbcfcfd7290ff2e76"
+  },
+  {
+    "path": "tools/dictionary-import/src/experiment.mjs",
+    "sha256": "a40a10c3336be500d13781a329e82043e9dc3343cda14cbb800df4eccf08cd44"
+  },
+  {
+    "path": "tools/dictionary-import/src/extract.mjs",
+    "sha256": "f0ac949892b4f72a21fc0a52237d0292f8c9e8772ae70302ca6425043e58e54d"
+  },
+  {
+    "path": "tools/dictionary-import/src/forms-e03.mjs",
+    "sha256": "deff50ff0b11ccaf256feb98dcf8f7126dc42feb3959c996ed53a0ac50476c3c"
+  },
+  {
+    "path": "tools/dictionary-import/src/forms-scope.mjs",
+    "sha256": "6681b23d4c37ec97b2b7ce048653ead8f151ae36776820459345f19af3215643"
+  },
+  {
+    "path": "tools/dictionary-import/src/forms.mjs",
+    "sha256": "eb9989140b99bedd8ba1ead0d95613373c1dc609ecec1e8cbd98f28488122b14"
+  },
+  {
+    "path": "tools/dictionary-import/src/identity.mjs",
+    "sha256": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0"
+  },
+  {
+    "path": "tools/dictionary-import/src/lexical-identity.mjs",
+    "sha256": "8dda183664383d6443f7f0122a520c80f007b6a5f62c3463e59c3609e30d1ed4"
+  },
+  {
+    "path": "tools/dictionary-import/src/mapping-audit.mjs",
+    "sha256": "f53b53d47f6b845f0f24ff88a2e4faa7dec90cc099da8e45f7c7847d2217ca7f"
+  },
+  {
+    "path": "tools/dictionary-import/src/normalize.mjs",
+    "sha256": "92ab13742be8da4a08ec576a3a764dd22bef895ca7508e90c811eb422459147e"
+  },
+  {
+    "path": "tools/dictionary-import/src/parser-adapter.mjs",
+    "sha256": "46d98c11db2644b331f324cb9ef32dc1ee4b2f6d48f67ff868d52f3fc62b2abc"
+  },
+  {
+    "path": "tools/dictionary-import/src/references.mjs",
+    "sha256": "c8cec3a9a9d3a024329c7761b3dad5fc096809859efe33b30d321d228a23e018"
+  },
+  {
+    "path": "tools/dictionary-import/src/scope-identity.mjs",
+    "sha256": "ad519d66eb27e501b0e45c128a039dc495b63120645ac376d7a787085684f3de"
+  },
+  {
+    "path": "tools/dictionary-import/src/segment.mjs",
+    "sha256": "7726029c80e022f1c51f878ad542ef36af2e20dcbc3ef86a873c110492cb1774"
+  },
+  {
+    "path": "tools/dictionary-import/src/shared-index.mjs",
+    "sha256": "eb2e3a93be103d08b2b1a2d052250fd7c39d7d7c11e015c2ae9a4039e92a6526"
+  },
+  {
+    "path": "tools/dictionary-import/src/trace.mjs",
+    "sha256": "f4e381100bb37b6818b82d7324752e4edb51a528c1d08477f4084077b603abe3"
+  },
+  {
+    "path": "tools/dictionary-import/test/audio/audio.test.mjs",
+    "sha256": "cdf072f9b7f271fb23f7b9932f83a9d5e464b4bf7b3485250143ef71644e1277"
+  },
+  {
+    "path": "tools/dictionary-import/test/bundle.test.mjs",
+    "sha256": "a132732e2a16db635bd4411225ce4353e8de0d5f4368823c1129f40d098e3b49"
+  },
+  {
+    "path": "tools/dictionary-import/test/coverage.test.mjs",
+    "sha256": "02f2fab9d444b802c78b55d873f99c7bec981499636f782ce5bced0b77d02af3"
+  },
+  {
+    "path": "tools/dictionary-import/test/e01.test.mjs",
+    "sha256": "5903246ea4c86e5651499c65eefd00842decedfffc53a2e9a72af28fa785c09c"
+  },
+  {
+    "path": "tools/dictionary-import/test/e02.test.mjs",
+    "sha256": "13748fe178b12bd0a7d0b49e4bca765ffc65458515b6b332578f02e3abded133"
+  },
+  {
+    "path": "tools/dictionary-import/test/e03.test.mjs",
+    "sha256": "e46e095fa004c0e5269d768bdabd41af733da430d817ee05dabb285abcc6089c"
+  },
+  {
+    "path": "tools/dictionary-import/test/extract.test.mjs",
+    "sha256": "c795af37369141a1bc2741f73c27cf7607afcdd16500282a5c772ee6b9bab877"
+  },
+  {
+    "path": "tools/dictionary-import/test/mdx-fixture.mjs",
+    "sha256": "675f6286d9c75a0996e5fdf9eb7abd91aecb89518ed0b5888a24a488af50e7db"
+  },
+  {
+    "path": "tools/dictionary-import/test/native-parser.test.mjs",
+    "sha256": "17c33a200c82e4f4e2efeb294fd47908e97b1701e4b13d261ea6c9c8df39d113"
+  },
+  {
+    "path": "tools/dictionary-import/test/normalize.test.mjs",
+    "sha256": "f2bd6f38451a6122ade63f7be8966dbeb16da4fd74b2a1f0ac453154895eda44"
+  },
+  {
+    "path": "tools/dictionary-import/test/parser-adapter.test.mjs",
+    "sha256": "1931cf61fb0c79c100b5e0cb3cd138b767e982880740c6d42389ef3d6f63f2ea"
+  },
+  {
+    "path": "tools/dictionary-import/test/scope.test.mjs",
+    "sha256": "6fd1e5e700214d3b7e35f0568fa147f3673995b7a3a802aa33c654e6c3d0cc7f"
+  },
+  {
+    "path": "tools/dictionary-import/test/structure.test.mjs",
+    "sha256": "a58293c31c5bfd6b3151294156a5f0a7fb26fd3f1336e45a92a3c8f180f68904"
+  },
+  {
+    "path": "tools/dictionary-import/test/trace.test.mjs",
+    "sha256": "3caeef12003f93e4d09a450edd70c77e95f9ac62c9181eb2b23963153dee4bab"
+  }
+]

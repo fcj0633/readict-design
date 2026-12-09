@@ -1,0 +1,58 @@
+{
+  "HEADWORD_UNSUPPORTED:ERROR": {
+    "events": 2146,
+    "records": 2113
+  },
+  "REFERENCE_TARGET_QUARANTINED:ERROR": {
+    "events": 448,
+    "records": 443
+  },
+  "MEANING_BOUNDARY_UNKNOWN:ERROR": {
+    "events": 1140,
+    "records": 1075
+  },
+  "SOURCE_TEXT_DEFECT:ERROR": {
+    "events": 1779,
+    "records": 1632
+  },
+  "REFERENCE_DISPLAY_CONFLICT:WARNING": {
+    "events": 9,
+    "records": 9
+  },
+  "REFERENCE_TARGET_QUARANTINED:WARNING": {
+    "events": 207,
+    "records": 205
+  },
+  "REFERENCE_CYCLE:ERROR": {
+    "events": 17,
+    "records": 17
+  },
+  "SUBENTRY_STRUCTURE_UNKNOWN:ERROR": {
+    "events": 59,
+    "records": 51
+  },
+  "REFERENCE_DISPLAY_CONFLICT:ERROR": {
+    "events": 17,
+    "records": 17
+  },
+  "REFERENCE_STRUCTURE_UNKNOWN:ERROR": {
+    "events": 2,
+    "records": 2
+  },
+  "INFLECTION_TARGET_QUARANTINED:ERROR": {
+    "events": 18,
+    "records": 18
+  },
+  "SENSE_MISSING:ERROR": {
+    "events": 45,
+    "records": 45
+  },
+  "REFERENCE_DANGLING:ERROR": {
+    "events": 4,
+    "records": 4
+  },
+  "REGION_STRUCTURE_UNKNOWN:ERROR": {
+    "events": 13,
+    "records": 13
+  }
+}

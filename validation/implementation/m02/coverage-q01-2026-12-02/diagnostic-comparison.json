@@ -1,0 +1,66 @@
+{
+  "files": [
+    {
+      "file": "candidates.jsonl",
+      "newSha256": "71a2d83a4079f725fd71fe4db0a0dd10e847699249d8362adb450a4d0a5deca4",
+      "oldSha256": "71a2d83a4079f725fd71fe4db0a0dd10e847699249d8362adb450a4d0a5deca4",
+      "equal": true
+    },
+    {
+      "file": "dispositions.jsonl",
+      "newSha256": "0e031098a0721b238bae0e45909d63afa39aef3ac878eadd4172e30347147a49",
+      "oldSha256": "0e031098a0721b238bae0e45909d63afa39aef3ac878eadd4172e30347147a49",
+      "equal": true
+    },
+    {
+      "file": "issues.jsonl",
+      "newSha256": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+      "oldSha256": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+      "equal": true
+    },
+    {
+      "file": "quarantine.jsonl",
+      "newSha256": "92e95db67158429516919ac82b8043ff8c6a4d2a8010fe3a26bc584534b70c39",
+      "oldSha256": "92e95db67158429516919ac82b8043ff8c6a4d2a8010fe3a26bc584534b70c39",
+      "equal": true
+    },
+    {
+      "file": "references.jsonl",
+      "newSha256": "52501a258ac3a20b8a0729e30cfb5beb2af01642f1da5c02ac33f71e604de6f8",
+      "oldSha256": "52501a258ac3a20b8a0729e30cfb5beb2af01642f1da5c02ac33f71e604de6f8",
+      "equal": true
+    },
+    {
+      "file": "representative-review.jsonl",
+      "newSha256": "de2e8121253bbdc4eac884de951e29611c6d8083c9b931686cc4c058ab3b9470",
+      "oldSha256": "de2e8121253bbdc4eac884de951e29611c6d8083c9b931686cc4c058ab3b9470",
+      "equal": true
+    }
+  ],
+  "qualityReportEqual": true,
+  "newCounts": {
+    "sourceTotal": 121872,
+    "sourceSucceeded": 91268,
+    "sourceSkipped": 25293,
+    "sourceFailed": 5311,
+    "candidateEntryCount": 92907,
+    "candidateSenseCount": 149337,
+    "sourceAliased": 3867,
+    "referenceCount": 10880,
+    "derivationNoteCount": 1005
+  },
+  "newErrors": {
+    "HEADWORD_UNSUPPORTED": 2146,
+    "REFERENCE_TARGET_QUARANTINED": 655,
+    "MEANING_BOUNDARY_UNKNOWN": 1140,
+    "SOURCE_TEXT_DEFECT": 1779,
+    "REFERENCE_DISPLAY_CONFLICT": 26,
+    "REFERENCE_CYCLE": 17,
+    "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+    "REFERENCE_STRUCTURE_UNKNOWN": 2,
+    "INFLECTION_TARGET_QUARANTINED": 18,
+    "SENSE_MISSING": 45,
+    "REFERENCE_DANGLING": 4,
+    "REGION_STRUCTURE_UNKNOWN": 13
+  }
+}

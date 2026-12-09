@@ -1,0 +1,17 @@
+{
+  "schema": "readict-col-trace-1",
+  "diagnosticOnly": true,
+  "source": {
+    "sizeBytes": 24594337,
+    "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+  },
+  "rulesVersion": "col-extract-r4",
+  "parserVersion": "js-mdict@6.0.6",
+  "sourceTotal": 121872,
+  "iterations": 5,
+  "evidenceSources": 887,
+  "words": 57,
+  "durationMs": 128784,
+  "peakRssBytes": 686108672,
+  "nodeVersion": "v24.14.0"
+}

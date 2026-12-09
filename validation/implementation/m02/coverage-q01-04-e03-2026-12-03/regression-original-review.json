@@ -1,0 +1,2299 @@
+{
+  "records": 99,
+  "physicalSources": 98,
+  "recordsReviewedByExecutionAgent": true,
+  "wholeDictionarySemanticReview": false,
+  "items": [
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "1c7bc398a2a9660853dd6c9cabea6dd76bd73520bf73e2fc52614e027b6172a5",
+      "sourceOrdinal": 119823,
+      "indexKey": "wisht",
+      "sourceRecordHash": "2681a65188b8aadc701b260e34c1a8b3dcc7af370006121e328a571c69db18f3",
+      "sourceRange": {
+        "startOffset": 500,
+        "endOffset": 1532,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "2d13604a2a5f44f802eb60d1d32c1e0625218de76010cd1363fe5a93956caa1f",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "whisht",
+      "surface": "wisht",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "e1514567acafb179319446c6265b146dd9a8f1c8bdcf43f7d0af561a93303332",
+      "sourceOrdinal": 94437,
+      "indexKey": "Scotchwoman",
+      "sourceRecordHash": "a7329714416590408c40fdfbfec8623b312f926bd4072cde8b9ac916666697dc",
+      "sourceRange": {
+        "startOffset": 514,
+        "endOffset": 1555,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "bd2e372380568c69e481572702a78f9b259ecdd3df774ae7e314ee1713ca1361",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "Scotswoman",
+      "surface": "Scotchwoman",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "cdbcb8b8b572226767acf79c4444089c8e32a264a408a5d97b4fce84bfd657bb",
+      "sourceOrdinal": 102917,
+      "indexKey": "staves",
+      "sourceRecordHash": "8f903db15a9386df22546ad765d1c5a496330f7abe3beece96a941a330403607",
+      "sourceRange": {
+        "startOffset": 503,
+        "endOffset": 1905,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "4f842449c4755a1854f26a8b2ad1017142df46801a6864d504e0b2f6f357667f",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "stave",
+      "surface": "staves",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "9cd99e21436de0ef229c01160b110973011645738acaf4eafb7c153da19ab5ca",
+      "sourceOrdinal": 51147,
+      "indexKey": "hombre",
+      "sourceRecordHash": "356cfec86ada68c0d91897c24485a64e4e523855d0ce231b5e921348aaed04a0",
+      "sourceRange": {
+        "startOffset": 1783,
+        "endOffset": 2819,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ab4a5fd967c4801045707de311e1e1311b30ef3bcbe157bab88bb930cf967ddc",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "ombre",
+      "surface": "hombre",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "395c4678c188482f16b61b5d64fc6e17e3532e38a10440778461df6dd2fc953b",
+      "sourceOrdinal": 118811,
+      "indexKey": "whaur",
+      "sourceRecordHash": "01f26e8ffb2567061a33f3004acc100c3e5ef12b6e6e153f4997646d8c2994b6",
+      "sourceRange": {
+        "startOffset": 501,
+        "endOffset": 1543,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "6777c2a2805471b0fa2e18402dc562bee4be23f27547056d7679e2eda952735b",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "where",
+      "surface": "whaur",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "7bdd8edc03232f62a478f688151a9721ae548fd71bd461d23a4f8f1be0c0ec42",
+      "sourceOrdinal": 11591,
+      "indexKey": "blowy",
+      "sourceRecordHash": "827ea3ad115f1a6a59a9530c1b51f5701ac3c95e49e29f0d3971725d30ddf444",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1536,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0384826c0859f8f964a461e0ff9b72f4409d89d8263fbd779b4b5847d0edb41f",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "windy",
+      "surface": "blowy",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "af4b2a8db0351e0e6bf8ac43e5cc2285c219be8e2dc220ccae47df24f6dd036c",
+      "sourceOrdinal": 9236,
+      "indexKey": "bedfast",
+      "sourceRecordHash": "006e1010a0f892cae69de1b37757d5e7d81402141ef22082fa1e4b42eac63e65",
+      "sourceRange": {
+        "startOffset": 508,
+        "endOffset": 1562,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "30a0b5842d7d812a6617f001428918f5ed825f5fad041800ab4ab27b45be639a",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "bedridden",
+      "surface": "bedfast",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "34a35f6e62f68f8c5917fcf62b15751b5c43947ce7c93497f520a16a3692a994",
+      "sourceOrdinal": 77489,
+      "indexKey": "parturifacient",
+      "sourceRecordHash": "c6b39213a260750ebb3e95d6e2ac4edf9675d105949e9ece26af0a9ad238f0cb",
+      "sourceRange": {
+        "startOffset": 523,
+        "endOffset": 1564,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "08fc550e07fadd41bfbf3e6b12ab5dc47d534addf41ab973e1bd1b222727e294",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "oxytocic",
+      "surface": "parturifacient",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "315a28718584147de05db573e999fb9cc7c2c2842e878f56f11d72e1ada91cac",
+      "sourceOrdinal": 35172,
+      "indexKey": "emmet",
+      "sourceRecordHash": "cd01b4f0e65b2b523fa8941f59096236f4c8f72a3b20094fd4b8969d28be8d97",
+      "sourceRange": {
+        "startOffset": 501,
+        "endOffset": 1459,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "5c4283ac24d6298a0a86245f562199d5ef5436aa484e8bfcf27922c2b5e243b1",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "ant",
+      "surface": "emmet",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|IDENTITY_UNPROVEN",
+      "decisionId": "e20afc21f45be665ce636637630bdc4f6197d85d653e2fa8dc2b43e770645a25",
+      "sourceOrdinal": 22952,
+      "indexKey": "conquian",
+      "sourceRecordHash": "e1d3dff5012142cbae326b42f73ea8b593cf39903f5f2371286e3704f823f86c",
+      "sourceRange": {
+        "startOffset": 507,
+        "endOffset": 1542,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "973133e74d8be9a180710a00bac2b20391ec4bb56c2ee612fde489316f9d8e3f",
+      "outcome": "REJECTED",
+      "reason": "IDENTITY_UNPROVEN",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "cooncan",
+      "surface": "conquian",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "684316ab0d3ddc1bb2dfd100f4f5b6fdb3b2553f58c642f20836ecda3803f9fe",
+      "sourceOrdinal": 15300,
+      "indexKey": "calcrete",
+      "sourceRecordHash": "2e5c57360fd7e302f66ae4f7b6ac4dbcc391d80112db0ebbb0ffeac9ab9c9ef6",
+      "sourceRange": {
+        "startOffset": 508,
+        "endOffset": 1552,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "5b6df0b514694b64c4e999f33ccd2082fd7d070fa07da2380e8e53dede2e1c55",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "caliche",
+      "surface": "calcrete",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "ab3734281e9d5051c4a65d0ef787d8965e5dc6f388dd78bac9e257ac2a739daa",
+      "sourceOrdinal": 36882,
+      "indexKey": "estragon",
+      "sourceRecordHash": "672ee43e0012e2173c4fc2e281cb4165791724227b9969c1359a7b59ccac7b38",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1555,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ffdcaa9d59054e8dbda57750834f3d454782afa679de93ab7621af1c105a309c",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "tarragon",
+      "surface": "estragon",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "08e63c664f1348ceb48475b9020b691554d6a93270ef7b4624a12d34cb22dd71",
+      "sourceOrdinal": 44422,
+      "indexKey": "gearwheel",
+      "sourceRecordHash": "88a3f88d9e1edb5d7590e69819ebab1d88d2e8a72440bc4c6bdca4d81d15e271",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1547,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0414cc92ff0b4be2dba18bc04030e7481c18b198eb0907a8d7814cfe660ada99",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "gear",
+      "surface": "gearwheel",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "79b9900b9e633bd2eb76a2f27433ddf5aa0703c8feab9972d3066525c5a07972",
+      "sourceOrdinal": 59358,
+      "indexKey": "krameria",
+      "sourceRecordHash": "4b21fcb943a8a2885e69693b64be66550c6a0e6470aa98135f7428cfc0241a91",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1553,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "b57c5cfea99a9bfd8add20c8af3202cf020cdaf174799b0e69f810f6d7e8ed71",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "rhatany",
+      "surface": "krameria",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "c1f0a398db81c0e17e64b2b1384e1841f0026356d3ed6e3afc935c37577bdbd8",
+      "sourceOrdinal": 92940,
+      "indexKey": "saithe",
+      "sourceRecordHash": "619684efea4acf4cfd1c19ad04b8b66d84f7190066e529bb6c8e95091c7cc29a",
+      "sourceRange": {
+        "startOffset": 501,
+        "endOffset": 1455,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "4eb5bc16e20ed0174d9ac57246f2d9241146fc22c0456a1ea295e35a3fcc73c9",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "coalfish",
+      "surface": "saithe",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "8cd4159643a505d182c86321733a6d7510b45118dd10763633d0a2fcd981c869",
+      "sourceOrdinal": 9809,
+      "indexKey": "Bergdama",
+      "sourceRecordHash": "c9f589dce8f9cf0c58592e5316cac5ce5fc83ebf28f59d2746c84793d84590e0",
+      "sourceRange": {
+        "startOffset": 510,
+        "endOffset": 1552,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "96f4ea6db61009afcf31fbb974572c1a4cf0f334e6233cdd6936daf14dfb2654",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "Damara",
+      "surface": "Bergdama",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "6e2e23347fd5dd52a5db10122d29223c66c455152be14c67fc05bde3f7f80073",
+      "sourceOrdinal": 56978,
+      "indexKey": "jacinth",
+      "sourceRecordHash": "4fe78f37e53ba0c70d4da1360776cfec2488fe5cdbfaf8b25a27e844110acf21",
+      "sourceRange": {
+        "startOffset": 506,
+        "endOffset": 1552,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "242b38c07da7117fcbd5a33ef28fc612f002ac8f1a8b94f899dac501885fbab7",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "hyacinth",
+      "surface": "jacinth",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "00af04837d4ab2665efc005549d582a4d9c00e8dd21de8d06e0fbb0e2d0293b3",
+      "sourceOrdinal": 76383,
+      "indexKey": "paigle",
+      "sourceRecordHash": "8d5adeada7860cb9d6e97d32f27c3fedad21170e288479997eae39c10a957334",
+      "sourceRange": {
+        "startOffset": 504,
+        "endOffset": 1915,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "5f18f4aba3c06866a0a5b27c9fdab77dafe1c860bcb90b859a0b608ed51dc16b",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "cowslip",
+      "surface": "paigle",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "f784ee1d5dfa8e7c083b143ff3131e2d2ade30abc3469ca13bf03b5ff6c673c3",
+      "sourceOrdinal": 109925,
+      "indexKey": "titipounamu",
+      "sourceRecordHash": "b1d18e766d2fe40643baf6b0fb389f0cee3e517d76ee3bb34428e024214dde2d",
+      "sourceRange": {
+        "startOffset": 521,
+        "endOffset": 1473,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "91942143bd9662722d9ed77e54412d9818df25a97f2bf353bd281e2b299a40d7",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "rifleman",
+      "surface": "titipounamu",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "1aa2c208d12c7c187875a21bad100f58d6fa774142fc45a3d920d5cab57ea4ca",
+      "sourceOrdinal": 34386,
+      "indexKey": "eglantine",
+      "sourceRecordHash": "3e23ce55036008b2d440b2aa85fe237edafa764a74a58068f2907a2a945dbdf4",
+      "sourceRange": {
+        "startOffset": 511,
+        "endOffset": 1561,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "4bc1dcd919840abf832a5d456a24d5bb072eb5950834c5b52084fcaa74329672",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "sweetbrier",
+      "surface": "eglantine",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "3c0078a9fe460cfc58933de3180727c001c631ffaf3111daed8aeebd64da54aa",
+      "sourceOrdinal": 64584,
+      "indexKey": "mangey",
+      "sourceRecordHash": "939784097601ac64922930ba9ffe3c70a8659f661dbeeb98d3efc8fe19430b08",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1553,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "b60f2086151abee3936752b42300ff3dd06c006c1e7477d616800ef0cf9a401d",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "mangy",
+      "surface": "mangey",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "c9c86a2cd63ae4b0acff6a7640f039ae02b7c2aa4d6a1a4abcac8f390cfcb8f4",
+      "sourceOrdinal": 26185,
+      "indexKey": "Cufic",
+      "sourceRecordHash": "de5b0eb417dd52bd8d2b62d16014e87c728bfd9a1056112aef53ef809f6c5675",
+      "sourceRange": {
+        "startOffset": 511,
+        "endOffset": 1549,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "1a138bdffab2ee4aea5fe1bc2dd73baf8b424224b92a11c53b759e85c2248956",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "Kufic",
+      "surface": "Cufic",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "6ca54b55a6cc5783665cf977e4e4fad08952ea9c447a90a9c6f1f2d4b0fd9f18",
+      "sourceOrdinal": 49669,
+      "indexKey": "heigh-ho",
+      "sourceRecordHash": "d618917bce11d5f3b13d66081b23a87595a0f43fe3c3882a46b142b7cfd42c1e",
+      "sourceRange": {
+        "startOffset": 507,
+        "endOffset": 1549,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "cef27cd91a369d8bdb7ac741742aaf716b762dd04a3946c31d62d4a7bc86bb60",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "hey-ho",
+      "surface": "heigh-ho",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "9776dc8b981795b205fc0999ccbe141a685b983ab978dfb64920b581a08d8149",
+      "sourceOrdinal": 57373,
+      "indexKey": "jerreed",
+      "sourceRecordHash": "0879bf0bea8f0eaee077da282b7754afa5d72cad406c3064e81bb75bb6c29b0d",
+      "sourceRange": {
+        "startOffset": 506,
+        "endOffset": 1551,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f2d5aaa5dce196e12d6b553dc7a179fff1f22815520fbfb13952a0250b78764f",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "jerid",
+      "surface": "jerreed",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "a760c89d266d6a4a0d146502010ad6bc0ed7d86178573ef2c1e765fd2556288c",
+      "sourceOrdinal": 112330,
+      "indexKey": "tryke",
+      "sourceRecordHash": "f942046cfb727e78b827946fbe8bb53fa8d5ca109d0b4b713b91d60c181240ac",
+      "sourceRange": {
+        "startOffset": 501,
+        "endOffset": 1546,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "55fd23bb24ad2d5ae2b61c6a3af53b362bed99cbaf191b9e026bf7dec4b1429f",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "trike",
+      "surface": "tryke",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "df06d830fd1199faff449f7e8733ae09a0f1d8745ce54b2be4bf72ce2e3d09fb",
+      "sourceOrdinal": 69725,
+      "indexKey": "Mughal",
+      "sourceRecordHash": "57835abe52831006b901305d4432543409070af6e118c3765891799897b17c7e",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1550,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "77e113368b3521f42ad9ca56d4f8c32099121b78878b6915224aee530b9cb4ae",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "mogul",
+      "surface": "Mughal",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "c745b3b2096dff5233c750ec263be8eefd6ba61b33816a942644681203f2ebfc",
+      "sourceOrdinal": 24496,
+      "indexKey": "coulibiaca",
+      "sourceRecordHash": "b7d28346ec73e7da4ee0755cbcbc3056a3f2658b7bbe0c5b57e6d0f65fd33c50",
+      "sourceRange": {
+        "startOffset": 514,
+        "endOffset": 1569,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0433389a22015a25e52e107e2f4280ee73baeb521e4a4b8e970c6b1c960568ee",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "koulibiaca",
+      "surface": "coulibiaca",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "709b443674803239e99d9b2d50644f35b62d77bf014da9f3c19c7249eda2d058",
+      "sourceOrdinal": 15216,
+      "indexKey": "cajeput",
+      "sourceRecordHash": "4597113c1e35dbc2940ad6afa1a85383d273e9bdad1373566590a178804bffa1",
+      "sourceRange": {
+        "startOffset": 508,
+        "endOffset": 1557,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e0a381be46494dda16c7c112280136ab68800cc9b9acdd61d3c50cbb29f67a4b",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "cajuput",
+      "surface": "cajeput",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "195d17a8b9a5cf100070b2a6051d848eeb245cb285bd3f894b03aa894b6b9a68",
+      "sourceOrdinal": 68571,
+      "indexKey": "monecious",
+      "sourceRecordHash": "05afa61a21e92e1b6f3f71a9508b990a07fab8e6b596b53255d591d64ec0eb81",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1567,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "11fbd0a4b143149b141d2747c60bc7b63f620643a0238ea1b427d6f9eaa3279f",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "monoecious",
+      "surface": "monecious",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "2a4a9121d5538094618b61fa17ecc01d1ce2816ab00ef1f3a25f5d4d1f32435f",
+      "sourceOrdinal": 28126,
+      "indexKey": "defaecate",
+      "sourceRecordHash": "f2efb3af4e749b948ab1841d253a2f8deb060179ddea8ac65ed60f63b5cedc4d",
+      "sourceRange": {
+        "startOffset": 510,
+        "endOffset": 1561,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "29d5c3ebdd36a4478c1154cf02e69d73578946c4c96bf73a2d77fd542b2d5f9e",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "SPELLING_VARIANT",
+        "ruleId": "E03_EXPLICIT_SPELLING_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "defecate",
+      "surface": "defaecate",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "f6ee55c322ca63f66ff3e73658dd8228c27b2a771da993fa31f06b4ca1420231",
+      "sourceOrdinal": 9637,
+      "indexKey": "belt course",
+      "sourceRecordHash": "5d8ef7d8fddfb09e17ae9c56a0292334979d52edf6c7877f4d6599cb220d7032",
+      "sourceRange": {
+        "startOffset": 511,
+        "endOffset": 1517,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "d330d7a04ca4c8ee8997f1b5a589c7f7173c07296197003e59b2f47975494ad0",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "cordon",
+      "surface": "belt course",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "30cc18b8b764e3deac7b45102998ba0857a172154913d70025f03fc48ab33154",
+      "sourceOrdinal": 10328,
+      "indexKey": "bile stone",
+      "sourceRecordHash": "3eb9edcf542548c77943b5a41ffad6053ea21126daabd16ce5a95065075047da",
+      "sourceRange": {
+        "startOffset": 511,
+        "endOffset": 1523,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "bad9099526e5ba71de5b4c9ed811f8f4aa323df94bb574fa298b4e742a1540b8",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "gallstone",
+      "surface": "bile stone",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "60e0cd0dbd976b5b4d742682793078fdbe94def43d26a63485224b84e93e387c",
+      "sourceOrdinal": 11289,
+      "indexKey": "blighty bird",
+      "sourceRecordHash": "3a65a312b6d83b40c10b77238f1bd78057334028307677f86d2950076976ccbe",
+      "sourceRange": {
+        "startOffset": 512,
+        "endOffset": 1430,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "670a8dd4691e0103f6e029709c12e034bedfc93950bca94311464b0e7e467842",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "white-eye",
+      "surface": "blighty bird",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "aff4cd69f70995c3ca3cdf96610cf524834dd08091083b8a39d4d0eadcc34198",
+      "sourceOrdinal": 11640,
+      "indexKey": "bluefin tuna",
+      "sourceRecordHash": "649f25bab4af1c24f6b51a8f90c47051861b4c49f75984cfbad71bea63b46726",
+      "sourceRange": {
+        "startOffset": 568,
+        "endOffset": 1572,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ff23762224069553ad7bedff683ccb75f051a46e879168220e8cb1f0888034b6",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "tunny",
+      "surface": "bluefin tuna",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "96557e7f69182b22bd2f94948f634d724fb90725e3b83339a965f6376d2471ac",
+      "sourceOrdinal": 89474,
+      "indexKey": "renminbi yuan",
+      "sourceRecordHash": "6541026bfdcebda5bc13743bce46e8439ea1e2890c22f4430b2156375c7e9683",
+      "sourceRange": {
+        "startOffset": 514,
+        "endOffset": 1528,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "b13e70d7c0a6834ac55f540cfb71ea5425007a715f6799bb6a1d9f0bd457c9b1",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "yuan",
+      "surface": "renminbi yuan",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "facb16bceaa29aff0e65de371b1eafa5a48a6885513e676794e9610b50adfa39",
+      "sourceOrdinal": 120963,
+      "indexKey": "yerba maté",
+      "sourceRecordHash": "cc32a25c5bf64eca8ec23bd18ef33421952af8b70dd49f9ac02ee952c6887b22",
+      "sourceRange": {
+        "startOffset": 508,
+        "endOffset": 1510,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "00a3a6a161ffde2f1c6582418aa9da3501d8c244aa5695342fdd9003d215fe01",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "maté",
+      "surface": "yerba maté",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "0588e2cffc74c7c276e2e3b98e96b0f6944e34e3262df23188aa0385486a06ef",
+      "sourceOrdinal": 93500,
+      "indexKey": "sargasso weed",
+      "sourceRecordHash": "fde77a46d58e6ccdf4a91e1a10cf3b0a96bbd3505639cc07369faa13cfe16db6",
+      "sourceRange": {
+        "startOffset": 514,
+        "endOffset": 1868,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "fce9fb779f4de3d0c4a60941e10537e063e27cce3cd6086f668a57fea767e91a",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "sargassum",
+      "surface": "sargasso weed",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "755f31ea1c184efaa2e5a32eadf49bc88adee6b92f11c8cb6390b65a8172944f",
+      "sourceOrdinal": 46067,
+      "indexKey": "goober pea",
+      "sourceRecordHash": "9304deeb094b065867797620fe59cadec37705575af1c93588fc63b5436e8b5a",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1515,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "adc50b47f4c04e26c9f0ad8ba69e968806a44adc984937001ef5824b4376fec6",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "peanut",
+      "surface": "goober pea",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY|UNSUPPORTED_SURFACE",
+      "decisionId": "24d28de203156246fdb0f187e1b5c3ac16186f23176de00653b84a917e91bdfd",
+      "sourceOrdinal": 93500,
+      "indexKey": "sargasso weed",
+      "sourceRecordHash": "fde77a46d58e6ccdf4a91e1a10cf3b0a96bbd3505639cc07369faa13cfe16db6",
+      "sourceRange": {
+        "startOffset": 514,
+        "endOffset": 1868,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "fce9fb779f4de3d0c4a60941e10537e063e27cce3cd6086f668a57fea767e91a",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "SYNONYM",
+        "ruleId": "E03_SEMANTIC_EQUIVALENCE_NOT_IDENTITY",
+        "identityProven": false
+      },
+      "targetLiteral": "gulfweed",
+      "surface": "sargasso weed",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_CONTRACTION_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "e0c5d56117ca6dc52942d475ffa87582b045fae1055199bfc19ff49f459fc85a",
+      "sourceOrdinal": 118896,
+      "indexKey": "where'er",
+      "sourceRecordHash": "2a0fc66b23bbb6bd1f7ccaed083568b1753a2a5a86cd7fed5fe1fd5ef2c33b44",
+      "sourceRange": {
+        "startOffset": 506,
+        "endOffset": 1555,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "c80ee493d0381b1f50a00c16e4dab0ccd1ac303dcaec4842e7a6a20a2a800272",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "CONTRACTION",
+        "ruleId": "E03_CONTRACTION_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "wherever",
+      "surface": "where'er",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_CONTRACTION_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "341138f937c9376803253d6b66f7dc31a596fa4c1f001676aafc3ac92ae6ee5c",
+      "sourceOrdinal": 71097,
+      "indexKey": "ne'er",
+      "sourceRecordHash": "26349742bf9dc6c53234216569e997a74d24a8b91cb9d7be1e4cbd3c2c13bc78",
+      "sourceRange": {
+        "startOffset": 499,
+        "endOffset": 1548,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "fd0822066c14e4b08550c977f5dd3200cfa1a73fd38e4867f26b4b6328150f0c",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "CONTRACTION",
+        "ruleId": "E03_CONTRACTION_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "never",
+      "surface": "ne'er",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_CONTRACTION_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "78e49fdca35219a2b437a848f38df981639594cecc4b4cb3a59ea97ec168b1ac",
+      "sourceOrdinal": 51980,
+      "indexKey": "howe'er",
+      "sourceRecordHash": "38f202bc818f77cf8dabcc3b8faed41e125d9a47357e8520866da6e997414c9f",
+      "sourceRange": {
+        "startOffset": 504,
+        "endOffset": 1565,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "74ffd344deb1ac4fbccef4e06b70f2f781990e1e0051275abaaf133fedbe5167",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "CONTRACTION",
+        "ruleId": "E03_CONTRACTION_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "however",
+      "surface": "howe'er",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_CONTRACTION_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "962af505949666acd88d047344ec24c16b971cf83225b8080cceeaea03573f20",
+      "sourceOrdinal": 34278,
+      "indexKey": "e'en",
+      "sourceRecordHash": "2e2245a5295866945b7d4ac8d4dd03a0328ee719845e014e364eae1bb1e9b663",
+      "sourceRange": {
+        "startOffset": 498,
+        "endOffset": 1535,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "05d8761174fa9444456d404fca5efa3af2e4ba889cb1ea92d7237446eec0afaa",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "CONTRACTION",
+        "ruleId": "E03_CONTRACTION_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "evening",
+      "surface": "e'en",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_CONTRACTION_REQUIRES_CONTRACT|RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "decisionId": "e6c63792e4e07b66002806171eed54f3d297ae1afd7e911114e9ad8c50c87a6f",
+      "sourceOrdinal": 118885,
+      "indexKey": "whene'er",
+      "sourceRecordHash": "07e26faab04f5206031b444fa435e0c7e52f357063ef946aa588163af7ad0ac0",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1554,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e8a5991c76fdad4e62a953d0d269d64425f3d061ea3181f65c59b58376d599ff",
+      "outcome": "PENDING",
+      "reason": "RELATION_NOT_IDENTITY_OR_CONTRACT_PENDING",
+      "classification": {
+        "category": "CONTRACTION",
+        "ruleId": "E03_CONTRACTION_REQUIRES_CONTRACT",
+        "identityProven": false
+      },
+      "targetLiteral": "whenever",
+      "surface": "whene'er",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|UNSUPPORTED_SURFACE",
+      "decisionId": "0929e62215a0e3043d2a41488c7d44e5943d4cf2fe58a40b5d97f923eb4c037b",
+      "sourceOrdinal": 97025,
+      "indexKey": "shin bone",
+      "sourceRecordHash": "72d910b288dc70717b303d25060b1167507f73d6d4c6d1ff16ec0eaf3bd915de",
+      "sourceRange": {
+        "startOffset": 508,
+        "endOffset": 1521,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "bbc2e51314856a8544217d815548c6247c379196c45eee075f46d82785451819",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "tibia",
+      "surface": "shin bone",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|UNSUPPORTED_SURFACE",
+      "decisionId": "4da40ab39ed8fddd69d9d8ffdec1254f22a05e1e8301feaa06551263960e95d5",
+      "sourceOrdinal": 108937,
+      "indexKey": "thigh bone",
+      "sourceRecordHash": "9317f1cf0d1a018f3697b234265f8e041214de8e984aa099f31808593d00cb3d",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1524,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "701f77234ae2b40337eeec499a7749e7f81fae24ed5e3bd89be1202e84393b3b",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "femur",
+      "surface": "thigh bone",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_IDENTITY_EVIDENCE_INSUFFICIENT|UNSUPPORTED_SURFACE",
+      "decisionId": "e15f554e5d9f031348726d1409ec337408ad680bb03d9020d3aa60895490c868",
+      "sourceOrdinal": 100253,
+      "indexKey": "solan goose",
+      "sourceRecordHash": "1acf0ea7d4e38a46b2b3af8e7c1889214bd9e32de4289572391d9df6d74ee138",
+      "sourceRange": {
+        "startOffset": 509,
+        "endOffset": 1522,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "027362c7165537401245c35c6a365eb41ff14b11407994997795edbb669f75db",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_SURFACE",
+      "classification": {
+        "category": "UNKNOWN",
+        "ruleId": "E03_IDENTITY_EVIDENCE_INSUFFICIENT",
+        "identityProven": false
+      },
+      "targetLiteral": "gannet",
+      "surface": "solan goose",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "27ade0cf235d56ce49923219902704750b60247c839e3daf2de78b93a3a3a8b5",
+      "sourceOrdinal": 65539,
+      "indexKey": "maté",
+      "sourceRecordHash": "9d84348078bba222f00ab3b5fa3c3cf1d9c45f82054bf7fc1e1a9b370099c7e0",
+      "sourceRange": {
+        "startOffset": 383,
+        "endOffset": 434,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "17cf1a9cf456cc758edc5d55ce6c49d3039bf35d2664fd834a0b128013e5d4b7",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "dcda489f22beecd4a417c35bef8f3db289e805832d0474c6c6a7d1d1c1140a25",
+      "sourceOrdinal": 112049,
+      "indexKey": "trochosphere",
+      "sourceRecordHash": "7a8492768e0d3c240907ec1c50afcb4966d40dab35ce4587de2ff21515bc4bfb",
+      "sourceRange": {
+        "startOffset": 448,
+        "endOffset": 507,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "abc0d8aff3e1d3665ef53467c5c9a4d9cc0a3812b9082a1c5a44dfa2b2ae0aad",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "c99b44ddde5f15f637340c33fa63f4af64c5d694ec930d0c2a504ca04010057c",
+      "sourceOrdinal": 121520,
+      "indexKey": "zzzs",
+      "sourceRecordHash": "54047909e064b81e4617cf5b10c33de65a69c66165ff0a2e180543b1759d5cc3",
+      "sourceRange": {
+        "startOffset": 383,
+        "endOffset": 434,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "05a771c299aca7adbbd584334d4a2571c62a8e6dbbd363e1855e756ce87e38e2",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "5982efb5fb6fd147fc6d17ffe63776cbcb08dd99d85a0b2612400e46b1654a3d",
+      "sourceOrdinal": 68140,
+      "indexKey": "mizen",
+      "sourceRecordHash": "dd5e827f16f3e307eab4980d656fccf53fb9783b9531d5789a4dbae2e00d9d04",
+      "sourceRange": {
+        "startOffset": 385,
+        "endOffset": 437,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "c87c2e10adc415710345632f8f828dab5464ff64304f9ef709668fc8b659c7c8",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "02089c59c8fe934b38dc9635d93a2f82b32ea71713cfcc15722d0c523c14e3ac",
+      "sourceOrdinal": 66097,
+      "indexKey": "melodeon",
+      "sourceRecordHash": "bd2717b593837f61b1ae7bd737cda5551d00115001bfbdb0dfc31d04fe515e87",
+      "sourceRange": {
+        "startOffset": 387,
+        "endOffset": 442,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f8ac177de267499242ebe803fc87a2a4cdcc3ebbf0ec270d690337ce31d115c0",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "b78909b264bf69f8fab48c74a747b830cdd16e758836fb5794f9119fe1abebee",
+      "sourceOrdinal": 114373,
+      "indexKey": "unkenned",
+      "sourceRecordHash": "32907c0c01bb982ded44eaadc3a132b7c6a00fad9eea7f74118e5b80ef477668",
+      "sourceRange": {
+        "startOffset": 441,
+        "endOffset": 494,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "334c182362a00236fd7327587c7d307db94558211f3e4fc21f2c2438e8131ae7",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "e9f3eb25f1f3082ec073bc9795c985223b28708ded0aa821476b57cad4fdb083",
+      "sourceOrdinal": 62814,
+      "indexKey": "lookalike",
+      "sourceRecordHash": "255f37bfa3a1338aff4be89b18c1904b6e94b1ebb0d9b8f61fdbfc40b20efbaa",
+      "sourceRange": {
+        "startOffset": 445,
+        "endOffset": 502,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "a1c4edd9f133aa4da05f209a40b2b3ae6a6bafc91dac0e5b0a4a0329ad5eba09",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "5ee2be91f47ea9f14777746956b172412283a54e89f3784a843351e9ef1d3341",
+      "sourceOrdinal": 77868,
+      "indexKey": "pavan",
+      "sourceRecordHash": "c04a3ee14dc7ec19fdff258cc5a5bf2b3e5f4d149fc21d9acc69211a84d3890b",
+      "sourceRange": {
+        "startOffset": 385,
+        "endOffset": 437,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f2c9b9f2ca669f71f735786fb4aba633d11cb6d2aa81300a7f6d42727ea4cd7e",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "949a57c063e4cd5567060751ce1afef9bed97221f9859407564f3bbf49350ec1",
+      "sourceOrdinal": 22430,
+      "indexKey": "concertise",
+      "sourceRecordHash": "815c877f7a10adb04648f0a938f73d7c17c30705d00439d470213b8ddc58eb02",
+      "sourceRange": {
+        "startOffset": 389,
+        "endOffset": 446,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e006973f5c6e50828cdcea6c19f5c71d5f1c8346fb4955977a72599afe99bb79",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|UNSUPPORTED_FORM_TABLE_STRUCTURE|UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "decisionId": "31aa71c1b5e1b8da64739e28a969372786d2c914005771eb312323913afa72b5",
+      "sourceOrdinal": 5190,
+      "indexKey": "aquashow",
+      "sourceRecordHash": "fac65c8913c0d2e12ac735fb2a09dac09fddfeb922a441e870b72325d761f7ac",
+      "sourceRange": {
+        "startOffset": 444,
+        "endOffset": 499,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "45bbcd9c1fdb65f91f89a30cd2e2330c10f336566beb793b6891a9002ca605fb",
+      "outcome": "REJECTED",
+      "reason": "UNSUPPORTED_FORM_TABLE_STRUCTURE",
+      "classification": {
+        "category": "UNKNOWN"
+      },
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "0009336fbc1de9b1b2531ff207d66420c304c44cbf1e4d99ae946772b68442ed",
+      "sourceOrdinal": 89741,
+      "indexKey": "reproved",
+      "sourceRecordHash": "37dbd6a5108d217322a70f27bdca25e7d97734ef20cd3598effd95aeccace5c6",
+      "sourceRange": {
+        "startOffset": 477,
+        "endOffset": 1298,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "bd25bb9dce0e3604bd91df7eee317fa4dda35017b07a1c6f571b3e78061b331f",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "verb",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "reprove",
+      "surface": "reproves",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "45cf5bbca1e6e3320667552be5647f5c49c58254c0144c7c2426e601c66fe50c",
+      "sourceOrdinal": 110807,
+      "indexKey": "toyboys",
+      "sourceRecordHash": "b3071db73b282415981ae726236e98524c3e9caa6c053e9feb7bf94d9bc5ef73",
+      "sourceRange": {
+        "startOffset": 441,
+        "endOffset": 798,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "b30783cbfbb244e24ec2fac0b0382fe3e32cfb4319577302db8d8839d506d451",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "toyboy",
+      "surface": "toyboys",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "2345f6a032d6c8e465b73d7618e64ce7f65c5a7d11e5e7ec5379136265fbffd7",
+      "sourceOrdinal": 14227,
+      "indexKey": "bulkhead",
+      "sourceRecordHash": "a5f3468309719e097f6bf60e9f03eb980e58b57ae85863b2f4c61940fa55f753",
+      "sourceRange": {
+        "startOffset": 490,
+        "endOffset": 849,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "884d0fd4d2ac7af17f95247a25f3495bb7cf2c4225ea2a76f7c81a85042f3dae",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "bulkhead",
+      "surface": "bulkheads",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "71303b1f03a1a1e9016aaf57bf33fd8f460d2e423c2c1b5df61d43bfe9431f0c",
+      "sourceOrdinal": 64600,
+      "indexKey": "mangy",
+      "sourceRecordHash": "e6cd78bb85e79d82d939d14625d7c5f98d6824b36def41b31b342dc2a6102877",
+      "sourceRange": {
+        "startOffset": 439,
+        "endOffset": 1027,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "d1e81ae6810b119855ae60c5273019957961d01fdaf82f56ea991874b4ad7e4d",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "adjective",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "mangy",
+      "surface": "mangier",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "2629543d8f8834d52862c03ebdd70c265fafac80be7fc4ff84b16accb4c13c43",
+      "sourceOrdinal": 46832,
+      "indexKey": "grebe",
+      "sourceRecordHash": "8e93839a4d9d982febb4f7a2f9d3ce2ea684d7710b5098564d0f364e2cf646b6",
+      "sourceRange": {
+        "startOffset": 436,
+        "endOffset": 792,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "92540471af6f4c352f40087433f43af5818efe08f1dd30ddf51c92aab4fadf4c",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "grebe",
+      "surface": "grebes",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "04989937faaff37849c29ec5d1064b9c6081ab652ecc65f62c130aca8548d781",
+      "sourceOrdinal": 67696,
+      "indexKey": "mirage",
+      "sourceRecordHash": "8af56f4e912305a688c03e7bdb79fc41ad20a41bfb0be3ca5ed41db5323bc759",
+      "sourceRange": {
+        "startOffset": 475,
+        "endOffset": 832,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "421c14715a4cd8d62b7b4f02b52fc58632baad73787e5190fa1b3db473b378ce",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "mirage",
+      "surface": "mirages",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "1e53b7b94379b195a077860aee54fbd702d34a02c1399dd2d6556d1c824ed062",
+      "sourceOrdinal": 69866,
+      "indexKey": "multiplier",
+      "sourceRecordHash": "da79abb6e014fa64225d444710df827626b5e39fdadc93d69340a8e564a25a19",
+      "sourceRange": {
+        "startOffset": 448,
+        "endOffset": 809,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "863068dbbf8c8132eed42a6addbeaf9e3d39cfd92b2f73116497c6092fdadf1a",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "multiplier",
+      "surface": "multipliers",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "b8ed1d8fa9760a193d58af54fdc1e33c72ac2112225f590d4a3d165e5cd1d576",
+      "sourceOrdinal": 47609,
+      "indexKey": "gullets",
+      "sourceRecordHash": "0347538f19fa8bff44647fad7665c8147897e038727047ce93e189bd3d1b4705",
+      "sourceRange": {
+        "startOffset": 438,
+        "endOffset": 795,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "8ca5c5d91542676419446b178a27f9eb8fa579ab2911870330b87465016d0a08",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "gullet",
+      "surface": "gullets",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "158d38aa29fb6831cfbf980023d7c75050e1a31ad71eb85dd34079b9f4c40258",
+      "sourceOrdinal": 22392,
+      "indexKey": "concentrate",
+      "sourceRecordHash": "328c9e504c3b9afb35c1921fc98ab2c1022c08851197ef36c56983e0446e35bc",
+      "sourceRange": {
+        "startOffset": 538,
+        "endOffset": 1371,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "1504987b80cb50d25dadbb64926aff022737bcfb71949fcb4c207d7cc78b4dd5",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "verb",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "concentrate",
+      "surface": "concentrates",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_OWNER_FORM_TABLE|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "73c58c5b6f03ce9a6b1811977aa3e854b112c332a038a2212b769900d262a6a9",
+      "sourceOrdinal": 55343,
+      "indexKey": "insolvencies",
+      "sourceRecordHash": "e31e9550bb5fa3cb3dade343e1e6f740df0c187c82bfca33239c2f5995236a62",
+      "sourceRange": {
+        "startOffset": 494,
+        "endOffset": 856,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "fa01674660d1cb11a2dc965edde43fc84af648c3f7191c88de01cab98dc45599",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "insolvency",
+      "surface": "insolvencies",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "f5249249f79f8191114bd210aea8ef58107d781e7d872fe419e1bad1f883ac96",
+      "sourceOrdinal": 67689,
+      "indexKey": "miracle",
+      "sourceRecordHash": "b12fc860537c02b3769a7ba32aaaf3b0ea9e1c4eac5530c3aac91115a373c980",
+      "sourceRange": {
+        "startOffset": 529,
+        "endOffset": 887,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "458a3011cea43e5d34cc7e2d26d56c9c4c9e391b7ef09c5f868e8700b383e153",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "miracle",
+      "surface": "miracles",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "12139597566a32b88d86a519f326f144fbd150541f384914ed4ed441b16f8eb6",
+      "sourceOrdinal": 85730,
+      "indexKey": "puree",
+      "sourceRecordHash": "a35f3651e85b6ff0e5a3dbc3bd2651d077ab1b453543db5c11dbcea2ab1247ad",
+      "sourceRange": {
+        "startOffset": 548,
+        "endOffset": 1364,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e2f49fc14594e5eeb3075c563323da3bfab718d05de2eb86a6125e261de807d0",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "puree",
+      "surface": "pureed",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "070a6108beaa340108b5ce0434d60bf8fc6a9a3cc18f13fc847400f694533a57",
+      "sourceOrdinal": 67916,
+      "indexKey": "misogynists",
+      "sourceRecordHash": "b9334f7c0ba461124f6e3cc5386946c5367e985f0e7ef391540e5803f3a9bcf4",
+      "sourceRange": {
+        "startOffset": 448,
+        "endOffset": 809,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "2e04c187f7685808cca67e832571f9b2419b9747e673a7b807a7c6e0b77f245b",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "misogynist",
+      "surface": "misogynists",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "e6bf8fd90d53661d9fc6e7c94787fa3360e0ec915990ab30fc575ade367063b6",
+      "sourceOrdinal": 64405,
+      "indexKey": "Maltese",
+      "sourceRecordHash": "c7a46827718e9bdbf753cb7b52e5b4cd4c2c7c25a0fb08cdef5074d0e260c24c",
+      "sourceRange": {
+        "startOffset": 442,
+        "endOffset": 799,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "5c9dc47d074cb85670a45c4a54fac83c538e1a02fb290de15b9c9d9e7e13289d",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "Maltese",
+      "surface": "Maltese",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "101a0e3da97a71fc1ae2834fbe78aaad746865931ced256c28c1ac998a0cca3f",
+      "sourceOrdinal": 24554,
+      "indexKey": "counterattacks",
+      "sourceRecordHash": "ec9689c36bc1c7956a4a14c82f7dce0e2da7d429103303aa9204ca99185c2926",
+      "sourceRange": {
+        "startOffset": 535,
+        "endOffset": 1376,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "9fe807c677a46831a7e64b000408fd2221ca990203852b8fae904b8feeb8207a",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "counterattack",
+      "surface": "counterattacking",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "1a1bfe1ca2d996029e5cd013054df31c42acda5e9103fe0a901a9d710d3d4572",
+      "sourceOrdinal": 110359,
+      "indexKey": "tootle",
+      "sourceRecordHash": "ad28dcbf6ada396ea2ec3c177f35cbf947ad1acff712151562fb6cc07caf3993",
+      "sourceRange": {
+        "startOffset": 439,
+        "endOffset": 1257,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "462f19a9773edccc9d9a0ce71e17122d3da45776d3b449910e2177c4e0157517",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "tootle",
+      "surface": "tootled",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "2058240442247401b0be292df75849b68597bc8eb1b92a355cfda64b4c1a3dc2",
+      "sourceOrdinal": 44412,
+      "indexKey": "geared",
+      "sourceRecordHash": "f05ac14d56de3eabc0fcf907a54d187a56cf0fcb8582b3e05fc081d48a7093ba",
+      "sourceRange": {
+        "startOffset": 521,
+        "endOffset": 1335,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "a7b851f4f95524b52f90f148e74d21674461c674a820f1c34f8be76a1698592f",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "gear",
+      "surface": "gears",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "b7a7caa693c81d642a21006921293055042f8b1e0dac342c5e78361e05f3a006",
+      "sourceOrdinal": 67159,
+      "indexKey": "midshipman",
+      "sourceRecordHash": "1402501f917babcdef8f96e8a4ce1bbf965d6737eba8335a8fe6cb7ed841dbb2",
+      "sourceRange": {
+        "startOffset": 447,
+        "endOffset": 807,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ff4d672535e9c0d0007a0fabf80c76c0db8b6243d285f198d9cdafa485a20c89",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "midshipman",
+      "surface": "midshipmen",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "43e926fccf6885a0d58b219e3b1bbafb760c56176398e2b9b0c601c79f8bcd5e",
+      "sourceOrdinal": 77761,
+      "indexKey": "patients",
+      "sourceRecordHash": "bfac449d70a6f68bf1a7e9dcf3aae38fbe012b8c2884a4b086d82e9a815791e3",
+      "sourceRange": {
+        "startOffset": 529,
+        "endOffset": 887,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "65f315c2f2875719b3f21ebc6fdeb39aa74261cb2952fddf185d12e32e74cbba",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "patient",
+      "surface": "patients",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_OWNER_FORM_TABLE|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "2101105f1ba2a6d966b8d8eecf0a58ab3d2201e1ee16dfeb6042858780c40abb",
+      "sourceOrdinal": 80193,
+      "indexKey": "pidgin",
+      "sourceRecordHash": "e61d2a31e04ec42a51af4a939c661a7dd1a09b573fb18a721c789298558e6d26",
+      "sourceRange": {
+        "startOffset": 475,
+        "endOffset": 832,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "79e8d4ea645520b616ae8bb75489db1b59a74c681eff1a8195fcca4f60b0f016",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "identityProven": true,
+        "pos": null,
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "pidgin",
+      "surface": "pidgins",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "4d5afa810f1b08420f44842c7247101ae4bfc58b4fd0a46dc46486fabd72b681",
+      "sourceOrdinal": 31787,
+      "indexKey": "dogfish",
+      "sourceRecordHash": "4a44c18ac8411bfd0bb4ab4cfc823be5433ef8d0ebc29275cd1a0f3c07cb43d2",
+      "sourceRange": {
+        "startOffset": 488,
+        "endOffset": 845,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "18b40e65fec4d3378cfe44784f2400b184dfdabef641cd653cf84f034593ab73",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "dogfish",
+      "surface": "dogfish",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "4c509fcb186d4cda3ef137c9538f4c61d5c087e6ff5b0d4b06e79ac6424a4b77",
+      "sourceOrdinal": 112628,
+      "indexKey": "turbot",
+      "sourceRecordHash": "908927a952697c6f72f9bc4456a5bb35b3c8c1b71dbfc1d3f95844462baf6565",
+      "sourceRange": {
+        "startOffset": 475,
+        "endOffset": 831,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "9a218ab29d9fdc912bfecc217c12cc1aab6f3876dab28040a543cda0be3f6a74",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "turbot",
+      "surface": "turbot",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "91880173ecd875d79646a8110c6acfc744623253941913d57c24417909099431",
+      "sourceOrdinal": 673,
+      "indexKey": "accused",
+      "sourceRecordHash": "3a316df7f2aea590a5e40531d41b6d2d3971a849e0245564372a4ac8f68989b9",
+      "sourceRange": {
+        "startOffset": 488,
+        "endOffset": 845,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "67bbb51e39a6f2d9a678f0bbda82db59642e6b7a8f816f521e552797ca0d4328",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "accused",
+      "surface": "accused",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "41f3d32d7767ecb403d74c12d003fac192249bd796a3a8dc4c6e1909a00f56ce",
+      "sourceOrdinal": 48114,
+      "indexKey": "haiku",
+      "sourceRecordHash": "a5e1fdc5238418e0c8ed522d891fcafa552f03c909bc3a251d0b09902ce6d9b5",
+      "sourceRange": {
+        "startOffset": 438,
+        "endOffset": 793,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "343331ccdcc713eeedeaff6b21bf6068c8bcf96beded48aa457ada077794d38f",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "haiku",
+      "surface": "haiku",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "f390236b37840f70ab5fd5be09fd87b79a1a10f775bc8e9ec75f5062d9965d7d",
+      "sourceOrdinal": 25739,
+      "indexKey": "crossroads",
+      "sourceRecordHash": "23d6d17bf61a4186b8aea94983856c41de9391316cb79db548d648be9dff70ff",
+      "sourceRange": {
+        "startOffset": 535,
+        "endOffset": 895,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "408af62541c78b13db86762d388a5285deb3bd706a44b110039ad75460bc0af0",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "crossroads",
+      "surface": "crossroads",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "41831bec80402d29c15be4846d685993f951654b40cd300728f0c1a1788c65c5",
+      "sourceOrdinal": 45962,
+      "indexKey": "goldfish",
+      "sourceRecordHash": "acbe7b5c231daed487699d1780915812de8546824fedb37d46cbb80ce3dcdac5",
+      "sourceRange": {
+        "startOffset": 527,
+        "endOffset": 885,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e30262a0d4e2c29ee8a24e73a30dca329797f46f6a75384e07b1e9a0da5bc0a0",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "goldfish",
+      "surface": "goldfish",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "888552dc40937dcbb4cb669d0c6d573a68acba708f48b09ace0366b17fd9c7ce",
+      "sourceOrdinal": 13205,
+      "indexKey": "breadfruit",
+      "sourceRecordHash": "ce432200281031338e6fc649008e6d93212f2c5f9e82095df1b7410ee56277c7",
+      "sourceRange": {
+        "startOffset": 447,
+        "endOffset": 807,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "13f544cd61610f031e25b64bced6bd9f3caa998c42b50843b32ae14d739605c1",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "breadfruit",
+      "surface": "breadfruit",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "6dcf4eea052cfb9e7989044dc51a34934b444b7cc4cf2560b536e90b923ae1bf",
+      "sourceOrdinal": 93555,
+      "indexKey": "sassafras",
+      "sourceRecordHash": "5fcd1604ffb46977bd1daf2f73867798552bd9b27f4dc01dd486e7214711b991",
+      "sourceRange": {
+        "startOffset": 445,
+        "endOffset": 804,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "aca5473ede049847b99986e33b922f3b012aee6f61710ffc39a84c34481d0d0c",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "sassafras",
+      "surface": "sassafras",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "81aca22f9eeede5a61d2f508cdb8a5ed981e382248e6a50d5a8f5aa14fedd628",
+      "sourceOrdinal": 111678,
+      "indexKey": "triceps",
+      "sourceRecordHash": "0d9ffacea247c72fbced29dd13b822b68a554a4e0ae8fbf5839a1c5642a9728f",
+      "sourceRange": {
+        "startOffset": 442,
+        "endOffset": 799,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0d70f0839fc2dffff127aea7dfaf41550f0e9fd1c4116236ec08230d4d57664f",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "triceps",
+      "surface": "triceps",
+      "hashMatched": true
+    },
+    {
+      "bucket": "EVIDENCE_ONLY|E03_EXPLICIT_OWNER_FORM_TABLE|SAME_FORM_EVIDENCE_ONLY",
+      "decisionId": "babd5486897ef70c970311aab9d51473c0a5862840e0afd69742339e404cbe61",
+      "sourceOrdinal": 51967,
+      "indexKey": "hovercraft",
+      "sourceRecordHash": "db3db7a0dbcbd7cba9351fbe45fb6ce1cc7dc416175be13b339c7acd712b6ea4",
+      "sourceRange": {
+        "startOffset": 484,
+        "endOffset": 844,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ff1f942880590c52d7df17b7f002166dd398f0f20426b27f57036e0a6e5782e0",
+      "outcome": "EVIDENCE_ONLY",
+      "reason": "SAME_FORM_EVIDENCE_ONLY",
+      "classification": {
+        "category": "SAME_FORM_INFLECTION",
+        "identityProven": true,
+        "pos": "noun",
+        "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE"
+      },
+      "targetLiteral": "hovercraft",
+      "surface": "hovercraft",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_RELATION_GRAMMAR|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "9e79546670447aeba72321aa7e1cf4e738d5ec075ebce704edc033e92b298823",
+      "sourceOrdinal": 87306,
+      "indexKey": "rang",
+      "sourceRecordHash": "1461ebeb3d79a63292a40890a5a5ccf455a949c1b6675f306c1759e4c5c8efb1",
+      "sourceRange": {
+        "startOffset": 498,
+        "endOffset": 1368,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "4e75874b032ef8737b392e78ad0db26c10f2dcdbfb2ab1c157e1087a3f2cd02d",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past tense"
+      },
+      "targetLiteral": "ring",
+      "surface": "rang",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_RELATION_GRAMMAR|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "32a9d685bf7490ae208fdc871749a2eb71930c976adf47f05092d07a1ec42f1f",
+      "sourceOrdinal": 9977,
+      "indexKey": "bettering",
+      "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+      "sourceRange": {
+        "startOffset": 1429,
+        "endOffset": 2296,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ff07dec7f4116bbf18fe65c5760af11287d4db0037e72187d768a8a8f9fc9189",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": null,
+        "relationLabel": "comparative"
+      },
+      "targetLiteral": "good",
+      "surface": "better",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_RELATION_GRAMMAR|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "455fc2cc9b2ccf2e1fe2b3a5a5630b754b6627059d7a711bdb902e8699c6f741",
+      "sourceOrdinal": 13696,
+      "indexKey": "broke",
+      "sourceRecordHash": "9dc1d8518129a043021f000d5b837ec1d819ed19e9f33161355b6bac944555ea",
+      "sourceRange": {
+        "startOffset": 619,
+        "endOffset": 1492,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "196d050f1196e3ab86e18c19fff3183e5c587a8ce4dfb98cf228c6c090b97b1f",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past tense"
+      },
+      "targetLiteral": "break",
+      "surface": "broke",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_RELATION_GRAMMAR|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "a6268c0f6970482efc1b1ea7958bc6b6547887e16952c94d66cfb25df94c3dd7",
+      "sourceOrdinal": 12494,
+      "indexKey": "bores",
+      "sourceRecordHash": "ed162fbbc95e45097126ad3381ed7634f3805f11a224177e7388c16e732216b8",
+      "sourceRange": {
+        "startOffset": 8617,
+        "endOffset": 9487,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f840bbd91786828d99a6f221fe218e9bc5c88ec1c09e6c04aecb4a8b1181b0e0",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past tense"
+      },
+      "targetLiteral": "bear",
+      "surface": "bore",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_RELATION_GRAMMAR|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "6d8494af2e96587b32d37727a036cc00cf59d842840a21fbc997df3a694d9fdd",
+      "sourceOrdinal": 9891,
+      "indexKey": "best",
+      "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+      "sourceRange": {
+        "startOffset": 1804,
+        "endOffset": 2669,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "e458d607e5b5cb144d5aab03da0c04112346f028166e29f9d50ca779423e4845",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": null,
+        "relationLabel": "superlative"
+      },
+      "targetLiteral": "well",
+      "surface": "best",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_RELATION_GRAMMAR|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "ac049e14827cae791cec82909c84a4656427b6cc2016ae9d3622df5a28df5d7a",
+      "sourceOrdinal": 46256,
+      "indexKey": "gotten",
+      "sourceRecordHash": "0ca7e191e8435934573c28260cce58de00eea4b40265dcfa118db01f09ec6fff",
+      "sourceRange": {
+        "startOffset": 503,
+        "endOffset": 1404,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "5d9c664d564da791301254de1cb0547b6b684b696293f1550a7685f535f06f40",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past participle"
+      },
+      "targetLiteral": "get",
+      "surface": "gotten",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_RELATION_GRAMMAR|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "8fddb4f3e3d6dc87349767641892b8996439f87b905d699ce8d0a602cdaa3038",
+      "sourceOrdinal": 59219,
+      "indexKey": "known",
+      "sourceRecordHash": "595838a1729bf8323b681641b5f1dfdd210ed4688cccc27650bac06468f21643",
+      "sourceRange": {
+        "startOffset": 571,
+        "endOffset": 1448,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "793fc7b5421f504daca5bfb6f4d55022b668909365c82fd83c9b9319ae78483a",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past participle"
+      },
+      "targetLiteral": "know",
+      "surface": "known",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_RELATION_GRAMMAR|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "2be8de0a50e4c6b06990bf0b2d8a967746e3232c86e34b6c1f0541aa672e9423",
+      "sourceOrdinal": 93757,
+      "indexKey": "sawed",
+      "sourceRecordHash": "01aa0ec52cc7eab601262d1deb0afce79f6d983afdcf6bb974f8a72cfabc0974",
+      "sourceRange": {
+        "startOffset": 1660,
+        "endOffset": 2527,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "89844b901b5ea063a44b50ab23738a1e2e6d90a2c8789a68404238df077070bd",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_RELATION_GRAMMAR",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "past tense"
+      },
+      "targetLiteral": "see",
+      "surface": "saw",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_ZH_RELATION|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "17e9b3b531a5c9258b61e0c4b3ba6efcc1bf061c6d0d05c0bfc258a8ecba13a0",
+      "sourceOrdinal": 109285,
+      "indexKey": "throve",
+      "sourceRecordHash": "ed4252a709e9d61e6f62c8cb88d14b6391597353d1ac48bd3090f56ef4b7ff68",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1554,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "92974fbb56d740ab59b8eedf0cd8cfd6cb0ab40612a78c3c492e938236094749",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去式"
+      },
+      "targetLiteral": "thrive",
+      "surface": "throve",
+      "hashMatched": true
+    },
+    {
+      "bucket": "ACCEPTED|E03_EXPLICIT_ZH_RELATION|ACCEPTED_COMPONENT_IDENTITY",
+      "decisionId": "cafc680ca5064baa6302b8797608f4283b52b28c1f78c49788e683ef0bab7688",
+      "sourceOrdinal": 20575,
+      "indexKey": "cloves",
+      "sourceRecordHash": "308311a89d888ad760c7fd5a448a476a5ac8beb564fdc5bf059417a3df09ce60",
+      "sourceRange": {
+        "startOffset": 4388,
+        "endOffset": 5404,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "659cf75b6c78931e9af2a54d37be5c9af4038abc32e3487e336d7c119603df0d",
+      "outcome": "ACCEPTED",
+      "reason": "ACCEPTED_COMPONENT_IDENTITY",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去式"
+      },
+      "targetLiteral": "cleave",
+      "surface": "clove",
+      "hashMatched": true
+    },
+    {
+      "bucket": "PENDING|E03_EXPLICIT_ZH_RELATION|POS_SCOPE_CONTRACT_PENDING",
+      "decisionId": "68e546a245f01afddfc9300cea1ea9209b00086c4a25ee544e45f81ebd34113a",
+      "sourceOrdinal": 25408,
+      "indexKey": "crewing",
+      "sourceRecordHash": "315d71a46cfe1d69d48c8e48dc7bd81d8ffe02fb7127748a082a71ef3b88cd0e",
+      "sourceRange": {
+        "startOffset": 5670,
+        "endOffset": 6680,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "476f1abffb7337d56029fa12d2332067db4030b8d5cc467dde8b2693e8579560",
+      "outcome": "PENDING",
+      "reason": "POS_SCOPE_CONTRACT_PENDING",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去式"
+      },
+      "targetLiteral": "crow",
+      "surface": "crew",
+      "hashMatched": true
+    },
+    {
+      "bucket": "REJECTED|E03_EXPLICIT_ZH_RELATION|UNRESOLVED_TARGET_BRANCH",
+      "decisionId": "2341650b04391fff15b5f8dc10be8d7e6aa4528d24f42f319a3dd91a6a18e36e",
+      "sourceOrdinal": 119829,
+      "indexKey": "wist",
+      "sourceRecordHash": "f14a2ddcde4b6ad3531fc9fda09d880733f881185153584a136da26f6b42dd76",
+      "sourceRange": {
+        "startOffset": 499,
+        "endOffset": 1651,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0fd806633e254f2a53571160e9c64d0e7e748ec4d908baf5c7dd27f91903d376",
+      "outcome": "REJECTED",
+      "reason": "UNRESOLVED_TARGET_BRANCH",
+      "classification": {
+        "category": "INFLECTION",
+        "ruleId": "E03_EXPLICIT_ZH_RELATION",
+        "identityProven": true,
+        "pos": "verb",
+        "relationLabel": "过去式及过去分词"
+      },
+      "targetLiteral": "wit",
+      "surface": "wist",
+      "hashMatched": true
+    }
+  ]
+}

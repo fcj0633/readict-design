@@ -1,0 +1,1922 @@
+{
+  "r4": {
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91268,
+      "sourceSkipped": 25293,
+      "sourceFailed": 5311,
+      "candidateEntryCount": 92907,
+      "candidateSenseCount": 149337,
+      "sourceAliased": 3867,
+      "referenceCount": 10880,
+      "derivationNoteCount": 1005
+    },
+    "rulesVersion": "col-extract-r4",
+    "mapping": {
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 92907,
+      "generated": 73700,
+      "formCount": 73624,
+      "rejectedAttempts": 536,
+      "identityWarnings": 800
+    },
+    "run": {
+      "peakRssBytes": 417402880,
+      "durationMs": 188570,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "e01": {
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91469,
+      "sourceSkipped": 25293,
+      "sourceFailed": 5110,
+      "candidateEntryCount": 93262,
+      "candidateSenseCount": 152171,
+      "sourceAliased": 3884,
+      "referenceCount": 10880,
+      "derivationNoteCount": 1005
+    },
+    "rulesVersion": "col-extract-r4-e01",
+    "mapping": {
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4-e01",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 93262,
+      "generated": 74510,
+      "formCount": 74336,
+      "rejectedAttempts": 536,
+      "identityWarnings": 801
+    },
+    "run": {
+      "peakRssBytes": 412549120,
+      "durationMs": 189441,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "e02": {
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91464,
+      "sourceSkipped": 25293,
+      "sourceFailed": 5115,
+      "candidateEntryCount": 93127,
+      "candidateSenseCount": 149842,
+      "sourceAliased": 3869,
+      "referenceCount": 10850,
+      "derivationNoteCount": 1005
+    },
+    "rulesVersion": "col-extract-r4-e02",
+    "mapping": {
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4-e02",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 93127,
+      "generated": 73859,
+      "formCount": 73742,
+      "rejectedAttempts": 536,
+      "identityWarnings": 800
+    },
+    "run": {
+      "peakRssBytes": 396886016,
+      "durationMs": 205178,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "combined": {
+    "counts": {
+      "sourceTotal": 121872,
+      "sourceSucceeded": 91682,
+      "sourceSkipped": 25293,
+      "sourceFailed": 4897,
+      "candidateEntryCount": 93499,
+      "candidateSenseCount": 152736,
+      "sourceAliased": 3892,
+      "referenceCount": 10850,
+      "derivationNoteCount": 1005
+    },
+    "rulesVersion": "col-extract-r4-e01-e02",
+    "mapping": {
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4-e01-e02",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 93499,
+      "generated": 74780,
+      "formCount": 74516,
+      "rejectedAttempts": 536,
+      "identityWarnings": 801
+    },
+    "run": {
+      "peakRssBytes": 416014336,
+      "durationMs": 206251,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    }
+  },
+  "e03-a": {
+    "diagnostic": {
+      "schemaVersion": "readict-col-extraction-diagnostic-2",
+      "diagnosticOnly": true,
+      "rulesVersion": "col-extract-r4-e03",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "counts": {
+        "sourceTotal": 121872,
+        "sourceSucceeded": 90605,
+        "sourceSkipped": 25293,
+        "sourceFailed": 5974,
+        "candidateEntryCount": 92702,
+        "candidateSenseCount": 148677,
+        "sourceAliased": 3350,
+        "referenceCount": 10880,
+        "derivationNoteCount": 1005
+      },
+      "errors": {
+        "HEADWORD_UNSUPPORTED": 2146,
+        "REFERENCE_TARGET_QUARANTINED": 1134,
+        "MEANING_BOUNDARY_UNKNOWN": 1140,
+        "SOURCE_TEXT_DEFECT": 1779,
+        "REFERENCE_OUT_OF_SCOPE_PHRASE": 2304,
+        "REFERENCE_DISPLAY_CONFLICT": 46,
+        "REFERENCE_CYCLE": 17,
+        "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+        "REFERENCE_STRUCTURE_UNKNOWN": 2,
+        "INFLECTION_TARGET_QUARANTINED": 48,
+        "SENSE_MISSING": 45,
+        "REFERENCE_DANGLING": 4,
+        "REGION_STRUCTURE_UNKNOWN": 13
+      },
+      "skipReasons": {
+        "OUT_OF_SCOPE_PHRASE": 25293
+      },
+      "referenceStatuses": {
+        "TARGET_QUARANTINED": 1182,
+        "TARGET_PRESENT": 9967,
+        "OUT_OF_SCOPE_PHRASE": 2304,
+        "CYCLE": 17,
+        "DANGLING": 4
+      },
+      "representativeReview": {
+        "required": 50,
+        "present": 50,
+        "missing": [],
+        "usableExactHeadwords": [
+          "an",
+          "bank",
+          "beautiful",
+          "book",
+          "child",
+          "colour",
+          "fast",
+          "foot",
+          "go",
+          "hard",
+          "lay",
+          "lead",
+          "mother-in-law",
+          "mouse",
+          "present",
+          "reading",
+          "record",
+          "run",
+          "running",
+          "set",
+          "the",
+          "well",
+          "wind"
+        ],
+        "coverageMeaning": "present includes index keys and quarantined subentries; usableExactHeadwords is separate; aliases need reference review",
+        "reviewed": 0
+      },
+      "approvedExclusions": [],
+      "releaseEligible": false,
+      "nextStage": "BLOCKED_PENDING_QUALITY_AND_SOURCE_REVIEW"
+    },
+    "run": {
+      "peakRssBytes": 446988288,
+      "durationMs": 222492,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "statistics": {
+        "aliasTotal": 3350,
+        "aliasResolved": 3350,
+        "aliasMapped": 0,
+        "aliasUnmapped": 3350,
+        "aliasPartial": 0,
+        "formCandidates": 80183,
+        "formAccepted": 42563,
+        "formRejected": 11971,
+        "formPending": 25554,
+        "identityRisks": 3454,
+        "distinctSearchableKeys": 77781
+      },
+      "inputFingerprints": {
+        "candidates.jsonl": {
+          "sizeBytes": 143021461,
+          "sha256": "fc220b260c6ef792972fc4db8afc3e660aa75ea4f5d7826a2471b346993de534"
+        },
+        "dispositions.jsonl": {
+          "sizeBytes": 28531702,
+          "sha256": "adc92351b4aa9dfef77a571f042f317dcfe2a7951346bde24c6cb097145dd9e6"
+        },
+        "references.jsonl": {
+          "sizeBytes": 10429476,
+          "sha256": "4e86ec17ecf6ab99b0168c45151fed98a9326741cadcd5329625c4aabfc0104d"
+        },
+        "resolution-index.jsonl": {
+          "sizeBytes": 44427991,
+          "sha256": "f4e03dc4b160ed72404eaed08ecacb756bf5244e8c487b93f7fe256853e074cb"
+        }
+      },
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4-e03",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 92702,
+      "generated": 80183,
+      "formCount": 42538,
+      "rejectedAttempts": 28703,
+      "identityWarnings": 3454
+    },
+    "componentDeltas": {
+      "added": 0,
+      "removed": 205,
+      "changedCore": 0
+    },
+    "mappingDeltas": {
+      "added": 0,
+      "removed": 31086,
+      "unexplained": 0
+    },
+    "projection": {
+      "diagnosticOnly": true,
+      "databaseQueried": false,
+      "counts": {
+        "FOUND": 28,
+        "NOT_FOUND": 21,
+        "AMBIGUOUS": 1
+      },
+      "results": [
+        {
+          "word": "book",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "book"
+          ],
+          "componentKeys": [
+            "s12286:r0:c0",
+            "s12297:r0:c0",
+            "s12339:r0:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 24
+        },
+        {
+          "word": "books",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "read",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "reads",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "reading",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "reading"
+          ],
+          "componentKeys": [
+            "s87743:r0:c0",
+            "s87748:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 8
+        },
+        {
+          "word": "run",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "run"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92410:r1:c0",
+            "s92410:r2:c0",
+            "s92470:r0:c0",
+            "s92470:r1:c0",
+            "s92470:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 106
+        },
+        {
+          "word": "runs",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "run"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92410:r1:c0",
+            "s92470:r0:c0",
+            "s92470:r1:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 4,
+          "senseCandidates": 84
+        },
+        {
+          "word": "ran",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "run"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92470:r0:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 2,
+          "senseCandidates": 62
+        },
+        {
+          "word": "running",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "run",
+            "running"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92446:r0:c0",
+            "s92470:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 71
+        },
+        {
+          "word": "child",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "child"
+          ],
+          "componentKeys": [
+            "s18745:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "children",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "child"
+          ],
+          "componentKeys": [
+            "s18745:r0:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 1,
+          "senseCandidates": 2
+        },
+        {
+          "word": "saw",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "see",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "seen",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "went",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "go"
+          ],
+          "componentKeys": [
+            "s45727:r0:c0",
+            "s45727:r1:c0",
+            "s45861:r0:c0",
+            "s45861:r1:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 4,
+          "senseCandidates": 38
+        },
+        {
+          "word": "go",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "go"
+          ],
+          "componentKeys": [
+            "s45727:r0:c0",
+            "s45727:r1:c0",
+            "s45727:r2:c0",
+            "s45861:r0:c0",
+            "s45861:r1:c0",
+            "s45861:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 72
+        },
+        {
+          "word": "better",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "good",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "best",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "feet",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "foot"
+          ],
+          "componentKeys": [
+            "s41674:r1:c0",
+            "s41674:r2:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 2,
+          "senseCandidates": 3
+        },
+        {
+          "word": "foot",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "foot"
+          ],
+          "componentKeys": [
+            "s41674:r0:c0",
+            "s41674:r1:c0",
+            "s41674:r2:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 22
+        },
+        {
+          "word": "mice",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mouse"
+          ],
+          "componentKeys": [
+            "s69435:r0:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 1,
+          "senseCandidates": 2
+        },
+        {
+          "word": "mouse",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mouse"
+          ],
+          "componentKeys": [
+            "s69435:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "thought",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "think",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "left",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "leave",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "lie",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "lay",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lay"
+          ],
+          "componentKeys": [
+            "s60552:r0:c0",
+            "s60552:r1:c0",
+            "s60572:r0:c0",
+            "s60572:r1:c0",
+            "s60590:r0:c0",
+            "s60590:r1:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 27
+        },
+        {
+          "word": "lying",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "set",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "set"
+          ],
+          "componentKeys": [
+            "s96260:r0:c0",
+            "s96260:r1:c0",
+            "s96287:r0:c0",
+            "s96287:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 50
+        },
+        {
+          "word": "light",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "well",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "well"
+          ],
+          "componentKeys": [
+            "s118435:r0:c0",
+            "s118435:r1:c0",
+            "s118435:r2:c0",
+            "s118435:r3:c0",
+            "s118435:r4:c0",
+            "s118435:r5:c0",
+            "s118490:r0:c0",
+            "s118490:r1:c0",
+            "s118490:r2:c0",
+            "s118490:r3:c0",
+            "s118490:r4:c0",
+            "s118490:r5:c0",
+            "s118517:r0:c0",
+            "s118517:r1:c0",
+            "s118517:r2:c0",
+            "s118517:r3:c0",
+            "s118517:r4:c0",
+            "s118517:r5:c0",
+            "s118571:r0:c0",
+            "s118571:r1:c0",
+            "s118571:r2:c0",
+            "s118571:r3:c0",
+            "s118571:r4:c0",
+            "s118571:r5:c0"
+          ],
+          "exactComponents": 24,
+          "mappedComponents": 0,
+          "senseCandidates": 112
+        },
+        {
+          "word": "fast",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "fast"
+          ],
+          "componentKeys": [
+            "s38967:r0:c0",
+            "s38973:r0:c0",
+            "s38989:r0:c0",
+            "s38996:r0:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 44
+        },
+        {
+          "word": "hard",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "hard"
+          ],
+          "componentKeys": [
+            "s48778:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 20
+        },
+        {
+          "word": "record",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "record"
+          ],
+          "componentKeys": [
+            "s88217:r0:c0",
+            "s88222:r0:c0",
+            "s88233:r0:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 45
+        },
+        {
+          "word": "present",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "present"
+          ],
+          "componentKeys": [
+            "s83627:r0:c0",
+            "s83627:r1:c0",
+            "s83627:r2:c0",
+            "s83627:r3:c0",
+            "s83634:r0:c0",
+            "s83634:r1:c0",
+            "s83634:r2:c0",
+            "s83634:r3:c0",
+            "s83642:r0:c0",
+            "s83642:r1:c0",
+            "s83642:r2:c0",
+            "s83642:r3:c0"
+          ],
+          "exactComponents": 12,
+          "mappedComponents": 0,
+          "senseCandidates": 57
+        },
+        {
+          "word": "lead",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lead"
+          ],
+          "componentKeys": [
+            "s60642:r0:c0",
+            "s60642:r1:c0",
+            "s60678:r0:c0",
+            "s60678:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 38
+        },
+        {
+          "word": "wind",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "wind"
+          ],
+          "componentKeys": [
+            "s119523:r0:c0",
+            "s119523:r1:c0",
+            "s119596:r0:c0",
+            "s119596:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 22
+        },
+        {
+          "word": "bank",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "bank"
+          ],
+          "componentKeys": [
+            "s8146:r0:c0",
+            "s8146:r1:c0",
+            "s8146:r2:c0",
+            "s8185:r0:c0",
+            "s8185:r1:c0",
+            "s8185:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 24
+        },
+        {
+          "word": "spring",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "close",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "open",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "beautiful",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "beautiful"
+          ],
+          "componentKeys": [
+            "s9162:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 3
+        },
+        {
+          "word": "quickly",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "the",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "the"
+          ],
+          "componentKeys": [
+            "s108641:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 19
+        },
+        {
+          "word": "an",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "an"
+          ],
+          "componentKeys": [
+            "s3610:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "can't",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "mother-in-law",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mother-in-law"
+          ],
+          "componentKeys": [
+            "s69249:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 1
+        },
+        {
+          "word": "colour",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "colour"
+          ],
+          "componentKeys": [
+            "s21515:r0:c0",
+            "s21545:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 26
+        }
+      ]
+    }
+  },
+  "combined-e03-a": {
+    "diagnostic": {
+      "schemaVersion": "readict-col-extraction-diagnostic-2",
+      "diagnosticOnly": true,
+      "rulesVersion": "col-extract-r4-e01-e02-e03",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "counts": {
+        "sourceTotal": 121872,
+        "sourceSucceeded": 91039,
+        "sourceSkipped": 25293,
+        "sourceFailed": 5540,
+        "candidateEntryCount": 93346,
+        "candidateSenseCount": 152426,
+        "sourceAliased": 3375,
+        "referenceCount": 10850,
+        "derivationNoteCount": 1005
+      },
+      "errors": {
+        "HEADWORD_UNSUPPORTED": 2146,
+        "MEANING_BOUNDARY_UNKNOWN": 894,
+        "SOURCE_TEXT_DEFECT": 1790,
+        "REFERENCE_OUT_OF_SCOPE_PHRASE": 2297,
+        "REFERENCE_DISPLAY_CONFLICT": 46,
+        "REFERENCE_TARGET_QUARANTINED": 561,
+        "REFERENCE_CYCLE": 17,
+        "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+        "SUBENTRY_OWNER_UNRESOLVED": 98,
+        "REFERENCE_STRUCTURE_UNKNOWN": 2,
+        "SENSE_MISSING": 45,
+        "REFERENCE_DANGLING": 4,
+        "REGION_STRUCTURE_UNKNOWN": 13
+      },
+      "skipReasons": {
+        "OUT_OF_SCOPE_PHRASE": 25293
+      },
+      "referenceStatuses": {
+        "TARGET_PRESENT": 10552,
+        "OUT_OF_SCOPE_PHRASE": 2297,
+        "TARGET_QUARANTINED": 561,
+        "CYCLE": 17,
+        "DANGLING": 4
+      },
+      "representativeReview": {
+        "required": 50,
+        "present": 50,
+        "missing": [],
+        "usableExactHeadwords": [
+          "an",
+          "bank",
+          "beautiful",
+          "best",
+          "better",
+          "book",
+          "can't",
+          "child",
+          "close",
+          "colour",
+          "fast",
+          "feet",
+          "foot",
+          "go",
+          "good",
+          "hard",
+          "lay",
+          "lead",
+          "leave",
+          "left",
+          "lie",
+          "light",
+          "lying",
+          "mother-in-law",
+          "mouse",
+          "open",
+          "present",
+          "quickly",
+          "ran",
+          "read",
+          "reading",
+          "record",
+          "run",
+          "running",
+          "saw",
+          "see",
+          "seen",
+          "set",
+          "spring",
+          "the",
+          "think",
+          "thought",
+          "well",
+          "wind"
+        ],
+        "coverageMeaning": "present includes index keys and quarantined subentries; usableExactHeadwords is separate; aliases need reference review",
+        "reviewed": 0
+      },
+      "approvedExclusions": [],
+      "releaseEligible": false,
+      "nextStage": "BLOCKED_PENDING_QUALITY_AND_SOURCE_REVIEW"
+    },
+    "run": {
+      "peakRssBytes": 541413376,
+      "durationMs": 220163,
+      "parserVersion": "js-mdict@6.0.6",
+      "nodeVersion": "v24.14.0"
+    },
+    "mapping": {
+      "statistics": {
+        "aliasTotal": 3375,
+        "aliasResolved": 3375,
+        "aliasMapped": 0,
+        "aliasUnmapped": 3375,
+        "aliasPartial": 0,
+        "formCandidates": 81163,
+        "formAccepted": 42779,
+        "formRejected": 12021,
+        "formPending": 26268,
+        "identityRisks": 3484,
+        "distinctSearchableKeys": 78093
+      },
+      "inputFingerprints": {
+        "candidates.jsonl": {
+          "sizeBytes": 147589434,
+          "sha256": "9a0634c3f66976c9ed142ead3a9a6d25ef9f5f74354d7b5dc719a20377fa9ad3"
+        },
+        "dispositions.jsonl": {
+          "sizeBytes": 28520957,
+          "sha256": "4602031ce11d6ca07cd750764eae4eee19ac2dfb79155fc7043f4f5384b8ee68"
+        },
+        "references.jsonl": {
+          "sizeBytes": 12412613,
+          "sha256": "6be6c9eb226fc6e27bbfd507be2b62c58855302b3145db721422ddde030de15a"
+        },
+        "resolution-index.jsonl": {
+          "sizeBytes": 44952773,
+          "sha256": "0c2ad4bdb6da5578eb47e24aa21495659d8d25df387f8ad38413c44e8f728581"
+        }
+      },
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r4-e01-e02-e03",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 93346,
+      "generated": 81163,
+      "formCount": 42729,
+      "rejectedAttempts": 29451,
+      "identityWarnings": 3484
+    },
+    "componentDeltas": {
+      "added": 0,
+      "removed": 153,
+      "changedCore": 0
+    },
+    "mappingDeltas": {
+      "added": 19,
+      "removed": 31806,
+      "unexplained": 0
+    },
+    "projection": {
+      "diagnosticOnly": true,
+      "databaseQueried": false,
+      "counts": {
+        "FOUND": 40,
+        "NOT_FOUND": 2,
+        "AMBIGUOUS": 8
+      },
+      "results": [
+        {
+          "word": "book",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "book"
+          ],
+          "componentKeys": [
+            "s12286:r0:c0",
+            "s12297:r0:c0",
+            "s12339:r0:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 24
+        },
+        {
+          "word": "books",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "read",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "read"
+          ],
+          "componentKeys": [
+            "s87730:r0:c0",
+            "s87765:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 30
+        },
+        {
+          "word": "reads",
+          "status": "NOT_FOUND",
+          "lemmaKeys": [],
+          "componentKeys": [],
+          "exactComponents": 0,
+          "mappedComponents": 0,
+          "senseCandidates": 0
+        },
+        {
+          "word": "reading",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "reading"
+          ],
+          "componentKeys": [
+            "s87743:r0:c0",
+            "s87748:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 8
+        },
+        {
+          "word": "run",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "run"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92410:r1:c0",
+            "s92410:r2:c0",
+            "s92470:r0:c0",
+            "s92470:r1:c0",
+            "s92470:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 106
+        },
+        {
+          "word": "runs",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "run"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92410:r1:c0",
+            "s92470:r0:c0",
+            "s92470:r1:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 4,
+          "senseCandidates": 84
+        },
+        {
+          "word": "ran",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "ran",
+            "run"
+          ],
+          "componentKeys": [
+            "s87270:r0:c0",
+            "s92410:r0:c0",
+            "s92470:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 63
+        },
+        {
+          "word": "running",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "run",
+            "running"
+          ],
+          "componentKeys": [
+            "s92410:r0:c0",
+            "s92446:r0:c0",
+            "s92470:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 71
+        },
+        {
+          "word": "child",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "child"
+          ],
+          "componentKeys": [
+            "s18745:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "children",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "child"
+          ],
+          "componentKeys": [
+            "s18745:r0:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 1,
+          "senseCandidates": 2
+        },
+        {
+          "word": "saw",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "saw",
+            "see"
+          ],
+          "componentKeys": [
+            "s93750:r0:c0",
+            "s93757:r0:c0",
+            "s93763:r0:c0",
+            "s93772:r0:c0",
+            "s95294:r0:c0",
+            "s95357:r0:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 2,
+          "senseCandidates": 44
+        },
+        {
+          "word": "see",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "see"
+          ],
+          "componentKeys": [
+            "s95294:r0:c0",
+            "s95294:r1:c0",
+            "s95357:r0:c0",
+            "s95357:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 52
+        },
+        {
+          "word": "seen",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "see",
+            "seen"
+          ],
+          "componentKeys": [
+            "s95294:r0:c0",
+            "s95343:r0:c0",
+            "s95357:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 29
+        },
+        {
+          "word": "went",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "go"
+          ],
+          "componentKeys": [
+            "s45727:r0:c0",
+            "s45727:r1:c0",
+            "s45861:r0:c0",
+            "s45861:r1:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 4,
+          "senseCandidates": 38
+        },
+        {
+          "word": "go",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "go"
+          ],
+          "componentKeys": [
+            "s45727:r0:c0",
+            "s45727:r1:c0",
+            "s45727:r2:c0",
+            "s45861:r0:c0",
+            "s45861:r1:c0",
+            "s45861:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 72
+        },
+        {
+          "word": "better",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "better",
+            "well"
+          ],
+          "componentKeys": [
+            "s118435:r3:c0",
+            "s118435:r4:c0",
+            "s9974:r0:c0",
+            "s9974:r1:c0",
+            "s9974:r2:c0",
+            "s9975:r0:c0",
+            "s9975:r1:c0",
+            "s9975:r2:c0",
+            "s9977:r0:c0",
+            "s9977:r1:c0",
+            "s9977:r2:c0",
+            "s9979:r0:c0",
+            "s9979:r1:c0",
+            "s9979:r2:c0"
+          ],
+          "exactComponents": 12,
+          "mappedComponents": 2,
+          "senseCandidates": 91
+        },
+        {
+          "word": "good",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "good"
+          ],
+          "componentKeys": [
+            "s46069:r0:c0",
+            "s46069:r1:c0",
+            "s46069:r2:c0",
+            "s46069:r3:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 27
+        },
+        {
+          "word": "best",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "best",
+            "well"
+          ],
+          "componentKeys": [
+            "s118435:r3:c0",
+            "s118435:r4:c0",
+            "s9891:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 16
+        },
+        {
+          "word": "feet",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "feet",
+            "foot"
+          ],
+          "componentKeys": [
+            "s39318:r0:c0",
+            "s41674:r1:c0",
+            "s41674:r2:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 2,
+          "senseCandidates": 4
+        },
+        {
+          "word": "foot",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "foot"
+          ],
+          "componentKeys": [
+            "s41674:r0:c0",
+            "s41674:r1:c0",
+            "s41674:r2:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 22
+        },
+        {
+          "word": "mice",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mouse"
+          ],
+          "componentKeys": [
+            "s69435:r0:c0"
+          ],
+          "exactComponents": 0,
+          "mappedComponents": 1,
+          "senseCandidates": 2
+        },
+        {
+          "word": "mouse",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mouse"
+          ],
+          "componentKeys": [
+            "s69435:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "thought",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "thought"
+          ],
+          "componentKeys": [
+            "s109112:r0:c0",
+            "s109114:r0:c0",
+            "s109120:r0:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 21
+        },
+        {
+          "word": "think",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "think"
+          ],
+          "componentKeys": [
+            "s108962:r0:c0",
+            "s108962:r1:c0",
+            "s108971:r0:c0",
+            "s108971:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 46
+        },
+        {
+          "word": "left",
+          "status": "AMBIGUOUS",
+          "lemmaKeys": [
+            "leave",
+            "left"
+          ],
+          "componentKeys": [
+            "s60803:r0:c0",
+            "s60816:r0:c0",
+            "s60882:r0:c0",
+            "s60882:r1:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 2,
+          "senseCandidates": 50
+        },
+        {
+          "word": "leave",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "leave"
+          ],
+          "componentKeys": [
+            "s60803:r0:c0",
+            "s60803:r1:c0",
+            "s60803:r2:c0",
+            "s60816:r0:c0",
+            "s60816:r1:c0",
+            "s60816:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 50
+        },
+        {
+          "word": "lie",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lie"
+          ],
+          "componentKeys": [
+            "s61511:r0:c0",
+            "s61511:r1:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 10
+        },
+        {
+          "word": "lay",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lay"
+          ],
+          "componentKeys": [
+            "s60552:r0:c0",
+            "s60552:r1:c0",
+            "s60572:r0:c0",
+            "s60572:r1:c0",
+            "s60590:r0:c0",
+            "s60590:r1:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 27
+        },
+        {
+          "word": "lying",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lying"
+          ],
+          "componentKeys": [
+            "s61511:r1:c1",
+            "s63579:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "set",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "set"
+          ],
+          "componentKeys": [
+            "s96260:r0:c0",
+            "s96260:r1:c0",
+            "s96287:r0:c0",
+            "s96287:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 50
+        },
+        {
+          "word": "light",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "light"
+          ],
+          "componentKeys": [
+            "s61633:r0:c0",
+            "s61633:r1:c0",
+            "s61633:r2:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 27
+        },
+        {
+          "word": "well",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "well"
+          ],
+          "componentKeys": [
+            "s118435:r0:c0",
+            "s118435:r1:c0",
+            "s118435:r2:c0",
+            "s118435:r3:c0",
+            "s118435:r4:c0",
+            "s118435:r5:c0",
+            "s118490:r0:c0",
+            "s118490:r1:c0",
+            "s118490:r2:c0",
+            "s118490:r3:c0",
+            "s118490:r4:c0",
+            "s118490:r5:c0",
+            "s118517:r0:c0",
+            "s118517:r1:c0",
+            "s118517:r2:c0",
+            "s118517:r3:c0",
+            "s118517:r4:c0",
+            "s118517:r5:c0",
+            "s118571:r0:c0",
+            "s118571:r1:c0",
+            "s118571:r2:c0",
+            "s118571:r3:c0",
+            "s118571:r4:c0",
+            "s118571:r5:c0"
+          ],
+          "exactComponents": 24,
+          "mappedComponents": 0,
+          "senseCandidates": 112
+        },
+        {
+          "word": "fast",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "fast"
+          ],
+          "componentKeys": [
+            "s38967:r0:c0",
+            "s38973:r0:c0",
+            "s38989:r0:c0",
+            "s38996:r0:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 44
+        },
+        {
+          "word": "hard",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "hard"
+          ],
+          "componentKeys": [
+            "s48778:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 20
+        },
+        {
+          "word": "record",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "record"
+          ],
+          "componentKeys": [
+            "s88217:r0:c0",
+            "s88222:r0:c0",
+            "s88233:r0:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 45
+        },
+        {
+          "word": "present",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "present"
+          ],
+          "componentKeys": [
+            "s83627:r0:c0",
+            "s83627:r1:c0",
+            "s83627:r2:c0",
+            "s83627:r3:c0",
+            "s83634:r0:c0",
+            "s83634:r1:c0",
+            "s83634:r2:c0",
+            "s83634:r3:c0",
+            "s83642:r0:c0",
+            "s83642:r1:c0",
+            "s83642:r2:c0",
+            "s83642:r3:c0"
+          ],
+          "exactComponents": 12,
+          "mappedComponents": 0,
+          "senseCandidates": 57
+        },
+        {
+          "word": "lead",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "lead"
+          ],
+          "componentKeys": [
+            "s60642:r0:c0",
+            "s60642:r1:c0",
+            "s60678:r0:c0",
+            "s60678:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 38
+        },
+        {
+          "word": "wind",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "wind"
+          ],
+          "componentKeys": [
+            "s119523:r0:c0",
+            "s119523:r1:c0",
+            "s119596:r0:c0",
+            "s119596:r1:c0"
+          ],
+          "exactComponents": 4,
+          "mappedComponents": 0,
+          "senseCandidates": 22
+        },
+        {
+          "word": "bank",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "bank"
+          ],
+          "componentKeys": [
+            "s8146:r0:c0",
+            "s8146:r1:c0",
+            "s8146:r2:c0",
+            "s8185:r0:c0",
+            "s8185:r1:c0",
+            "s8185:r2:c0"
+          ],
+          "exactComponents": 6,
+          "mappedComponents": 0,
+          "senseCandidates": 24
+        },
+        {
+          "word": "spring",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "spring"
+          ],
+          "componentKeys": [
+            "s102013:r0:c0",
+            "s102040:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 14
+        },
+        {
+          "word": "close",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "close"
+          ],
+          "componentKeys": [
+            "s20454:r0:c0",
+            "s20454:r1:c0",
+            "s20454:r2:c0"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 27
+        },
+        {
+          "word": "open",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "open"
+          ],
+          "componentKeys": [
+            "s74352:r0:c0",
+            "s74352:r1:c0",
+            "s74352:r2:c0",
+            "s74352:r3:c0",
+            "s74371:r0:c0",
+            "s74371:r1:c0",
+            "s74371:r2:c0",
+            "s74371:r3:c0",
+            "s74413:r0:c0",
+            "s74413:r1:c0",
+            "s74413:r2:c0",
+            "s74413:r3:c0"
+          ],
+          "exactComponents": 12,
+          "mappedComponents": 0,
+          "senseCandidates": 129
+        },
+        {
+          "word": "beautiful",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "beautiful"
+          ],
+          "componentKeys": [
+            "s9162:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 3
+        },
+        {
+          "word": "quickly",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "quickly"
+          ],
+          "componentKeys": [
+            "s86564:r0:c1",
+            "s86564:r0:c2",
+            "s86564:r0:c3"
+          ],
+          "exactComponents": 3,
+          "mappedComponents": 0,
+          "senseCandidates": 3
+        },
+        {
+          "word": "the",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "the"
+          ],
+          "componentKeys": [
+            "s108641:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 19
+        },
+        {
+          "word": "an",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "an"
+          ],
+          "componentKeys": [
+            "s3610:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 2
+        },
+        {
+          "word": "can't",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "can't"
+          ],
+          "componentKeys": [
+            "s15847:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 1
+        },
+        {
+          "word": "mother-in-law",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "mother-in-law"
+          ],
+          "componentKeys": [
+            "s69249:r0:c0"
+          ],
+          "exactComponents": 1,
+          "mappedComponents": 0,
+          "senseCandidates": 1
+        },
+        {
+          "word": "colour",
+          "status": "FOUND",
+          "lemmaKeys": [
+            "colour"
+          ],
+          "componentKeys": [
+            "s21515:r0:c0",
+            "s21545:r0:c0"
+          ],
+          "exactComponents": 2,
+          "mappedComponents": 0,
+          "senseCandidates": 26
+        }
+      ]
+    }
+  }
+}

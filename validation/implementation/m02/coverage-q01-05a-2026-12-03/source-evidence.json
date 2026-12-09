@@ -1,0 +1,537 @@
+{
+  "appHead": "a0d88dcf2e96ac84ed4830b79544d2cc1c01d9ed",
+  "files": [
+    {
+      "path": "tools/dictionary-import/src/forms-e03.mjs",
+      "sizeBytes": 8683,
+      "sha256": "deff50ff0b11ccaf256feb98dcf8f7126dc42feb3959c996ed53a0ac50476c3c",
+      "evidence": [
+        {
+          "pattern": "function attempt",
+          "lines": [
+            13
+          ]
+        },
+        {
+          "pattern": "POS_SCOPE_CONTRACT_PENDING",
+          "lines": [
+            34
+          ]
+        },
+        {
+          "pattern": "EXPLICIT_FORM_TABLE",
+          "lines": [
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/shared-index.mjs",
+      "sizeBytes": 7451,
+      "sha256": "eb2e3a93be103d08b2b1a2d052250fd7c39d7d7c11e015c2ae9a4039e92a6526",
+      "evidence": [
+        {
+          "pattern": "resolve(target",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "pattern": "stabilize(",
+          "lines": [
+            62
+          ]
+        },
+        {
+          "pattern": "edge.blocked=",
+          "lines": [
+            71
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/lexical-identity.mjs",
+      "sizeBytes": 3943,
+      "sha256": "8dda183664383d6443f7f0122a520c80f007b6a5f62c3463e59c3609e30d1ed4",
+      "evidence": [
+        {
+          "pattern": "classifyIdentity",
+          "lines": [
+            4,
+            25
+          ]
+        },
+        {
+          "pattern": "describeSense",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "pattern": "INDEPENDENT_CONTENT",
+          "lines": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/extract.mjs",
+      "sizeBytes": 14338,
+      "sha256": "a6aed88a272ad6cc704c6d0c90ffce841dc642a0c30bdeb2820fc63b04231a86",
+      "evidence": [
+        {
+          "pattern": "createEntry",
+          "lines": [
+            53,
+            54,
+            83
+          ]
+        },
+        {
+          "pattern": "e03Identity",
+          "lines": [
+            88,
+            95,
+            123
+          ]
+        },
+        {
+          "pattern": "current.senses.push",
+          "lines": [
+            123
+          ]
+        },
+        {
+          "pattern": "issues.length",
+          "lines": [
+            146,
+            149
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/diagnose.mjs",
+      "sizeBytes": 11170,
+      "sha256": "2aa90a08266a6bf20523f0d2977279680e2cbf73b74ebeb4950132c6d5e2b93b",
+      "evidence": [
+        {
+          "pattern": "index.stabilize",
+          "lines": [
+            42
+          ]
+        },
+        {
+          "pattern": "result.outcome =",
+          "lines": [
+            31,
+            32,
+            79,
+            81,
+            82,
+            83,
+            92
+          ]
+        },
+        {
+          "pattern": "candidateSenseCount",
+          "lines": [
+            53,
+            85,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/bundle.mjs",
+      "sizeBytes": 18518,
+      "sha256": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f",
+      "evidence": [
+        {
+          "pattern": "entryId=entryIdentity",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "pattern": "sense-v1",
+          "lines": [
+            69,
+            110
+          ]
+        },
+        {
+          "pattern": "allowed(f,",
+          "lines": [
+            112
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/mapping-audit.mjs",
+      "sizeBytes": 4041,
+      "sha256": "45313e71932dd9b4cd954ce2f56e40a6aa3a1a25d00cdc96cd5706374b350321",
+      "evidence": [
+        {
+          "pattern": "SharedIndex.restore",
+          "lines": [
+            22
+          ]
+        },
+        {
+          "pattern": "calculateFormsE03",
+          "lines": [
+            5,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tools/dictionary-import/src/identity.mjs",
+      "sizeBytes": 781,
+      "sha256": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0",
+      "evidence": [
+        {
+          "pattern": "entry-v2",
+          "lines": [
+            8
+          ]
+        },
+        {
+          "pattern": "entryKey",
+          "lines": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/resources/db/migration/V5__dictionary_foundation.sql",
+      "sizeBytes": 3635,
+      "sha256": "35e7a88faf638c70cf94b6df847f572438726f45ba8b0a135582bf1b07b5d79f",
+      "evidence": [
+        {
+          "pattern": "metadata_json",
+          "lines": [
+            40,
+            54,
+            66
+          ]
+        },
+        {
+          "pattern": "PRIMARY KEY(dataset_id,surface_key",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "pattern": "ck_dictionary_form_relation",
+          "lines": [
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/resources/db/migration/V9__favorites.sql",
+      "sizeBytes": 3335,
+      "sha256": "4f04600cf5bf44cc31fc903c7d8a5c4c876cd66661d786ee5955d13157761184",
+      "evidence": [
+        {
+          "pattern": "uq_favorite_lemma",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "pattern": "dictionary_dataset_id",
+          "lines": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/resources/mapper/lexical/DictionaryMapper.xml",
+      "sizeBytes": 5397,
+      "sha256": "c33381eb668cce67a40feacfe145bc1e3cd3359a0fa962b8009bb81fe656d278",
+      "evidence": [
+        {
+          "pattern": "id=\"findEntries\"",
+          "lines": [
+            24
+          ]
+        },
+        {
+          "pattern": "id=\"findSenses\"",
+          "lines": [
+            25
+          ]
+        },
+        {
+          "pattern": "id=\"forms\"",
+          "lines": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/LocalDictionaryProvider.java",
+      "sizeBytes": 6024,
+      "sha256": "e9af1411d8e4bb5effc43399b22a803c0c75689be05ec24740c10a6478c64381",
+      "evidence": [
+        {
+          "pattern": "String ck=",
+          "lines": [
+            30
+          ]
+        },
+        {
+          "pattern": "private LookupResult load",
+          "lines": [
+            33
+          ]
+        },
+        {
+          "pattern": "private LookupResult copy",
+          "lines": [
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/BundleValidator.java",
+      "sizeBytes": 15184,
+      "sha256": "6459c7b69a992e4cce871c5e58c6948f220bd53d2ca5135e9949f437e4c7140f",
+      "evidence": [
+        {
+          "pattern": "private record Entry",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "pattern": "FORM_INVALID",
+          "lines": [
+            72
+          ]
+        },
+        {
+          "pattern": "SCHEMA_OR_DIAGNOSTIC_INVALID",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/DictionaryImporter.java",
+      "sizeBytes": 8441,
+      "sha256": "d252949da5e2a852c1e710c6e07449ceb1cb2c62000566363614e855a0adabee",
+      "evidence": [
+        {
+          "pattern": "activate(",
+          "lines": [
+            26,
+            27
+          ]
+        },
+        {
+          "pattern": "List<String> phases",
+          "lines": [
+            40
+          ]
+        },
+        {
+          "pattern": "DATABASE_VERIFY_FAILED",
+          "lines": [
+            46,
+            48
+          ]
+        },
+        {
+          "pattern": "row.put(\"json\"",
+          "lines": [
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/application/LookupService.java",
+      "sizeBytes": 8908,
+      "sha256": "e11b30ec4df5aeb0186fe5bea05d0b1cc2060ebaadbbb0e76152443d32b49a9d",
+      "evidence": [
+        {
+          "pattern": "dictionary.lookup",
+          "lines": [
+            58
+          ]
+        },
+        {
+          "pattern": "new LookupReceiptStore.FavoriteDraft",
+          "lines": [
+            114
+          ]
+        },
+        {
+          "pattern": "receipts.create",
+          "lines": [
+            122
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/application/LookupReceiptStore.java",
+      "sizeBytes": 5243,
+      "sha256": "52ada3a666094c8b2f7f9d77f4743eb3e112e8fa85f6f063f04fe44711483630",
+      "evidence": [
+        {
+          "pattern": "record Receipt",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "pattern": "record FavoriteDraft",
+          "lines": [
+            27
+          ]
+        },
+        {
+          "pattern": "now.plusSeconds",
+          "lines": [
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/favorites/application/FavoriteService.java",
+      "sizeBytes": 11949,
+      "sha256": "9bc78e355f2bb67e3c432e4ad43e3de1a24934827cd6682a018ae03929be982e",
+      "evidence": [
+        {
+          "pattern": "private boolean confirms",
+          "lines": [
+            84
+          ]
+        },
+        {
+          "pattern": "db.formEvidence",
+          "lines": [
+            91
+          ]
+        },
+        {
+          "pattern": "var selected=draft",
+          "lines": [
+            73
+          ]
+        },
+        {
+          "pattern": "db.lemma(user,lemma",
+          "lines": [
+            124,
+            136,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/favorites/application/FavoriteLexicalView.java",
+      "sizeBytes": 5243,
+      "sha256": "af8427049fb36dcf40ae46507b3cd28816cd12293307960a2862f537ae9dc2ea",
+      "evidence": [
+        {
+          "pattern": "boolean sameDataset",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "pattern": "richestSource",
+          "lines": [
+            34,
+            66
+          ]
+        },
+        {
+          "pattern": "snapshot(row",
+          "lines": [
+            24,
+            27,
+            33,
+            56,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/resources/mapper/favorites/FavoriteMapper.xml",
+      "sizeBytes": 5087,
+      "sha256": "c70a8060d8bd16d50d1dfabcaf41c8ff02391c0fe9481d8b1c695b6d280f3973",
+      "evidence": [
+        {
+          "pattern": "id=\"formEvidence\"",
+          "lines": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/features/reader/engine/selection.ts",
+      "sizeBytes": 3897,
+      "sha256": "296df7eb46205f6e17f47a2027bb81ca84e2897f12f834a371f423a984857371",
+      "evidence": [
+        {
+          "pattern": "WORD_CHAR",
+          "lines": [
+            29,
+            37,
+            38,
+            41,
+            42
+          ]
+        },
+        {
+          "pattern": "wordAt(",
+          "lines": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/src/main/java/com/readict/library/infrastructure/epub/TextIndexer.java",
+      "sizeBytes": 3468,
+      "sha256": "500c13c341557dbfe4a9cc42bb848479c4b6bb7645931733b28cd61ea857104d",
+      "evidence": [
+        {
+          "pattern": "SCHEMA =",
+          "lines": [
+            10
+          ]
+        },
+        {
+          "pattern": "SEGMENT_RULES =",
+          "lines": [
+            11
+          ]
+        }
+      ]
+    }
+  ]
+}

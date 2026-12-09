@@ -1,0 +1,14 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "frequencyInputSha256": "c17f13cb282d9ddc2dfef5a0625bd324fbbfde81ab88c928f6a0279e0ddf65f1",
+  "queryFileSha256": "c4584f90d0aceb08675409b17a07b0c40b99bb5c7da9b5457b1e8c7638bd5299",
+  "types": 8485,
+  "occurrences": 111648,
+  "keyCountBandAndOrderEqual": true,
+  "validEpubs": 2,
+  "existingFailedEpubs": 1,
+  "failure": "EPUB_INVALID_XHTML; unchanged XML security boundary"
+}

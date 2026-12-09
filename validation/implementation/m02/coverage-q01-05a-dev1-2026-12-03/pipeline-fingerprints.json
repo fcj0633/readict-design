@@ -1,0 +1,18 @@
+[
+  {
+    "path": "frontend/src/features/reader/engine/selection.ts",
+    "sha256": "296df7eb46205f6e17f47a2027bb81ca84e2897f12f834a371f423a984857371"
+  },
+  {
+    "path": "backend/src/main/java/com/readict/library/infrastructure/epub/EpubPipeline.java",
+    "sha256": "9131d994183dac41db73d1231ea59f648fceacc0f072edd5507b7d757955f6d6"
+  },
+  {
+    "path": "backend/src/main/java/com/readict/library/infrastructure/epub/TextIndexer.java",
+    "sha256": "500c13c341557dbfe4a9cc42bb848479c4b6bb7645931733b28cd61ea857104d"
+  },
+  {
+    "path": "backend/src/main/java/com/readict/library/domain/EpubLimits.java",
+    "sha256": "3792bffd02db87b443c054276315172d1d3fec4cec364426c32d41a902ec1e52"
+  }
+]

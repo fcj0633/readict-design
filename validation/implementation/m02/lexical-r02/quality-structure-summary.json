@@ -1,0 +1,26 @@
+{
+  "oald10": {
+    "samples": 200,
+    "independent": 179,
+    "chinese": 179,
+    "posKnown": 179,
+    "pronunciation": 174,
+    "warning": "structural availability does not establish semantic correctness"
+  },
+  "ldoce": {
+    "samples": 200,
+    "independent": 183,
+    "chinese": 183,
+    "posKnown": 175,
+    "pronunciation": 174,
+    "warning": "structural availability does not establish semantic correctness"
+  },
+  "ecdict": {
+    "samples": 200,
+    "independent": 197,
+    "chinese": 197,
+    "posKnown": 170,
+    "pronunciation": 177,
+    "warning": "structural availability does not establish semantic correctness"
+  }
+}

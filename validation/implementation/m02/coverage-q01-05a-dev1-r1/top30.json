@@ -1,0 +1,1050 @@
+[
+  {
+    "historicalRank": 1,
+    "key": "was",
+    "occurrences": 3652,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      117762
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 2,
+    "key": "he",
+    "occurrences": 3370,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      49244
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "he"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "he"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 3,
+    "key": "is",
+    "occurrences": 2217,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      56624
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "is"
+        ]
+      },
+      "r1-partial": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "is"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 4,
+    "key": "not",
+    "occurrences": 1577,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      72646
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "not"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "not"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 5,
+    "key": "had",
+    "occurrences": 1474,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      47977
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "had",
+          "have"
+        ]
+      },
+      "r1-partial": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "had",
+          "have"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 6,
+    "key": "one",
+    "occurrences": 1320,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      74186,
+      74208
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "one"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "one"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 7,
+    "key": "then",
+    "occurrences": 1134,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      108687
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "then"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "then"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 8,
+    "key": "were",
+    "occurrences": 1080,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      118657
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "were"
+        ]
+      },
+      "r1-partial": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "were"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 9,
+    "key": "been",
+    "occurrences": 750,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      9328
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "been"
+        ]
+      },
+      "r1-partial": {
+        "status": "AMBIGUOUS",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "be",
+          "been"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 10,
+    "key": "do",
+    "occurrences": 599,
+    "primaryCause": "WHOLE_SOURCE_COLLATERAL",
+    "riskTags": [],
+    "sourceOrdinals": [
+      31653
+    ],
+    "historicalIssueCodes": [
+      "SENSE_MISSING"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "do"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 11,
+    "key": "did",
+    "occurrences": 466,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      29957
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "do"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 12,
+    "key": "two",
+    "occurrences": 440,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      112972
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "two"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "two"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 13,
+    "key": "back",
+    "occurrences": 394,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      7450,
+      7569
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "back"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 14,
+    "key": "don't",
+    "occurrences": 388,
+    "primaryCause": "SPECIAL_CONTRACTION",
+    "riskTags": [],
+    "sourceOrdinals": [
+      32032
+    ],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 15,
+    "key": "it's",
+    "occurrences": 375,
+    "primaryCause": "SPECIAL_CONTRACTION",
+    "riskTags": [
+      "POSSIBLE_POSSESSIVE_OR_CONTRACTION_UNRESOLVED"
+    ],
+    "sourceOrdinals": [
+      56906
+    ],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 16,
+    "key": "three",
+    "occurrences": 312,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      109165,
+      109192
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "three"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "three"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 17,
+    "key": "didn't",
+    "occurrences": 289,
+    "primaryCause": "SPECIAL_CONTRACTION",
+    "riskTags": [],
+    "sourceOrdinals": [
+      29972
+    ],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 18,
+    "key": "lombard",
+    "occurrences": 287,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 19,
+    "key": "men",
+    "occurrences": 275,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      66180
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "man"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": [
+          "man"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 20,
+    "key": "thou",
+    "occurrences": 270,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      109110
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN",
+      "REFERENCE_TARGET_QUARANTINED"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 21,
+    "key": "blore",
+    "occurrences": 269,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 22,
+    "key": "vera",
+    "occurrences": 267,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 23,
+    "key": "ever",
+    "occurrences": 260,
+    "primaryCause": "BOUNDARY_PARSING",
+    "riskTags": [],
+    "sourceOrdinals": [
+      37281
+    ],
+    "historicalIssueCodes": [
+      "MEANING_BOUNDARY_UNKNOWN"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "ever"
+        ]
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "ever"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 24,
+    "key": "stubb",
+    "occurrences": 236,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 25,
+    "key": "armstrong",
+    "occurrences": 231,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 26,
+    "key": "queequeg",
+    "occurrences": 226,
+    "primaryCause": "SOURCE_ABSENT",
+    "riskTags": [
+      "NO_DECLARED_HEAD_OR_NORMALIZED_INDEX_KEY;NOT_AUTOMATICALLY_PROPER_NAME"
+    ],
+    "sourceOrdinals": [],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 27,
+    "key": "i'm",
+    "occurrences": 225,
+    "primaryCause": "SPECIAL_CONTRACTION",
+    "riskTags": [],
+    "sourceOrdinals": [
+      53442
+    ],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 28,
+    "key": "he's",
+    "occurrences": 204,
+    "primaryCause": "SPECIAL_CONTRACTION",
+    "riskTags": [
+      "POSSIBLE_POSSESSIVE_OR_CONTRACTION_UNRESOLVED"
+    ],
+    "sourceOrdinals": [
+      50182
+    ],
+    "historicalIssueCodes": [],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": true,
+        "lemmaKeys": []
+      }
+    }
+  },
+  {
+    "historicalRank": 29,
+    "key": "let",
+    "occurrences": 200,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      61181,
+      61229
+    ],
+    "historicalIssueCodes": [
+      "REFERENCE_TARGET_QUARANTINED",
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "let"
+        ]
+      }
+    }
+  },
+  {
+    "historicalRank": 30,
+    "key": "cried",
+    "occurrences": 199,
+    "primaryCause": "SOURCE_DEFECT_OR_MISSING_RELATION_TARGET",
+    "riskTags": [],
+    "sourceOrdinals": [
+      25437
+    ],
+    "historicalIssueCodes": [
+      "SOURCE_TEXT_DEFECT"
+    ],
+    "modes": {
+      "original-dev1": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-complete": {
+        "status": "NOT_FOUND",
+        "independentHit": false,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": []
+      },
+      "r1-partial": {
+        "status": "FOUND",
+        "independentHit": true,
+        "relationDisplayAvailable": false,
+        "lemmaKeys": [
+          "cry"
+        ]
+      }
+    }
+  }
+]

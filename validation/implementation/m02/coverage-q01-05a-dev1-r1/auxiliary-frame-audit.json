@@ -1,0 +1,2163 @@
+{
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "reviewMethod": "All original auxiliary paragraphs of the three target heads read; explicit form lists, finite/nonfinite and passive/continuous/clause restrictions compared. No new blind subgroup claimed.",
+  "assertionsPassed": true,
+  "mappings": [
+    {
+      "headword": "be",
+      "surfaceKey": "am",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p5"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "SOURCE_LISTED_FORM"
+          ],
+          "claimId": "525404fa62f85bd858a4241adbcd4a2e4939fc80ea4ab47d3f56aa2de1ac566b"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "7ae4321ec4b614ea1b2a5c8c6e33305f9871483146112b1e79084693010f742e",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "SOURCE_LISTED_FORM"
+          ],
+          "claimId": "b2903e6a9fae236846b3c123ff4b0ffee5019bf8a526e92b8dc8dd8534c9c8b8"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 3138,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1a5a45a47e065099d6dc1ca27be39076e8060740494dc1406e1df45ac84e7bf",
+          "sourceRange": {
+            "startOffset": 570,
+            "endOffset": 1657,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "7ae4321ec4b614ea1b2a5c8c6e33305f9871483146112b1e79084693010f742e"
+        },
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 6569,
+            "endOffset": 7670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 9472,
+            "endOffset": 10595,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 12361,
+            "endOffset": 13494,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "are",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p5"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "SOURCE_LISTED_FORM"
+          ],
+          "claimId": "2b0935a2e3734b0449e20b268c4b3e89208a791b1ccda2398140c29a959947c8"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "cc0c006318d42ce2a4a0af0685c09fed62a3f52beb14ae55ac1f221ff4fda252",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "SOURCE_LISTED_FORM"
+          ],
+          "claimId": "ea8aead4e4fd79ede30d404c3ed56371bc8e786cba8fd1919339587f89e0d502"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 5441,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "f6ba0c35b836ef0efe5ed8c2b8da40af9660bb7be00e56832a3bf73b75dcfdd1",
+          "sourceRange": {
+            "startOffset": 570,
+            "endOffset": 1578,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "cc0c006318d42ce2a4a0af0685c09fed62a3f52beb14ae55ac1f221ff4fda252"
+        },
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 6569,
+            "endOffset": 7670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 9472,
+            "endOffset": 10595,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 12361,
+            "endOffset": 13494,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "been",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1"
+          ],
+          "evidenceIds": [
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "db53a870b8a080ba27ea3f9daf89c23eebefbfc91b3677703801c8b198ffb911"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_PARTICIPLE"
+          ],
+          "claimId": "26d73eda5183b5b464fd79e693c3951e52122a58295718e458ab51031c1888ca"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1"
+          ],
+          "evidenceIds": [
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_PARTICIPLE"
+          ],
+          "claimId": "ebd22623db2c5456dd20cbcf8ecf2157a1d475b9ae8d87e1daa3bfbc6b2f9cb3"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 9328,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "3a99927a21498aff990677a1c87d162bd7c12082d7991e2bf5787883f922c84c",
+          "sourceRange": {
+            "startOffset": 534,
+            "endOffset": 1397,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "db53a870b8a080ba27ea3f9daf89c23eebefbfc91b3677703801c8b198ffb911"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "being",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p1"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p1"
+          ],
+          "evidenceIds": [
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PRESENT_PARTICIPLE"
+          ],
+          "claimId": "88979d428fd2e913589a532d18ed2dc7cabe5858d128be73567ee3d60889b212"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        }
+      ]
+    },
+    {
+      "headword": "do",
+      "surfaceKey": "did",
+      "targetComponentKey": "s31653:r0:c0",
+      "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2",
+            "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307",
+            "6992edfc6e0f4e44309f9a2c64917979ea20bbed7179892ec4045a62c6dba370",
+            "6cd11f58bdcc6ee58df7d0ff3104253d977648ab89b53ff03ecdc1f066ebd3d7",
+            "b413e1af40e85a2879da0fe0ed433ab6d65f7dff0b2888dcd36b1ccec50d837a",
+            "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2",
+            "eb254d37e6c64ff4815a6593ecdaa9917240966594bde60557d1ec43d1fdf0e2"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "dc7efd7f53f034dcdc2e2148d11b3c8fa2aa1aaa9e71d6fef0e9f2bd8fd16f1c"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 1312,
+            "endOffset": 2347,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 2449,
+            "endOffset": 3518,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "6cd11f58bdcc6ee58df7d0ff3104253d977648ab89b53ff03ecdc1f066ebd3d7"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 3863,
+            "endOffset": 4915,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "6992edfc6e0f4e44309f9a2c64917979ea20bbed7179892ec4045a62c6dba370"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 5233,
+            "endOffset": 6140,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "b413e1af40e85a2879da0fe0ed433ab6d65f7dff0b2888dcd36b1ccec50d837a"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 6362,
+            "endOffset": 7452,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "eb254d37e6c64ff4815a6593ecdaa9917240966594bde60557d1ec43d1fdf0e2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 7734,
+            "endOffset": 8775,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 9203,
+            "endOffset": 10276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+        }
+      ]
+    },
+    {
+      "headword": "do",
+      "surfaceKey": "does",
+      "targetComponentKey": "s31653:r0:c0",
+      "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2",
+            "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307",
+            "6992edfc6e0f4e44309f9a2c64917979ea20bbed7179892ec4045a62c6dba370",
+            "6cd11f58bdcc6ee58df7d0ff3104253d977648ab89b53ff03ecdc1f066ebd3d7",
+            "b413e1af40e85a2879da0fe0ed433ab6d65f7dff0b2888dcd36b1ccec50d837a",
+            "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2",
+            "eb254d37e6c64ff4815a6593ecdaa9917240966594bde60557d1ec43d1fdf0e2"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "THIRD_PERSON"
+          ],
+          "claimId": "f875bfb0031167e1b2c15058c1176267c26bcf50741bc32940256a92030945d7"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 1312,
+            "endOffset": 2347,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 2449,
+            "endOffset": 3518,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "6cd11f58bdcc6ee58df7d0ff3104253d977648ab89b53ff03ecdc1f066ebd3d7"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 3863,
+            "endOffset": 4915,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "6992edfc6e0f4e44309f9a2c64917979ea20bbed7179892ec4045a62c6dba370"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 5233,
+            "endOffset": 6140,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "b413e1af40e85a2879da0fe0ed433ab6d65f7dff0b2888dcd36b1ccec50d837a"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 6362,
+            "endOffset": 7452,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "eb254d37e6c64ff4815a6593ecdaa9917240966594bde60557d1ec43d1fdf0e2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 7734,
+            "endOffset": 8775,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 9203,
+            "endOffset": 10276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+        }
+      ]
+    },
+    {
+      "headword": "do",
+      "surfaceKey": "doing",
+      "targetComponentKey": "s31653:r0:c0",
+      "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [],
+      "claims": [
+        {
+          "senseKeys": [
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2",
+            "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307",
+            "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PRESENT_PARTICIPLE"
+          ],
+          "claimId": "1dfa832e2c709233ffcc5885b414937a64193c1854d836af4ae9176bef7bdef9"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 1312,
+            "endOffset": 2347,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 7734,
+            "endOffset": 8775,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 9203,
+            "endOffset": 10276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+        }
+      ]
+    },
+    {
+      "headword": "do",
+      "surfaceKey": "done",
+      "targetComponentKey": "s31653:r0:c0",
+      "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [],
+      "claims": [
+        {
+          "senseKeys": [
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2",
+            "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307",
+            "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_PARTICIPLE"
+          ],
+          "claimId": "42c69b23ee87c2a597f9ab5a2232de71a400ae719ced3496b200c9830b18c65f"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 1312,
+            "endOffset": 2347,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "12658a5078e998a97a310fdfa9843fc0b975f24246b2398694c68948095605a2"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 7734,
+            "endOffset": 8775,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "3bfd38e39bf9a23b879366b6fd8110f964799fc46d35e054cf2561cb2e2ab307"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 31653,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "25ea5b4d6226f2de7b1cfc56abdaa3417480fef0ee149a742923b52db3264199",
+          "sourceRange": {
+            "startOffset": 9203,
+            "endOffset": 10276,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_TYPED_GRAMMAR_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s31653:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "b7d393c03d07889f259bbc588ca07f6a677e13947461bbf5cd0332f4d21c9fc2"
+        }
+      ]
+    },
+    {
+      "headword": "have",
+      "surfaceKey": "had",
+      "targetComponentKey": "s49134:r0:c0",
+      "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "evidenceIds": [
+            "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a",
+            "7a15c62573cd758e2b871abe50f01371288f7c1a6d4819617a18e307ede12d51",
+            "e47f0b119dfd57f289913518420c38cd47641ade5b480beaf290ac29db1958a0",
+            "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "1a945b44cd5e81b4c8cbf3e66e43202197e754e49b851689f816b5dbb1eec15c"
+        },
+        {
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "evidenceIds": [
+            "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a",
+            "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660",
+            "e47f0b119dfd57f289913518420c38cd47641ade5b480beaf290ac29db1958a0",
+            "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "9cc9b8185a7bc1fb74cbb8116c3c3b6cc3482e9518b236fa93042b36ee35f683"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 47977,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "57927d2ad20e1fd1ca0cc0fbff3aa3a78387120a95081a7fad115929fa520669",
+          "sourceRange": {
+            "startOffset": 559,
+            "endOffset": 1442,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "7a15c62573cd758e2b871abe50f01371288f7c1a6d4819617a18e307ede12d51"
+        },
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 1527,
+            "endOffset": 2335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 4000,
+            "endOffset": 5050,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "e47f0b119dfd57f289913518420c38cd47641ade5b480beaf290ac29db1958a0"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 5309,
+            "endOffset": 6217,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 6446,
+            "endOffset": 7562,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+        }
+      ]
+    },
+    {
+      "headword": "have",
+      "surfaceKey": "has",
+      "targetComponentKey": "s49134:r0:c0",
+      "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p2",
+          "p3"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p2",
+        "p3"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p2",
+            "p3"
+          ],
+          "evidenceIds": [
+            "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a",
+            "6e51714e607dba087fd43ac3536e6ca0bdff7045c4cea79d9c5574be4a3a718e",
+            "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660",
+            "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "THIRD_PERSON"
+          ],
+          "claimId": "804fa4cecb9c97c599f942bcabfc2993ab66906fb208f44aa480761dba1a833e"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p2",
+            "p3"
+          ],
+          "evidenceIds": [
+            "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a",
+            "6e51714e607dba087fd43ac3536e6ca0bdff7045c4cea79d9c5574be4a3a718e",
+            "a2ad3c879e005f13c9b4727e987582c2baeabd0b5367ba639fce84a2624059c5",
+            "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "THIRD_PERSON"
+          ],
+          "claimId": "b5eb06c2994df1ffbab0308f4d0c6ffd17ff25813d318694512e8e3e1a8067a7"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 49017,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "8c5925856081a447c983cef3ca444e22f99ea2a5b91f030e09f80397b4520c70",
+          "sourceRange": {
+            "startOffset": 513,
+            "endOffset": 1420,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "a2ad3c879e005f13c9b4727e987582c2baeabd0b5367ba639fce84a2624059c5"
+        },
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 1527,
+            "endOffset": 2335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 2437,
+            "endOffset": 3502,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "6e51714e607dba087fd43ac3536e6ca0bdff7045c4cea79d9c5574be4a3a718e"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 5309,
+            "endOffset": 6217,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "6cd7b15710f500cb15d4352050915a16ff3193381d0b154cb4b0e2d9001c5e7a"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 6446,
+            "endOffset": 7562,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "e6a5ac3521038669325a8acf467cebf402b7361b237612e1216f39458a00dfe7"
+        }
+      ]
+    },
+    {
+      "headword": "have",
+      "surfaceKey": "having",
+      "targetComponentKey": "s49134:r0:c0",
+      "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p4"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p4"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p4"
+          ],
+          "evidenceIds": [
+            "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660",
+            "fa15d43fc2e47ee4157a12b5969ebe0927dcd4dae1bd5a4ed2e16551bf67b8a5"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PRESENT_PARTICIPLE"
+          ],
+          "claimId": "ee610e534837f6d46531712ffa2e7bcf099dd064666c411094a60e3b5d105436"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 1527,
+            "endOffset": 2335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "bcd715fed0e4f004b68a66fa0295121e15b6ae2474a5f7f66f02c676f201e660"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 49134,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "a1e9ff38db77bed600ac71a22235c79b842b1759b5c142a2377e0bf1a10ed1a6",
+          "sourceRange": {
+            "startOffset": 7831,
+            "endOffset": 8969,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s49134:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "fa15d43fc2e47ee4157a12b5969ebe0927dcd4dae1bd5a4ed2e16551bf67b8a5"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "is",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p5"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "731c0b5fa6487bdc0238c41bd36660d9b009135a57d6e443f3b85cf1a652eb6b",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "THIRD_PERSON"
+          ],
+          "claimId": "433e52d9698eee93ee1d891be72c705993b8b479f12762f66e0299f0c14c3649"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "THIRD_PERSON"
+          ],
+          "claimId": "90f0694da23fdce085e7236f56dd8c9d1747edf24e729edc029e08f3925b21f4"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 6569,
+            "endOffset": 7670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 9472,
+            "endOffset": 10595,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 12361,
+            "endOffset": 13494,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd"
+        },
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 56624,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "06e81c5e7d53ad8a781ea1637087aaa543e6398ce2b8924d71bd9ef4a6453c9f",
+          "sourceRange": {
+            "startOffset": 566,
+            "endOffset": 1528,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "731c0b5fa6487bdc0238c41bd36660d9b009135a57d6e443f3b85cf1a652eb6b"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "was",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "9e4837f74cc910153b49d937ed8ea68486216fbdc60004b1762777ed188edc97"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae",
+            "e2feebd370ed04b8cdef42509d4863b94662cbd2694c64761d2da34218614b41"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "c26edb635329a9b62774cf7e4fedf5fe397743691853dd2a77805f6171c780d6"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 6569,
+            "endOffset": 7670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 9472,
+            "endOffset": 10595,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 10960,
+            "endOffset": 12103,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 12361,
+            "endOffset": 13494,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd"
+        },
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 117762,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "d8e546255ba776fb726f738eb43612becc6ac55d5d12a22ed8d1cf664e621fef",
+          "sourceRange": {
+            "startOffset": 543,
+            "endOffset": 1449,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "e2feebd370ed04b8cdef42509d4863b94662cbd2694c64761d2da34218614b41"
+        }
+      ]
+    },
+    {
+      "headword": "be",
+      "surfaceKey": "were",
+      "targetComponentKey": "s8997:r0:c0",
+      "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+      "scope": {
+        "kind": "ENTRY_ALL",
+        "senseKeys": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      },
+      "auxiliaryMembers": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5"
+      ],
+      "claims": [
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "d354f22c9b3c6a73b99165b416eb330b4f4a53ebad84a7409917345d1c2d0a20",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "EXPLICIT_RELATION_TARGET_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "9a6558f8cdc2eeb098970479192ec4f653e4dfeef669eebc82f28252971b2526"
+        },
+        {
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "evidenceIds": [
+            "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67",
+            "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82",
+            "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73",
+            "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd",
+            "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9",
+            "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee",
+            "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+          ],
+          "scopeBasis": "OWNER_TYPED_BLOCK",
+          "grammaticalFeatures": [
+            "PAST_TENSE"
+          ],
+          "claimId": "ddb96a5db72cf610823bff7f79a12fb9e5b1f53d4bc77c916b40d38f728b2ec2"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 1151,
+            "endOffset": 2199,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "E03_EXPLICIT_OWNER_FORM_TABLE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "c7d2875267e56d6a236c20326202867502ef33b12846c341889640196c4c22ee"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 2301,
+            "endOffset": 3340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p0"
+          ],
+          "evidenceId": "bc5bd312f1c9738ef19e459c62e56ee308accf24c48b10c86c5d482ecd4fcfc9"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 5154,
+            "endOffset": 6176,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p1"
+          ],
+          "evidenceId": "25e75e8057c56042527c4479ac3ad7ca16ba7f8ef2b172268c1933ad58fd7a82"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 6569,
+            "endOffset": 7670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "db90f67bc90f388d4ce1acf4ab5a2cb3d95bd4b4d1348965328567d6f04cecae"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 9472,
+            "endOffset": 10595,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p3"
+          ],
+          "evidenceId": "103ac67ec215c2c0093d841d9023f0b50ad30a01e0f4cb6eb8ebb90e3a2c9f67"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 10960,
+            "endOffset": 12103,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "2f3419414593715f3addea201bf93ae7724fb0b1aad2442d61edd04f794a9d73"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 8997,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6867a7e5a61fc118d310c716529559bd8283e736e33fcd0e6a2f5c00ed7a86c8",
+          "sourceRange": {
+            "startOffset": 12361,
+            "endOffset": 13494,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_AUXILIARY_FRAME_SCOPE",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [
+            "p5"
+          ],
+          "evidenceId": "5b797a88201929124bd4bda768b5d5a1ab319dc8ea7e36b93a709d275da204cd"
+        },
+        {
+          "evidenceKind": "SOURCE_RELATION",
+          "sourceOrdinal": 118657,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "6292a9eeba44e3e6a8097cc233a67ae505ae50735946699ac71d284fdec7411e",
+          "sourceRange": {
+            "startOffset": 573,
+            "endOffset": 1486,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+          "edgeId": null,
+          "targetEntryKey": "s8997:r0:c0",
+          "targetSenseKeys": [],
+          "evidenceId": "d354f22c9b3c6a73b99165b416eb330b4f4a53ebad84a7409917345d1c2d0a20"
+        }
+      ]
+    }
+  ]
+}

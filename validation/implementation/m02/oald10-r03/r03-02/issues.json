@@ -1,0 +1,42 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "status": "NO_KNOWN_BLOCKING_BACKEND_DIFFERENCE",
+  "resolved": [
+    "Windows short-name owned staging paths",
+    "database callback exception propagation",
+    "stale V11 table baseline in FoundationIT",
+    "navigation favorite safety test absent-receipt mock"
+  ],
+  "remaining": [
+    {
+      "item": "Front-end richest-source aggregation and re-sorting",
+      "stage": "R03-03",
+      "blocksFullProductAcceptance": true
+    },
+    {
+      "item": "Audio normalization contract still col-normalize-v1; returns auxiliary AUDIO_NORMALIZATION_UNSUPPORTED with new dictionary",
+      "stage": "R03-03",
+      "blocksFullProductAcceptance": true
+    },
+    {
+      "item": "Favorite dynamic views and source-state form evidence filtering",
+      "stage": "R03-03",
+      "blocksFullProductAcceptance": true
+    },
+    {
+      "item": "an, some contractions/POS/complex morphology; related-only okay/verandah",
+      "stage": "Known data limits; no new per-word patches",
+      "blocksBackendTransportAcceptance": false
+    },
+    {
+      "item": "QwenLive external test",
+      "status": "NOT_RUN; not enabled"
+    },
+    {
+      "item": "Dev activation, historical data cleanup and browser acceptance",
+      "stage": "R03-04 or preceding R03-03 integration",
+      "status": "NOT_RUN"
+    }
+  ],
+  "qualityReview": "No new semantic blind review/human acceptance. R03-01 source-quality caveats remain."
+}

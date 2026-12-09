@@ -1,0 +1,200 @@
+{
+  "projects": [
+    {
+      "name": "OALD10-Yomitan-Converter",
+      "repository": "https://github.com/shoujocyber/OALD10-Yomitan-Converter",
+      "commit": "5f60aed80ede1bf5c09ee49eb341546b1f452b5b",
+      "commitDate": "2026-08-23T22:54:20+08:00",
+      "codeLicense": "AGPL-3.0",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "main.py",
+          "sha256": "11e8266ecf7d5ff0f9294a414b468ef7b2a4d5b4f5739c49b6d7d463ea0d7ccc",
+          "url": "https://github.com/shoujocyber/OALD10-Yomitan-Converter/blob/5f60aed80ede1bf5c09ee49eb341546b1f452b5b/main.py"
+        },
+        {
+          "path": "tests/test_converter.py",
+          "sha256": "f0d55572c562f804071ab129af5dbd38eab8bd653813f75f41c81b3bf21e5045",
+          "url": "https://github.com/shoujocyber/OALD10-Yomitan-Converter/blob/5f60aed80ede1bf5c09ee49eb341546b1f452b5b/tests/test_converter.py"
+        },
+        {
+          "path": "tools/package_audit.py",
+          "sha256": "a2183ee37c14b78d72a4854cf49da11bd9ce830a972eeaca2ef962625fa459af",
+          "url": "https://github.com/shoujocyber/OALD10-Yomitan-Converter/blob/5f60aed80ede1bf5c09ee49eb341546b1f452b5b/tools/package_audit.py"
+        }
+      ]
+    },
+    {
+      "name": "LDOCE5pp-EnCn-for-Yomitan",
+      "repository": "https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan",
+      "commit": "4dbabcb210b128385519f8f34f2cbe8976c029f7",
+      "commitDate": "2026-11-20T15:10:14+08:00",
+      "codeLicense": "GPL-3.0",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "converter/ldoce2yomitan.py",
+          "sha256": "7bebf3a5db256a3d84ec40c361c9118068d2275fa01a40e5fa58b01088e2fd1d",
+          "url": "https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/blob/4dbabcb210b128385519f8f34f2cbe8976c029f7/converter/ldoce2yomitan.py"
+        },
+        {
+          "path": "converter/audit2_schema.py",
+          "sha256": "1e809ab1ff88c2b3532ea1c01dc0e35a0daa1f156b729b0f4833c6267441eb08",
+          "url": "https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/blob/4dbabcb210b128385519f8f34f2cbe8976c029f7/converter/audit2_schema.py"
+        },
+        {
+          "path": "converter/audit4_structure.py",
+          "sha256": "35a41efb2cb59818bab4e9ecf3e8e70d452f2f7f1866c10f565251425f03f9b2",
+          "url": "https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/blob/4dbabcb210b128385519f8f34f2cbe8976c029f7/converter/audit4_structure.py"
+        },
+        {
+          "path": "converter/regress_alignment.py",
+          "sha256": "c98f241b52a340016c7ebd11c638edae2a55df272f7e7f9f4ed6d6a52140ace1",
+          "url": "https://github.com/zitons/LDOCE5pp-EnCn-for-Yomitan/blob/4dbabcb210b128385519f8f34f2cbe8976c029f7/converter/regress_alignment.py"
+        }
+      ]
+    },
+    {
+      "name": "ECDICT",
+      "repository": "https://github.com/skywind3000/ECDICT",
+      "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+      "commitDate": "2026-11-02T15:58:21+08:00",
+      "codeLicense": "MIT (repository; local DB origin unverified)",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "stardict.py",
+          "sha256": "ee63d9528cbadfee3a51d8c4ca24ca340340345b979a81edcc35b6653ef4af6c",
+          "url": "https://github.com/skywind3000/ECDICT/blob/39cfb9672c0906b63569e0453c2e6abfb9ab182a/stardict.py"
+        },
+        {
+          "path": "README.md",
+          "sha256": "89ec09a5cb470c58d264dffee3951a1f661851e2518c0f84b827c7eb85783485",
+          "url": "https://github.com/skywind3000/ECDICT/blob/39cfb9672c0906b63569e0453c2e6abfb9ab182a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "94aa2a1f6a17dc1adf325074026a2b39299b36feb263691cfe7a40f239e09906",
+          "url": "https://github.com/skywind3000/ECDICT/blob/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "yomitan",
+      "repository": "https://github.com/yomidevs/yomitan",
+      "commit": "dec411cbe08edb82547885aa4f511611006df734",
+      "commitDate": "2026-11-30T06:12:26Z",
+      "codeLicense": "GPL-3.0-or-later",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "ext/data/schemas/dictionary-term-bank-v3-schema.json",
+          "sha256": "665904fcaac715a018a7df6b49d3ace08390d614a9da4f62222bce32c8030b87",
+          "url": "https://github.com/yomidevs/yomitan/blob/dec411cbe08edb82547885aa4f511611006df734/ext/data/schemas/dictionary-term-bank-v3-schema.json"
+        },
+        {
+          "path": "ext/js/language/en/english-transforms.js",
+          "sha256": "2fea24ca321c0ccc2c4ed505195f4ab6b70fc618e2850fc72e82c43650b4aeb4",
+          "url": "https://github.com/yomidevs/yomitan/blob/dec411cbe08edb82547885aa4f511611006df734/ext/js/language/en/english-transforms.js"
+        },
+        {
+          "path": "test/language/english-transforms.test.js",
+          "sha256": "89a4c13e8d9399477fa20a8a541cd7f0c905e8a046e87d40c46faf37af5e7b54",
+          "url": "https://github.com/yomidevs/yomitan/blob/dec411cbe08edb82547885aa4f511611006df734/test/language/english-transforms.test.js"
+        },
+        {
+          "path": "test/language/english-translator-pos-filter.test.js",
+          "sha256": "a5406f15144b8fca858cbcf128d3c50900e93960bcf540bfdeb2f4c54a4c1e47",
+          "url": "https://github.com/yomidevs/yomitan/blob/dec411cbe08edb82547885aa4f511611006df734/test/language/english-translator-pos-filter.test.js"
+        }
+      ]
+    },
+    {
+      "name": "isdict-commons",
+      "repository": "https://github.com/simp-lee/isdict-commons",
+      "commit": "45b8436bf82e421577338dcd9b31607248242985",
+      "commitDate": "2026-05-12T20:43:26+08:00",
+      "codeLicense": "MIT",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "model/entry.go",
+          "sha256": "500d50afe28abf07f7e260bba2de68410eff818868da32e805161ff4ecf017b0",
+          "url": "https://github.com/simp-lee/isdict-commons/blob/45b8436bf82e421577338dcd9b31607248242985/model/entry.go"
+        },
+        {
+          "path": "model/content.go",
+          "sha256": "33845c36436b24779ce8b7c8edda0c8ceb4de918df9233b7fd8e31cfa744f3a7",
+          "url": "https://github.com/simp-lee/isdict-commons/blob/45b8436bf82e421577338dcd9b31607248242985/model/content.go"
+        },
+        {
+          "path": "migration/migrate_test.go",
+          "sha256": "2abe71114de89cf9909de0b9f18fa02c9e5fc3f2190750833be8c3af7c5bb909",
+          "url": "https://github.com/simp-lee/isdict-commons/blob/45b8436bf82e421577338dcd9b31607248242985/migration/migrate_test.go"
+        }
+      ]
+    },
+    {
+      "name": "LemmInflect",
+      "repository": "https://github.com/bjascob/LemmInflect",
+      "commit": "b7699808106a4ce843fc7f0e8e5d87fcb84cc636",
+      "commitDate": "2023-09-14T07:17:58-06:00",
+      "codeLicense": "MIT (resource provenance separately documented upstream)",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "lemminflect/core/Lemmatizer.py",
+          "sha256": "078b39f1e2d1ca21d4e4705189fa1648af0fb0be80c3b691487e31d0432b9996",
+          "url": "https://github.com/bjascob/LemmInflect/blob/b7699808106a4ce843fc7f0e8e5d87fcb84cc636/lemminflect/core/Lemmatizer.py"
+        },
+        {
+          "path": "lemminflect/__init__.py",
+          "sha256": "096f990346db9757eb770b502f61c206d49272274df79ea24c10926809513606",
+          "url": "https://github.com/bjascob/LemmInflect/blob/b7699808106a4ce843fc7f0e8e5d87fcb84cc636/lemminflect/__init__.py"
+        },
+        {
+          "path": "tests/auto/LemmatizerTests.py",
+          "sha256": "d011590ce2a1ef13ddb2e0bb01409245d779ec3d8c40d7b95aae5da617d0f745",
+          "url": "https://github.com/bjascob/LemmInflect/blob/b7699808106a4ce843fc7f0e8e5d87fcb84cc636/tests/auto/LemmatizerTests.py"
+        },
+        {
+          "path": "docs/test_dev.md",
+          "sha256": "82e8817aacb8ee82f62811b0d2aab4080607f965386ce07dad3272c0e22d83d1",
+          "url": "https://github.com/bjascob/LemmInflect/blob/b7699808106a4ce843fc7f0e8e5d87fcb84cc636/docs/test_dev.md"
+        },
+        {
+          "path": "setup.py",
+          "sha256": "c3c0622cbab5975da1e8601716ca534e2db688fd4e49f958f30494ec87b02ddc",
+          "url": "https://github.com/bjascob/LemmInflect/blob/b7699808106a4ce843fc7f0e8e5d87fcb84cc636/setup.py"
+        }
+      ]
+    },
+    {
+      "name": "spaCy",
+      "repository": "https://github.com/explosion/spaCy",
+      "commit": "a83cdd39f99fc405838029e3311890c24c5cd095",
+      "commitDate": "2026-11-21T10:45:11+01:00",
+      "codeLicense": "MIT",
+      "contentAuthorization": "not established by code license",
+      "reviewedFiles": [
+        {
+          "path": "spacy/pipeline/lemmatizer.py",
+          "sha256": "cdc8a9a13c35d5bf51fbab10ee950a405463722504e311560bec7b7b2eb4cd3d",
+          "url": "https://github.com/explosion/spaCy/blob/a83cdd39f99fc405838029e3311890c24c5cd095/spacy/pipeline/lemmatizer.py"
+        },
+        {
+          "path": "spacy/tests/pipeline/test_lemmatizer.py",
+          "sha256": "718b88a04c452ee4ad14027a26b7247c9a04206a8dbd84f567897a4ccd2da986",
+          "url": "https://github.com/explosion/spaCy/blob/a83cdd39f99fc405838029e3311890c24c5cd095/spacy/tests/pipeline/test_lemmatizer.py"
+        },
+        {
+          "path": "spacy/tests/tokenizer/test_tokenizer.py",
+          "sha256": "6fefe3fe975340a3471f2a81edf0c29e34e12aad21f5a09b55b24201ea20bf4c",
+          "url": "https://github.com/explosion/spaCy/blob/a83cdd39f99fc405838029e3311890c24c5cd095/spacy/tests/tokenizer/test_tokenizer.py"
+        }
+      ]
+    }
+  ],
+  "policy": "review source snapshots, runtime distributions separately pinned; converter commit producing local packages remains UNKNOWN"
+}

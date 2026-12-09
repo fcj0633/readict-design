@@ -1,0 +1,240 @@
+{
+  "review": "Actual source relation assertions and grammatical note ownership reviewed; English/Chinese feature conflict remains unresolved.",
+  "rows": [
+    {
+      "mode": "original-dev1",
+      "sourceOrdinal": 5441,
+      "sourceRecordHash": "f6ba0c35b836ef0efe5ed8c2b8da40af9660bb7be00e56832a3bf73b75dcfdd1",
+      "headword": "are",
+      "entryKey": "s5441:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 570,
+            "endOffset": 1578,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 1669,
+            "endOffset": 2738,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "original-dev1",
+      "sourceOrdinal": 32712,
+      "sourceRecordHash": "5eb1133eddd9e5e592ac92e02fd2c3ddfb8b2310a3927e6a2da5c659728da86a",
+      "headword": "drawn",
+      "entryKey": "s32712:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 583,
+            "endOffset": 1459,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "RELATION_ONLY",
+          "identityEvidence": {
+            "contentRole": "RELATION_ONLY",
+            "ruleId": "SCOPE_EXPLICIT_RELATION",
+            "relation": {
+              "kind": "RELATION_STATEMENT",
+              "category": "INFLECTION",
+              "ruleId": "E03_SOURCE_RELATION_TEXT_CONFLICT",
+              "identityProven": false,
+              "pos": "verb",
+              "relationLabel": "past participle",
+              "target": "draw",
+              "sourceConflict": true
+            },
+            "displayEligible": true
+          }
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 1550,
+            "endOffset": 2607,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "original-dev1",
+      "sourceOrdinal": 118657,
+      "sourceRecordHash": "6292a9eeba44e3e6a8097cc233a67ae505ae50735946699ac71d284fdec7411e",
+      "headword": "were",
+      "entryKey": "s118657:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 1577,
+            "endOffset": 2062,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "r1-complete",
+      "sourceOrdinal": 5441,
+      "sourceRecordHash": "f6ba0c35b836ef0efe5ed8c2b8da40af9660bb7be00e56832a3bf73b75dcfdd1",
+      "headword": "are",
+      "entryKey": "s5441:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 570,
+            "endOffset": 1578,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "RELATION_ONLY",
+          "identityEvidence": {
+            "contentRole": "RELATION_ONLY",
+            "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+            "relation": {
+              "category": "INFLECTION",
+              "target": "be",
+              "features": [
+                "SOURCE_LISTED_FORM"
+              ]
+            },
+            "displayEligible": true
+          }
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 1669,
+            "endOffset": 2738,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "r1-complete",
+      "sourceOrdinal": 118657,
+      "sourceRecordHash": "6292a9eeba44e3e6a8097cc233a67ae505ae50735946699ac71d284fdec7411e",
+      "headword": "were",
+      "entryKey": "s118657:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 573,
+            "endOffset": 1486,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "RELATION_ONLY",
+          "identityEvidence": {
+            "contentRole": "RELATION_ONLY",
+            "ruleId": "R1_LOCALIZED_INFLECTION_ASSERTION",
+            "relation": {
+              "category": "INFLECTION",
+              "target": "be",
+              "features": [
+                "PAST_TENSE"
+              ]
+            },
+            "displayEligible": true
+          }
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 1577,
+            "endOffset": 2062,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "r1-complete",
+      "sourceOrdinal": 32712,
+      "sourceRecordHash": "5eb1133eddd9e5e592ac92e02fd2c3ddfb8b2310a3927e6a2da5c659728da86a",
+      "headword": "drawn",
+      "entryKey": "s32712:r0:c0",
+      "members": [
+        {
+          "senseKey": "p0",
+          "sourceRange": {
+            "startOffset": 583,
+            "endOffset": 1459,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "UNRESOLVED",
+          "identityEvidence": {
+            "contentRole": "UNRESOLVED",
+            "ruleId": "R1_SOURCE_RELATION_FEATURE_CONFLICT",
+            "relation": {
+              "kind": "RELATION_STATEMENT",
+              "category": "INFLECTION",
+              "ruleId": "E03_SOURCE_RELATION_TEXT_CONFLICT",
+              "identityProven": false,
+              "pos": "verb",
+              "relationLabel": "past participle",
+              "target": "draw",
+              "sourceConflict": true
+            },
+            "displayEligible": false
+          }
+        },
+        {
+          "senseKey": "p1",
+          "sourceRange": {
+            "startOffset": 1550,
+            "endOffset": 2607,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "role": "INDEPENDENT",
+          "identityEvidence": {
+            "contentRole": "INDEPENDENT",
+            "ruleId": "SCOPE_SOURCE_DEFINITION_BOUNDARY"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 版本：0.1；日期：2026-12-02。状态：**源码和真实输入结构已分析；本文件为待实施、待验收的优化方案，不代表 r5 已开发或新数据集已启用。** 本次仅提交设计文档，未修改正式应用、数据库或词典数据。
 
+实施补记（2026-12-02）：Q01-01 已实际复现 r4 全量诊断及开发库固定50词，并交付 trace／只读 query 工具；17缺词失败链与结构统计见 [Q01-01执行报告](../../../validation/implementation/m02/coverage-q01-2026-12-02/README.md)。六份诊断JSONL与历史逐字节一致；本轮未改采用规则、未迁移／导入／激活，Q01-02～06未实施。英文括注结构计数较原探针多3条尚未闭合，样本审核范围和其他限制以报告为准。上段保留本计划初稿状态，不表示后续步骤已完成。
+
 - 正式应用基线： [d319aa2](https://github.com/fcj0633/readict-app/commit/d319aa220f6a6a841f9465c9a846895ee61465f5)。
 - 设计基线：2cc0d76e3421bcdea26e7b4b2546af7fbe3edeff。
 - 前置资料：[M02 执行文档](M02-COL词典数据底座技术设计与执行文档.md)、[ADR-0006](../decisions/ADR-0006-COL本机MVP有限覆盖采用.md)、[r4 验收](../../../validation/implementation/m02/local-mvp-2026-11-22/README.md)、[r4 转换摘要](../../../validation/implementation/m02/local-mvp-2026-11-22/conversion-summary.json)、[固定50词](../../../validation/implementation/m02/local-mvp-2026-11-22/fixed-50-results.csv)、[隔离队列](../../../validation/implementation/m02/local-mvp-2026-11-22/source-review-queue.csv)、[r3 固定57词](../../../validation/implementation/m02/extractor-r3-2026-11-21/fixed-57-results.csv)。
@@ -65,7 +67,7 @@ MDX/MDD 指纹与 r4 历史输入一致。MDX 头标注 Title 为柯林斯英汉
 
 ### 1.4 r4 基线及关键记录
 
-历史 r4：121872 源位置，91268 成功（含 ALIAS）、25293 SKIP、5311 FAIL；92907 词条组件、149337 义项、73624 映射行、62738 去重 lemmaKey、27078 去重 surfaceKey、88141 两类键并集。固定50词 30 FOUND + 3 AMBIGUOUS + 17 NOT_FOUND。非随机样本，不外推全词典准确率。失败事件 5688：HEADWORD_UNSUPPORTED 2146、SOURCE_TEXT_DEFECT 1779、MEANING_BOUNDARY_UNKNOWN 1140、REFERENCE_TARGET_QUARANTINED 448，其他见转换摘要。错误事件不等于词数。
+历史 r4：121872 源位置，91268 成功（含 ALIAS）、25293 SKIP、5312 FAIL；92907 词条组件、149337 义项、73624 映射行、62738 去重 lemmaKey、27078 去重 surfaceKey、88141 两类键并集。固定50词 30 FOUND + 3 AMBIGUOUS + 17 NOT_FOUND。非随机样本，不外推全词典准确率。失败事件 5688：HEADWORD_UNSUPPORTED 2146、SOURCE_TEXT_DEFECT 1779、MEANING_BOUNDARY_UNKNOWN 1140、REFERENCE_TARGET_QUARANTINED 448，其他见转换摘要。错误事件不等于词数。
 
 | 词 | 源序号 | 实际原始结构观察与历史结果 |
 |---|---:|---|
@@ -185,7 +187,7 @@ pattern 结构先分组（简单列表、also 变体、AM/Brit/US 拼写、带�
 3. 新增可维护的 trace 子命令，建议 src/trace.mjs、cli.mjs、package.json、test/trace.test.mjs。参数 --mdx、--words-file（UTF-8 每行词，避免 can't 的命令行 quoting）、--diagnostic（可选）、--bundle（可选）、--out。先按 ParserAdapter 流式枚举定位 exact raw key/规范查询键/子头/词形候选；可复用 diagnose 构建的索引与引用路径，不能扫描到第一个就停止。原始 HTML 单词级本机保存，以 ordinal 作文件名防路径注入；记录 SHA 和 UTF16 范围，输出 JSON/CSV 摘要。限制输入字节数、词数、引用遍历跳数和报告大小；禁止执行 HTML。
 4. trace 输出每个 query 的原始 surface、normalizedKey、所有来源 ordinal、raw index、head/child、规则版本、原始结构签名、错误具体 p/位置、已提取/隔离组件与义项、依赖路径、alias candidates、正式 entries/senses/forms、活动数据集查词（另行运行 Java 只读探针）和最终失败阶段。阶段枚举 RAW_ABSENT、HEAD_UNSUPPORTED、BOUNDARY_REJECTED、REFERENCE_BLOCKED、SUBENTRY_REJECTED、MAPPING_LOST、BUNDLE_ABSENT、DB_ABSENT、LOOKUP_MISMATCH、SELECTION_MISMATCH，支持多个原因，不能只输出 NOT_FOUND。
 5. Java 侧可新增独立测试/诊断 runner 或 DictionaryTool 的只读 query 命令（当前没有 query）。不得新增匿名 HTTP 入口；不绕过书籍归属/Session/原文校验。输出 Provider 的 status/queryKey/datasetId/lemmaKeys/entry+sense 数、来源；不写用户数据。
-6. 样本：固定50全部，17缺词；新增 quick、cannot、flash、eye、mind、day、dead，及其实际依赖路径。用户提供的新缺词另建列表，不替换原样本。生成按失败结构签名的全量统计（段落数/源记录数/独立键/高频影响/可保留候选）。对 5311 FAIL 不只采样高频；先按 issue × DOM 签名分层，再抽样。原始文件及报告全文仅本机；Git 只提交脱敏/不含全文的计数、摘要、样本标识、脚本与测试。
+6. 样本：固定50全部，17缺词；新增 quick、cannot、flash、eye、mind、day、dead，及其实际依赖路径。用户提供的新缺词另建列表，不替换原样本。生成按失败结构签名的全量统计（段落数/源记录数/独立键/高频影响/可保留候选）。对 5312 FAIL 不只采样高频；先按 issue × DOM 签名分层，再抽样。原始文件及报告全文仅本机；Git 只提交脱敏/不含全文的计数、摘要、样本标识、脚本与测试。
 
 验收：17历史缺词逐词得到失败阶段或明确无法定位证据，read/open/see/quick 原始和 DB 路径可复现；本轮 lxml 结构计数与正式 parse5 统计口径对照。禁止在诊断阶段改 rulesVersion 或正式数据。
 
@@ -318,3 +320,34 @@ D 语义人工/代理复核：冻结结构训练/holdout（按 sourceRecordHash/
 开发完成须提供：①真实缺词逐词追踪；②全量结构分布及 E01/E02/E03/条件 E04 对照；③原始有效释义保留和漏词改善证据；④新版本双校验、测试库与真实页面回归；⑤旧数据集保留、可回退记录；⑥实际未通过项、无法恢复原因和下一步。代码仓库按独立任务提交中文说明，设计仓库同步实际报告而非覆盖本计划中的历史基线。不得将“生成数据包”“测试通过”“READY”直接解释为词典语义质量全部通过。
 
 **本计划核心不是放宽校验，而是让校验作用在正确的语义单位上。** 实际源文件已证实短语导航、英文括注式关系和嵌入派生词是关键结构，先用这些真实结构改善解析，再决定是否采用部分词条；不为实现更高数字而损害释义的可信度。
+
+## 9. Q01-02 E01 实际执行补充（2026-12-02）
+
+[实际实施与验证报告](../../../validation/implementation/m02/coverage-q01-02-e01-2026-12-02/README.md)记录显式实验、真实原文审核及两次全量复现。局部FAIL保持4917；最终FAIL由5312降至5110，恢复184 ENTRY、17 ALIAS，新增355组件和2834义项候选。默认r4六文件与Q01-01一致，原有效核心内容未退化。
+
+技术实验与兼容验证通过，但整体新增候选的语义采用仍阻断：give-and-take根部SEE至give不足以证明lemma等价；leave另有原文中英文不匹配。712条新增映射未批准。没有正式包、部分采用、数据库切换或Q01-03～06实施；当前活动数据集保持原状。后续先处理边界/结构，再独立验证跳转与lemma身份，不倒改原设计和历史质量结论。
+
+## 10. Q01-03 E02实际执行补充（2026-12-02）
+
+[实际报告](../../../validation/implementation/m02/coverage-q01-03-e02-2026-12-02/README.md)记录独立E02和E01+E02、四组全量对照及原文审核。组合相对E01恢复213条源记录、新增237组件和565义项；固定50词38 FOUND、12 AMBIGUOUS，仅为离线候选，不是数据库结果。未知子头后的98段归属阻断没有被写入上一组件。
+
+独立E02存在mean的3组件、22义项及5映射回归，已定位旧diagnose按错误码/区域去重导致WARNING掩盖后续ERROR；组合模式无该损失。共享issue缺陷、ROOT SEE身份、leave/drawn源文不匹配保留Q01-04及源审核。本轮不修改共享resolver、不补写、无PARTIAL_ENTRY、无正式包或数据库操作，不追认全部质量通过。
+
+
+## 11. Q01-04 E03实际执行补充（2026-12-03）
+
+[实际报告](../../../validation/implementation/m02/coverage-q01-04-e03-2026-12-03/README.md)记录共享组件索引、必要边独立阻断及身份／映射流水实验。四种旧模式输出保持可复现；组合新实验保留93346组件、152426义项候选，形成42729条保守映射。必要失败被接受的源为0；原15条异常在独立E03严格隔离，组合根据E01真实导航／已恢复目标保留。
+
+数量下降不是词典错误率结论：books/reads等正确关系仍受混合词性作用域契约阻断，纯关系说明不等于独立lemma。词汇身份、别名传递、收藏快照和回执风险见报告。195项Node测试及两次确定性诊断／最终映射通过；无PARTIAL_ENTRY、正式包、数据库或收藏修改。Q01-05的契约设计有必要，局部采用E04仍需真实语料和独立可信内容证据，不因本轮完成自动获准。
+
+## 12. Q01-05A 身份与映射范围设计交付（2026-12-03）
+
+Q01-05现拆为05A正式契约设计和05B条件局部采用。详见[05A设计与执行计划](M02-Q01-05A-词汇身份与词形映射作用域设计与执行计划.md)及[实际离线验证](../../../validation/implementation/m02/coverage-q01-05a-2026-12-03/README.md)。推荐保留组件并显式限制义项范围，以现有JSON元数据承载；查询、回执、收藏兼容及新旧版本必须协同实现。
+
+本轮已分类31806移除映射、3375别名、643新增FAIL和153移除组件；25327映射仅为结构恢复潜力，原文初审验证其中20个映射子集，不等于全量语义通过。Node/独立Java范围探针各64项、投影20项及原Node195项通过。无正式源码/包/数据库/收藏修改，无PARTIAL_ENTRY。高频2000键和三本EPUB完成协议/材料盘点，覆盖未运行；05B仍待条件评估，正式契约实施与数据集采用待审核。
+
+## 13. 05A-DEV1 Node诊断实现与真实语料执行（2026-12-03）
+
+05A主体设计已获审核，按用户授权执行DEV1，详见[DEV1实现与验收报告](../../../validation/implementation/m02/coverage-q01-05a-dev1-2026-12-03/README.md)。新模式全量生成65774条显式范围映射，历史25327结构潜力中24280条达到当前规则条件；312项Node测试、旧六模式与双次新实验确定性对照通过。三本成功EPUB及冻结2000键完成离线覆盖，第四本Procrastination未通过现有M03 XHTML管线并显式登记失败。
+
+当前交付仍为诊断候选：25个新增隔离源含过度隔离可信内容，稀有关系类型独立holdout和比较级/缩约范围尚有缺口，建议继续DEV1，尚不进入DEV2。未生成正式包、连接数据库、运行迁移或改变收藏；DEV2—DEV6及05B均未执行。此段为新增执行关联，不改变前述05A/E03历史结论。

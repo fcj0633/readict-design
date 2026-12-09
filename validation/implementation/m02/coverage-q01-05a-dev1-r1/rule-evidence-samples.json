@@ -1,0 +1,1476 @@
+{
+  "INDEPENDENT_NON_RELATION_CONTROL": {
+    "occurrences": 112613,
+    "sample": [
+      {
+        "headword": "three-D",
+        "sourceOrdinal": 4,
+        "sourceRecordHash": "e0f0897705cf0032cd1262e7e6798a3d4b67f166d319dfe4e18f8e186b36e756",
+        "entryKey": "s4:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 503,
+          "endOffset": 1475,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "6224907ca2b3c35e54e233d277cafa35a45ef62b235e1c9d66e871d49c1aa01a",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "5BX",
+        "sourceOrdinal": 8,
+        "sourceRecordHash": "524cc2502e92bfb169e6ba1b2f98eef28232fd23278f444eb4a712dd77b1d70a",
+        "entryKey": "s8:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 447,
+          "endOffset": 1482,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "4369f38ed03cebe38c4ef74d6900a179d5d0caf26e6acb6f7004f32ce04635cd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "A",
+        "sourceOrdinal": 9,
+        "sourceRecordHash": "fb59ad6460c5e461582e04e3d689607e73f0c355e7ef1f400c147c6557aed9c5",
+        "entryKey": "s9:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 903,
+          "endOffset": 1835,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-VAR",
+        "role": "INDEPENDENT",
+        "bodyHash": "3e8aaabfb953b19cc2abef0ac5a3234d0bf096dc25efb3e70380709f6ce80c08",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "A2",
+        "sourceOrdinal": 16,
+        "sourceRecordHash": "20f9c8dafa7d121fbd9ab7b35a1d81cb950c5bd1cf55469b38f7bfade1c761c9",
+        "entryKey": "s16:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 446,
+          "endOffset": 891,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "9f1d3363f9082d76dc699b345bde5de38b316a6f3332bae9bb8b932e8c080ca1",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "A3",
+        "sourceOrdinal": 18,
+        "sourceRecordHash": "873e97b52a168cb8eaa1526ff5ccff3e1bb485ac9276e06fcbb3fcaca7ed6b52",
+        "entryKey": "s18:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 481,
+          "endOffset": 1471,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "0f3d495c4ecab6b42999c030ced7a33884e0ef340037740f4b747a7d7e2048ab",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "A4",
+        "sourceOrdinal": 19,
+        "sourceRecordHash": "1a5b790e764b04a3a2fc3708c5e4a743bf3c893a2baa05c42a21ca20bb63bdc1",
+        "entryKey": "s19:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 481,
+          "endOffset": 1471,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "38c37fa2b5c261e29002684182623b9cff309e7267d744dc953edc7b14da2532",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "A5",
+        "sourceOrdinal": 20,
+        "sourceRecordHash": "acb5bc570096814828d56a272d1ea4c6fb7797ca6ca49e35a742c4514a76e0b7",
+        "entryKey": "s20:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 481,
+          "endOffset": 1489,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "6a2724def5cb64046e3da2009c1d77978e9f2eb9b5adc3065a61e5d461aaac23",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "aalii",
+        "sourceOrdinal": 24,
+        "sourceRecordHash": "4da18e6dbdf49d6027cdb076e6b25435afb608accb2a57d3e5336b65ff0255ea",
+        "entryKey": "s24:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1596,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "0a043880fde8854efc4e843e107e29be02191ffa01f8e78b79fa6a0ca7e248d6",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "aardvark",
+        "sourceOrdinal": 27,
+        "sourceRecordHash": "251e4c5f0d47192f0df965415d4fa8ef3ecb5d23366ce7eb508138e5dc0f2bb8",
+        "entryKey": "s27:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 508,
+          "endOffset": 1690,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "1fc77ea829c599c13b7601f6365b067ad79dd214fdd459d62adb1ac39ac295fc",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "aardwolf",
+        "sourceOrdinal": 28,
+        "sourceRecordHash": "1d49aba7d1aa33a582d7c02ba07f1d4fc10452c5397d5a4e1aea9c8d75bcd7fb",
+        "entryKey": "s28:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 508,
+          "endOffset": 1651,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "1023f68340db7083b1ff7e2e9c80f98f97a757ed97efc27b64bd1d89b0c299b7",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_LOCALIZED_INFLECTION_ASSERTION": {
+    "occurrences": 191,
+    "sample": [
+      {
+        "headword": "am",
+        "sourceOrdinal": 3138,
+        "sourceRecordHash": "a1a5a45a47e065099d6dc1ca27be39076e8060740494dc1406e1df45ac84e7bf",
+        "entryKey": "s3138:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 570,
+          "endOffset": 1657,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "2a6d8f408c176d18e77531f443d6a757e2adb72d64d757990b75355018b3f5b6",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "are",
+        "sourceOrdinal": 5441,
+        "sourceRecordHash": "f6ba0c35b836ef0efe5ed8c2b8da40af9660bb7be00e56832a3bf73b75dcfdd1",
+        "entryKey": "s5441:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 570,
+          "endOffset": 1578,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "4ae0fa27ccd4a827e52d136081d74fb85c7176084dbce974923b778e14ad9abc",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "ate",
+        "sourceOrdinal": 6389,
+        "sourceRecordHash": "8e6ab15bfce799f1a56d9bfd52322d625ebf845f4d0456041a244fe82aca0d28",
+        "entryKey": "s6389:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 496,
+          "endOffset": 1353,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "3556d4ba9d8720691caf99e58a9c0e212bbe6fa94baab01cba72a44daf5b7de0",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "beaten",
+        "sourceOrdinal": 9129,
+        "sourceRecordHash": "682c4d468676748c0d982221643b1a3063eec68c81c7fc782a359a68e821e2a0",
+        "entryKey": "s9129:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 586,
+          "endOffset": 1453,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "ffabea1acb8bf49d47f7b3d89cc84fe3ac81e9ba367cde999653719068ee4886",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "became",
+        "sourceOrdinal": 9190,
+        "sourceRecordHash": "cc7365456c60d320fb9e939fc53dc6fc5859d30054fd7f0d95237d1f9d859290",
+        "entryKey": "s9190:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1367,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "c39959cf0687629df8ac63bfed018a4f9c8190d5d48a0e9b318242d4e9b15af8",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "been",
+        "sourceOrdinal": 9328,
+        "sourceRecordHash": "3a99927a21498aff990677a1c87d162bd7c12082d7991e2bf5787883f922c84c",
+        "entryKey": "s9328:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 534,
+          "endOffset": 1397,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "d15037bdb179e0db1cfe13a3ed1e85a5227fede342ca3ed3b77d9d9863b24eed",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "began",
+        "sourceOrdinal": 9395,
+        "sourceRecordHash": "766cdc01408d55ee8ff1c6a87c60a99c3760b849a1643d602314e576e48c616d",
+        "entryKey": "s9395:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1363,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "6b31a71555c0cd58118e25ebe0ad4c6046d91a1a3ae580f5b6224cf78925f39d",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "begun",
+        "sourceOrdinal": 9446,
+        "sourceRecordHash": "f5656b3dce157572f953165b896855ecc347ade5e1e6efbcd3f7bdcf42e99229",
+        "entryKey": "s9446:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1369,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "241307cde0a7b2675c91f7555da044f9157a42ceffa0f6d80f19b7d13c14e6c6",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "bitten",
+        "sourceOrdinal": 10831,
+        "sourceRecordHash": "2cc3b52f0189bd5a2a582cf6c020f14aba8a92fb2f657982a758a608d299a02b",
+        "entryKey": "s10831:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 503,
+          "endOffset": 1370,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "0e73917dc1e207ce2e186ba89d675ccf59091469be8c84cc622506c8a5686400",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "blew",
+        "sourceOrdinal": 11280,
+        "sourceRecordHash": "7d6744f376e48bffa6374441eb171432201a08ff2d256f2b6ef2b76f3399fbfa",
+        "entryKey": "s11280:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 499,
+          "endOffset": 1369,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "47365254341177a1ca5cfc095aac156a890845fd0f81afa53829bcb14f8ca9e4",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_LOCALIZED_RELATION_BOUNDARY": {
+    "occurrences": 145,
+    "sample": [
+      {
+        "headword": "am",
+        "sourceOrdinal": 3138,
+        "sourceRecordHash": "a1a5a45a47e065099d6dc1ca27be39076e8060740494dc1406e1df45ac84e7bf",
+        "entryKey": "s3138:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 570,
+          "endOffset": 1657,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "2a6d8f408c176d18e77531f443d6a757e2adb72d64d757990b75355018b3f5b6",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "ate",
+        "sourceOrdinal": 6389,
+        "sourceRecordHash": "8e6ab15bfce799f1a56d9bfd52322d625ebf845f4d0456041a244fe82aca0d28",
+        "entryKey": "s6389:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 496,
+          "endOffset": 1353,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "3556d4ba9d8720691caf99e58a9c0e212bbe6fa94baab01cba72a44daf5b7de0",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "beaten",
+        "sourceOrdinal": 9129,
+        "sourceRecordHash": "682c4d468676748c0d982221643b1a3063eec68c81c7fc782a359a68e821e2a0",
+        "entryKey": "s9129:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 586,
+          "endOffset": 1453,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "ffabea1acb8bf49d47f7b3d89cc84fe3ac81e9ba367cde999653719068ee4886",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "became",
+        "sourceOrdinal": 9190,
+        "sourceRecordHash": "cc7365456c60d320fb9e939fc53dc6fc5859d30054fd7f0d95237d1f9d859290",
+        "entryKey": "s9190:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1367,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "c39959cf0687629df8ac63bfed018a4f9c8190d5d48a0e9b318242d4e9b15af8",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "been",
+        "sourceOrdinal": 9328,
+        "sourceRecordHash": "3a99927a21498aff990677a1c87d162bd7c12082d7991e2bf5787883f922c84c",
+        "entryKey": "s9328:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 534,
+          "endOffset": 1397,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "d15037bdb179e0db1cfe13a3ed1e85a5227fede342ca3ed3b77d9d9863b24eed",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "began",
+        "sourceOrdinal": 9395,
+        "sourceRecordHash": "766cdc01408d55ee8ff1c6a87c60a99c3760b849a1643d602314e576e48c616d",
+        "entryKey": "s9395:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1363,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "6b31a71555c0cd58118e25ebe0ad4c6046d91a1a3ae580f5b6224cf78925f39d",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "begun",
+        "sourceOrdinal": 9446,
+        "sourceRecordHash": "f5656b3dce157572f953165b896855ecc347ade5e1e6efbcd3f7bdcf42e99229",
+        "entryKey": "s9446:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1369,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "241307cde0a7b2675c91f7555da044f9157a42ceffa0f6d80f19b7d13c14e6c6",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "bitten",
+        "sourceOrdinal": 10831,
+        "sourceRecordHash": "2cc3b52f0189bd5a2a582cf6c020f14aba8a92fb2f657982a758a608d299a02b",
+        "entryKey": "s10831:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 503,
+          "endOffset": 1370,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "0e73917dc1e207ce2e186ba89d675ccf59091469be8c84cc622506c8a5686400",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "brought",
+        "sourceOrdinal": 13802,
+        "sourceRecordHash": "66d71a4dc3097997b67b7cbbb8f7ce4510acb0a1974e19c415b23f7d51fdbdcd",
+        "entryKey": "s13802:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 503,
+          "endOffset": 1391,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "cc49af26f9ff512494b2da6494b6749e35126dbba54e64aa424aae43227c079d",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "burnt",
+        "sourceOrdinal": 14571,
+        "sourceRecordHash": "1302915e77fcf11aff9952411d4c95bd2213bd96f1eba86914e697264670550c",
+        "entryKey": "s14571:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1384,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "bf835e1dba686897263b311d567ab1d4cf8698399e4009c006c18381d7f5de9a",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_TYPED_LEXICAL_EXPANSION": {
+    "occurrences": 23,
+    "sample": [
+      {
+        "headword": "AMM",
+        "sourceOrdinal": 3392,
+        "sourceRecordHash": "69628feff9a277f81dd0d3fb01c51e52e4940b4e369ad1e1719a2fd4d760c47d",
+        "entryKey": "s3392:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 447,
+          "endOffset": 1415,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "98e13fdcff2c6e05fcc7939e31bb5faf2db8c1709eb59f6bcda56ccf6233a851",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "blinking",
+        "sourceOrdinal": 11342,
+        "sourceRecordHash": "b8377714e8d84002e82db2a3d4d6c54e2f3970198242f2f8563121fbc9b15c4d",
+        "entryKey": "s11342:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 507,
+          "endOffset": 966,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "d0b85da1dc3a623e9b217e2df8134b636380a9182dfba11c93a2af0c273babac",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "Bq",
+        "sourceOrdinal": 12908,
+        "sourceRecordHash": "f73bc80aa79d5bcd174bd6b55c5008e515142a00868151ffe4eac3ea22009ca1",
+        "entryKey": "s12908:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 446,
+          "endOffset": 1408,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "11892c97f60c77e2d1886b1b440342a338a74c4856826f04bc98069340ff63bd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "Bé",
+        "sourceOrdinal": 14971,
+        "sourceRecordHash": "4670606ba34d9a921f9ae6a1c574d32b4b0c16165531139dcbabdc2c19d5d685",
+        "entryKey": "s14971:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 446,
+          "endOffset": 1397,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "b286b08a1e5bcd90a994acb92450ca3a5e1c2bf6a33abef8501802d3ddf1f349",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "chuffing",
+        "sourceOrdinal": 19436,
+        "sourceRecordHash": "3fc5f03d66553194b213ca3d3a2152d4a9060af631cef2bec298c49b48e1b553",
+        "entryKey": "s19436:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 506,
+          "endOffset": 831,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "6ffe3b814ac61a21909fa052167248890a99a004209b0ab7f9d3c0998e3ac684",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "dal",
+        "sourceOrdinal": 27013,
+        "sourceRecordHash": "4268c9f29cdf4e9cf112cc1cd5b99597086690810c09dbd9c8a1ee3ba406ba43",
+        "entryKey": "s27013:r1:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 2120,
+          "endOffset": 3068,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "4515b7d2d78efb7f6060dd35f615af405ab5cc3b76a0e9b5918f676075799a5b",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "dam",
+        "sourceOrdinal": 27042,
+        "sourceRecordHash": "8b258f8db2bdcae791eed8992f5f37527eefcd20167449de2066231c32e47fad",
+        "entryKey": "s27042:r1:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 5900,
+          "endOffset": 6848,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "328b6e897436e50dd750ae9eaf6836b98a508e60aad93bcf34fd3b98c07db145",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "dl",
+        "sourceOrdinal": 31621,
+        "sourceRecordHash": "be1d0ae9ae8d4dba8f9be89893df0623ce2b95f730732ddc9610da7b6329d52a",
+        "entryKey": "s31621:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 446,
+          "endOffset": 1394,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "94e0d75ec32c749d8cb1d1314ca56cdc4edd176719b49eccb112f5f77162a58f",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "fecking",
+        "sourceOrdinal": 39247,
+        "sourceRecordHash": "2c3fcd86c3f04027ba241bcbddc0a38d3eaec6dc48d459eab86e16aee1ca5f46",
+        "entryKey": "s39247:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 559,
+          "endOffset": 1029,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "13de128ad8dfafed86c7aff8947c74a50aa88b1426ecdd11dc0b817f76a8872b",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "flipping",
+        "sourceOrdinal": 41010,
+        "sourceRecordHash": "fee20b9c909e6a8d34cf5df8a3642a3a310164e60fdff94e4d643371ae563e64",
+        "entryKey": "s41010:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 506,
+          "endOffset": 825,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "4170d3488381fbf4f427b1e32e9ffbe948fc9a18be0894e0cbe5fe55f50e325d",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_COMPLETE_CONTRACTION_ASSERTION": {
+    "occurrences": 70,
+    "sample": [
+      {
+        "headword": "aren't",
+        "sourceOrdinal": 5457,
+        "sourceRecordHash": "88893836f7d621922f3a8daa0b33e054701eedf8c605603434b2e609a3d126e8",
+        "entryKey": "s5457:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 592,
+          "endOffset": 1475,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "78d32c0841a75e4ffdb4f495e4d8bd4a8720fef8b31a1b126ccba15ea35c2e55",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "can't",
+        "sourceOrdinal": 15847,
+        "sourceRecordHash": "698a5b2172c21d10c8d23bcd35a8ce00a972ff4a91c420cf8b5629bf55c9b03c",
+        "entryKey": "s15847:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1381,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "8a4eb649cbea36b1078ac26734748571b7bc1aab6d43def60b3b49b8fe041e0b",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "couldn't",
+        "sourceOrdinal": 24492,
+        "sourceRecordHash": "f51e102603631fafe0f225892b40ed4d45b600193297287ba9e792afc5d47fac",
+        "entryKey": "s24492:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 506,
+          "endOffset": 1395,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "9b8bb743be3a6722e6d02d6cc9ecea853cf184ba4950cc09aeed40099bbac554",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "could've",
+        "sourceOrdinal": 24494,
+        "sourceRecordHash": "7dfea5e3d2653027873aa17f03c94824a561593f4b8a66896a783ebbb1026b87",
+        "entryKey": "s24494:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1429,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "afce0a20c9ca2677737ddef7951db560e2b4cbd917e7ede597189adbe5c8ffe4",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "didn't",
+        "sourceOrdinal": 29972,
+        "sourceRecordHash": "a450b498ce1fdfdafab06894d4489079ecd7e1bd04ab5c79f8972d6f8dda1fdf",
+        "entryKey": "s29972:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 551,
+          "endOffset": 1434,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "4228d2588a28e5fde8d3fa2a169306e7d33162934ced1ac7d3c5d4ce7b1dc420",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "doesn't",
+        "sourceOrdinal": 31761,
+        "sourceRecordHash": "bd03838c50add68986e4e4e37193b0297caf49d3a6736c0afa889cd83bc618be",
+        "entryKey": "s31761:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 552,
+          "endOffset": 1438,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "e022159111a97a19901321a44f87cd89473ba08f9191ad65c1d418261e0ba510",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "don't",
+        "sourceOrdinal": 32032,
+        "sourceRecordHash": "5183bcd1e2b401adb033db463a82f58628b7e7343f9ba16e3e79df43a21dae7d",
+        "entryKey": "s32032:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1381,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "125c3e6728b290b9814dd90b9953c41678fffbf3906e04e549f46cdd8a8dcbb5",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "hadn't",
+        "sourceOrdinal": 47987,
+        "sourceRecordHash": "928f3e97fd0f1e1d4a46481f513b45116af868c1170b278e85daf99191ed1890",
+        "entryKey": "s47987:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1387,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "049c3ab963a8f0d7cd3bd0562f07fff56533f8ebe1765a9329c475d8382a9dea",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "hasn't",
+        "sourceOrdinal": 49030,
+        "sourceRecordHash": "2b898a5a5482ffb56f92487ed414be2d2bde7ad5b302745f8d589da01ef5e414",
+        "entryKey": "s49030:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1387,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "0a9ab4d949c074dd00a054a39723b5c26c394acc76f891f5cb4181893ad95a46",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "haven't",
+        "sourceOrdinal": 49142,
+        "sourceRecordHash": "02c40d075df2318e2232fce1f05adb46a6e45b54f42308b331597ce9a0a92c8c",
+        "entryKey": "s49142:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 505,
+          "endOffset": 1391,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "RELATION_ONLY",
+        "bodyHash": "207d6b029e244e41898219eb09a16f7ba12e5dd316539023f0aee84010c6522d",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_NAVIGATION_ONLY": {
+    "occurrences": 56,
+    "sample": [
+      {
+        "headword": "babe",
+        "sourceOrdinal": 7355,
+        "sourceRecordHash": "af08ef6852eb871ac4c584f3b97a58b4bab2b9d909fbe82da1589dd8a1973e33",
+        "entryKey": "s7355:r0:c0",
+        "senseKey": "p2",
+        "sourceRange": {
+          "startOffset": 2242,
+          "endOffset": 2738,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "d9857a2b446c5ca99560f9e7b92150928c5c312540b4c3e2da499e96a1d1750b",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "bedchamber",
+        "sourceOrdinal": 9220,
+        "sourceRecordHash": "75ca7b0ba028b0b01daf124fdf484f22e7a8b8edac93039da6714fa2bca695fd",
+        "entryKey": "s9220:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 936,
+          "endOffset": 1425,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "448cb10804fe0b253755e336c65217f82fbd1ecb6fb31901ec61c6f8484efe6c",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "bellhop",
+        "sourceOrdinal": 9571,
+        "sourceRecordHash": "fd73a49c5310516e1a2280a333dba32b536bbf343285c4f2fe5bbb88028a5697",
+        "entryKey": "s9571:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 866,
+          "endOffset": 1259,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "7e16909ed4c30eaa69499beaf6d528cdef43cb1bf05d571d4b049c46ebff36f4",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "chastisement",
+        "sourceOrdinal": 18308,
+        "sourceRecordHash": "85483e4d86662fc2c65999f97053d41306229ca092fcbf8d19dc83f10c5964d3",
+        "entryKey": "s18308:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 515,
+          "endOffset": 1001,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-UNCOUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "dae6595c807b2cb0613e52fd340fb1c05e43aa1ebe50f7e09ca7a67b22fa211a",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "checkerboard",
+        "sourceOrdinal": 18396,
+        "sourceRecordHash": "fa8274c656614b83d6d3bbbf37f8fd3291917b36e6ec9128c2c0fcc803770525",
+        "entryKey": "s18396:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 974,
+          "endOffset": 1322,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "4810eb56d7e904dee76285b11183042305ba3afa3e92869a6eba59585c363ced",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "chlorofluorocarbon",
+        "sourceOrdinal": 19033,
+        "sourceRecordHash": "e9a02ee1389d27463755ba08089b85191b3969b96c08df6acf4c8aa24a013950",
+        "entryKey": "s19033:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 902,
+          "endOffset": 1831,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "a15c94a02f27c91a2951e632eb468c0435a378448276e7b1e44a0a3c87192c6e",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "churchman",
+        "sourceOrdinal": 19482,
+        "sourceRecordHash": "8a4977e5becf6941a8f35c0e51ba17d991f3f6bbf1f75ba71b87d7cfdeaeb37a",
+        "entryKey": "s19482:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 918,
+          "endOffset": 1429,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "e54fe8c3e6d1764f5b7cda6dd020fc56d98ea036dd25cac5f6f5b601314256de",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "cobble",
+        "sourceOrdinal": 20813,
+        "sourceRecordHash": "fb75a3bafa6c7f4335e16afb2c435a31e063864f57c9fc5101671b205cec54d2",
+        "entryKey": "s20813:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 1394,
+          "endOffset": 1659,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "ba18d566b68967c98628708f2146ba9a8687d8735cb6179eb921dfd321ad8d33",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "coon",
+        "sourceOrdinal": 23694,
+        "sourceRecordHash": "6508cbf9c6d0a945fc32bbc1cb6fad1f6cee4343c52d09cd62a5a07c13f3402a",
+        "entryKey": "s23694:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 891,
+          "endOffset": 1234,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N-COUNT",
+        "role": "RELATION_ONLY",
+        "bodyHash": "573253db009b97804ced213d73bea6fbee3da7d1d15259eb0da4698a9f27bd25",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "dampener",
+        "sourceOrdinal": 27087,
+        "sourceRecordHash": "c95ad7fefddd9012e008eede60418852c409e3f47f11993a10c28204a31f26e2",
+        "entryKey": "s27087:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 506,
+          "endOffset": 1536,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "PHRASE",
+        "role": "RELATION_ONLY",
+        "bodyHash": "0bc72b015d2a4e7817b48ad66857aa919f6d24d4a15b7e9f9725c59db2d321ba",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_EXPLICIT_NUMERIC_IDENTITY": {
+    "occurrences": 27,
+    "sample": [
+      {
+        "headword": "eight",
+        "sourceOrdinal": 34437,
+        "sourceRecordHash": "c9fc2e8651915de8c1d92335bd662e5fd4118f923456570051c7ce6c2cb7a95b",
+        "entryKey": "s34437:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 945,
+          "endOffset": 1838,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "312146a7d532aeceb134376a4cace674b6055a9eed8c990191faf24f655cf4d4",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "eighteen",
+        "sourceOrdinal": 34439,
+        "sourceRecordHash": "06f75fce7491aebd86c21c2666678f24e23600cfb4dc3a6bdde73fbb31fd73eb",
+        "entryKey": "s34439:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 595,
+          "endOffset": 1493,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "9206267bc3578d215260594c34fc3477797c8d4265ac131b93d0cfd66b4282b7",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "eleven",
+        "sourceOrdinal": 34835,
+        "sourceRecordHash": "fbae88e2e1450ccc66dfe7948df18549c7912e56088f163b49281a567802e950",
+        "entryKey": "s34835:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 951,
+          "endOffset": 1847,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "17c0e8589658260d89a369c006f17e48469d4483b394e6c1d2e6f5b9d60559a2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "fifteen",
+        "sourceOrdinal": 39851,
+        "sourceRecordHash": "0af18d3f452fa8526eefe778693ff9318f5711bcdb89e3cb1c3bd4ab7e31e1df",
+        "entryKey": "s39851:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 955,
+          "endOffset": 1852,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "e2c64435aad6c2affa2913074589dfea773217e95c7c177d52fab96a372788f2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "five",
+        "sourceOrdinal": 40505,
+        "sourceRecordHash": "244d16ef511158c37e967caaeedeafa5589f3ce16c4a869e34984f380751a975",
+        "entryKey": "s40505:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 944,
+          "endOffset": 1836,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "82889ede82b8bed10a89f3070a0271241274b635b2014d5d0f0731883e236a3f",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "four",
+        "sourceOrdinal": 42300,
+        "sourceRecordHash": "5f1a45b67a0dc42f3aaa3c217de7769f0f91cbdee80b643daa8ebb2a77f67949",
+        "entryKey": "s42300:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 978,
+          "endOffset": 1870,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "a9dcf07644f29a612e7152927f4ec869cebb3d498748e0a76d2d1ea2db0abfdd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "fourteen",
+        "sourceOrdinal": 42340,
+        "sourceRecordHash": "e2d6b482137bf7f7295c931724d314a7cf5c35cfc26bc21be70715b443eeef97",
+        "entryKey": "s42340:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 957,
+          "endOffset": 1855,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "af8bbcfa88a3f0c5e0200fb469990f7702ace72dcfc2e15501be3fe5775650e2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "nine",
+        "sourceOrdinal": 71905,
+        "sourceRecordHash": "bab20cc1b09c0b027346dc407739edd42864fb5fa8301213031cd5a5565b7b06",
+        "entryKey": "s71905:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 944,
+          "endOffset": 1836,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "8842bc2d447e0eb21638f514ab3727d711638101c0542de5a56f2e7f211e841e",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "nineteen",
+        "sourceOrdinal": 71910,
+        "sourceRecordHash": "308b6a96984399f8922ac1990e788c3a9cbc8a27310359c4160fdcc2d6209304",
+        "entryKey": "s71910:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 958,
+          "endOffset": 1856,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "4ca72699ab3d33797c1bf52569f9fc6900397a8dcf9360248250452c3bfd42bd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "ninety",
+        "sourceOrdinal": 71915,
+        "sourceRecordHash": "b685563bcd04fad2bee9e16f21d3a2c66354b0f6afbc6d7e86a980c31ba541a1",
+        "entryKey": "s71915:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 987,
+          "endOffset": 1883,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "b59726db87efacff3d1ff08605c2b89bab28022364f544ef86a9a297017cd34f",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_TYPED_NUMERIC_DEFINITION": {
+    "occurrences": 27,
+    "sample": [
+      {
+        "headword": "eight",
+        "sourceOrdinal": 34437,
+        "sourceRecordHash": "c9fc2e8651915de8c1d92335bd662e5fd4118f923456570051c7ce6c2cb7a95b",
+        "entryKey": "s34437:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 945,
+          "endOffset": 1838,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "312146a7d532aeceb134376a4cace674b6055a9eed8c990191faf24f655cf4d4",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "eighteen",
+        "sourceOrdinal": 34439,
+        "sourceRecordHash": "06f75fce7491aebd86c21c2666678f24e23600cfb4dc3a6bdde73fbb31fd73eb",
+        "entryKey": "s34439:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 595,
+          "endOffset": 1493,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "9206267bc3578d215260594c34fc3477797c8d4265ac131b93d0cfd66b4282b7",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "eleven",
+        "sourceOrdinal": 34835,
+        "sourceRecordHash": "fbae88e2e1450ccc66dfe7948df18549c7912e56088f163b49281a567802e950",
+        "entryKey": "s34835:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 951,
+          "endOffset": 1847,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "17c0e8589658260d89a369c006f17e48469d4483b394e6c1d2e6f5b9d60559a2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "fifteen",
+        "sourceOrdinal": 39851,
+        "sourceRecordHash": "0af18d3f452fa8526eefe778693ff9318f5711bcdb89e3cb1c3bd4ab7e31e1df",
+        "entryKey": "s39851:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 955,
+          "endOffset": 1852,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "e2c64435aad6c2affa2913074589dfea773217e95c7c177d52fab96a372788f2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "five",
+        "sourceOrdinal": 40505,
+        "sourceRecordHash": "244d16ef511158c37e967caaeedeafa5589f3ce16c4a869e34984f380751a975",
+        "entryKey": "s40505:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 944,
+          "endOffset": 1836,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "82889ede82b8bed10a89f3070a0271241274b635b2014d5d0f0731883e236a3f",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "four",
+        "sourceOrdinal": 42300,
+        "sourceRecordHash": "5f1a45b67a0dc42f3aaa3c217de7769f0f91cbdee80b643daa8ebb2a77f67949",
+        "entryKey": "s42300:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 978,
+          "endOffset": 1870,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "a9dcf07644f29a612e7152927f4ec869cebb3d498748e0a76d2d1ea2db0abfdd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "fourteen",
+        "sourceOrdinal": 42340,
+        "sourceRecordHash": "e2d6b482137bf7f7295c931724d314a7cf5c35cfc26bc21be70715b443eeef97",
+        "entryKey": "s42340:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 957,
+          "endOffset": 1855,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "af8bbcfa88a3f0c5e0200fb469990f7702ace72dcfc2e15501be3fe5775650e2",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "nine",
+        "sourceOrdinal": 71905,
+        "sourceRecordHash": "bab20cc1b09c0b027346dc407739edd42864fb5fa8301213031cd5a5565b7b06",
+        "entryKey": "s71905:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 944,
+          "endOffset": 1836,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "8842bc2d447e0eb21638f514ab3727d711638101c0542de5a56f2e7f211e841e",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "nineteen",
+        "sourceOrdinal": 71910,
+        "sourceRecordHash": "308b6a96984399f8922ac1990e788c3a9cbc8a27310359c4160fdcc2d6209304",
+        "entryKey": "s71910:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 958,
+          "endOffset": 1856,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "4ca72699ab3d33797c1bf52569f9fc6900397a8dcf9360248250452c3bfd42bd",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "ninety",
+        "sourceOrdinal": 71915,
+        "sourceRecordHash": "b685563bcd04fad2bee9e16f21d3a2c66354b0f6afbc6d7e86a980c31ba541a1",
+        "entryKey": "s71915:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 987,
+          "endOffset": 1883,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NUM",
+        "role": "INDEPENDENT",
+        "bodyHash": "b59726db87efacff3d1ff08605c2b89bab28022364f544ef86a9a297017cd34f",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_COMPLETE_SENTENCE_LOCALIZED_SUFFIX": {
+    "occurrences": 9,
+    "sample": [
+      {
+        "headword": "ever",
+        "sourceOrdinal": 37281,
+        "sourceRecordHash": "2ba6c928839a3e2543953e1a9c44c57c2bb715f6007116a992da55acfbb2552b",
+        "entryKey": "s37281:r0:c0",
+        "senseKey": "p4",
+        "sourceRange": {
+          "startOffset": 5685,
+          "endOffset": 6258,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "ADV",
+        "role": "INDEPENDENT",
+        "bodyHash": "538d663a4341b128edf728d929d9e83abc1a9ccd0da497217f0dbac695225869",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "he",
+        "sourceOrdinal": 49244,
+        "sourceRecordHash": "2b9ee3568bfa89018650d7dbebcee1936e79bd921fbcdb13192dff093ce557c1",
+        "entryKey": "s49244:r0:c0",
+        "senseKey": "p1",
+        "sourceRange": {
+          "startOffset": 1871,
+          "endOffset": 3025,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "PRON-SING",
+        "role": "INDEPENDENT",
+        "bodyHash": "2dd93aee4d120fe824e212c081e8a15903a6e5913f88c97493b55753c4fbc96b",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "not",
+        "sourceOrdinal": 72646,
+        "sourceRecordHash": "0688a58fdeaae1ddcfa203b57e7508d5782aa07ec3b86b8ea054d32aaff847a6",
+        "entryKey": "s72646:r0:c0",
+        "senseKey": "p6",
+        "sourceRange": {
+          "startOffset": 8915,
+          "endOffset": 10037,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "NEG",
+        "role": "INDEPENDENT",
+        "bodyHash": "9205baa03178a3700807409b0de02125d977740776dc2a2ec4bcdc21a3665ed0",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "shall",
+        "sourceOrdinal": 96587,
+        "sourceRecordHash": "6d70635553cee45227606211ec684a932b50606d2e004dff85d28916abfb3f56",
+        "entryKey": "s96587:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 627,
+          "endOffset": 1722,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "MODAL",
+        "role": "INDEPENDENT",
+        "bodyHash": "d58a1c5cabe640311c69a4432272161dd1dbe647c9ce68bfc7b5a1d52962df85",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "TGIF",
+        "sourceOrdinal": 108570,
+        "sourceRecordHash": "1c92bb4718657061b823894118d14b7e963ef94a5df650f70c9b5a3fd87dcab6",
+        "entryKey": "s108570:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 509,
+          "endOffset": 1497,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": null,
+        "role": "INDEPENDENT",
+        "bodyHash": "6b464de9a3c0f014a1539e8916bfa43997737579b4d943c49433454417b90b70",
+        "gradeEvidence": []
+      },
+      {
+        "headword": "then",
+        "sourceOrdinal": 108687,
+        "sourceRecordHash": "cac730c9566068acc5dc07a789c4accb8bf3593c2acd31a2d40a29b129f58702",
+        "entryKey": "s108687:r0:c0",
+        "senseKey": "p8",
+        "sourceRange": {
+          "startOffset": 8554,
+          "endOffset": 9239,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "ADV",
+        "role": "INDEPENDENT",
+        "bodyHash": "95e7bfc576bb0b9b6ee537fa1e4c8380fe5eb81e081f345bede950b079a320d0",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_INFLECTION_GRAMMAR_USAGE": {
+    "occurrences": 1,
+    "sample": [
+      {
+        "headword": "had",
+        "sourceOrdinal": 47977,
+        "sourceRecordHash": "57927d2ad20e1fd1ca0cc0fbff3aa3a78387120a95081a7fad115929fa520669",
+        "entryKey": "s47977:r0:c0",
+        "senseKey": "p1",
+        "sourceRange": {
+          "startOffset": 1533,
+          "endOffset": 2637,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "AUX",
+        "role": "RELATION_ONLY",
+        "bodyHash": "2d00305982f692fce85cb6e934bcb2144f74995c46316b5ae4f5454066300415",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  },
+  "R1_DEFINITION_WITH_GRAMMAR_EXAMPLE": {
+    "occurrences": 1,
+    "sample": [
+      {
+        "headword": "suppletion",
+        "sourceOrdinal": 105617,
+        "sourceRecordHash": "771e81c37f8df70a8e646fd65213f771732ce550a13a2be35b18f4a9e6365d89",
+        "entryKey": "s105617:r0:c0",
+        "senseKey": "p0",
+        "sourceRange": {
+          "startOffset": 511,
+          "endOffset": 1609,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "rawPos": "N",
+        "role": "INDEPENDENT",
+        "bodyHash": "5d1f04c1b4c75e70a82e11d1f92551be3a02a9f8beaa39dda77924a751fe3f06",
+        "gradeEvidence": []
+      }
+    ],
+    "review": "AGENT_PRELIMINARY_STRUCTURE_REVIEW_NOT_FULL_LEXICON_APPROVAL"
+  }
+}

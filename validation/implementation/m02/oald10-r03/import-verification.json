@@ -1,0 +1,1 @@
+{"status":"NOT_RUN","phase":"R03-01","reason":"Production Java integration and isolated test import belong to R03-02. No migration, connection, activation, favorites deletion or data cleanup was executed."}

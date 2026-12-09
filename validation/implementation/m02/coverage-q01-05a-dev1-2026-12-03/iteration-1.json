@@ -1,0 +1,323 @@
+{
+  "status": "SUPERSEDED_DIAGNOSTIC",
+  "summary": {
+    "diagnosticOnly": true,
+    "releaseEligible": false,
+    "counts": {
+      "schemaVersion": "readict-col-extraction-diagnostic-2",
+      "diagnosticOnly": true,
+      "rulesVersion": "col-extract-r5-identity-scope-1-dev1",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "counts": {
+        "sourceTotal": 121872,
+        "sourceSucceeded": 90602,
+        "sourceSkipped": 25293,
+        "sourceFailed": 5977,
+        "candidateEntryCount": 92826,
+        "candidateSenseCount": 151626,
+        "sourceAliased": 3376,
+        "referenceCount": 10850,
+        "derivationNoteCount": 1005
+      },
+      "errors": {
+        "HEADWORD_UNSUPPORTED": 2146,
+        "LEXICAL_ROLE_UNRESOLVED": 536,
+        "MEANING_BOUNDARY_UNKNOWN": 894,
+        "SOURCE_TEXT_DEFECT": 1790,
+        "REFERENCE_OUT_OF_SCOPE_PHRASE": 2297,
+        "REFERENCE_DISPLAY_CONFLICT": 46,
+        "REFERENCE_TARGET_QUARANTINED": 636,
+        "REFERENCE_CYCLE": 17,
+        "SUBENTRY_STRUCTURE_UNKNOWN": 59,
+        "SUBENTRY_OWNER_UNRESOLVED": 98,
+        "REFERENCE_STRUCTURE_UNKNOWN": 2,
+        "SENSE_MISSING": 45,
+        "REFERENCE_DANGLING": 4,
+        "REGION_STRUCTURE_UNKNOWN": 13
+      },
+      "skipReasons": {
+        "OUT_OF_SCOPE_PHRASE": 25293
+      },
+      "referenceStatuses": {
+        "TARGET_PRESENT": 10477,
+        "OUT_OF_SCOPE_PHRASE": 2297,
+        "TARGET_QUARANTINED": 636,
+        "CYCLE": 17,
+        "DANGLING": 4
+      },
+      "representativeReview": {
+        "required": 50,
+        "present": 50,
+        "missing": [],
+        "usableExactHeadwords": [
+          "an",
+          "bank",
+          "beautiful",
+          "book",
+          "can't",
+          "child",
+          "close",
+          "colour",
+          "fast",
+          "feet",
+          "foot",
+          "go",
+          "good",
+          "hard",
+          "lay",
+          "lead",
+          "leave",
+          "left",
+          "lie",
+          "light",
+          "lying",
+          "mother-in-law",
+          "mouse",
+          "open",
+          "present",
+          "quickly",
+          "ran",
+          "read",
+          "reading",
+          "record",
+          "run",
+          "running",
+          "saw",
+          "see",
+          "seen",
+          "set",
+          "spring",
+          "the",
+          "think",
+          "thought",
+          "well",
+          "wind"
+        ],
+        "coverageMeaning": "present includes index keys and quarantined subentries; usableExactHeadwords is separate; aliases need reference review",
+        "reviewed": 0
+      },
+      "approvedExclusions": [],
+      "releaseEligible": false,
+      "nextStage": "BLOCKED_PENDING_QUALITY_AND_SOURCE_REVIEW"
+    },
+    "mappings": {
+      "statistics": {
+        "aliasTotal": 3376,
+        "aliasResolved": 3374,
+        "aliasMapped": 346,
+        "aliasUnmapped": 3030,
+        "formCandidates": 72163,
+        "formAccepted": 65775,
+        "formPending": 6388,
+        "scopeKinds": {
+          "ENTRY_ALL": 43915,
+          "SENSE_SET": 21827
+        }
+      },
+      "inputFingerprints": {
+        "candidates.jsonl": {
+          "sizeBytes": 186762884,
+          "sha256": "885138fefebd89ed62189bf211be33dbe3315c12f633269b6844b59b9d47bdd6"
+        },
+        "dispositions.jsonl": {
+          "sizeBytes": 28533664,
+          "sha256": "af8efb7f2042f12613e3aed52f53daab6a4cbf3b40abff3de7e788ded3794fc4"
+        },
+        "references.jsonl": {
+          "sizeBytes": 12425863,
+          "sha256": "dd41ce6b4eab6caf82c13c67256179d347847f85f3b1ef8b1d306c05feff4709"
+        },
+        "resolution-index.jsonl": {
+          "sizeBytes": 44953014,
+          "sha256": "1ac64b478fdad619dd0ec2f5ea697da6ff95fa847ad965f89d28af722b560f17"
+        }
+      },
+      "schema": "readict-col-mapping-audit-1",
+      "diagnosticOnly": true,
+      "releaseEligible": false,
+      "rulesVersion": "col-extract-r5-identity-scope-1-dev1",
+      "source": {
+        "sizeBytes": 24594337,
+        "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+      },
+      "entries": 92826,
+      "generated": 72163,
+      "formCount": 65742,
+      "rejectedAttempts": 6388,
+      "identityWarnings": 0
+    },
+    "mappingChanges": {
+      "REMOVED": 1621,
+      "UNCHANGED_MEMBERS": 39681,
+      "ADDED": 24634,
+      "SHRUNK": 1427
+    },
+    "removed31806": [
+      {
+        "class": "COMPONENT_OR_POS_CORRECTION",
+        "disposition": "NOT_ADOPTED",
+        "count": 2334
+      },
+      {
+        "class": "EVIDENCE_SOURCE_BLOCKED",
+        "disposition": "NOT_ADOPTED",
+        "count": 29
+      },
+      {
+        "class": "IDENTITY_OR_PATH_UNPROVEN",
+        "disposition": "NOT_ADOPTED",
+        "count": 2428
+      },
+      {
+        "class": "NON_IDENTITY_RELATION",
+        "disposition": "NOT_ADOPTED",
+        "count": 738
+      },
+      {
+        "class": "SCOPE_STRUCTURAL_POTENTIAL",
+        "disposition": "NOT_ADOPTED",
+        "count": 1067
+      },
+      {
+        "class": "SCOPE_STRUCTURAL_POTENTIAL",
+        "disposition": "RESTORED_SCOPED",
+        "count": 24260
+      },
+      {
+        "class": "SCOPE_WITHOUT_TYPED_INDEPENDENT_SENSE",
+        "disposition": "NOT_ADOPTED",
+        "count": 488
+      },
+      {
+        "class": "TARGET_SOURCE_BLOCKED",
+        "disposition": "NOT_ADOPTED",
+        "count": 84
+      },
+      {
+        "class": "TARGET_SOURCE_BLOCKED",
+        "disposition": "RESTORED_SCOPED",
+        "count": 11
+      },
+      {
+        "class": "VARIANT_OR_CONTRACTION_CONTRACT",
+        "disposition": "NOT_ADOPTED",
+        "count": 367
+      }
+    ],
+    "alias3375": [
+      {
+        "class": "CONTRACTION",
+        "disposition": "PENDING",
+        "count": 5
+      },
+      {
+        "class": "IDENTITY_UNKNOWN",
+        "disposition": "FAIL",
+        "count": 5
+      },
+      {
+        "class": "IDENTITY_UNKNOWN",
+        "disposition": "MAPPED",
+        "count": 73
+      },
+      {
+        "class": "IDENTITY_UNKNOWN",
+        "disposition": "PENDING",
+        "count": 1938
+      },
+      {
+        "class": "SPELLING_VARIANT",
+        "disposition": "MAPPED",
+        "count": 272
+      },
+      {
+        "class": "SPELLING_VARIANT",
+        "disposition": "PENDING",
+        "count": 359
+      },
+      {
+        "class": "SYNONYM_NAVIGATION",
+        "disposition": "PENDING",
+        "count": 723
+      }
+    ],
+    "acceptedSenseRoles": {
+      "INDEPENDENT": 151320,
+      "RELATION_ONLY": 306
+    },
+    "appendedNavigationRefs": 259,
+    "historical643Outcomes": {
+      "FAIL": 576,
+      "ENTRY": 62,
+      "ALIAS": 5
+    },
+    "historical153ComponentsRestored": 65,
+    "newFailedSources": 512,
+    "newFailureReasons": {
+      "LEXICAL_ROLE_UNRESOLVED": 504,
+      "REFERENCE_TARGET_QUARANTINED": 10,
+      "REFERENCE_OUT_OF_SCOPE_PHRASE": 6,
+      "REFERENCE_DISPLAY_CONFLICT": 2
+    },
+    "newEntryCount": 72,
+    "removedEntryCount": 592
+  },
+  "coverage": [
+    {
+      "name": "r4",
+      "overall": {
+        "uniqueTotal": 22125,
+        "uniqueHits": 15363,
+        "weightedTotal": 325787,
+        "weightedHits": 245468,
+        "successfulCorpora": 3,
+        "failedCorpora": 1,
+        "uniqueCoverage": 0.6943728813559322,
+        "weightedCoverage": 0.7534616175599395
+      }
+    },
+    {
+      "name": "combined",
+      "overall": {
+        "uniqueTotal": 22125,
+        "uniqueHits": 15609,
+        "weightedTotal": 325787,
+        "weightedHits": 289177,
+        "successfulCorpora": 3,
+        "failedCorpora": 1,
+        "uniqueCoverage": 0.7054915254237288,
+        "weightedCoverage": 0.8876259642036054
+      }
+    },
+    {
+      "name": "e03",
+      "overall": {
+        "uniqueTotal": 22125,
+        "uniqueHits": 12915,
+        "weightedTotal": 325787,
+        "weightedHits": 264918,
+        "successfulCorpora": 3,
+        "failedCorpora": 1,
+        "uniqueCoverage": 0.583728813559322,
+        "weightedCoverage": 0.8131632017238257
+      }
+    },
+    {
+      "name": "dev1",
+      "overall": {
+        "uniqueTotal": 22125,
+        "uniqueHits": 15222,
+        "weightedTotal": 325787,
+        "weightedHits": 247776,
+        "successfulCorpora": 3,
+        "failedCorpora": 1,
+        "uniqueCoverage": 0.688,
+        "weightedCoverage": 0.760546000914708
+      }
+    }
+  ],
+  "cause": "single lexical bilingual expansions and embedded usage references misclassified; reviewed before revision"
+}

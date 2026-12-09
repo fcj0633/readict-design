@@ -24,3 +24,7 @@
 *.log
 !validation/ui/**/evidence/*.log
 !validation/technical/**/evidence/**/*.log
+
+# M02-R02 private experimental inputs (never publish dictionary contents or books)
+/dictionary-data/
+/epub/

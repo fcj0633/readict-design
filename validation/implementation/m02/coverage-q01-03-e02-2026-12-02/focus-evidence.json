@@ -1,0 +1,3527 @@
+[
+  {
+    "sourceOrdinal": 61633,
+    "final": {
+      "sourceOrdinal": 61633,
+      "indexKey": "light",
+      "sourceRecordHash": "7ff0f2e1dd99fe0ddfd77cc6b1678fc9fc5a250bdb759709aa290c73b983cf2d",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 11,
+      "candidateSenseCount": 35,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s61633:r0:c0",
+        "headword": "light",
+        "lemmaKey": "light",
+        "componentOrder": 0,
+        "senseCount": 13,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2754,
+              "endOffset": 3311,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3669,
+              "endOffset": 4688,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-PLURAL",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4927,
+              "endOffset": 5940,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 6227,
+              "endOffset": 7245,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 7684,
+              "endOffset": 8711,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8957,
+              "endOffset": 10017,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 11788,
+              "endOffset": 12841,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 13294,
+              "endOffset": 14414,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 16203,
+              "endOffset": 17272,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 17507,
+              "endOffset": 18547,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 18826,
+              "endOffset": 19895,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 20185,
+              "endOffset": 21294,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 21579,
+              "endOffset": 21918,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r0:c1",
+        "headword": "lightness",
+        "lemmaKey": "lightness",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 10250,
+              "endOffset": 11491,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c0",
+        "headword": "light",
+        "lemmaKey": "light",
+        "componentOrder": 0,
+        "senseCount": 10,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "ADJ",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 24603,
+              "endOffset": 25649,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 27150,
+              "endOffset": 28190,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 30098,
+              "endOffset": 31094,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "COMB in COLOR",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 31324,
+              "endOffset": 32257,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          },
+          {
+            "pos": "ADJ",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 32486,
+              "endOffset": 33177,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 34423,
+              "endOffset": 35426,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 36672,
+              "endOffset": 37600,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 37858,
+              "endOffset": 38949,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 40364,
+              "endOffset": 41428,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 42689,
+              "endOffset": 43697,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c1",
+        "headword": "lightness",
+        "lemmaKey": "lightness",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 26048,
+              "endOffset": 26849,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c2",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 2,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 28614,
+              "endOffset": 29844,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c3",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 3,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 33405,
+              "endOffset": 34194,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c4",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 4,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 35644,
+              "endOffset": 36434,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c5",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 5,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 39255,
+              "endOffset": 40043,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r1:c6",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 6,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 41672,
+              "endOffset": 42460,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r2:c0",
+        "headword": "light",
+        "lemmaKey": "light",
+        "componentOrder": 0,
+        "senseCount": 4,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "ADJ",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 45272,
+              "endOffset": 46357,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 46712,
+              "endOffset": 47767,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 49073,
+              "endOffset": 50129,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 50375,
+              "endOffset": 51363,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61633:r2:c1",
+        "headword": "lightly",
+        "lemmaKey": "lightly",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 48027,
+              "endOffset": 48816,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 60803,
+    "final": {
+      "sourceOrdinal": 60803,
+      "indexKey": "leave",
+      "sourceRecordHash": "aed24aa2e3aa74dd17f456df84f569deb3f4039299f56981925f5c8e543fd8f7",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 3,
+      "candidateSenseCount": 25,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s60803:r0:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "componentOrder": 0,
+        "senseCount": 21,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2216,
+              "endOffset": 3245,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3620,
+              "endOffset": 4731,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 5111,
+              "endOffset": 6236,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 6475,
+              "endOffset": 7654,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 8092,
+              "endOffset": 9170,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 9564,
+              "endOffset": 10610,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 10867,
+              "endOffset": 12033,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 12417,
+              "endOffset": 13468,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 13709,
+              "endOffset": 14830,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 15079,
+              "endOffset": 16138,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 16400,
+              "endOffset": 17446,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 17732,
+              "endOffset": 18794,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 19036,
+              "endOffset": 20125,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 20482,
+              "endOffset": 21520,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 21781,
+              "endOffset": 22858,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 15,
+            "sourceRange": {
+              "startOffset": 23276,
+              "endOffset": 24403,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 16,
+            "sourceRange": {
+              "startOffset": 24639,
+              "endOffset": 25695,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 17,
+            "sourceRange": {
+              "startOffset": 25933,
+              "endOffset": 27005,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 18,
+            "sourceRange": {
+              "startOffset": 27097,
+              "endOffset": 28145,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 19,
+            "sourceRange": {
+              "startOffset": 28401,
+              "endOffset": 29466,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 20,
+            "sourceRange": {
+              "startOffset": 29738,
+              "endOffset": 30753,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s60803:r1:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "componentOrder": 0,
+        "senseCount": 2,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 32669,
+              "endOffset": 33728,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-UNCOUNT",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 34069,
+              "endOffset": 35048,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s60803:r2:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "componentOrder": 0,
+        "senseCount": 2,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "PHRASE",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 36647,
+              "endOffset": 37738,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 38033,
+              "endOffset": 39117,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 61511,
+    "final": {
+      "sourceOrdinal": 61511,
+      "indexKey": "lie",
+      "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 3,
+      "candidateSenseCount": 11,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s61511:r0:c0",
+        "headword": "lie",
+        "lemmaKey": "lie",
+        "componentOrder": 0,
+        "senseCount": 8,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2293,
+              "endOffset": 3335,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3563,
+              "endOffset": 4594,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4829,
+              "endOffset": 5882,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 6133,
+              "endOffset": 7137,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-LINK",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 7228,
+              "endOffset": 8358,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8610,
+              "endOffset": 9713,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 9992,
+              "endOffset": 11189,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 11465,
+              "endOffset": 11847,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61511:r1:c0",
+        "headword": "lie",
+        "lemmaKey": "lie",
+        "componentOrder": 0,
+        "senseCount": 2,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "N-COUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 16279,
+              "endOffset": 17305,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 17699,
+              "endOffset": 18724,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s61511:r1:c1",
+        "headword": "lying",
+        "lemmaKey": "lying",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 18931,
+              "endOffset": 20168,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 60882,
+    "final": {
+      "sourceOrdinal": 60882,
+      "indexKey": "left",
+      "sourceRecordHash": "df541dea4b9e7727859adb7419310a848b5f10714299f6904d8c88c009629190",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 8,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s60882:r0:c0",
+        "headword": "left",
+        "lemmaKey": "left",
+        "componentOrder": 0,
+        "senseCount": 3,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1243,
+              "endOffset": 2140,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 2231,
+              "endOffset": 2892,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 3244,
+              "endOffset": 4330,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s60882:r1:c0",
+        "headword": "left",
+        "lemmaKey": "left",
+        "componentOrder": 0,
+        "senseCount": 5,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "N-SING",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 5195,
+              "endOffset": 6340,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADV",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 6738,
+              "endOffset": 7192,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 7430,
+              "endOffset": 8120,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-SING-COLL",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 8410,
+              "endOffset": 9579,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-SING",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 9808,
+              "endOffset": 10900,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 87765,
+    "final": {
+      "sourceOrdinal": 87765,
+      "indexKey": "reads",
+      "sourceRecordHash": "97bb9baa16fe6dbf70d7e22a9b0809e2cd621061534c865c18f707a3d49f707a",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 15,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s87765:r0:c0",
+        "headword": "read",
+        "lemmaKey": "read",
+        "componentOrder": 0,
+        "senseCount": 15,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1246,
+              "endOffset": 2316,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-SING",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 2815,
+              "endOffset": 3713,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 3945,
+              "endOffset": 4973,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5330,
+              "endOffset": 6366,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6745,
+              "endOffset": 7839,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8069,
+              "endOffset": 8590,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 8868,
+              "endOffset": 9533,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 9786,
+              "endOffset": 10826,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 11049,
+              "endOffset": 11648,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 11885,
+              "endOffset": 12924,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 13196,
+              "endOffset": 14258,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 14587,
+              "endOffset": 15712,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 15991,
+              "endOffset": 17050,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 17304,
+              "endOffset": 18335,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 19672,
+              "endOffset": 20709,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 95294,
+    "final": {
+      "sourceOrdinal": 95294,
+      "indexKey": "see",
+      "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 26,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s95294:r0:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "componentOrder": 0,
+        "senseCount": 14,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2287,
+              "endOffset": 2854,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3228,
+              "endOffset": 4229,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4590,
+              "endOffset": 5182,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5418,
+              "endOffset": 6030,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6593,
+              "endOffset": 7236,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 7608,
+              "endOffset": 8666,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 9243,
+              "endOffset": 9995,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 10238,
+              "endOffset": 10838,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 11083,
+              "endOffset": 11732,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 12172,
+              "endOffset": 13243,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 13465,
+              "endOffset": 14542,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 14776,
+              "endOffset": 15811,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 16057,
+              "endOffset": 17126,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 17397,
+              "endOffset": 17983,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s95294:r1:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "componentOrder": 0,
+        "senseCount": 12,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 19961,
+              "endOffset": 21092,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 21516,
+              "endOffset": 22654,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 22883,
+              "endOffset": 23989,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 24412,
+              "endOffset": 24967,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 25244,
+              "endOffset": 25792,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 26027,
+              "endOffset": 27119,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 27341,
+              "endOffset": 28428,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 28699,
+              "endOffset": 29786,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 30099,
+              "endOffset": 30685,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 30943,
+              "endOffset": 31559,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "CONVENTION",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 31809,
+              "endOffset": 32928,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 33197,
+              "endOffset": 34238,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 63579,
+    "final": {
+      "sourceOrdinal": 63579,
+      "indexKey": "lying",
+      "sourceRecordHash": "f78084cf20f419fa68e9d738364fce0c8dfb56a746e53dc5dc51904d4761a183",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s63579:r0:c0",
+        "headword": "lying",
+        "lemmaKey": "lying",
+        "componentOrder": 0,
+        "senseCount": 1,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 502,
+              "endOffset": 1380,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 108962,
+    "final": {
+      "sourceOrdinal": 108962,
+      "indexKey": "think",
+      "sourceRecordHash": "c8a504b422034d8e73b2d726a7d0a81f9411c7213b6f5847c89e7a16cbc0a38c",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 23,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s108962:r0:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "componentOrder": 0,
+        "senseCount": 16,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2060,
+              "endOffset": 2646,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3243,
+              "endOffset": 3923,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4326,
+              "endOffset": 4930,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5461,
+              "endOffset": 6493,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-SING",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6880,
+              "endOffset": 7152,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 7373,
+              "endOffset": 8051,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 8481,
+              "endOffset": 9071,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 9449,
+              "endOffset": 10518,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 10759,
+              "endOffset": 11385,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 11765,
+              "endOffset": 12432,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 12931,
+              "endOffset": 13555,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 13962,
+              "endOffset": 15035,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 15251,
+              "endOffset": 16353,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 16607,
+              "endOffset": 17282,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 17675,
+              "endOffset": 18333,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 15,
+            "sourceRange": {
+              "startOffset": 18577,
+              "endOffset": 19286,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s108962:r1:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "componentOrder": 0,
+        "senseCount": 7,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "PHRASE",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 22584,
+              "endOffset": 23719,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 24007,
+              "endOffset": 25129,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 25359,
+              "endOffset": 26444,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 26677,
+              "endOffset": 27778,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 28072,
+              "endOffset": 29195,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 29487,
+              "endOffset": 30584,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 30837,
+              "endOffset": 31962,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 86564,
+    "final": {
+      "sourceOrdinal": 86564,
+      "indexKey": "quick",
+      "sourceRecordHash": "a009c74ec0c52fa5f95375c5c3c6562cf637ba4846676f79408091e3ba57772e",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 4,
+      "candidateSenseCount": 10,
+      "issueCodes": [
+        "REFERENCE_TARGET_QUARANTINED"
+      ]
+    },
+    "components": [
+      {
+        "entryKey": "s86564:r0:c0",
+        "headword": "quick",
+        "lemmaKey": "quick",
+        "componentOrder": 0,
+        "senseCount": 7,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "ADJ",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1213,
+              "endOffset": 2239,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADV",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3531,
+              "endOffset": 4247,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4502,
+              "endOffset": 5508,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 6775,
+              "endOffset": 7720,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADV",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 9012,
+              "endOffset": 9500,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 9720,
+              "endOffset": 10298,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 10581,
+              "endOffset": 11150,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s86564:r0:c1",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2505,
+              "endOffset": 3297,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s86564:r0:c2",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "componentOrder": 2,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 5746,
+              "endOffset": 6534,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s86564:r0:c3",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "componentOrder": 3,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 7986,
+              "endOffset": 8773,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 20454,
+    "final": {
+      "sourceOrdinal": 20454,
+      "indexKey": "close",
+      "sourceRecordHash": "978bee7776188ee580e5a5e4c8bd9dcb954512e57869b4bbec28ba974b879838",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 10,
+      "candidateSenseCount": 34,
+      "issueCodes": [
+        "REFERENCE_TARGET_QUARANTINED"
+      ]
+    },
+    "components": [
+      {
+        "entryKey": "s20454:r0:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "componentOrder": 0,
+        "senseCount": 11,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2255,
+              "endOffset": 3343,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3701,
+              "endOffset": 4762,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4979,
+              "endOffset": 5537,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5795,
+              "endOffset": 6866,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 7095,
+              "endOffset": 8150,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8536,
+              "endOffset": 9630,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASAL VERB",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 9862,
+              "endOffset": 10789,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 12521,
+              "endOffset": 13563,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 13877,
+              "endOffset": 14914,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 15372,
+              "endOffset": 16456,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 16715,
+              "endOffset": 17300,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r0:c1",
+        "headword": "closing",
+        "lemmaKey": "closing",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-SING",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 11040,
+              "endOffset": 12276,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "componentOrder": 0,
+        "senseCount": 15,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "ADJ",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 22647,
+              "endOffset": 23696,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 25578,
+              "endOffset": 26644,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 28534,
+              "endOffset": 29179,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 29458,
+              "endOffset": 30501,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 30778,
+              "endOffset": 31293,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 32607,
+              "endOffset": 33680,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 35399,
+              "endOffset": 36344,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADV",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 37717,
+              "endOffset": 38679,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 38771,
+              "endOffset": 39810,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 41543,
+              "endOffset": 42257,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 42640,
+              "endOffset": 43278,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 43547,
+              "endOffset": 44578,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 44670,
+              "endOffset": 45692,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 45919,
+              "endOffset": 46893,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 47130,
+              "endOffset": 48161,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c1",
+        "headword": "closely",
+        "lemmaKey": "closely",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 24108,
+              "endOffset": 25339,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c2",
+        "headword": "closeness",
+        "lemmaKey": "closeness",
+        "componentOrder": 2,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 27021,
+              "endOffset": 28264,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c3",
+        "headword": "closely",
+        "lemmaKey": "closely",
+        "componentOrder": 3,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 31548,
+              "endOffset": 32337,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c4",
+        "headword": "closely",
+        "lemmaKey": "closely",
+        "componentOrder": 4,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 33929,
+              "endOffset": 35165,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c5",
+        "headword": "closely",
+        "lemmaKey": "closely",
+        "componentOrder": 5,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 36615,
+              "endOffset": 37405,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r1:c6",
+        "headword": "closely",
+        "lemmaKey": "closely",
+        "componentOrder": 6,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "ADV",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 40078,
+              "endOffset": 41311,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s20454:r2:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "componentOrder": 0,
+        "senseCount": 1,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 53716,
+              "endOffset": 54782,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 15847,
+    "final": {
+      "sourceOrdinal": 15847,
+      "indexKey": "can't",
+      "sourceRecordHash": "698a5b2172c21d10c8d23bcd35a8ce00a972ff4a91c420cf8b5629bf55c9b03c",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s15847:r0:c0",
+        "headword": "can't",
+        "lemmaKey": "can't",
+        "componentOrder": 0,
+        "senseCount": 1,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 501,
+              "endOffset": 1381,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 95343,
+    "final": {
+      "sourceOrdinal": 95343,
+      "indexKey": "seen",
+      "sourceRecordHash": "59e45365b58637e917708cd9967f0460ee6749b00ee92c4962ca59650b0c874f",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s95343:r0:c0",
+        "headword": "seen",
+        "lemmaKey": "seen",
+        "componentOrder": 0,
+        "senseCount": 1,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 499,
+              "endOffset": 1373,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 74352,
+    "final": {
+      "sourceOrdinal": 74352,
+      "indexKey": "open",
+      "sourceRecordHash": "f020bfee7af0227563f01fc760e9209e9d1a078326c9411ebe30e4089ccc33f9",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 9,
+      "candidateSenseCount": 48,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s74352:r0:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "componentOrder": 0,
+        "senseCount": 14,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 2482,
+              "endOffset": 3584,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 3810,
+              "endOffset": 4710,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4918,
+              "endOffset": 6004,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 6213,
+              "endOffset": 7113,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASAL VERB",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 7329,
+              "endOffset": 8255,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8505,
+              "endOffset": 9645,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 10001,
+              "endOffset": 10901,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASAL VERB",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 11163,
+              "endOffset": 12090,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 12360,
+              "endOffset": 12884,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 13118,
+              "endOffset": 14208,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 14475,
+              "endOffset": 15375,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 15626,
+              "endOffset": 16692,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 16930,
+              "endOffset": 17961,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 18199,
+              "endOffset": 18663,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r1:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "componentOrder": 0,
+        "senseCount": 20,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 20332,
+              "endOffset": 21432,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 21699,
+              "endOffset": 22599,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASAL VERB",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 22903,
+              "endOffset": 23829,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 24144,
+              "endOffset": 25200,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASAL VERB",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 25443,
+              "endOffset": 26370,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 26617,
+              "endOffset": 27644,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 27904,
+              "endOffset": 28461,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 28712,
+              "endOffset": 29795,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 30221,
+              "endOffset": 31122,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 31385,
+              "endOffset": 32471,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 32847,
+              "endOffset": 33416,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 35376,
+              "endOffset": 36464,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 38246,
+              "endOffset": 38860,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 40592,
+              "endOffset": 41201,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 41476,
+              "endOffset": 42186,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 15,
+            "sourceRange": {
+              "startOffset": 42437,
+              "endOffset": 43580,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 16,
+            "sourceRange": {
+              "startOffset": 43829,
+              "endOffset": 44869,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 17,
+            "sourceRange": {
+              "startOffset": 45230,
+              "endOffset": 45848,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "ADJ",
+            "order": 18,
+            "sourceRange": {
+              "startOffset": 47228,
+              "endOffset": 47843,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 19,
+            "sourceRange": {
+              "startOffset": 48109,
+              "endOffset": 49150,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r1:c1",
+        "headword": "opening",
+        "lemmaKey": "opening",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-COUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 33890,
+              "endOffset": 35129,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r1:c2",
+        "headword": "openness",
+        "lemmaKey": "openness",
+        "componentOrder": 2,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 36755,
+              "endOffset": 37995,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r1:c3",
+        "headword": "openness",
+        "lemmaKey": "openness",
+        "componentOrder": 3,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-UNCOUNT",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 39118,
+              "endOffset": 40359,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r2:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "componentOrder": 0,
+        "senseCount": 5,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 50802,
+              "endOffset": 51863,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 53632,
+              "endOffset": 54863,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 55252,
+              "endOffset": 55807,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 56061,
+              "endOffset": 57139,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 58459,
+              "endOffset": 59510,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r2:c1",
+        "headword": "opening",
+        "lemmaKey": "opening",
+        "componentOrder": 1,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-SING",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 52151,
+              "endOffset": 53387,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r2:c2",
+        "headword": "opening",
+        "lemmaKey": "opening",
+        "componentOrder": 2,
+        "senseCount": 1,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "N-SING",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 57402,
+              "endOffset": 58199,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "LOCALIZED_FIRST_UNIT"
+          }
+        ]
+      },
+      {
+        "entryKey": "s74352:r3:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "componentOrder": 0,
+        "senseCount": 4,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "PHRASE",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 61176,
+              "endOffset": 62246,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 62503,
+              "endOffset": 63577,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 63856,
+              "endOffset": 64864,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "PHRASE",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 65102,
+              "endOffset": 66229,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 87730,
+    "final": {
+      "sourceOrdinal": 87730,
+      "indexKey": "read",
+      "sourceRecordHash": "6e2bd64142d41c840beaf6b733a24c1ab3e587b9e7e32f6300fd280514d6517c",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 15,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s87730:r0:c0",
+        "headword": "read",
+        "lemmaKey": "read",
+        "componentOrder": 0,
+        "senseCount": 15,
+        "phoneticCount": 0,
+        "sensePositions": [
+          {
+            "pos": "V-T/V-I",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1246,
+              "endOffset": 2316,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-SING",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 2815,
+              "endOffset": 3713,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 3945,
+              "endOffset": 4973,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5330,
+              "endOffset": 6366,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6745,
+              "endOffset": 7839,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8069,
+              "endOffset": 8590,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 8868,
+              "endOffset": 9533,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 7,
+            "sourceRange": {
+              "startOffset": 9786,
+              "endOffset": 10826,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 8,
+            "sourceRange": {
+              "startOffset": 11049,
+              "endOffset": 11648,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 9,
+            "sourceRange": {
+              "startOffset": 11885,
+              "endOffset": 12924,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 10,
+            "sourceRange": {
+              "startOffset": 13196,
+              "endOffset": 14258,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 11,
+            "sourceRange": {
+              "startOffset": 14587,
+              "endOffset": 15712,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 12,
+            "sourceRange": {
+              "startOffset": 15991,
+              "endOffset": 17050,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 13,
+            "sourceRange": {
+              "startOffset": 17304,
+              "endOffset": 18335,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V",
+            "order": 14,
+            "sourceRange": {
+              "startOffset": 19708,
+              "endOffset": 20781,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_EXPLICIT_LATIN_FORM_TRANSLATION"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 93750,
+    "final": {
+      "sourceOrdinal": 93750,
+      "indexKey": "saw",
+      "sourceRecordHash": "d0dc2d4f30876ccfad922ee594039b33cd30de2a2a75e00ab94ec74ec830e863",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 4,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s93750:r0:c0",
+        "headword": "saw",
+        "lemmaKey": "saw",
+        "componentOrder": 0,
+        "senseCount": 4,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1660,
+              "endOffset": 2527,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 2618,
+              "endOffset": 3744,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 3835,
+              "endOffset": 4813,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T/V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 4904,
+              "endOffset": 5906,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 109112,
+    "final": {
+      "sourceOrdinal": 109112,
+      "indexKey": "thought",
+      "sourceRecordHash": "dab945f62e77feab16ce13ff7c7dab28808dd830ce8c474c5eafdcf3f521201f",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 7,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s109112:r0:c0",
+        "headword": "thought",
+        "lemmaKey": "thought",
+        "componentOrder": 0,
+        "senseCount": 7,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": null,
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 985,
+              "endOffset": 1885,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "E02_LATIN_PAREN_TRANSLATION"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 1976,
+              "endOffset": 2977,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-PLURAL",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 3340,
+              "endOffset": 4414,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-PLURAL",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 4834,
+              "endOffset": 5852,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-UNCOUNT",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6130,
+              "endOffset": 7091,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 7544,
+              "endOffset": 8568,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-UNCOUNT",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 8815,
+              "endOffset": 9834,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 102013,
+    "final": {
+      "sourceOrdinal": 102013,
+      "indexKey": "spring",
+      "sourceRecordHash": "39b75197bc3ecf7e8f369cdcb3ee79590e8016069d056a89f1037176694cfbb0",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 7,
+      "issueCodes": []
+    },
+    "components": [
+      {
+        "entryKey": "s102013:r0:c0",
+        "headword": "spring",
+        "lemmaKey": "spring",
+        "componentOrder": 0,
+        "senseCount": 7,
+        "phoneticCount": 1,
+        "sensePositions": [
+          {
+            "pos": "N-VAR",
+            "order": 0,
+            "sourceRange": {
+              "startOffset": 1674,
+              "endOffset": 2661,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 1,
+            "sourceRange": {
+              "startOffset": 2898,
+              "endOffset": 3946,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "N-COUNT",
+            "order": 2,
+            "sourceRange": {
+              "startOffset": 4257,
+              "endOffset": 5322,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 3,
+            "sourceRange": {
+              "startOffset": 5542,
+              "endOffset": 6579,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 4,
+            "sourceRange": {
+              "startOffset": 6974,
+              "endOffset": 8008,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-I",
+            "order": 5,
+            "sourceRange": {
+              "startOffset": 8264,
+              "endOffset": 9278,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          },
+          {
+            "pos": "V-T",
+            "order": 6,
+            "sourceRange": {
+              "startOffset": 9564,
+              "endOffset": 10660,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "boundaryRule": "COL_BILINGUAL_LEXICAL_UNITS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sourceOrdinal": 15806,
+    "final": {
+      "sourceOrdinal": 15806,
+      "indexKey": "cannot",
+      "sourceRecordHash": "4aa22d7db2408a61188dd524573267b373873d14caa01a51e897626b1c900576",
+      "outcome": "FAIL",
+      "reason": null,
+      "candidateEntryCount": 0,
+      "candidateSenseCount": 0,
+      "issueCodes": [
+        "SOURCE_TEXT_DEFECT"
+      ]
+    },
+    "components": []
+  }
+]

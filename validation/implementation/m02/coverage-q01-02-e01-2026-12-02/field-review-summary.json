@@ -1,0 +1,2566 @@
+{
+  "reviewer": "execution-agent; not user approval",
+  "method": "Independent parse5 raw-DOM fields and full emitted Chinese sense/ownership review of deduplicated sets; not an independent retranslation of every English definition",
+  "physicalRecords": 284,
+  "components": 461,
+  "senses": 2994,
+  "fieldErrors": [],
+  "records": [
+    {
+      "sourceOrdinal": 248,
+      "indexKey": "about",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "768877a518fae1a102056acf2a616dd0f57d61b3188974e254c221893add6bc8",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 251,
+      "indexKey": "abouts",
+      "label": "recovered",
+      "sourceRecordHash": "cfb6153159f878b9fec5bac56cd6f2a9cf14cb81b8c6ef04f9b4dadf6fcbde5d",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 799,
+      "indexKey": "aciculated",
+      "label": "old",
+      "sourceRecordHash": "a48bb448abe2d97acc6eb271216a40c656c9c8a598dd57277baba0f69882c1eb",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 897,
+      "indexKey": "acquired",
+      "label": "old",
+      "sourceRecordHash": "7e28f457cf7ee09741727149378bec8a1f27009021729ea8dfa5ed2aa2a0b39e",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 2837,
+      "indexKey": "allomorphism",
+      "label": "old",
+      "sourceRecordHash": "ed074ce91736b76be72b409f93fdce18c0de709d6544c43a54e76bc8fb35c3e5",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 2896,
+      "indexKey": "all-time",
+      "label": "old",
+      "sourceRecordHash": "c4e98e37bfc443d4b1a8533b9279a1b102a8956070304343c89e2390cb62cb58",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 2957,
+      "indexKey": "alone",
+      "label": "recovered",
+      "sourceRecordHash": "5d5a7f2d00a8649e24f72e8994460041516d35c6bec9ebcaf69e8a16b282153e",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 4671,
+      "indexKey": "any",
+      "label": "recovered",
+      "sourceRecordHash": "2c4eb8b657b1db9ba17491b45918059461c6b2a6596a2f5018c100057622667b",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 5880,
+      "indexKey": "as",
+      "label": "recovered",
+      "sourceRecordHash": "23dc7d5cb502dd1194ed39ba45d42547489112aa74d2f29def112250ac4bc712",
+      "components": 4,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 7023,
+      "indexKey": "autotoxin",
+      "label": "old",
+      "sourceRecordHash": "f87d7b22c5a2c39b4d541e89cfa39e656fa8b08575fa9eeb33d91092a93a5133",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 7188,
+      "indexKey": "away",
+      "label": "recovered",
+      "sourceRecordHash": "7e0f7b141ed2f0a659034cb9fe30868b50effc39f3a7f272fad7dd8f2a1fb6be",
+      "components": 1,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9207,
+      "indexKey": "bed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "54f4e7f02a42ef654825fcf53ab8e94310aab73986611e2662701f190a9f8b0f",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9256,
+      "indexKey": "bedplate",
+      "label": "old",
+      "sourceRecordHash": "0f09611212d35e72bb1d96b7f23e4ff822b675f6f680171e56d6042c15761829",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9269,
+      "indexKey": "beds",
+      "label": "recovered",
+      "sourceRecordHash": "7b41feeb9b73c74121b0bc41c53c1d462c86c425facee29e711ee15b27abb3dc",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9381,
+      "indexKey": "before",
+      "label": "recovered",
+      "sourceRecordHash": "50f8d3a542ee307748cd440d2104d79b0cb31c6292fde8b0763c9898c2d9842e",
+      "components": 1,
+      "senseCount": 17,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9472,
+      "indexKey": "behind",
+      "label": "recovered",
+      "sourceRecordHash": "c3d580e8db9af33092a7bc3d16e90e2f45406866170d5f020fb04fa18ed4409e",
+      "components": 1,
+      "senseCount": 17,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9474,
+      "indexKey": "behinds",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "d052ab0403174dcc6561edeac7f605fbe9b0d4b408d5549ec85b33ccf20bce88",
+      "components": 1,
+      "senseCount": 17,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9891,
+      "indexKey": "best",
+      "label": "recovered",
+      "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9974,
+      "indexKey": "better",
+      "label": "recovered",
+      "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+      "components": 3,
+      "senseCount": 22,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9975,
+      "indexKey": "bettered",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+      "components": 3,
+      "senseCount": 22,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9977,
+      "indexKey": "bettering",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+      "components": 3,
+      "senseCount": 22,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 9979,
+      "indexKey": "betters",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "39adc27bb80153d8fb663181beffd7cf44822581611c3213f5622e60b9fb8185",
+      "components": 3,
+      "senseCount": 22,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 10046,
+      "indexKey": "bharal",
+      "label": "old",
+      "sourceRecordHash": "d9e37989cec3c7c42b6fc5c2baa910032a26b4fdef9a045fd9a720f396538a24",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 10519,
+      "indexKey": "biodynamics",
+      "label": "old",
+      "sourceRecordHash": "a826d1302ef67593398c6e112db069a5e1e1f2355c26a1e9f39f7aa0782428ba",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 10680,
+      "indexKey": "birdlime",
+      "label": "old",
+      "sourceRecordHash": "fdedb944e213dfe7bde61517a59bdd03ece0c4387b0af3a91559a316939274ee",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 10832,
+      "indexKey": "bitter",
+      "label": "recovered",
+      "sourceRecordHash": "7080db92c05eb4772c44d6b67bfb76d555f79b4f212c02f488906fbe0620c314",
+      "components": 5,
+      "senseCount": 9,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 12754,
+      "indexKey": "boustrophedon",
+      "label": "old",
+      "sourceRecordHash": "06c930770d53686fb91a4e48d3f7f4c90404d126e24c754e0bf2b10e469bd377",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 14989,
+      "indexKey": "ca'",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0430420b828c934d95c2ec634651003fcfe9c4341d1df88bfed1008e2743ee96",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 14991,
+      "indexKey": "caa",
+      "label": "recovered",
+      "sourceRecordHash": "705dab06853acfb847d6fba310299e2ca5a69ee89c19811984f924ed15c6b401",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 15179,
+      "indexKey": "cafeterias",
+      "label": "old",
+      "sourceRecordHash": "1554c13c146c9edc3fc52b77f745394ba3212d83c0a8b1fc4e120ee6c93dc8fb",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 15372,
+      "indexKey": "call",
+      "label": "recovered",
+      "sourceRecordHash": "7d7f6fe9c2780b79d3e4a6056ef9fe215850189b61877ecd5ea1ee14206178a4",
+      "components": 3,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 15390,
+      "indexKey": "called",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "7aeac65f5b6e3dac6c1e929f1139ed64affe00cf69b63f613bc7323fd0f6ee06",
+      "components": 3,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 15429,
+      "indexKey": "calls",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "7aeac65f5b6e3dac6c1e929f1139ed64affe00cf69b63f613bc7323fd0f6ee06",
+      "components": 3,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 15722,
+      "indexKey": "candles",
+      "label": "old",
+      "sourceRecordHash": "5cbf6281ade5ce35cc3d89eba1883b934cbb01a4080f4a0c1eb3a7e0415c3812",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16255,
+      "indexKey": "carcasses",
+      "label": "old",
+      "sourceRecordHash": "a74716d1be41d753c3a0775765e89cdeaf158c506f48fb5bc194a3ede270bd57",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16551,
+      "indexKey": "carried",
+      "label": "recovered",
+      "sourceRecordHash": "601859a4cdf247061f541284227dd695b12cf50de7a1060c2b6697756abaa364",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16557,
+      "indexKey": "carries",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "601859a4cdf247061f541284227dd695b12cf50de7a1060c2b6697756abaa364",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16571,
+      "indexKey": "carry",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "e5a9fa1a47f2cde0fe06327de76959ece0ecc1131e523f9559c092eea3489f01",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16579,
+      "indexKey": "carrying",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "601859a4cdf247061f541284227dd695b12cf50de7a1060c2b6697756abaa364",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16929,
+      "indexKey": "catch",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "9d135344454d32b3a9512ba127f59fae89fb5dd6215e27a31d36fa8834987d44",
+      "components": 3,
+      "senseCount": 21,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 16940,
+      "indexKey": "catches",
+      "label": "recovered",
+      "sourceRecordHash": "617ded31c792e63cc985a61d49350f2d7359ef7d3a1c62d491cdf90547b19d13",
+      "components": 3,
+      "senseCount": 21,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 18031,
+      "indexKey": "change",
+      "label": "recovered",
+      "sourceRecordHash": "aad9b1505ebd6160c3ac943658b78b0371f75703bdd4feea70ffd13f8e4b76ad",
+      "components": 1,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 18033,
+      "indexKey": "changed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8ee0d889aa8ade5cae1d10ffcf89df0a88def0e36c700c277d0dc562cbc20c88",
+      "components": 1,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 18047,
+      "indexKey": "changes",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8ee0d889aa8ade5cae1d10ffcf89df0a88def0e36c700c277d0dc562cbc20c88",
+      "components": 1,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 18049,
+      "indexKey": "changing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8ee0d889aa8ade5cae1d10ffcf89df0a88def0e36c700c277d0dc562cbc20c88",
+      "components": 1,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 18626,
+      "indexKey": "Cheviot",
+      "label": "old",
+      "sourceRecordHash": "5d7af899126530707190e993c853e0c9cdb2397f750a083e3952fb4dea537261",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 19189,
+      "indexKey": "chordophone",
+      "label": "old",
+      "sourceRecordHash": "8713ef8f144ce9ab7361597815ac1e7a085902d7a99ee27c859447909db37752",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 19599,
+      "indexKey": "cincture",
+      "label": "old",
+      "sourceRecordHash": "cabaa3f9720a8fd7b14ab60fb03c0da1dc5a8ab4f32d4e1418fbc8e065f8ec40",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 20454,
+      "indexKey": "close",
+      "label": "focus",
+      "sourceRecordHash": "978bee7776188ee580e5a5e4c8bd9dcb954512e57869b4bbec28ba974b879838",
+      "components": 10,
+      "senseCount": 34,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 21314,
+      "indexKey": "collarless",
+      "label": "old",
+      "sourceRecordHash": "02d3c08efe94351670f778d58dd778fbd31330c5a1099a05ce8bf7057aaeb75c",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 21879,
+      "indexKey": "common",
+      "label": "recovered",
+      "sourceRecordHash": "ff54cdd78115779cb8f01444e6aa7a0baf7252449f4fce41978ba84dc96679e3",
+      "components": 3,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 22125,
+      "indexKey": "complacencies",
+      "label": "old",
+      "sourceRecordHash": "29a2100e8ec3b90e7c3b723405fa50c01862ad113aa956e033942ad142452cc4",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 23061,
+      "indexKey": "consolidate",
+      "label": "old",
+      "sourceRecordHash": "a85344c8b0af23b3098dafb319c01a4300416a6f46ab89a469fdc82e7fb2614f",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 24491,
+      "indexKey": "could",
+      "label": "recovered",
+      "sourceRecordHash": "fade779c62b11b328a5d4d23d2a8d28de0e73b9642dae26337e93128cffc8115",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25496,
+      "indexKey": "crinum",
+      "label": "old",
+      "sourceRecordHash": "46baf6b6929bde3ea0eed719a7dc8f3851b4d615a61006486a066a0cec87d4e5",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25571,
+      "indexKey": "crock",
+      "label": "recovered",
+      "sourceRecordHash": "b4821db1c9feb33111a56e19f90f851f37563c11480948d41fe5847a82cf387d",
+      "components": 1,
+      "senseCount": 4,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25576,
+      "indexKey": "crocks",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "856b0e9122e65fbbe9c5cae19b0a164e08339554acd929f295b02e49d940928c",
+      "components": 1,
+      "senseCount": 4,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25646,
+      "indexKey": "cross",
+      "label": "recovered",
+      "sourceRecordHash": "5ff1ece9f6ba2662814944a1cfca348c4639e012f3ba344847213f5c3fd04288",
+      "components": 3,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25683,
+      "indexKey": "crossed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0a8f6cac5d3f28b2c4889abc954fe6e88753bae38478b4f172b00e6b6b9b1ea8",
+      "components": 3,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 25684,
+      "indexKey": "crosses",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0a8f6cac5d3f28b2c4889abc954fe6e88753bae38478b4f172b00e6b6b9b1ea8",
+      "components": 3,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 26458,
+      "indexKey": "curricula",
+      "label": "old",
+      "sourceRecordHash": "ca2917d26b6a31dd4aa03c45ac8ce6676aca1c5f1dfab666667635142dcac5ae",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 27370,
+      "indexKey": "day",
+      "label": "recovered",
+      "sourceRecordHash": "aff391f0ebe52758af142822e8f5fc800c2d4bc9ed027dd97bc38a14e2f860fe",
+      "components": 1,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 27471,
+      "indexKey": "dead",
+      "label": "recovered",
+      "sourceRecordHash": "1de1323d07b41f8e2472bd7d2876aa9ea17c6660be4498232b66f6bd62d47d59",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 28010,
+      "indexKey": "decried",
+      "label": "old",
+      "sourceRecordHash": "7199c43001b9fc0b7f8b0424c1ad02285e4603b024958d4817a2327f2944c145",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 29004,
+      "indexKey": "depreciated",
+      "label": "old",
+      "sourceRecordHash": "56b66d73483bc561d345c386aaf4d9d80751bb6bfb6ad6975d2a0a7338b855a4",
+      "components": 2,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 29446,
+      "indexKey": "detonated",
+      "label": "old",
+      "sourceRecordHash": "3199a7e549dd4a5d53e666c03db5daa2d19202d57aeb1dcb869a0110567a11c9",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 30848,
+      "indexKey": "disenchanted",
+      "label": "old",
+      "sourceRecordHash": "e72e3099fb654276dd9899ee630d4834de306a64217d0f1c06997c1d07b93bea",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 33610,
+      "indexKey": "dyed-in-the-wool",
+      "label": "old",
+      "sourceRecordHash": "d90f8ec2d832093cefb198d5984fced77d2853011a863e9650af35ec272c7682",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 34043,
+      "indexKey": "echolocation",
+      "label": "old",
+      "sourceRecordHash": "ff615b998c52923410713c3a3084bcfb9f9f5df1afe460e4104ec0bdacf87bea",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 34264,
+      "indexKey": "ee",
+      "label": "recovered",
+      "sourceRecordHash": "97e0026f4155f92d62f23207b5a54c1aefb6504910c468173bf6c418c2fafc45",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 34456,
+      "indexKey": "einsteinium",
+      "label": "old",
+      "sourceRecordHash": "b13580a6037315dc6de77efdbdfe4847d111de7b22ba2053b3a670ebf768c214",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 34887,
+      "indexKey": "elkhound",
+      "label": "old",
+      "sourceRecordHash": "640ccff07e6144311beec33fa9d9490e6671079fdb535e3bce199be9339ad7c7",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 35344,
+      "indexKey": "encapsulated",
+      "label": "old",
+      "sourceRecordHash": "be4e1c549a1963656c81a0d401c185210fffafe0e71520763336e74fd625448d",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 35379,
+      "indexKey": "enchantments",
+      "label": "old",
+      "sourceRecordHash": "282094c437c93c879bdcfc641fb4a11356039d955c4823882f9be3083a3487cd",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 37291,
+      "indexKey": "every",
+      "label": "recovered",
+      "sourceRecordHash": "bea609c2cf16ca821bc8e15fdc197fdb41ac36bda6d910473cbe238c89cca6e7",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 38239,
+      "indexKey": "eye",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "337b289906e54b01d3a655fb0704cdcb6f547ac5c4cf0ee5e13bd98806bb710d",
+      "components": 2,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 38255,
+      "indexKey": "eyed",
+      "label": "recovered",
+      "sourceRecordHash": "58077c74ee1f8478f4e10b6ef33462f5d17cbef487629ea941dd651547b74e78",
+      "components": 2,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 38307,
+      "indexKey": "eying",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "58077c74ee1f8478f4e10b6ef33462f5d17cbef487629ea941dd651547b74e78",
+      "components": 2,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 39280,
+      "indexKey": "fedoras",
+      "label": "old",
+      "sourceRecordHash": "1bca4a1d73e2da5298d53e670c0a5c9a31ca24a207f7556a4a334449f098a9e5",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 39285,
+      "indexKey": "feed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "85b80812951ea041108eedd8aa66c50cf4e7254c09162ff99717a5bd798397a0",
+      "components": 2,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 39290,
+      "indexKey": "feeding",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "85b80812951ea041108eedd8aa66c50cf4e7254c09162ff99717a5bd798397a0",
+      "components": 2,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 39298,
+      "indexKey": "feeds",
+      "label": "recovered",
+      "sourceRecordHash": "218727f663117d51c6e7888b3e64bfb4457a4188f23900fb3a0cb525dc821047",
+      "components": 2,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 40272,
+      "indexKey": "firemen",
+      "label": "old",
+      "sourceRecordHash": "5b6ca0efe0e36932b9ce994034c01ebe72485eab25e25cb28d8fcc394fc652e5",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 41173,
+      "indexKey": "flourished",
+      "label": "old",
+      "sourceRecordHash": "4b7b99e875a328c32a6e63ce592d010d9ff1fc21a475253b443ebc1241597c19",
+      "components": 3,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 41759,
+      "indexKey": "for",
+      "label": "recovered",
+      "sourceRecordHash": "091fcce0e2cd1929464fae9a89f09f02fead20b5ceabca828ffaacf6465f0832",
+      "components": 4,
+      "senseCount": 34,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 41940,
+      "indexKey": "foreshank",
+      "label": "old",
+      "sourceRecordHash": "756f43839a4d555f0d9457fad4fc324db2c7e4b667157ec4bd8252d190f53387",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 42153,
+      "indexKey": "forth",
+      "label": "recovered",
+      "sourceRecordHash": "135b47c3870eb5fb3ca9a7212e5006849c1e933b3b151302b3cff619ce8f4ae0",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 43042,
+      "indexKey": "FRSC",
+      "label": "old",
+      "sourceRecordHash": "3620ce3a74d7a87b1fb0a6c53b45ad32a8d29bbf1a5551e98850d1638aa84d8c",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 44401,
+      "indexKey": "Gdns",
+      "label": "old",
+      "sourceRecordHash": "905890517909919189da0a8fa7fe78cd201e13496d7191ed114ff13b48325774",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46323,
+      "indexKey": "grab",
+      "label": "recovered",
+      "sourceRecordHash": "4d5ce618dbbe3e5668026da85c82d6d9a15df8f9d1d572f9ea931fab4db47cb9",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46325,
+      "indexKey": "grabbed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "b529009cc783d64f0e5dc0e07da98c0a3333e31bc4876f803792d1243419f510",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46326,
+      "indexKey": "grabbing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "b529009cc783d64f0e5dc0e07da98c0a3333e31bc4876f803792d1243419f510",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46330,
+      "indexKey": "grabs",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "b529009cc783d64f0e5dc0e07da98c0a3333e31bc4876f803792d1243419f510",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46855,
+      "indexKey": "green",
+      "label": "recovered",
+      "sourceRecordHash": "10c029777c817c19d55eb2f4446880d334fa212827ad07ae5553fe4fc920cc8a",
+      "components": 3,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 46929,
+      "indexKey": "greens",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "3a85b4fb420eb984c5061e0bf57dbf2db1f960bd964482eafdff4051bbe1fc9b",
+      "components": 3,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 47168,
+      "indexKey": "grocery",
+      "label": "old",
+      "sourceRecordHash": "89603ee777460d0618b99bb58a489fe351ac072e07e9b42ea7090a5efc8a5f90",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 50991,
+      "indexKey": "hold",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "955a161a93788bc9ac11be37f28ec86e4a5f727ea6b4e0fb6a3e6dd3bffa1976",
+      "components": 5,
+      "senseCount": 50,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 51017,
+      "indexKey": "holds",
+      "label": "recovered",
+      "sourceRecordHash": "a99482c264d0c1b98df91419de873c3772d44b62a6d1501a76fc50b585566be0",
+      "components": 5,
+      "senseCount": 50,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 51076,
+      "indexKey": "holocaust",
+      "label": "old",
+      "sourceRecordHash": "8122794ae645566e9877fe43c371e6fe7b734db634e62124e4028bc53e44dd68",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 51266,
+      "indexKey": "homochromous",
+      "label": "old",
+      "sourceRecordHash": "640b8da9bf17d2cebd3d8a57672f1d8b39729f84eee48346bd8ff48042b69d10",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 51944,
+      "indexKey": "housewarmings",
+      "label": "old",
+      "sourceRecordHash": "40f9de272a8555bad2e502f207226a4af31d3bee15f6cfc97de679c55bcb208f",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 52957,
+      "indexKey": "iceberg",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "ea13ac9f7aba94d3eb5f020c0897bcd0fcae9fda13acde81d2e60a9ef571ceac",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 52959,
+      "indexKey": "icebergs",
+      "label": "recovered",
+      "sourceRecordHash": "ccd5ea76a7dd45290e61294dd87801b632c0fbe24a6c790e2397cf5289868b46",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 53249,
+      "indexKey": "IFA",
+      "label": "old",
+      "sourceRecordHash": "0feb0fc968d0932db7e5607a2824819bc89e9315eb7c5b19e552321e30bb3738",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 53291,
+      "indexKey": "ignore",
+      "label": "old",
+      "sourceRecordHash": "159b09c388d960572ce770bd64419078a96ace372c8561884ba61229b8642326",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 53335,
+      "indexKey": "ill",
+      "label": "recovered",
+      "sourceRecordHash": "f99f612a3be5011f085e255f6a28ff67df831351db7af66bb107d49ae438c2c1",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 53386,
+      "indexKey": "ills",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "cb5f7dc6a6e61a825646adcf74be924bce8ad6b3ea2ee1cb5d5b22c817f1cb70",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 54731,
+      "indexKey": "infant",
+      "label": "old",
+      "sourceRecordHash": "4bd4e094b42ea79b123923fdba7b4adbd8e97d3ab8c370e1870a2be08c7a3ce4",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 56843,
+      "indexKey": "it",
+      "label": "recovered",
+      "sourceRecordHash": "1e98882e49a9aa5aa91ca601568c6366f3d22c35e5b3b9e7023058759c1f6e75",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 57916,
+      "indexKey": "juicy",
+      "label": "old",
+      "sourceRecordHash": "b1d573f4f323648a62f3efb4c3f427891c524fee547959ddb53e7bc493e825e5",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 57943,
+      "indexKey": "jump",
+      "label": "recovered",
+      "sourceRecordHash": "245dc31bed2c0e6390b0ad6aef19bef9de0e2434c59d8f1368fa18643efe6aec",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 57946,
+      "indexKey": "jumped",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "e1219a58d53207df62eb6c452d65832b88e47e272d91cc4c8587db6bdfbfa284",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 57951,
+      "indexKey": "jumping",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "e1219a58d53207df62eb6c452d65832b88e47e272d91cc4c8587db6bdfbfa284",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 57964,
+      "indexKey": "jumps",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "e1219a58d53207df62eb6c452d65832b88e47e272d91cc4c8587db6bdfbfa284",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 58077,
+      "indexKey": "just",
+      "label": "recovered",
+      "sourceRecordHash": "74bd022630dafa6cdcda265e11e0821916a4aaa970ed001bf3265c00f49b3551",
+      "components": 3,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 58405,
+      "indexKey": "keep",
+      "label": "recovered",
+      "sourceRecordHash": "d84d429ecf57a0c7f041112f9e19a7fa20a03f7588cbdd6b56fcee75225f11fd",
+      "components": 4,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 58421,
+      "indexKey": "keeps",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "98399573eb5adfc0797f64aef711b14bbd56ae916dd03721348b58bc11d0382d",
+      "components": 4,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 58762,
+      "indexKey": "killings",
+      "label": "old",
+      "sourceRecordHash": "4662133dbd986d2fde6f0d974f073e22a0f1428b1349955d16d35b10717f91d5",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 59208,
+      "indexKey": "know",
+      "label": "recovered",
+      "sourceRecordHash": "a7d9c9f3752bd85e0f06138869772a9d8925b733319796776c41663296fa5272",
+      "components": 2,
+      "senseCount": 24,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 59221,
+      "indexKey": "knows",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "b0e3708e42ef577b3b0e7e0b5c8aaaf7092c62e53e789e405d63f728071969fd",
+      "components": 2,
+      "senseCount": 24,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 59846,
+      "indexKey": "lamasery",
+      "label": "old",
+      "sourceRecordHash": "f37bdfe38faabb119fe715386304a5f7cf847a4eb463599c0f36b4ccea3b8897",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 60803,
+      "indexKey": "leave",
+      "label": "focus",
+      "sourceRecordHash": "aed24aa2e3aa74dd17f456df84f569deb3f4039299f56981925f5c8e543fd8f7",
+      "components": 3,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 60815,
+      "indexKey": "leave-taking",
+      "label": "old",
+      "sourceRecordHash": "3943f18c0fe3fe4cd21496ecfafb245d044c95bda299d9f804f566ce709ff933",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 60816,
+      "indexKey": "leaving",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "da9961018bfda16eb580baf66c42541c12181123b9320e6fe681f9eee1d13189",
+      "components": 3,
+      "senseCount": 25,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 60857,
+      "indexKey": "ledge",
+      "label": "old",
+      "sourceRecordHash": "83ff43b5e176f22dd50746380a1fcc9fa3ffb4e58371cc59cddab231aa1c93d9",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 61203,
+      "indexKey": "letterbox",
+      "label": "old",
+      "sourceRecordHash": "ba881723d77105711324e851f8e60e2ef23bd0d681ce3e864179c7babb865fbc",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 61511,
+      "indexKey": "lie",
+      "label": "focus",
+      "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+      "components": 3,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 61729,
+      "indexKey": "likeness",
+      "label": "old",
+      "sourceRecordHash": "f914c326b339186b1ef0c80f76aabcf50c1d6396b11c2d2deed897405c833192",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 62368,
+      "indexKey": "load",
+      "label": "recovered",
+      "sourceRecordHash": "4785b55132da02566eaaa29356f2acc85fb7f6d7c392791e94132680944894b5",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 62378,
+      "indexKey": "loads",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "3dad634733f3977b8f7446c891704e71c3bff0093d70f6a7c2d32f6e30c05ce9",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 62697,
+      "indexKey": "long",
+      "label": "recovered",
+      "sourceRecordHash": "40029e34d970c4acd6d333d3f1c02e8f797a89ab94d5d1e87a921b38e403e7d4",
+      "components": 4,
+      "senseCount": 20,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 62718,
+      "indexKey": "longed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "4afea26e522c429de909c493aa50a60c576409efb8f01cdc7b9a92783ecdc46e",
+      "components": 4,
+      "senseCount": 20,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 63509,
+      "indexKey": "lusty",
+      "label": "old",
+      "sourceRecordHash": "96677aa3c3289fba66e328c3ff3e839fdc61411c6ca3e3d48c3dabe7475e2beb",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 64964,
+      "indexKey": "marionettes",
+      "label": "old",
+      "sourceRecordHash": "8f5222abb23cdc46647f75d7264132a9a114f529a8ece3daea73c915fad69ddc",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 65054,
+      "indexKey": "marquee",
+      "label": "old",
+      "sourceRecordHash": "9a0b8b3b500fcde46e415bed2367a6af6703e440682c02b737c5c7799afc7132",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 65570,
+      "indexKey": "mausoleum",
+      "label": "old",
+      "sourceRecordHash": "53a300fab4b9af02572fb897a7c51a5b1ad85a7d6f5ffffab966f584c812f83a",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 65857,
+      "indexKey": "mediaevalism",
+      "label": "old",
+      "sourceRecordHash": "05a7710d7a8ed31998fdf551c885134ba9932b13d617a5d12f5264f4dc362f41",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 66212,
+      "indexKey": "menial",
+      "label": "old",
+      "sourceRecordHash": "b1c2ecd7175a866aea17e9c1d1cfc3252e3f1df60f5b47f54ce1ec3d6c3c52f9",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 67345,
+      "indexKey": "millenaries",
+      "label": "old",
+      "sourceRecordHash": "71eaf705d9352704e63a4adeb589e9df8edbbee0a87c4f00307a8030c4917196",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 67461,
+      "indexKey": "mind",
+      "label": "recovered",
+      "sourceRecordHash": "58e82738702f967d86cc003930a1dade02101d238153883cc0e4e0893f043f5f",
+      "components": 2,
+      "senseCount": 49,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 67476,
+      "indexKey": "minding",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "544cdcad1d90bcc037483b360a10cbfc7a216d61e1c11d2cfec1d4bc51dc2735",
+      "components": 2,
+      "senseCount": 49,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 67482,
+      "indexKey": "minds",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "544cdcad1d90bcc037483b360a10cbfc7a216d61e1c11d2cfec1d4bc51dc2735",
+      "components": 2,
+      "senseCount": 49,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 68506,
+      "indexKey": "moment",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "f4a9bbf9331fc965d7700bc8c2f20c0a9b1acbbf3f71686fbcc346d0038335d2",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 68512,
+      "indexKey": "moments",
+      "label": "recovered",
+      "sourceRecordHash": "7689c3ed0957fc4cb817ac666c560d6867eac7b21c48b39b23177e6a3856b552",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 69482,
+      "indexKey": "move",
+      "label": "old",
+      "sourceRecordHash": "382f177452ca5e97b08a8969b61b61d482dcbd2dd4faef1d6f7aeb9203dc1721",
+      "components": 3,
+      "senseCount": 26,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 69611,
+      "indexKey": "much",
+      "label": "recovered",
+      "sourceRecordHash": "da04004f3a5ab2bf4ec3ce9ee3f1ff363df1e28cdf91cd2723c5a7d14a5ab792",
+      "components": 1,
+      "senseCount": 21,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 71286,
+      "indexKey": "nephrotomies",
+      "label": "old",
+      "sourceRecordHash": "f34399f919ec708f714e090fcd6d9c195a36ef5a80c7321a15da70fdc6b41caf",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 71511,
+      "indexKey": "new",
+      "label": "recovered",
+      "sourceRecordHash": "5fac1a225dbf1fe352bcd82007e2a3557fb8fd97b815766e66cf0f4201ca56e5",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 72052,
+      "indexKey": "no",
+      "label": "recovered",
+      "sourceRecordHash": "1962656ee42209bba25c204a3eada18641f1b9afc4357bb94206bec7e48eeb1c",
+      "components": 2,
+      "senseCount": 15,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 72691,
+      "indexKey": "nothing",
+      "label": "recovered",
+      "sourceRecordHash": "e406cc9fcf14edc24599967f5bbaceeab3861484ec298c4f466b6c08c3b8a9a4",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 72693,
+      "indexKey": "nothings",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "25b580e700d7ef2cc282c5eb45a68eb7751cb6f56409c83cf428deb2da8935c2",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 73446,
+      "indexKey": "occultist",
+      "label": "old",
+      "sourceRecordHash": "b7cbacc763d77544e6e887ee7a1f13e9c08a22f867bdf8eb3c0e4a2148fe452a",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 73914,
+      "indexKey": "old",
+      "label": "recovered",
+      "sourceRecordHash": "a20ebab740735d344830e98c5508746f8c44c8a755a522dab4f895422ed9b2cb",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74161,
+      "indexKey": "on",
+      "label": "recovered",
+      "sourceRecordHash": "40677536ecc85c8e7a2fc8f82a52cfc21717bc9b176f498eef4ac163fabd9920",
+      "components": 4,
+      "senseCount": 41,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74247,
+      "indexKey": "only",
+      "label": "recovered",
+      "sourceRecordHash": "fdb1fafbb696f7e18aba8ea42579ccc135a814837ea341ff9c2139dc061688ac",
+      "components": 3,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74352,
+      "indexKey": "open",
+      "label": "focus",
+      "sourceRecordHash": "f020bfee7af0227563f01fc760e9209e9d1a078326c9411ebe30e4089ccc33f9",
+      "components": 9,
+      "senseCount": 48,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74371,
+      "indexKey": "opened",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "bd933171d4bbf5dcd36603e01a7858eea7920ce9121c604caabeb29728423cd9",
+      "components": 9,
+      "senseCount": 48,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74413,
+      "indexKey": "opens",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "bd933171d4bbf5dcd36603e01a7858eea7920ce9121c604caabeb29728423cd9",
+      "components": 9,
+      "senseCount": 48,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74534,
+      "indexKey": "opportune",
+      "label": "old",
+      "sourceRecordHash": "bc71d915b619ff2b512d4e44a069532b9ea42d79966a484dc5742c0d897cb085",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74644,
+      "indexKey": "or",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "b0372201c7f779ec6ded8a5f5e1f65b79a3bdcb4b91c0e240bc379d8c8f5be06",
+      "components": 1,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 74997,
+      "indexKey": "ors",
+      "label": "recovered",
+      "sourceRecordHash": "28cb255d116c4442585999196de561a1383b324615eeebda3423f4534833ea33",
+      "components": 1,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 75194,
+      "indexKey": "other",
+      "label": "recovered",
+      "sourceRecordHash": "32a7bcb74fc3d7ccd9d86229985eb08e509e336a021a3019e961189713a5bec4",
+      "components": 1,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 75198,
+      "indexKey": "others",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "4bb89f7dbfe654b04dd5b83a4042c66528d567301872bcfe2881ee7cce4e48c1",
+      "components": 1,
+      "senseCount": 19,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 75323,
+      "indexKey": "outfall",
+      "label": "old",
+      "sourceRecordHash": "41712e9a0b883488b7671f8cb6bae73b0694bc088400c1092b5ae79f4d6d40f1",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 75647,
+      "indexKey": "overcapitalise",
+      "label": "old",
+      "sourceRecordHash": "101fa4a759637f539ce59f0dd3cbd373111586e722bae9af96ade1b14e90a60f",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76056,
+      "indexKey": "own",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "528bb448a4c4cca457869cc40156aa1d14e4247f32ceb45198e842ac39f243d2",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76059,
+      "indexKey": "owned",
+      "label": "recovered",
+      "sourceRecordHash": "8057f162b101d2cabfe63821ba1248ec98f8c01ca6a998d0c93431d1796effb7",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76066,
+      "indexKey": "owning",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8057f162b101d2cabfe63821ba1248ec98f8c01ca6a998d0c93431d1796effb7",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76068,
+      "indexKey": "owns",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8057f162b101d2cabfe63821ba1248ec98f8c01ca6a998d0c93431d1796effb7",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76240,
+      "indexKey": "pacifists",
+      "label": "old",
+      "sourceRecordHash": "ecc6db109db0b95f49dda4ff4ec938f281bd12cd09dda38b657b5b88f0c57dab",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76665,
+      "indexKey": "pancreatitis",
+      "label": "old",
+      "sourceRecordHash": "3931ecd9eff64d450fa2236f7db16a556728f0e3e0f017c402a92e43c3d45fdf",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76755,
+      "indexKey": "panjandrum",
+      "label": "old",
+      "sourceRecordHash": "cdf5e733e267fd070eb73f85c50f8e5668e84537080faf794938acce77f6ef80",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 76969,
+      "indexKey": "paraglided",
+      "label": "old",
+      "sourceRecordHash": "d92d1aa7b489412bc193db1f42e83e06df7af671d8896b21d10ffc84feefcf13",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 77067,
+      "indexKey": "parapet",
+      "label": "old",
+      "sourceRecordHash": "226d7f50d320534621d2a789ca29dc0176bd55601970e1e3dd13a475c616ba54",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 79953,
+      "indexKey": "phut",
+      "label": "old",
+      "sourceRecordHash": "4763e75f58f0ed526c9c69510045f59b68ebe59991be907cb817b4a0384982fa",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 80201,
+      "indexKey": "piece",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "6a9a85c68c0bf73076a266b4e42261a0cc9a9629907ec176b95c48cf90b0adbb",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 80202,
+      "indexKey": "pieced",
+      "label": "recovered",
+      "sourceRecordHash": "d94162035631437ca374a7126b0879e1bac2ca465eca81e873ff9991bb8cd779",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 80210,
+      "indexKey": "pieces",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "d94162035631437ca374a7126b0879e1bac2ca465eca81e873ff9991bb8cd779",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 80214,
+      "indexKey": "piecing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "d94162035631437ca374a7126b0879e1bac2ca465eca81e873ff9991bb8cd779",
+      "components": 1,
+      "senseCount": 12,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 81124,
+      "indexKey": "plasticky",
+      "label": "old",
+      "sourceRecordHash": "1bd92feb012f7f85b8be3c54c85b5cc9dc919c3a8430f7aab10bc3abaa27c93a",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 82433,
+      "indexKey": "poriferous",
+      "label": "old",
+      "sourceRecordHash": "aca399482dcbf0ae84b0e6243ba06160c1d5b07b315c958008d231e9c1e27772",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 82520,
+      "indexKey": "portmanteau",
+      "label": "old",
+      "sourceRecordHash": "cfbaed4c8a21927a5306ceb9a222e56b0b94548559e5f594ce9bfd4876f57f0b",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 83833,
+      "indexKey": "pre-war",
+      "label": "old",
+      "sourceRecordHash": "1a2ad2b4f850a9df507cd92a093f95e5ae8bf7808af9e921fb339fe02da1c1c6",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 86529,
+      "indexKey": "quesadilla",
+      "label": "old",
+      "sourceRecordHash": "e953ad5135f3466dd511b7e25d0e119605b85b9636458c9d5c7191c4b0a00bf2",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 86564,
+      "indexKey": "quick",
+      "label": "focus",
+      "sourceRecordHash": "a009c74ec0c52fa5f95375c5c3c6562cf637ba4846676f79408091e3ba57772e",
+      "components": 4,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87150,
+      "indexKey": "rainstorm",
+      "label": "old",
+      "sourceRecordHash": "3b7e87f4c06a93d2789694882bb1b42b172c4df9adaabd9737249cb9292a7825",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87159,
+      "indexKey": "raise",
+      "label": "recovered",
+      "sourceRecordHash": "cb9270fe74075193297dd4aeccfdf107437438993d84eef35d76978b7f18f271",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87160,
+      "indexKey": "raised",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "419dc22112c33445148f81834279e866cfc631abe9b528d4568b4900d7be3b96",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87163,
+      "indexKey": "raises",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "419dc22112c33445148f81834279e866cfc631abe9b528d4568b4900d7be3b96",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87894,
+      "indexKey": "reason",
+      "label": "recovered",
+      "sourceRecordHash": "1df2b69188b1193db7647ecc334e1a892e73f7f2c1c87d44c751644898f6b39f",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 87899,
+      "indexKey": "reasons",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "9c8691f54357c015821c8f2cbbed2a613b0eab61d8b6df40eb3668be8ed95bb1",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 89873,
+      "indexKey": "reserve",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "ab34b204d3f743dae3b8a59b84c3bbb88b5a5ad4f0b6d45905ed70c27ecac818",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 89883,
+      "indexKey": "reserves",
+      "label": "recovered",
+      "sourceRecordHash": "fca96caaaf44871c9c0c8914f81c5ba9477d1a93bab8aab9387df24dacefa0e7",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 89885,
+      "indexKey": "reserving",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "fca96caaaf44871c9c0c8914f81c5ba9477d1a93bab8aab9387df24dacefa0e7",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 90981,
+      "indexKey": "right",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "4a194c4592c8b614278cd0d0c82ce92b916b996873c75fca72eea5ef04c7b452",
+      "components": 6,
+      "senseCount": 39,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 90990,
+      "indexKey": "righted",
+      "label": "recovered",
+      "sourceRecordHash": "9e89e6f260124b7b1a3f38c880588dc9a0129969f9898a8af82f8c5bddf34736",
+      "components": 6,
+      "senseCount": 39,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 91001,
+      "indexKey": "righting",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "9e89e6f260124b7b1a3f38c880588dc9a0129969f9898a8af82f8c5bddf34736",
+      "components": 6,
+      "senseCount": 39,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 91016,
+      "indexKey": "rights",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "9e89e6f260124b7b1a3f38c880588dc9a0129969f9898a8af82f8c5bddf34736",
+      "components": 6,
+      "senseCount": 39,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 91560,
+      "indexKey": "rollback",
+      "label": "old",
+      "sourceRecordHash": "e5a07d4ed3a4cc5b5252f1fb65ee9e0c8ad3e17b2b005756d21642eba341862e",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 92473,
+      "indexKey": "run-through",
+      "label": "old",
+      "sourceRecordHash": "920f66348023cd4d4dcd4bb26c01030367e9422c4adcca07ed42a25441c7775a",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 92910,
+      "indexKey": "sainfoin",
+      "label": "old",
+      "sourceRecordHash": "2d7d76303618b00f2ea3b7cb06ff6045bc2a1be4ed8e2803843a24147f5eaaa2",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 93349,
+      "indexKey": "sanger",
+      "label": "old",
+      "sourceRecordHash": "55531b347993e9ddaf4ec1a237db46d15cd4a7785c39d79bb948987eb10dedbe",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 94760,
+      "indexKey": "scuff",
+      "label": "old",
+      "sourceRecordHash": "54d9658346be6a9e2eac5f85dd3f01d6cb0829c2f8e6799d55a941ba783bc65b",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95294,
+      "indexKey": "see",
+      "label": "focus",
+      "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+      "components": 2,
+      "senseCount": 26,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95357,
+      "indexKey": "sees",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "8b2282f2d5c51fbce984809d2cc8c7c97d80620b6e3fd7e0870ead835870e27f",
+      "components": 2,
+      "senseCount": 26,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95885,
+      "indexKey": "sense",
+      "label": "recovered",
+      "sourceRecordHash": "bf764366e8306176f8ee769f0f35962a7c002f17bc35531d553af5f916679b99",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95886,
+      "indexKey": "sensed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "07672a07386686b74563b4e44e0316b6c6d9e1d7e42e782a2704cc3f10ed3ee4",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95894,
+      "indexKey": "senses",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "07672a07386686b74563b4e44e0316b6c6d9e1d7e42e782a2704cc3f10ed3ee4",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 95901,
+      "indexKey": "sensing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "07672a07386686b74563b4e44e0316b6c6d9e1d7e42e782a2704cc3f10ed3ee4",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 96796,
+      "indexKey": "shed",
+      "label": "recovered",
+      "sourceRecordHash": "9f5e06aced65dc11ea9cc550030a52fbb28541dd234b7082700a71d9ca580b85",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 96798,
+      "indexKey": "shedding",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "916f89fa2726a103bf25ea69c154b9863cebbb4034787fc4873bd40763aa09aa",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 96803,
+      "indexKey": "sheds",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "916f89fa2726a103bf25ea69c154b9863cebbb4034787fc4873bd40763aa09aa",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 98727,
+      "indexKey": "skivvy",
+      "label": "old",
+      "sourceRecordHash": "8c7206bec9c7ac7106e9fa6ad2242db0ca09ae8168b18df82b8423302f403596",
+      "components": 2,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 99362,
+      "indexKey": "small town",
+      "label": "old",
+      "sourceRecordHash": "e33180d1bc6318fcd7500b64fd460aa0e2cd7736420555efc9758b7c896031ad",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 99907,
+      "indexKey": "so",
+      "label": "recovered",
+      "sourceRecordHash": "a79616dc11e9280025a4e05b47b471df59e137a2c96040007070909340596e45",
+      "components": 2,
+      "senseCount": 17,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100419,
+      "indexKey": "solvents",
+      "label": "old",
+      "sourceRecordHash": "6aed02b859a84d2890345c2f90e30f8ba1cd17bbed55d50736a972a0a5a3b62f",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100456,
+      "indexKey": "somehow",
+      "label": "recovered",
+      "sourceRecordHash": "15c9645533506f076b1c25bf94952313588bcb9a53eb7e612ac0fc02e28d712c",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100618,
+      "indexKey": "sorgho",
+      "label": "old",
+      "sourceRecordHash": "e162d3e11cac64964a79a745476fd11c8655c4dd338c2e92951ce0f0ce2fb9d5",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100641,
+      "indexKey": "sort",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "3dd3b99398c22fba24bc306648463cb88bf2154ca2af77f14f9fb7540d3b8594",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100649,
+      "indexKey": "sorting",
+      "label": "recovered",
+      "sourceRecordHash": "64d6398b20e8e261961da2df74c0daf108caa96a6f63681bec2b2467dc6ebd49",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100652,
+      "indexKey": "sorts",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "64d6398b20e8e261961da2df74c0daf108caa96a6f63681bec2b2467dc6ebd49",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100691,
+      "indexKey": "sound",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "23757f3bfd8db770f5160cfd4292535c89b851b0de31f1826d7ac56ed37b804e",
+      "components": 2,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100703,
+      "indexKey": "sounded",
+      "label": "recovered",
+      "sourceRecordHash": "af27c3fac1c0bf46d14ae95a08b300f5d018aeaba95938a8e268ab6d23ce490b",
+      "components": 2,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 100726,
+      "indexKey": "sounds",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "af27c3fac1c0bf46d14ae95a08b300f5d018aeaba95938a8e268ab6d23ce490b",
+      "components": 2,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 101107,
+      "indexKey": "speak",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "71f1a4c6fd5dabb4ae686a4862fd33ceda084ac70eea731f3400f1fba9e30692",
+      "components": 2,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 101122,
+      "indexKey": "speaks",
+      "label": "recovered",
+      "sourceRecordHash": "ed02de534da8293e6c5fb14d2c6f2afbb6f2caf2380202bc117af81c22914110",
+      "components": 2,
+      "senseCount": 11,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 101844,
+      "indexKey": "spoofing",
+      "label": "old",
+      "sourceRecordHash": "6c0d4315116b218d019eaa0c8db7eac53300bfa827d83a9512d452e671d8e42e",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 102013,
+      "indexKey": "spring",
+      "label": "focus",
+      "sourceRecordHash": "39b75197bc3ecf7e8f369cdcb3ee79590e8016069d056a89f1037176694cfbb0",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 102040,
+      "indexKey": "springs",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "398d3f8cd186668f1ad77effd874ef9e50d4df462387ebf119869cbf2cae35ed",
+      "components": 1,
+      "senseCount": 7,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 102826,
+      "indexKey": "statesman",
+      "label": "old",
+      "sourceRecordHash": "abb6dd43efd71abee4384676d30de71ee21f3533b3938592593f490d618f533b",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 103697,
+      "indexKey": "stop",
+      "label": "recovered",
+      "sourceRecordHash": "837e7e402547eab1880362f263f46821c238cd1f49bf44ecb1e25ec1816ced64",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 103922,
+      "indexKey": "stramonium",
+      "label": "old",
+      "sourceRecordHash": "8a6495b6631d91df52a5047fb3f989827dcf32e6739604a1471aa07ef4070a0d",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 104992,
+      "indexKey": "suctions",
+      "label": "old",
+      "sourceRecordHash": "fc962d27f32fd72aa5cf26cfc1541d560dab26e74bd9781b5ac067084fa9def6",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 105120,
+      "indexKey": "suitcase",
+      "label": "old",
+      "sourceRecordHash": "c72ed205839167948c5a8c99568a524a112a49da1c498f235309593efb96b3d6",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 105967,
+      "indexKey": "swallow",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "cdb6db811127dc1df80382acab4809acd3133a1f7c349fb98c374262b8245096",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 105969,
+      "indexKey": "swallowed",
+      "label": "recovered",
+      "sourceRecordHash": "ba596090093ef20d4891ee22d96e6a269c51582c5446f7736303a64e30e89a2c",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 105971,
+      "indexKey": "swallowing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "ba596090093ef20d4891ee22d96e6a269c51582c5446f7736303a64e30e89a2c",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 105972,
+      "indexKey": "swallows",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "ba596090093ef20d4891ee22d96e6a269c51582c5446f7736303a64e30e89a2c",
+      "components": 1,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 106977,
+      "indexKey": "take",
+      "label": "recovered",
+      "sourceRecordHash": "1d055cd2e6fa21eabe238b0c799677fc982b1bd2e0d1f25f8c6116011a241c4a",
+      "components": 2,
+      "senseCount": 45,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 107004,
+      "indexKey": "takes",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0b3675b989a37e0a88deedb80774b88c031b361fd1a0cf9f402b1f7d05f72700",
+      "components": 2,
+      "senseCount": 45,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 107180,
+      "indexKey": "tango",
+      "label": "recovered",
+      "sourceRecordHash": "21bc9e4f3289b00f3e8a305081323a9407e6397438da9f1309d75f63447548de",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 107181,
+      "indexKey": "tangoed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "f1c9dab4ed4c158ab2b0041b7767525bfe884a19bb000b68b881ba2b3a3ec379",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 107182,
+      "indexKey": "tangoing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "f1c9dab4ed4c158ab2b0041b7767525bfe884a19bb000b68b881ba2b3a3ec379",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108020,
+      "indexKey": "telomerization",
+      "label": "old",
+      "sourceRecordHash": "f0d2ee62112a5783debb30ed8047a7be5bd888c013831852cca0cb0696f02eea",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108586,
+      "indexKey": "thalassotherapy",
+      "label": "old",
+      "sourceRecordHash": "52b82d074f228ba9e802229cdbc1e71b6803efe832836a8eee8a3292fd6e02dc",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108599,
+      "indexKey": "than",
+      "label": "recovered",
+      "sourceRecordHash": "2c47066c831894028501d785f420c4a26c8594e099b5134b17a0f7f5c34eaf0c",
+      "components": 1,
+      "senseCount": 4,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108765,
+      "indexKey": "therefore",
+      "label": "old",
+      "sourceRecordHash": "c1b4b203ec6298e7c478c619617c25b53d3d6e892ff884053abc6c88b7c129e6",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108962,
+      "indexKey": "think",
+      "label": "focus",
+      "sourceRecordHash": "c8a504b422034d8e73b2d726a7d0a81f9411c7213b6f5847c89e7a16cbc0a38c",
+      "components": 2,
+      "senseCount": 23,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 108971,
+      "indexKey": "thinks",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "f8a9fd6be74eaa0741350c864e124287fe58b6d3721898e52106649130cb9491",
+      "components": 2,
+      "senseCount": 23,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109111,
+      "indexKey": "though",
+      "label": "recovered",
+      "sourceRecordHash": "9d01495d579a229f7363dcb2a8a42cd30acd64ebb3f8ba22303036f379ac435d",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109286,
+      "indexKey": "throw",
+      "label": "recovered",
+      "sourceRecordHash": "71dd2f1553e5bcef34638bfbb13d3caa1746d413423b4dc2d69ea9077ab655e1",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109295,
+      "indexKey": "throwing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0b3cd8414fb1412096eebfb258e5c102a83cfb547ccf078a8814ac2a70b3b6c7",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109302,
+      "indexKey": "throws",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "0b3cd8414fb1412096eebfb258e5c102a83cfb547ccf078a8814ac2a70b3b6c7",
+      "components": 1,
+      "senseCount": 16,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109336,
+      "indexKey": "thumb",
+      "label": "recovered",
+      "sourceRecordHash": "62d9ec8987001dede1c7bd3ed8f1b5fbcc6b1a1b06577bafefee8d3e58649e56",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109338,
+      "indexKey": "thumbed",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "2219a82bf8b682d7d825bf9d91b36313e1009bbd8d8b3de8866e5157b361e881",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109340,
+      "indexKey": "thumbing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "2219a82bf8b682d7d825bf9d91b36313e1009bbd8d8b3de8866e5157b361e881",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109348,
+      "indexKey": "thumbs",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "2219a82bf8b682d7d825bf9d91b36313e1009bbd8d8b3de8866e5157b361e881",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 109577,
+      "indexKey": "tight",
+      "label": "recovered",
+      "sourceRecordHash": "5b965619bf460ae9317afde6e2726fdf6827693e75f18c5d2fb469817feb7328",
+      "components": 7,
+      "senseCount": 18,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110338,
+      "indexKey": "tooth",
+      "label": "recovered",
+      "sourceRecordHash": "2a304bb1404a276d355c83cd69d21fcec3419a493b18cf4fac2268bb04b4afac",
+      "components": 1,
+      "senseCount": 3,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110632,
+      "indexKey": "touch",
+      "label": "recovered",
+      "sourceRecordHash": "459d4f0b55b262f0814f6393986a6720e8def0673cec9bbb2b932c632000182f",
+      "components": 3,
+      "senseCount": 20,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110638,
+      "indexKey": "touched",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "459d4f0b55b262f0814f6393986a6720e8def0673cec9bbb2b932c632000182f",
+      "components": 3,
+      "senseCount": 20,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110639,
+      "indexKey": "touches",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "9b7894d85a5330e5897911e597e8ac5ee1101c68602d9a86bdbeeec753af9330",
+      "components": 3,
+      "senseCount": 20,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110858,
+      "indexKey": "track",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "08f7491be2a9d3b708d9fe3e7c07b054dd5a1b36142e1c2bf51bd76454cd9b10",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110862,
+      "indexKey": "tracked",
+      "label": "recovered",
+      "sourceRecordHash": "7ae8198447931b9efdbcd86565e6a05454409f120886ac300ff61003f406fc55",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 110881,
+      "indexKey": "tracks",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "7ae8198447931b9efdbcd86565e6a05454409f120886ac300ff61003f406fc55",
+      "components": 1,
+      "senseCount": 13,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 111048,
+      "indexKey": "traitors",
+      "label": "old",
+      "sourceRecordHash": "8e0eb0cb5c3bc7387516ac9b572088f13038ac16333b78473d395f9a7a2258fd",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 111389,
+      "indexKey": "trauma",
+      "label": "old",
+      "sourceRecordHash": "8f3915e8947e1e80120fa75215b71bcf44911cee871d43ac54fdcc8d32af54b4",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 111767,
+      "indexKey": "tries",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "ed644c3d693690687e122c764f87012beb2de3f40ad5a037fbf1dc92236a27f2",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 112327,
+      "indexKey": "try",
+      "label": "recovered",
+      "sourceRecordHash": "063ecb6f599a3ba2fde22e9a96713fc2fdad6f6e6f20e221151b78e936189a7b",
+      "components": 1,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 113672,
+      "indexKey": "under",
+      "label": "recovered",
+      "sourceRecordHash": "1caccf3ef7ba3bd6b84f3205207052a993162c522f42ab00663e18a98fb40707",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 116947,
+      "indexKey": "Viyella",
+      "label": "old",
+      "sourceRecordHash": "44c1e5c712122a77673b10a033d570897efa30a7f8c4cae8bb18e268fafe24a8",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 117065,
+      "indexKey": "volcanism",
+      "label": "old",
+      "sourceRecordHash": "33c7b99fd06f7002b61ea773903cd56cc5fbddb03721f89ae98a3630191fc51d",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 117512,
+      "indexKey": "walled",
+      "label": "old",
+      "sourceRecordHash": "a54b3a69ff0ed302d4840e1484b4a933eca5c8abdf809b1bd7e2e635bcd0ad0c",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 118392,
+      "indexKey": "weight",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "155a98ece04d4cb49281780c9df0b1e4adb8c5485edebf5d701add0b0393bbcf",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 118401,
+      "indexKey": "weights",
+      "label": "recovered",
+      "sourceRecordHash": "25b6af226d3a6ed4f7b36654b71f9387400cccb479a673e99f2c6ec2c80ab373",
+      "components": 1,
+      "senseCount": 14,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 118939,
+      "indexKey": "while",
+      "label": "recovered",
+      "sourceRecordHash": "1b77dc6060316ad495f1d4da9e326515f800f5be2a4a2b179ce5d011d21af3f0",
+      "components": 2,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 118941,
+      "indexKey": "whiled",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "167b4023d1b39b1e86fed3d366be0d2e8cf5c8118227f6e5b952c7d28945b32b",
+      "components": 2,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 118943,
+      "indexKey": "whiling",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "167b4023d1b39b1e86fed3d366be0d2e8cf5c8118227f6e5b952c7d28945b32b",
+      "components": 2,
+      "senseCount": 6,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 119331,
+      "indexKey": "wide",
+      "label": "recovered",
+      "sourceRecordHash": "60ae212a317f623626fe0d060e3c59c209ea35577b49f9711e0d2a87431c4c67",
+      "components": 4,
+      "senseCount": 10,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 119881,
+      "indexKey": "within",
+      "label": "recovered",
+      "sourceRecordHash": "1fd6977422ad8a86686e48f7ea627aea9bb7d72b55e5aef5e1f99de36957d270",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 120389,
+      "indexKey": "worth",
+      "label": "recovered",
+      "sourceRecordHash": "af43ea330dd7d516fb03be26582f1e2b9d4dbcd7d6e8d57998fcf2fbea7939b4",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 120391,
+      "indexKey": "worthing",
+      "label": "recovered-duplicate",
+      "sourceRecordHash": "68dc81ddef96ce8b740eb18b7f2dc9465f2b4ee699b3d479f74e2d21640d2b96",
+      "components": 1,
+      "senseCount": 8,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 120951,
+      "indexKey": "yemenis",
+      "label": "old",
+      "sourceRecordHash": "813ed2da7c6c69ec204f9bbb19046642dd8e2765ffbf9305cedd52aea382c158",
+      "components": 1,
+      "senseCount": 2,
+      "allChecksPassed": true
+    },
+    {
+      "sourceOrdinal": 121543,
+      "indexKey": "écu",
+      "label": "old",
+      "sourceRecordHash": "e07224995c253bf47234781ca06044191b0d5f41096f91f6edbbd954edf8880e",
+      "components": 1,
+      "senseCount": 1,
+      "allChecksPassed": true
+    }
+  ]
+}

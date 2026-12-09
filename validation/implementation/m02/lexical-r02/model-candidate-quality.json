@@ -1,0 +1,170 @@
+{
+  "n": 300,
+  "spaCyAnyAcceptedLemma": 294,
+  "spaCyCompleteAcceptedLemma": 284,
+  "spaCyAllTargetTokenPosAccepted": 289,
+  "entityLabelsObserved": {
+    "TIME": 11
+  },
+  "entityAccuracy": null,
+  "candidateNoise": [
+    {
+      "id": "f24ff2b2fe8f48c7cb8a",
+      "surface": "better",
+      "predicted": [
+        "well"
+      ],
+      "accepted": [
+        "good"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "38ae943c89345935aef7",
+      "surface": "wasn’t",
+      "predicted": [
+        "be",
+        "n't"
+      ],
+      "accepted": [
+        "be",
+        "not"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "3b85576e5aca4d2ac618",
+      "surface": "he’d",
+      "predicted": [
+        "'d",
+        "he"
+      ],
+      "accepted": [
+        "he",
+        "have"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "3d6b9adedd9fc5791621",
+      "surface": "isn’t",
+      "predicted": [
+        "be",
+        "n't"
+      ],
+      "accepted": [
+        "be",
+        "not"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "2eefc64d5377e20d6caa",
+      "surface": "bewildered",
+      "predicted": [
+        "bewilder"
+      ],
+      "accepted": [
+        "bewildered"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "2c7dffc294ea27d28842",
+      "surface": "they’ll",
+      "predicted": [
+        "'ll",
+        "they"
+      ],
+      "accepted": [
+        "they",
+        "will"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "95891579f32ff96658c4",
+      "surface": "you’re",
+      "predicted": [
+        "'re",
+        "you"
+      ],
+      "accepted": [
+        "you",
+        "be"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "0ef186eb7c7a356dd867",
+      "surface": "isn’t",
+      "predicted": [
+        "be",
+        "n't"
+      ],
+      "accepted": [
+        "be",
+        "not"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "9f371115abea0718e4af",
+      "surface": "he’d",
+      "predicted": [
+        "'d",
+        "he"
+      ],
+      "accepted": [
+        "he",
+        "have"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "8186fe570fea4cd21b3a",
+      "surface": "reading",
+      "predicted": [
+        "read"
+      ],
+      "accepted": [
+        "reading"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "8612931f97aea9a9558e",
+      "surface": "better",
+      "predicted": [
+        "well"
+      ],
+      "accepted": [
+        "good"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "e7c75d49d094da44367c",
+      "surface": "wound",
+      "predicted": [
+        "wound"
+      ],
+      "accepted": [
+        "wind"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    },
+    {
+      "id": "209ffe904d8241fc5c85",
+      "surface": "wound",
+      "predicted": [
+        "wound"
+      ],
+      "accepted": [
+        "wind"
+      ],
+      "status": "DIFFERS_FROM_AI_CONTEXT_REFERENCE; may be a legitimate alternate or unexpanded contraction, not automatically invalid morphology"
+    }
+  ],
+  "scope": "AI-reference agreement on selected positions only; not independent human POS/identity validation; dictionary source POS tag agreement is a different metric"
+}

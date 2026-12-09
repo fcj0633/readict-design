@@ -1,0 +1,6024 @@
+{
+  "scope": "all selectable forms in 2 successfully indexed EPUBs; T0/T1/T2 full corpus",
+  "sources": {
+    "oald10": {
+      "T0": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7809,
+            "rate": 0.9203299941072481,
+            "weightedHits": 108306,
+            "weightedRate": 0.970066638005159
+          },
+          "independent": {
+            "hits": 5329,
+            "rate": 0.6280494991160872,
+            "weightedHits": 89738,
+            "weightedRate": 0.8037582401834337
+          },
+          "zh": {
+            "hits": 5329,
+            "rate": 0.6280494991160872,
+            "weightedHits": 89738,
+            "weightedRate": 0.8037582401834337
+          },
+          "englishOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "formOnly": {
+            "hits": 1809,
+            "rate": 0.2131997642899234,
+            "weightedHits": 14491,
+            "weightedRate": 0.12979184580108913
+          },
+          "referenceOnly": {
+            "hits": 2373,
+            "rate": 0.2796700058927519,
+            "weightedHits": 11754,
+            "weightedRate": 0.10527730008598453
+          },
+          "miss": {
+            "hits": 676,
+            "rate": 0.07967000589275192,
+            "weightedHits": 3342,
+            "weightedRate": 0.029933361994840927
+          },
+          "candidateMean": 1.0
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 822,
+              "rate": 0.9681978798586572,
+              "weightedHits": 89978,
+              "weightedRate": 0.9772887725510215
+            },
+            "independent": {
+              "hits": 647,
+              "rate": 0.7620730270906949,
+              "weightedHits": 76692,
+              "weightedRate": 0.832983957683911
+            },
+            "zh": {
+              "hits": 647,
+              "rate": 0.7620730270906949,
+              "weightedHits": 76692,
+              "weightedRate": 0.832983957683911
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 123,
+              "rate": 0.14487632508833923,
+              "weightedHits": 10515,
+              "weightedRate": 0.11420782239407401
+            },
+            "referenceOnly": {
+              "hits": 139,
+              "rate": 0.16372202591283863,
+              "weightedHits": 6726,
+              "weightedRate": 0.07305390522325647
+            },
+            "miss": {
+              "hits": 27,
+              "rate": 0.03180212014134275,
+              "weightedHits": 2091,
+              "weightedRate": 0.022711227448978483
+            },
+            "candidateMean": 1.0
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2415,
+              "rate": 0.9489194499017681,
+              "weightedHits": 12763,
+              "weightedRate": 0.9514686148799761
+            },
+            "independent": {
+              "hits": 1733,
+              "rate": 0.6809430255402751,
+              "weightedHits": 9424,
+              "weightedRate": 0.7025495750708215
+            },
+            "zh": {
+              "hits": 1733,
+              "rate": 0.6809430255402751,
+              "weightedHits": 9424,
+              "weightedRate": 0.7025495750708215
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 513,
+              "rate": 0.20157170923379175,
+              "weightedHits": 2552,
+              "weightedRate": 0.19024899358878783
+            },
+            "referenceOnly": {
+              "hits": 639,
+              "rate": 0.2510805500982318,
+              "weightedHits": 3120,
+              "weightedRate": 0.23259281347845534
+            },
+            "miss": {
+              "hits": 130,
+              "rate": 0.05108055009823183,
+              "weightedHits": 651,
+              "weightedRate": 0.048531385120023855
+            },
+            "candidateMean": 1.0
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4572,
+              "rate": 0.8980553918680023,
+              "weightedHits": 5565,
+              "weightedRate": 0.902676399026764
+            },
+            "independent": {
+              "hits": 2949,
+              "rate": 0.5792575132586918,
+              "weightedHits": 3622,
+              "weightedRate": 0.5875101378751014
+            },
+            "zh": {
+              "hits": 2949,
+              "rate": 0.5792575132586918,
+              "weightedHits": 3622,
+              "weightedRate": 0.5875101378751014
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1173,
+              "rate": 0.23040659988214496,
+              "weightedHits": 1424,
+              "weightedRate": 0.23098134630981346
+            },
+            "referenceOnly": {
+              "hits": 1595,
+              "rate": 0.31329797682184246,
+              "weightedHits": 1908,
+              "weightedRate": 0.3094890510948905
+            },
+            "miss": {
+              "hits": 519,
+              "rate": 0.10194460813199764,
+              "weightedHits": 600,
+              "weightedRate": 0.09732360097323602
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5147,
+              "rate": 0.947707604492727,
+              "weightedHits": 52889,
+              "weightedRate": 0.965850362497489
+            },
+            "independent": {
+              "hits": 3691,
+              "rate": 0.6796170134413552,
+              "weightedHits": 43905,
+              "weightedRate": 0.8017860077795431
+            },
+            "zh": {
+              "hits": 3691,
+              "rate": 0.6796170134413552,
+              "weightedHits": 43905,
+              "weightedRate": 0.8017860077795431
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1077,
+              "rate": 0.19830602099060946,
+              "weightedHits": 7123,
+              "weightedRate": 0.13007907375956465
+            },
+            "referenceOnly": {
+              "hits": 1365,
+              "rate": 0.251334929110661,
+              "weightedHits": 5253,
+              "weightedRate": 0.09592943625705364
+            },
+            "miss": {
+              "hits": 284,
+              "rate": 0.05229239550727306,
+              "weightedHits": 1870,
+              "weightedRate": 0.034149637502511
+            },
+            "candidateMean": 1.0
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4792,
+              "rate": 0.9208301306687163,
+              "weightedHits": 55417,
+              "weightedRate": 0.9741250505370107
+            },
+            "independent": {
+              "hits": 3222,
+              "rate": 0.6191391237509608,
+              "weightedHits": 45833,
+              "weightedRate": 0.8056566295768953
+            },
+            "zh": {
+              "hits": 3222,
+              "rate": 0.6191391237509608,
+              "weightedHits": 45833,
+              "weightedRate": 0.8056566295768953
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1169,
+              "rate": 0.22463489623366642,
+              "weightedHits": 7368,
+              "weightedRate": 0.12951537204028898
+            },
+            "referenceOnly": {
+              "hits": 1494,
+              "rate": 0.287086856264412,
+              "weightedHits": 6501,
+              "weightedRate": 0.1142751674313136
+            },
+            "miss": {
+              "hits": 412,
+              "rate": 0.07916986933128363,
+              "weightedHits": 1472,
+              "weightedRate": 0.02587494946298933
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 118,
+              "rate": 0.38943894389438943,
+              "weightedHits": 166,
+              "weightedRate": 0.39712918660287083
+            },
+            "independent": {
+              "hits": 100,
+              "rate": 0.33003300330033003,
+              "weightedHits": 145,
+              "weightedRate": 0.34688995215311
+            },
+            "zh": {
+              "hits": 100,
+              "rate": 0.33003300330033003,
+              "weightedHits": 145,
+              "weightedRate": 0.34688995215311
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 4,
+              "rate": 0.013201320132013201,
+              "weightedHits": 5,
+              "weightedRate": 0.011961722488038277
+            },
+            "referenceOnly": {
+              "hits": 18,
+              "rate": 0.0594059405940594,
+              "weightedHits": 21,
+              "weightedRate": 0.050239234449760764
+            },
+            "miss": {
+              "hits": 185,
+              "rate": 0.6105610561056105,
+              "weightedHits": 252,
+              "weightedRate": 0.6028708133971292
+            },
+            "candidateMean": 1.0
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "independent": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "zh": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "miss": {
+              "hits": 178,
+              "rate": 0.9222797927461139,
+              "weightedHits": 710,
+              "weightedRate": 0.5362537764350453
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 44,
+              "rate": 0.6111111111111112,
+              "weightedHits": 2390,
+              "weightedRate": 0.9691808596918086
+            },
+            "independent": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "zh": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 17,
+              "rate": 0.2361111111111111,
+              "weightedHits": 1171,
+              "weightedRate": 0.4748580697485807
+            },
+            "referenceOnly": {
+              "hits": 44,
+              "rate": 0.6111111111111112,
+              "weightedHits": 2390,
+              "weightedRate": 0.9691808596918086
+            },
+            "miss": {
+              "hits": 28,
+              "rate": 0.3888888888888889,
+              "weightedHits": 76,
+              "weightedRate": 0.030819140308191405
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4140,
+              "rate": 0.9961501443695862,
+              "weightedHits": 63934,
+              "weightedRate": 0.9996403833825852
+            },
+            "independent": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "zh": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 3,
+              "weightedRate": 4.690651531497725e-05
+            },
+            "referenceOnly": {
+              "hits": 40,
+              "rate": 0.009624639076034648,
+              "weightedHits": 135,
+              "weightedRate": 0.002110793189173976
+            },
+            "miss": {
+              "hits": 16,
+              "rate": 0.0038498556304138597,
+              "weightedHits": 23,
+              "weightedRate": 0.0003596166174148256
+            },
+            "candidateMean": 1.0
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "independent": {
+              "hits": 314,
+              "rate": 0.7989821882951654,
+              "weightedHits": 2797,
+              "weightedRate": 0.8710682030520087
+            },
+            "zh": {
+              "hits": 314,
+              "rate": 0.7989821882951654,
+              "weightedHits": 2797,
+              "weightedRate": 0.8710682030520087
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 60,
+              "rate": 0.15267175572519084,
+              "weightedHits": 265,
+              "weightedRate": 0.0825288072251635
+            },
+            "referenceOnly": {
+              "hits": 76,
+              "rate": 0.19338422391857507,
+              "weightedHits": 338,
+              "weightedRate": 0.10526315789473684
+            },
+            "miss": {
+              "hits": 2,
+              "rate": 0.005089058524173028,
+              "weightedHits": 2,
+              "weightedRate": 0.0006228589224540642
+            },
+            "candidateMean": 1.0
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2585,
+              "rate": 0.9996133023975251,
+              "weightedHits": 17635,
+              "weightedRate": 0.9999432977999546
+            },
+            "independent": {
+              "hits": 406,
+              "rate": 0.15699922660479504,
+              "weightedHits": 3335,
+              "weightedRate": 0.18910183715128148
+            },
+            "zh": {
+              "hits": 406,
+              "rate": 0.15699922660479504,
+              "weightedHits": 3335,
+              "weightedRate": 0.18910183715128148
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1717,
+              "rate": 0.6639597834493426,
+              "weightedHits": 12862,
+              "weightedRate": 0.729303696983443
+            },
+            "referenceOnly": {
+              "hits": 2083,
+              "rate": 0.8054911059551431,
+              "weightedHits": 7696,
+              "weightedRate": 0.4363801315491041
+            },
+            "miss": {
+              "hits": 1,
+              "rate": 0.0003866976024748647,
+              "weightedHits": 1,
+              "weightedRate": 5.670220004536176e-05
+            },
+            "candidateMean": 1.0
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 693,
+              "rate": 0.5133333333333333,
+              "weightedHits": 23528,
+              "weightedRate": 0.8764714647593503
+            },
+            "independent": {
+              "hits": 517,
+              "rate": 0.38296296296296295,
+              "weightedHits": 19937,
+              "weightedRate": 0.7426985546118313
+            },
+            "zh": {
+              "hits": 517,
+              "rate": 0.38296296296296295,
+              "weightedHits": 19937,
+              "weightedRate": 0.7426985546118313
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 31,
+              "rate": 0.022962962962962963,
+              "weightedHits": 1361,
+              "weightedRate": 0.050700342720905976
+            },
+            "referenceOnly": {
+              "hits": 174,
+              "rate": 0.1288888888888889,
+              "weightedHits": 3585,
+              "weightedRate": 0.1335493965131873
+            },
+            "miss": {
+              "hits": 657,
+              "rate": 0.4866666666666667,
+              "weightedHits": 3316,
+              "weightedRate": 0.12352853524064968
+            },
+            "candidateMean": 1.0
+          }
+        }
+      },
+      "T1": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7809,
+            "rate": 0.9203299941072481,
+            "weightedHits": 108306,
+            "weightedRate": 0.970066638005159
+          },
+          "independent": {
+            "hits": 7133,
+            "rate": 0.8406599882144962,
+            "weightedHits": 104220,
+            "weightedRate": 0.9334694754944111
+          },
+          "zh": {
+            "hits": 7133,
+            "rate": 0.8406599882144962,
+            "weightedHits": 104220,
+            "weightedRate": 0.9334694754944111
+          },
+          "englishOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "formOnly": {
+            "hits": 5,
+            "rate": 0.0005892751915144372,
+            "weightedHits": 9,
+            "weightedRate": 8.061049011177988e-05
+          },
+          "referenceOnly": {
+            "hits": 660,
+            "rate": 0.07778432527990571,
+            "weightedHits": 3857,
+            "weightedRate": 0.03454607337345944
+          },
+          "miss": {
+            "hits": 676,
+            "rate": 0.07967000589275192,
+            "weightedHits": 3342,
+            "weightedRate": 0.029933361994840927
+          },
+          "candidateMean": 1.4794342958161462
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 822,
+              "rate": 0.9681978798586572,
+              "weightedHits": 89978,
+              "weightedRate": 0.9772887725510215
+            },
+            "independent": {
+              "hits": 770,
+              "rate": 0.9069493521790342,
+              "weightedHits": 87207,
+              "weightedRate": 0.947191780077985
+            },
+            "zh": {
+              "hits": 770,
+              "rate": 0.9069493521790342,
+              "weightedHits": 87207,
+              "weightedRate": 0.947191780077985
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 47,
+              "rate": 0.05535924617196702,
+              "weightedHits": 2567,
+              "weightedRate": 0.027881262965819113
+            },
+            "miss": {
+              "hits": 27,
+              "rate": 0.03180212014134275,
+              "weightedHits": 2091,
+              "weightedRate": 0.022711227448978483
+            },
+            "candidateMean": 1.540636042402827
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2415,
+              "rate": 0.9489194499017681,
+              "weightedHits": 12763,
+              "weightedRate": 0.9514686148799761
+            },
+            "independent": {
+              "hits": 2245,
+              "rate": 0.8821218074656189,
+              "weightedHits": 11973,
+              "weightedRate": 0.8925749217235723
+            },
+            "zh": {
+              "hits": 2245,
+              "rate": 0.8821218074656189,
+              "weightedHits": 11973,
+              "weightedRate": 0.8925749217235723
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0003929273084479371,
+              "weightedHits": 3,
+              "weightedRate": 0.0002236469360369763
+            },
+            "referenceOnly": {
+              "hits": 164,
+              "rate": 0.06444007858546169,
+              "weightedHits": 771,
+              "weightedRate": 0.05747726256150291
+            },
+            "miss": {
+              "hits": 130,
+              "rate": 0.05108055009823183,
+              "weightedHits": 651,
+              "weightedRate": 0.048531385120023855
+            },
+            "candidateMean": 1.5398821218074656
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4572,
+              "rate": 0.8980553918680023,
+              "weightedHits": 5565,
+              "weightedRate": 0.902676399026764
+            },
+            "independent": {
+              "hits": 4118,
+              "rate": 0.8088784128854842,
+              "weightedHits": 5040,
+              "weightedRate": 0.8175182481751825
+            },
+            "zh": {
+              "hits": 4118,
+              "rate": 0.8088784128854842,
+              "weightedHits": 5040,
+              "weightedRate": 0.8175182481751825
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 4,
+              "rate": 0.000785700255352583,
+              "weightedHits": 6,
+              "weightedRate": 0.0009732360097323601
+            },
+            "referenceOnly": {
+              "hits": 449,
+              "rate": 0.08819485366332744,
+              "weightedHits": 519,
+              "weightedRate": 0.08418491484184915
+            },
+            "miss": {
+              "hits": 519,
+              "rate": 0.10194460813199764,
+              "weightedHits": 600,
+              "weightedRate": 0.09732360097323602
+            },
+            "candidateMean": 1.4390100176782556
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5147,
+              "rate": 0.947707604492727,
+              "weightedHits": 52889,
+              "weightedRate": 0.965850362497489
+            },
+            "independent": {
+              "hits": 4764,
+              "rate": 0.8771865218191861,
+              "weightedHits": 51022,
+              "weightedRate": 0.9317555105096879
+            },
+            "zh": {
+              "hits": 4764,
+              "rate": 0.8771865218191861,
+              "weightedHits": 51022,
+              "weightedRate": 0.9317555105096879
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 4,
+              "rate": 0.0007365126127784938,
+              "weightedHits": 6,
+              "weightedRate": 0.0001095710294198214
+            },
+            "referenceOnly": {
+              "hits": 368,
+              "rate": 0.06775916037562144,
+              "weightedHits": 1736,
+              "weightedRate": 0.031702551178801656
+            },
+            "miss": {
+              "hits": 284,
+              "rate": 0.05229239550727306,
+              "weightedHits": 1870,
+              "weightedRate": 0.034149637502511
+            },
+            "candidateMean": 1.4813109924507457
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4792,
+              "rate": 0.9208301306687163,
+              "weightedHits": 55417,
+              "weightedRate": 0.9741250505370107
+            },
+            "independent": {
+              "hits": 4389,
+              "rate": 0.8433897002305919,
+              "weightedHits": 53198,
+              "weightedRate": 0.9351192673451809
+            },
+            "zh": {
+              "hits": 4389,
+              "rate": 0.8433897002305919,
+              "weightedHits": 53198,
+              "weightedRate": 0.9351192673451809
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003843197540353574,
+              "weightedHits": 3,
+              "weightedRate": 5.273427200337499e-05
+            },
+            "referenceOnly": {
+              "hits": 395,
+              "rate": 0.07590315142198309,
+              "weightedHits": 2121,
+              "weightedRate": 0.03728313030638612
+            },
+            "miss": {
+              "hits": 412,
+              "rate": 0.07916986933128363,
+              "weightedHits": 1472,
+              "weightedRate": 0.02587494946298933
+            },
+            "candidateMean": 1.5363182167563412
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 118,
+              "rate": 0.38943894389438943,
+              "weightedHits": 166,
+              "weightedRate": 0.39712918660287083
+            },
+            "independent": {
+              "hits": 104,
+              "rate": 0.3432343234323432,
+              "weightedHits": 150,
+              "weightedRate": 0.3588516746411483
+            },
+            "zh": {
+              "hits": 104,
+              "rate": 0.3432343234323432,
+              "weightedHits": 150,
+              "weightedRate": 0.3588516746411483
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 14,
+              "rate": 0.0462046204620462,
+              "weightedHits": 16,
+              "weightedRate": 0.03827751196172249
+            },
+            "miss": {
+              "hits": 185,
+              "rate": 0.6105610561056105,
+              "weightedHits": 252,
+              "weightedRate": 0.6028708133971292
+            },
+            "candidateMean": 1.023102310231023
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "independent": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "zh": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "miss": {
+              "hits": 178,
+              "rate": 0.9222797927461139,
+              "weightedHits": 710,
+              "weightedRate": 0.5362537764350453
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 44,
+              "rate": 0.6111111111111112,
+              "weightedHits": 2390,
+              "weightedRate": 0.9691808596918086
+            },
+            "independent": {
+              "hits": 17,
+              "rate": 0.2361111111111111,
+              "weightedHits": 1171,
+              "weightedRate": 0.4748580697485807
+            },
+            "zh": {
+              "hits": 17,
+              "rate": 0.2361111111111111,
+              "weightedHits": 1171,
+              "weightedRate": 0.4748580697485807
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 27,
+              "rate": 0.375,
+              "weightedHits": 1219,
+              "weightedRate": 0.4943227899432279
+            },
+            "miss": {
+              "hits": 28,
+              "rate": 0.3888888888888889,
+              "weightedHits": 76,
+              "weightedRate": 0.030819140308191405
+            },
+            "candidateMean": 1.4861111111111112
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4140,
+              "rate": 0.9961501443695862,
+              "weightedHits": 63934,
+              "weightedRate": 0.9996403833825852
+            },
+            "independent": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "zh": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 3,
+              "weightedRate": 4.690651531497725e-05
+            },
+            "referenceOnly": {
+              "hits": 40,
+              "rate": 0.009624639076034648,
+              "weightedHits": 135,
+              "weightedRate": 0.002110793189173976
+            },
+            "miss": {
+              "hits": 16,
+              "rate": 0.0038498556304138597,
+              "weightedHits": 23,
+              "weightedRate": 0.0003596166174148256
+            },
+            "candidateMean": 1.368383060635226
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "independent": {
+              "hits": 374,
+              "rate": 0.9516539440203562,
+              "weightedHits": 3062,
+              "weightedRate": 0.9535970102771723
+            },
+            "zh": {
+              "hits": 374,
+              "rate": 0.9516539440203562,
+              "weightedHits": 3062,
+              "weightedRate": 0.9535970102771723
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 17,
+              "rate": 0.043256997455470736,
+              "weightedHits": 147,
+              "weightedRate": 0.045780130800373714
+            },
+            "miss": {
+              "hits": 2,
+              "rate": 0.005089058524173028,
+              "weightedHits": 2,
+              "weightedRate": 0.0006228589224540642
+            },
+            "candidateMean": 1.9134860050890585
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2585,
+              "rate": 0.9996133023975251,
+              "weightedHits": 17635,
+              "weightedRate": 0.9999432977999546
+            },
+            "independent": {
+              "hits": 2120,
+              "rate": 0.819798917246713,
+              "weightedHits": 16192,
+              "weightedRate": 0.9181220231344976
+            },
+            "zh": {
+              "hits": 2120,
+              "rate": 0.819798917246713,
+              "weightedHits": 16192,
+              "weightedRate": 0.9181220231344976
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 3,
+              "rate": 0.001160092807424594,
+              "weightedHits": 5,
+              "weightedRate": 0.0002835110002268088
+            },
+            "referenceOnly": {
+              "hits": 459,
+              "rate": 0.17749419953596288,
+              "weightedHits": 1350,
+              "weightedRate": 0.07654797006123838
+            },
+            "miss": {
+              "hits": 1,
+              "rate": 0.0003866976024748647,
+              "weightedHits": 1,
+              "weightedRate": 5.670220004536176e-05
+            },
+            "candidateMean": 1.8182521268368137
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 693,
+              "rate": 0.5133333333333333,
+              "weightedHits": 23528,
+              "weightedRate": 0.8764714647593503
+            },
+            "independent": {
+              "hits": 547,
+              "rate": 0.4051851851851852,
+              "weightedHits": 21297,
+              "weightedRate": 0.7933616450603487
+            },
+            "zh": {
+              "hits": 547,
+              "rate": 0.4051851851851852,
+              "weightedHits": 21297,
+              "weightedRate": 0.7933616450603487
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0007407407407407407,
+              "weightedHits": 1,
+              "weightedRate": 3.725227238861571e-05
+            },
+            "referenceOnly": {
+              "hits": 144,
+              "rate": 0.10666666666666667,
+              "weightedHits": 2225,
+              "weightedRate": 0.08288630606466994
+            },
+            "miss": {
+              "hits": 657,
+              "rate": 0.4866666666666667,
+              "weightedHits": 3316,
+              "weightedRate": 0.12352853524064968
+            },
+            "candidateMean": 1.045925925925926
+          }
+        }
+      },
+      "T2": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7809,
+            "rate": 0.9203299941072481,
+            "weightedHits": 108306,
+            "weightedRate": 0.970066638005159
+          },
+          "independent": {
+            "hits": 7577,
+            "rate": 0.8929876252209782,
+            "weightedHits": 104433,
+            "weightedRate": 0.9353772570937231
+          },
+          "zh": {
+            "hits": 7577,
+            "rate": 0.8929876252209782,
+            "weightedHits": 104433,
+            "weightedRate": 0.9353772570937231
+          },
+          "englishOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "formOnly": {
+            "hits": 35,
+            "rate": 0.0041249263406010605,
+            "weightedHits": 1369,
+            "weightedRate": 0.012261751218114073
+          },
+          "referenceOnly": {
+            "hits": 223,
+            "rate": 0.026281673541543902,
+            "weightedHits": 3738,
+            "weightedRate": 0.03348022355975924
+          },
+          "miss": {
+            "hits": 675,
+            "rate": 0.07955215085444903,
+            "weightedHits": 3341,
+            "weightedRate": 0.029924405273717397
+          },
+          "candidateMean": 2.189746611667649
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 822,
+              "rate": 0.9681978798586572,
+              "weightedHits": 89978,
+              "weightedRate": 0.9772887725510215
+            },
+            "independent": {
+              "hits": 779,
+              "rate": 0.917550058892815,
+              "weightedHits": 86528,
+              "weightedRate": 0.93981687647308
+            },
+            "zh": {
+              "hits": 779,
+              "rate": 0.917550058892815,
+              "weightedHits": 86528,
+              "weightedRate": 0.93981687647308
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 13,
+              "rate": 0.015312131919905771,
+              "weightedHits": 1306,
+              "weightedRate": 0.014185013413852653
+            },
+            "referenceOnly": {
+              "hits": 41,
+              "rate": 0.048292108362779744,
+              "weightedHits": 3330,
+              "weightedRate": 0.03616852577957836
+            },
+            "miss": {
+              "hits": 27,
+              "rate": 0.03180212014134275,
+              "weightedHits": 2091,
+              "weightedRate": 0.022711227448978483
+            },
+            "candidateMean": 2.425206124852768
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2415,
+              "rate": 0.9489194499017681,
+              "weightedHits": 12763,
+              "weightedRate": 0.9514686148799761
+            },
+            "independent": {
+              "hits": 2363,
+              "rate": 0.9284872298624754,
+              "weightedHits": 12495,
+              "weightedRate": 0.9314894885940063
+            },
+            "zh": {
+              "hits": 2363,
+              "rate": 0.9284872298624754,
+              "weightedHits": 12495,
+              "weightedRate": 0.9314894885940063
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 5,
+              "rate": 0.0019646365422396855,
+              "weightedHits": 40,
+              "weightedRate": 0.002981959147159684
+            },
+            "referenceOnly": {
+              "hits": 48,
+              "rate": 0.018860510805500982,
+              "weightedHits": 257,
+              "weightedRate": 0.01915908752050097
+            },
+            "miss": {
+              "hits": 130,
+              "rate": 0.05108055009823183,
+              "weightedHits": 651,
+              "weightedRate": 0.048531385120023855
+            },
+            "candidateMean": 2.324950884086444
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4572,
+              "rate": 0.8980553918680023,
+              "weightedHits": 5565,
+              "weightedRate": 0.902676399026764
+            },
+            "independent": {
+              "hits": 4435,
+              "rate": 0.8711451581221764,
+              "weightedHits": 5410,
+              "weightedRate": 0.8775344687753447
+            },
+            "zh": {
+              "hits": 4435,
+              "rate": 0.8711451581221764,
+              "weightedHits": 5410,
+              "weightedRate": 0.8775344687753447
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 17,
+              "rate": 0.003339226085248478,
+              "weightedHits": 23,
+              "weightedRate": 0.00373073803730738
+            },
+            "referenceOnly": {
+              "hits": 134,
+              "rate": 0.02632095855431153,
+              "weightedHits": 151,
+              "weightedRate": 0.024493106244931062
+            },
+            "miss": {
+              "hits": 518,
+              "rate": 0.1017481830681595,
+              "weightedHits": 599,
+              "weightedRate": 0.09716139497161395
+            },
+            "candidateMean": 2.0828913769396977
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5147,
+              "rate": 0.947707604492727,
+              "weightedHits": 52889,
+              "weightedRate": 0.965850362497489
+            },
+            "independent": {
+              "hits": 5008,
+              "rate": 0.9221137911986743,
+              "weightedHits": 51154,
+              "weightedRate": 0.934166073156924
+            },
+            "zh": {
+              "hits": 5008,
+              "rate": 0.9221137911986743,
+              "weightedHits": 51154,
+              "weightedRate": 0.934166073156924
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 25,
+              "rate": 0.004603203829865586,
+              "weightedHits": 637,
+              "weightedRate": 0.011632790956737705
+            },
+            "referenceOnly": {
+              "hits": 131,
+              "rate": 0.02412078806849567,
+              "weightedHits": 1674,
+              "weightedRate": 0.03057031720813017
+            },
+            "miss": {
+              "hits": 283,
+              "rate": 0.05210826735407844,
+              "weightedHits": 1869,
+              "weightedRate": 0.03413137566427436
+            },
+            "candidateMean": 2.2360522923955073
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4792,
+              "rate": 0.9208301306687163,
+              "weightedHits": 55417,
+              "weightedRate": 0.9741250505370107
+            },
+            "independent": {
+              "hits": 4645,
+              "rate": 0.8925826287471176,
+              "weightedHits": 53279,
+              "weightedRate": 0.936543092689272
+            },
+            "zh": {
+              "hits": 4645,
+              "rate": 0.8925826287471176,
+              "weightedHits": 53279,
+              "weightedRate": 0.936543092689272
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 26,
+              "rate": 0.004996156802459646,
+              "weightedHits": 732,
+              "weightedRate": 0.0128671623688235
+            },
+            "referenceOnly": {
+              "hits": 143,
+              "rate": 0.027478862413528055,
+              "weightedHits": 2064,
+              "weightedRate": 0.036281179138321996
+            },
+            "miss": {
+              "hits": 412,
+              "rate": 0.07916986933128363,
+              "weightedHits": 1472,
+              "weightedRate": 0.02587494946298933
+            },
+            "candidateMean": 2.260568793235972
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 118,
+              "rate": 0.38943894389438943,
+              "weightedHits": 166,
+              "weightedRate": 0.39712918660287083
+            },
+            "independent": {
+              "hits": 100,
+              "rate": 0.33003300330033003,
+              "weightedHits": 145,
+              "weightedRate": 0.34688995215311
+            },
+            "zh": {
+              "hits": 100,
+              "rate": 0.33003300330033003,
+              "weightedHits": 145,
+              "weightedRate": 0.34688995215311
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 4,
+              "rate": 0.013201320132013201,
+              "weightedHits": 5,
+              "weightedRate": 0.011961722488038277
+            },
+            "referenceOnly": {
+              "hits": 18,
+              "rate": 0.0594059405940594,
+              "weightedHits": 21,
+              "weightedRate": 0.050239234449760764
+            },
+            "miss": {
+              "hits": 185,
+              "rate": 0.6105610561056105,
+              "weightedHits": 252,
+              "weightedRate": 0.6028708133971292
+            },
+            "candidateMean": 1.0528052805280528
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "independent": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "zh": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 15,
+              "rate": 0.07772020725388601,
+              "weightedHits": 614,
+              "weightedRate": 0.4637462235649547
+            },
+            "miss": {
+              "hits": 178,
+              "rate": 0.9222797927461139,
+              "weightedHits": 710,
+              "weightedRate": 0.5362537764350453
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 44,
+              "rate": 0.6111111111111112,
+              "weightedHits": 2390,
+              "weightedRate": 0.9691808596918086
+            },
+            "independent": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "zh": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 17,
+              "rate": 0.2361111111111111,
+              "weightedHits": 1171,
+              "weightedRate": 0.4748580697485807
+            },
+            "referenceOnly": {
+              "hits": 44,
+              "rate": 0.6111111111111112,
+              "weightedHits": 2390,
+              "weightedRate": 0.9691808596918086
+            },
+            "miss": {
+              "hits": 28,
+              "rate": 0.3888888888888889,
+              "weightedHits": 76,
+              "weightedRate": 0.030819140308191405
+            },
+            "candidateMean": 1.0138888888888888
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4140,
+              "rate": 0.9961501443695862,
+              "weightedHits": 63934,
+              "weightedRate": 0.9996403833825852
+            },
+            "independent": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "zh": {
+              "hits": 4092,
+              "rate": 0.9846005774783445,
+              "weightedHits": 63669,
+              "weightedRate": 0.9954969745297622
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 3,
+              "weightedRate": 4.690651531497725e-05
+            },
+            "referenceOnly": {
+              "hits": 40,
+              "rate": 0.009624639076034648,
+              "weightedHits": 135,
+              "weightedRate": 0.002110793189173976
+            },
+            "miss": {
+              "hits": 16,
+              "rate": 0.0038498556304138597,
+              "weightedHits": 23,
+              "weightedRate": 0.0003596166174148256
+            },
+            "candidateMean": 2.467516843118383
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "independent": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "zh": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 2,
+              "rate": 0.005089058524173028,
+              "weightedHits": 2,
+              "weightedRate": 0.0006228589224540642
+            },
+            "candidateMean": 3.2213740458015265
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2585,
+              "rate": 0.9996133023975251,
+              "weightedHits": 17635,
+              "weightedRate": 0.9999432977999546
+            },
+            "independent": {
+              "hits": 2577,
+              "rate": 0.9965197215777262,
+              "weightedHits": 17618,
+              "weightedRate": 0.9989793603991834
+            },
+            "zh": {
+              "hits": 2577,
+              "rate": 0.9965197215777262,
+              "weightedHits": 17618,
+              "weightedRate": 0.9989793603991834
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 3,
+              "rate": 0.001160092807424594,
+              "weightedHits": 5,
+              "weightedRate": 0.0002835110002268088
+            },
+            "referenceOnly": {
+              "hits": 9,
+              "rate": 0.0034802784222737818,
+              "weightedHits": 18,
+              "weightedRate": 0.0010206396008165116
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.2076566125290022
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 693,
+              "rate": 0.5133333333333333,
+              "weightedHits": 23528,
+              "weightedRate": 0.8764714647593503
+            },
+            "independent": {
+              "hits": 517,
+              "rate": 0.38296296296296295,
+              "weightedHits": 19937,
+              "weightedRate": 0.7426985546118313
+            },
+            "zh": {
+              "hits": 517,
+              "rate": 0.38296296296296295,
+              "weightedHits": 19937,
+              "weightedRate": 0.7426985546118313
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 31,
+              "rate": 0.022962962962962963,
+              "weightedHits": 1361,
+              "weightedRate": 0.050700342720905976
+            },
+            "referenceOnly": {
+              "hits": 174,
+              "rate": 0.1288888888888889,
+              "weightedHits": 3585,
+              "weightedRate": 0.1335493965131873
+            },
+            "miss": {
+              "hits": 657,
+              "rate": 0.4866666666666667,
+              "weightedHits": 3316,
+              "weightedRate": 0.12352853524064968
+            },
+            "candidateMean": 1.0
+          }
+        }
+      }
+    },
+    "ldoce": {
+      "T0": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7662,
+            "rate": 0.9030053034767236,
+            "weightedHits": 106841,
+            "weightedRate": 0.956945041559186
+          },
+          "independent": {
+            "hits": 4941,
+            "rate": 0.5823217442545668,
+            "weightedHits": 93052,
+            "weightedRate": 0.8334408139868157
+          },
+          "zh": {
+            "hits": 4862,
+            "rate": 0.5730111962286387,
+            "weightedHits": 92006,
+            "weightedRate": 0.8240720836916022
+          },
+          "englishOnly": {
+            "hits": 79,
+            "rate": 0.009310548025928109,
+            "weightedHits": 1046,
+            "weightedRate": 0.009368730295213528
+          },
+          "formOnly": {
+            "hits": 437,
+            "rate": 0.05150265173836181,
+            "weightedHits": 6021,
+            "weightedRate": 0.05392841788478074
+          },
+          "referenceOnly": {
+            "hits": 2573,
+            "rate": 0.3032410135533294,
+            "weightedHits": 8912,
+            "weightedRate": 0.07982229865290914
+          },
+          "miss": {
+            "hits": 823,
+            "rate": 0.09699469652327637,
+            "weightedHits": 4807,
+            "weightedRate": 0.04305495844081399
+          },
+          "candidateMean": 1.0
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 806,
+              "rate": 0.9493521790341578,
+              "weightedHits": 88799,
+              "weightedRate": 0.9644831593696033
+            },
+            "independent": {
+              "hits": 646,
+              "rate": 0.7608951707891637,
+              "weightedHits": 80716,
+              "weightedRate": 0.8766903083556897
+            },
+            "zh": {
+              "hits": 639,
+              "rate": 0.7526501766784452,
+              "weightedHits": 79865,
+              "weightedRate": 0.8674472406564642
+            },
+            "englishOnly": {
+              "hits": 7,
+              "rate": 0.008244994110718492,
+              "weightedHits": 851,
+              "weightedRate": 0.00924306769922558
+            },
+            "formOnly": {
+              "hits": 72,
+              "rate": 0.08480565371024736,
+              "weightedHits": 5037,
+              "weightedRate": 0.05470896827379466
+            },
+            "referenceOnly": {
+              "hits": 101,
+              "rate": 0.11896348645465253,
+              "weightedHits": 3559,
+              "weightedRate": 0.03865579076562144
+            },
+            "miss": {
+              "hits": 43,
+              "rate": 0.050647820965842166,
+              "weightedHits": 3270,
+              "weightedRate": 0.03551684063039677
+            },
+            "candidateMean": 1.0
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2383,
+              "rate": 0.9363457760314342,
+              "weightedHits": 12586,
+              "weightedRate": 0.9382734456537946
+            },
+            "independent": {
+              "hits": 1667,
+              "rate": 0.6550098231827112,
+              "weightedHits": 9079,
+              "weightedRate": 0.6768301774265693
+            },
+            "zh": {
+              "hits": 1635,
+              "rate": 0.6424361493123772,
+              "weightedHits": 8930,
+              "weightedRate": 0.6657223796033994
+            },
+            "englishOnly": {
+              "hits": 32,
+              "rate": 0.012573673870333988,
+              "weightedHits": 149,
+              "weightedRate": 0.011107797823169823
+            },
+            "formOnly": {
+              "hits": 140,
+              "rate": 0.0550098231827112,
+              "weightedHits": 709,
+              "weightedRate": 0.052855225883405396
+            },
+            "referenceOnly": {
+              "hits": 664,
+              "rate": 0.26090373280943024,
+              "weightedHits": 3200,
+              "weightedRate": 0.2385567317727747
+            },
+            "miss": {
+              "hits": 162,
+              "rate": 0.06365422396856582,
+              "weightedHits": 828,
+              "weightedRate": 0.061726554346205456
+            },
+            "candidateMean": 1.0
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4473,
+              "rate": 0.8786093105480259,
+              "weightedHits": 5456,
+              "weightedRate": 0.8849959448499595
+            },
+            "independent": {
+              "hits": 2628,
+              "rate": 0.516205067766647,
+              "weightedHits": 3257,
+              "weightedRate": 0.5283049472830494
+            },
+            "zh": {
+              "hits": 2588,
+              "rate": 0.5083480652131211,
+              "weightedHits": 3211,
+              "weightedRate": 0.5208434712084347
+            },
+            "englishOnly": {
+              "hits": 40,
+              "rate": 0.00785700255352583,
+              "weightedHits": 46,
+              "weightedRate": 0.00746147607461476
+            },
+            "formOnly": {
+              "hits": 225,
+              "rate": 0.04419563936358279,
+              "weightedHits": 275,
+              "weightedRate": 0.04460665044606651
+            },
+            "referenceOnly": {
+              "hits": 1808,
+              "rate": 0.3551365154193675,
+              "weightedHits": 2153,
+              "weightedRate": 0.3492295214922952
+            },
+            "miss": {
+              "hits": 618,
+              "rate": 0.12139068945197407,
+              "weightedHits": 709,
+              "weightedRate": 0.11500405515004056
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5066,
+              "rate": 0.9327932240839625,
+              "weightedHits": 51710,
+              "weightedRate": 0.9443196552164941
+            },
+            "independent": {
+              "hits": 3425,
+              "rate": 0.6306389246915853,
+              "weightedHits": 45391,
+              "weightedRate": 0.8289230993991855
+            },
+            "zh": {
+              "hits": 3368,
+              "rate": 0.6201436199594919,
+              "weightedHits": 44730,
+              "weightedRate": 0.8168520243247686
+            },
+            "englishOnly": {
+              "hits": 57,
+              "rate": 0.010495304732093537,
+              "weightedHits": 661,
+              "weightedRate": 0.01207107507441699
+            },
+            "formOnly": {
+              "hits": 282,
+              "rate": 0.05192413920088382,
+              "weightedHits": 2716,
+              "weightedRate": 0.04959915265070582
+            },
+            "referenceOnly": {
+              "hits": 1518,
+              "rate": 0.2795065365494384,
+              "weightedHits": 4120,
+              "weightedRate": 0.07523877353494403
+            },
+            "miss": {
+              "hits": 365,
+              "rate": 0.06720677591603756,
+              "weightedHits": 3049,
+              "weightedRate": 0.055680344783505906
+            },
+            "candidateMean": 1.0
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4714,
+              "rate": 0.9058416602613374,
+              "weightedHits": 55131,
+              "weightedRate": 0.9690977166060223
+            },
+            "independent": {
+              "hits": 3086,
+              "rate": 0.5930053804765565,
+              "weightedHits": 47661,
+              "weightedRate": 0.8377893793176185
+            },
+            "zh": {
+              "hits": 3060,
+              "rate": 0.5880092236740968,
+              "weightedHits": 47276,
+              "weightedRate": 0.8310218144105187
+            },
+            "englishOnly": {
+              "hits": 26,
+              "rate": 0.004996156802459646,
+              "weightedHits": 385,
+              "weightedRate": 0.0067675649070997905
+            },
+            "formOnly": {
+              "hits": 307,
+              "rate": 0.05899308224442736,
+              "weightedHits": 3305,
+              "weightedRate": 0.05809558965705145
+            },
+            "referenceOnly": {
+              "hits": 1517,
+              "rate": 0.2915065334358186,
+              "weightedHits": 4792,
+              "weightedRate": 0.08423421048005765
+            },
+            "miss": {
+              "hits": 490,
+              "rate": 0.09415833973866257,
+              "weightedHits": 1758,
+              "weightedRate": 0.030902283393977745
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 109,
+              "rate": 0.35973597359735976,
+              "weightedHits": 160,
+              "weightedRate": 0.3827751196172249
+            },
+            "independent": {
+              "hits": 68,
+              "rate": 0.22442244224422442,
+              "weightedHits": 95,
+              "weightedRate": 0.22727272727272727
+            },
+            "zh": {
+              "hits": 68,
+              "rate": 0.22442244224422442,
+              "weightedHits": 95,
+              "weightedRate": 0.22727272727272727
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0033003300330033004,
+              "weightedHits": 1,
+              "weightedRate": 0.0023923444976076554
+            },
+            "referenceOnly": {
+              "hits": 41,
+              "rate": 0.1353135313531353,
+              "weightedHits": 65,
+              "weightedRate": 0.15550239234449761
+            },
+            "miss": {
+              "hits": 194,
+              "rate": 0.6402640264026402,
+              "weightedHits": 258,
+              "weightedRate": 0.6172248803827751
+            },
+            "candidateMean": 1.0
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 10,
+              "rate": 0.05181347150259067,
+              "weightedHits": 509,
+              "weightedRate": 0.38444108761329304
+            },
+            "independent": {
+              "hits": 5,
+              "rate": 0.025906735751295335,
+              "weightedHits": 51,
+              "weightedRate": 0.03851963746223565
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 0.015544041450777202,
+              "weightedHits": 41,
+              "weightedRate": 0.030966767371601207
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.010362694300518135,
+              "weightedHits": 10,
+              "weightedRate": 0.0075528700906344415
+            },
+            "formOnly": {
+              "hits": 6,
+              "rate": 0.031088082901554404,
+              "weightedHits": 460,
+              "weightedRate": 0.3474320241691843
+            },
+            "referenceOnly": {
+              "hits": 2,
+              "rate": 0.010362694300518135,
+              "weightedHits": 2,
+              "weightedRate": 0.0015105740181268882
+            },
+            "miss": {
+              "hits": 183,
+              "rate": 0.9481865284974094,
+              "weightedHits": 815,
+              "weightedRate": 0.6155589123867069
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 42,
+              "rate": 0.5833333333333334,
+              "weightedHits": 2276,
+              "weightedRate": 0.9229521492295215
+            },
+            "independent": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "zh": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 32,
+              "rate": 0.4444444444444444,
+              "weightedHits": 1766,
+              "weightedRate": 0.716139497161395
+            },
+            "referenceOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 2,
+              "weightedRate": 0.0008110300081103001
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.4166666666666667,
+              "weightedHits": 190,
+              "weightedRate": 0.0770478507704785
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4126,
+              "rate": 0.992781520692974,
+              "weightedHits": 63918,
+              "weightedRate": 0.9993902153009053
+            },
+            "independent": {
+              "hits": 3900,
+              "rate": 0.9384023099133783,
+              "weightedHits": 63353,
+              "weightedRate": 0.9905561549165846
+            },
+            "zh": {
+              "hits": 3898,
+              "rate": 0.9379210779595765,
+              "weightedHits": 63346,
+              "weightedRate": 0.9904467063808496
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.00048123195380173246,
+              "weightedHits": 7,
+              "weightedRate": 0.00010944853573494692
+            },
+            "formOnly": {
+              "hits": 3,
+              "rate": 0.0007218479307025986,
+              "weightedHits": 121,
+              "weightedRate": 0.0018918961177040825
+            },
+            "referenceOnly": {
+              "hits": 223,
+              "rate": 0.053657362848893164,
+              "weightedHits": 444,
+              "weightedRate": 0.006942164266616633
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.007218479307025986,
+              "weightedHits": 39,
+              "weightedRate": 0.0006097846990947043
+            },
+            "candidateMean": 1.0
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 388,
+              "rate": 0.9872773536895675,
+              "weightedHits": 3197,
+              "weightedRate": 0.9956399875428216
+            },
+            "independent": {
+              "hits": 298,
+              "rate": 0.7582697201017812,
+              "weightedHits": 2815,
+              "weightedRate": 0.8766739333540953
+            },
+            "zh": {
+              "hits": 298,
+              "rate": 0.7582697201017812,
+              "weightedHits": 2815,
+              "weightedRate": 0.8766739333540953
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 10,
+              "rate": 0.02544529262086514,
+              "weightedHits": 41,
+              "weightedRate": 0.012768607910308314
+            },
+            "referenceOnly": {
+              "hits": 89,
+              "rate": 0.22646310432569974,
+              "weightedHits": 367,
+              "weightedRate": 0.11429461227032077
+            },
+            "miss": {
+              "hits": 5,
+              "rate": 0.01272264631043257,
+              "weightedHits": 14,
+              "weightedRate": 0.004360012457178449
+            },
+            "candidateMean": 1.0
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2555,
+              "rate": 0.9880123743232792,
+              "weightedHits": 17570,
+              "weightedRate": 0.9962576547970061
+            },
+            "independent": {
+              "hits": 357,
+              "rate": 0.13805104408352667,
+              "weightedHits": 7318,
+              "weightedRate": 0.4149466999319574
+            },
+            "zh": {
+              "hits": 351,
+              "rate": 0.1357308584686775,
+              "weightedHits": 6590,
+              "weightedRate": 0.373667498298934
+            },
+            "englishOnly": {
+              "hits": 6,
+              "rate": 0.002320185614849188,
+              "weightedHits": 728,
+              "weightedRate": 0.041279201633023364
+            },
+            "formOnly": {
+              "hits": 379,
+              "rate": 0.14655839133797371,
+              "weightedHits": 3620,
+              "weightedRate": 0.20526196416420958
+            },
+            "referenceOnly": {
+              "hits": 2093,
+              "rate": 0.8093580819798917,
+              "weightedHits": 7759,
+              "weightedRate": 0.43995237015196187
+            },
+            "miss": {
+              "hits": 31,
+              "rate": 0.011987625676720804,
+              "weightedHits": 66,
+              "weightedRate": 0.0037423452029938763
+            },
+            "candidateMean": 1.0
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 593,
+              "rate": 0.43925925925925924,
+              "weightedHits": 22156,
+              "weightedRate": 0.8253613470421696
+            },
+            "independent": {
+              "hits": 386,
+              "rate": 0.2859259259259259,
+              "weightedHits": 19566,
+              "weightedRate": 0.7288779615556549
+            },
+            "zh": {
+              "hits": 315,
+              "rate": 0.23333333333333334,
+              "weightedHits": 19255,
+              "weightedRate": 0.7172925048427954
+            },
+            "englishOnly": {
+              "hits": 71,
+              "rate": 0.052592592592592594,
+              "weightedHits": 311,
+              "weightedRate": 0.011585456712859484
+            },
+            "formOnly": {
+              "hits": 45,
+              "rate": 0.03333333333333333,
+              "weightedHits": 2239,
+              "weightedRate": 0.08340783787811057
+            },
+            "referenceOnly": {
+              "hits": 168,
+              "rate": 0.12444444444444444,
+              "weightedHits": 342,
+              "weightedRate": 0.01274027715690657
+            },
+            "miss": {
+              "hits": 757,
+              "rate": 0.5607407407407408,
+              "weightedHits": 4688,
+              "weightedRate": 0.17463865295783043
+            },
+            "candidateMean": 1.0
+          }
+        }
+      },
+      "T1": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7662,
+            "rate": 0.9030053034767236,
+            "weightedHits": 106841,
+            "weightedRate": 0.956945041559186
+          },
+          "independent": {
+            "hits": 5343,
+            "rate": 0.6296994696523276,
+            "weightedHits": 96851,
+            "weightedRate": 0.8674673975351104
+          },
+          "zh": {
+            "hits": 5268,
+            "rate": 0.620860341779611,
+            "weightedHits": 96528,
+            "weightedRate": 0.8645743766122098
+          },
+          "englishOnly": {
+            "hits": 75,
+            "rate": 0.00883912787271656,
+            "weightedHits": 323,
+            "weightedRate": 0.0028930209229005447
+          },
+          "formOnly": {
+            "hits": 35,
+            "rate": 0.0041249263406010605,
+            "weightedHits": 2222,
+            "weightedRate": 0.0199018343364861
+          },
+          "referenceOnly": {
+            "hits": 2271,
+            "rate": 0.2676487919858574,
+            "weightedHits": 7670,
+            "weightedRate": 0.06869805101748352
+          },
+          "miss": {
+            "hits": 819,
+            "rate": 0.09652327637006482,
+            "weightedHits": 4798,
+            "weightedRate": 0.04297434795070221
+          },
+          "candidateMean": 1.101591043017089
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 806,
+              "rate": 0.9493521790341578,
+              "weightedHits": 88799,
+              "weightedRate": 0.9644831593696033
+            },
+            "independent": {
+              "hits": 693,
+              "rate": 0.8162544169611308,
+              "weightedHits": 83588,
+              "weightedRate": 0.907884304163182
+            },
+            "zh": {
+              "hits": 688,
+              "rate": 0.8103651354534747,
+              "weightedHits": 83450,
+              "weightedRate": 0.9063854283200643
+            },
+            "englishOnly": {
+              "hits": 5,
+              "rate": 0.005889281507656066,
+              "weightedHits": 138,
+              "weightedRate": 0.0014988758431176618
+            },
+            "formOnly": {
+              "hits": 25,
+              "rate": 0.02944640753828033,
+              "weightedHits": 2165,
+              "weightedRate": 0.023514972466302447
+            },
+            "referenceOnly": {
+              "hits": 85,
+              "rate": 0.10011778563015312,
+              "weightedHits": 2992,
+              "weightedRate": 0.032497366105855394
+            },
+            "miss": {
+              "hits": 43,
+              "rate": 0.050647820965842166,
+              "weightedHits": 3270,
+              "weightedRate": 0.03551684063039677
+            },
+            "candidateMean": 1.2002355712603063
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2383,
+              "rate": 0.9363457760314342,
+              "weightedHits": 12586,
+              "weightedRate": 0.9382734456537946
+            },
+            "independent": {
+              "hits": 1799,
+              "rate": 0.7068762278978389,
+              "weightedHits": 9734,
+              "weightedRate": 0.725659758461309
+            },
+            "zh": {
+              "hits": 1769,
+              "rate": 0.6950884086444008,
+              "weightedHits": 9595,
+              "weightedRate": 0.7152974504249292
+            },
+            "englishOnly": {
+              "hits": 30,
+              "rate": 0.011787819253438114,
+              "weightedHits": 139,
+              "weightedRate": 0.010362308036379901
+            },
+            "formOnly": {
+              "hits": 8,
+              "rate": 0.003143418467583497,
+              "weightedHits": 54,
+              "weightedRate": 0.004025644848665574
+            },
+            "referenceOnly": {
+              "hits": 571,
+              "rate": 0.2243614931237721,
+              "weightedHits": 2760,
+              "weightedRate": 0.2057551811540182
+            },
+            "miss": {
+              "hits": 160,
+              "rate": 0.06286836935166994,
+              "weightedHits": 821,
+              "weightedRate": 0.061204711495452514
+            },
+            "candidateMean": 1.1241650294695482
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4473,
+              "rate": 0.8786093105480259,
+              "weightedHits": 5456,
+              "weightedRate": 0.8849959448499595
+            },
+            "independent": {
+              "hits": 2851,
+              "rate": 0.5600078570025535,
+              "weightedHits": 3529,
+              "weightedRate": 0.5724249797242498
+            },
+            "zh": {
+              "hits": 2811,
+              "rate": 0.5521508544490277,
+              "weightedHits": 3483,
+              "weightedRate": 0.564963503649635
+            },
+            "englishOnly": {
+              "hits": 40,
+              "rate": 0.00785700255352583,
+              "weightedHits": 46,
+              "weightedRate": 0.00746147607461476
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003928501276762915,
+              "weightedHits": 3,
+              "weightedRate": 0.00048661800486618007
+            },
+            "referenceOnly": {
+              "hits": 1615,
+              "rate": 0.3172264780986054,
+              "weightedHits": 1918,
+              "weightedRate": 0.3111111111111111
+            },
+            "miss": {
+              "hits": 616,
+              "rate": 0.12099783932429778,
+              "weightedHits": 707,
+              "weightedRate": 0.11467964314679643
+            },
+            "candidateMean": 1.0738558240031428
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5066,
+              "rate": 0.9327932240839625,
+              "weightedHits": 51710,
+              "weightedRate": 0.9443196552164941
+            },
+            "independent": {
+              "hits": 3673,
+              "rate": 0.676302706683852,
+              "weightedHits": 47255,
+              "weightedRate": 0.8629631658722767
+            },
+            "zh": {
+              "hits": 3620,
+              "rate": 0.6665439145645369,
+              "weightedHits": 47062,
+              "weightedRate": 0.8594386310926058
+            },
+            "englishOnly": {
+              "hits": 53,
+              "rate": 0.009758792119315043,
+              "weightedHits": 193,
+              "weightedRate": 0.0035245347796709217
+            },
+            "formOnly": {
+              "hits": 34,
+              "rate": 0.0062603572086171975,
+              "weightedHits": 852,
+              "weightedRate": 0.015559086177614638
+            },
+            "referenceOnly": {
+              "hits": 1354,
+              "rate": 0.24930951942552015,
+              "weightedHits": 3570,
+              "weightedRate": 0.06519476250479374
+            },
+            "miss": {
+              "hits": 362,
+              "rate": 0.06665439145645369,
+              "weightedHits": 3046,
+              "weightedRate": 0.055625559268796
+            },
+            "candidateMean": 1.1130546860614987
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4714,
+              "rate": 0.9058416602613374,
+              "weightedHits": 55131,
+              "weightedRate": 0.9690977166060223
+            },
+            "independent": {
+              "hits": 3362,
+              "rate": 0.6460415065334358,
+              "weightedHits": 49596,
+              "weightedRate": 0.8718029847597953
+            },
+            "zh": {
+              "hits": 3339,
+              "rate": 0.6416218293620292,
+              "weightedHits": 49466,
+              "weightedRate": 0.8695178329729825
+            },
+            "englishOnly": {
+              "hits": 23,
+              "rate": 0.004419677171406611,
+              "weightedHits": 130,
+              "weightedRate": 0.0022851517868129165
+            },
+            "formOnly": {
+              "hits": 31,
+              "rate": 0.00595695618754804,
+              "weightedHits": 1370,
+              "weightedRate": 0.02408198421487458
+            },
+            "referenceOnly": {
+              "hits": 1309,
+              "rate": 0.2515372790161414,
+              "weightedHits": 4100,
+              "weightedRate": 0.07207017173794582
+            },
+            "miss": {
+              "hits": 488,
+              "rate": 0.09377401998462721,
+              "weightedHits": 1752,
+              "weightedRate": 0.030796814849970995
+            },
+            "candidateMean": 1.1176018447348193
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 109,
+              "rate": 0.35973597359735976,
+              "weightedHits": 160,
+              "weightedRate": 0.3827751196172249
+            },
+            "independent": {
+              "hits": 69,
+              "rate": 0.22772277227722773,
+              "weightedHits": 96,
+              "weightedRate": 0.22966507177033493
+            },
+            "zh": {
+              "hits": 69,
+              "rate": 0.22772277227722773,
+              "weightedHits": 96,
+              "weightedRate": 0.22966507177033493
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 41,
+              "rate": 0.1353135313531353,
+              "weightedHits": 65,
+              "weightedRate": 0.15550239234449761
+            },
+            "miss": {
+              "hits": 193,
+              "rate": 0.636963696369637,
+              "weightedHits": 257,
+              "weightedRate": 0.6148325358851675
+            },
+            "candidateMean": 1.0033003300330032
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 10,
+              "rate": 0.05181347150259067,
+              "weightedHits": 509,
+              "weightedRate": 0.38444108761329304
+            },
+            "independent": {
+              "hits": 8,
+              "rate": 0.04145077720207254,
+              "weightedHits": 55,
+              "weightedRate": 0.04154078549848943
+            },
+            "zh": {
+              "hits": 6,
+              "rate": 0.031088082901554404,
+              "weightedHits": 45,
+              "weightedRate": 0.033987915407854986
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.010362694300518135,
+              "weightedHits": 10,
+              "weightedRate": 0.0075528700906344415
+            },
+            "formOnly": {
+              "hits": 3,
+              "rate": 0.015544041450777202,
+              "weightedHits": 456,
+              "weightedRate": 0.34441087613293053
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 182,
+              "rate": 0.9430051813471503,
+              "weightedHits": 813,
+              "weightedRate": 0.6140483383685801
+            },
+            "candidateMean": 1.0155440414507773
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 42,
+              "rate": 0.5833333333333334,
+              "weightedHits": 2276,
+              "weightedRate": 0.9229521492295215
+            },
+            "independent": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "zh": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 32,
+              "rate": 0.4444444444444444,
+              "weightedHits": 1766,
+              "weightedRate": 0.716139497161395
+            },
+            "referenceOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 2,
+              "weightedRate": 0.0008110300081103001
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.4166666666666667,
+              "weightedHits": 190,
+              "weightedRate": 0.0770478507704785
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4126,
+              "rate": 0.992781520692974,
+              "weightedHits": 63918,
+              "weightedRate": 0.9993902153009053
+            },
+            "independent": {
+              "hits": 3903,
+              "rate": 0.9391241578440809,
+              "weightedHits": 63474,
+              "weightedRate": 0.9924480510342887
+            },
+            "zh": {
+              "hits": 3901,
+              "rate": 0.9386429258902791,
+              "weightedHits": 63467,
+              "weightedRate": 0.9923386024985538
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.00048123195380173246,
+              "weightedHits": 7,
+              "weightedRate": 0.00010944853573494692
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 222,
+              "rate": 0.0534167468719923,
+              "weightedHits": 443,
+              "weightedRate": 0.006926528761511641
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.007218479307025986,
+              "weightedHits": 39,
+              "weightedRate": 0.0006097846990947043
+            },
+            "candidateMean": 1.0418671799807506
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 388,
+              "rate": 0.9872773536895675,
+              "weightedHits": 3197,
+              "weightedRate": 0.9956399875428216
+            },
+            "independent": {
+              "hits": 308,
+              "rate": 0.7837150127226463,
+              "weightedHits": 2856,
+              "weightedRate": 0.8894425412644036
+            },
+            "zh": {
+              "hits": 308,
+              "rate": 0.7837150127226463,
+              "weightedHits": 2856,
+              "weightedRate": 0.8894425412644036
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 81,
+              "rate": 0.20610687022900764,
+              "weightedHits": 346,
+              "weightedRate": 0.1077545935845531
+            },
+            "miss": {
+              "hits": 4,
+              "rate": 0.010178117048346057,
+              "weightedHits": 9,
+              "weightedRate": 0.002802865151043289
+            },
+            "candidateMean": 1.282442748091603
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2555,
+              "rate": 0.9880123743232792,
+              "weightedHits": 17570,
+              "weightedRate": 0.9962576547970061
+            },
+            "independent": {
+              "hits": 736,
+              "rate": 0.2846094354215004,
+              "weightedHits": 10938,
+              "weightedRate": 0.6202086640961669
+            },
+            "zh": {
+              "hits": 733,
+              "rate": 0.2834493426140758,
+              "weightedHits": 10930,
+              "weightedRate": 0.619755046495804
+            },
+            "englishOnly": {
+              "hits": 3,
+              "rate": 0.001160092807424594,
+              "weightedHits": 8,
+              "weightedRate": 0.0004536176003628941
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 1805,
+              "rate": 0.6979891724671307,
+              "weightedHits": 6547,
+              "weightedRate": 0.3712293036969834
+            },
+            "miss": {
+              "hits": 31,
+              "rate": 0.011987625676720804,
+              "weightedHits": 66,
+              "weightedRate": 0.0037423452029938763
+            },
+            "candidateMean": 1.211523588553751
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 593,
+              "rate": 0.43925925925925924,
+              "weightedHits": 22156,
+              "weightedRate": 0.8253613470421696
+            },
+            "independent": {
+              "hits": 396,
+              "rate": 0.29333333333333333,
+              "weightedHits": 19583,
+              "weightedRate": 0.7295112501862614
+            },
+            "zh": {
+              "hits": 326,
+              "rate": 0.2414814814814815,
+              "weightedHits": 19275,
+              "weightedRate": 0.7180375502905677
+            },
+            "englishOnly": {
+              "hits": 70,
+              "rate": 0.05185185185185185,
+              "weightedHits": 308,
+              "weightedRate": 0.011473699895693638
+            },
+            "formOnly": {
+              "hits": 35,
+              "rate": 0.025925925925925925,
+              "weightedHits": 2222,
+              "weightedRate": 0.0827745492475041
+            },
+            "referenceOnly": {
+              "hits": 163,
+              "rate": 0.12074074074074075,
+              "weightedHits": 334,
+              "weightedRate": 0.012442258977797646
+            },
+            "miss": {
+              "hits": 754,
+              "rate": 0.5585185185185185,
+              "weightedHits": 4684,
+              "weightedRate": 0.17448964386827595
+            },
+            "candidateMean": 1.0222222222222221
+          }
+        }
+      },
+      "T2": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 7662,
+            "rate": 0.9030053034767236,
+            "weightedHits": 106841,
+            "weightedRate": 0.956945041559186
+          },
+          "independent": {
+            "hits": 7251,
+            "rate": 0.8545668827342369,
+            "weightedHits": 103744,
+            "weightedRate": 0.9292060762396102
+          },
+          "zh": {
+            "hits": 7178,
+            "rate": 0.8459634649381261,
+            "weightedHits": 103426,
+            "weightedRate": 0.9263578389223273
+          },
+          "englishOnly": {
+            "hits": 73,
+            "rate": 0.008603417796110784,
+            "weightedHits": 318,
+            "weightedRate": 0.002848237317282889
+          },
+          "formOnly": {
+            "hits": 48,
+            "rate": 0.005657041838538598,
+            "weightedHits": 2360,
+            "weightedRate": 0.02113786185153339
+          },
+          "referenceOnly": {
+            "hits": 400,
+            "rate": 0.04714201532115498,
+            "weightedHits": 802,
+            "weightedRate": 0.007183290341071941
+          },
+          "miss": {
+            "hits": 792,
+            "rate": 0.09334119033588686,
+            "weightedHits": 4733,
+            "weightedRate": 0.042392161077672685
+          },
+          "candidateMean": 2.189746611667649
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 806,
+              "rate": 0.9493521790341578,
+              "weightedHits": 88799,
+              "weightedRate": 0.9644831593696033
+            },
+            "independent": {
+              "hits": 774,
+              "rate": 0.911660777385159,
+              "weightedHits": 86375,
+              "weightedRate": 0.938155079342667
+            },
+            "zh": {
+              "hits": 769,
+              "rate": 0.9057714958775029,
+              "weightedHits": 86237,
+              "weightedRate": 0.9366562034995493
+            },
+            "englishOnly": {
+              "hits": 5,
+              "rate": 0.005889281507656066,
+              "weightedHits": 138,
+              "weightedRate": 0.0014988758431176618
+            },
+            "formOnly": {
+              "hits": 27,
+              "rate": 0.03180212014134275,
+              "weightedHits": 2285,
+              "weightedRate": 0.02481834276466563
+            },
+            "referenceOnly": {
+              "hits": 5,
+              "rate": 0.005889281507656066,
+              "weightedHits": 137,
+              "weightedRate": 0.0014880144239646353
+            },
+            "miss": {
+              "hits": 42,
+              "rate": 0.04946996466431095,
+              "weightedHits": 3252,
+              "weightedRate": 0.03532133508564229
+            },
+            "candidateMean": 2.425206124852768
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2383,
+              "rate": 0.9363457760314342,
+              "weightedHits": 12586,
+              "weightedRate": 0.9382734456537946
+            },
+            "independent": {
+              "hits": 2313,
+              "rate": 0.9088408644400786,
+              "weightedHits": 12261,
+              "weightedRate": 0.9140450275831221
+            },
+            "zh": {
+              "hits": 2284,
+              "rate": 0.8974459724950884,
+              "weightedHits": 12126,
+              "weightedRate": 0.9039809154614582
+            },
+            "englishOnly": {
+              "hits": 29,
+              "rate": 0.011394891944990177,
+              "weightedHits": 135,
+              "weightedRate": 0.010064112121663932
+            },
+            "formOnly": {
+              "hits": 11,
+              "rate": 0.004322200392927309,
+              "weightedHits": 63,
+              "weightedRate": 0.004696585656776502
+            },
+            "referenceOnly": {
+              "hits": 67,
+              "rate": 0.026326129666011788,
+              "weightedHits": 298,
+              "weightedRate": 0.022215595646339646
+            },
+            "miss": {
+              "hits": 156,
+              "rate": 0.06129666011787819,
+              "weightedHits": 797,
+              "weightedRate": 0.059415536007156704
+            },
+            "candidateMean": 2.324950884086444
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4473,
+              "rate": 0.8786093105480259,
+              "weightedHits": 5456,
+              "weightedRate": 0.8849959448499595
+            },
+            "independent": {
+              "hits": 4164,
+              "rate": 0.8179139658220389,
+              "weightedHits": 5108,
+              "weightedRate": 0.8285482562854826
+            },
+            "zh": {
+              "hits": 4125,
+              "rate": 0.8102533883323512,
+              "weightedHits": 5063,
+              "weightedRate": 0.8212489862124899
+            },
+            "englishOnly": {
+              "hits": 39,
+              "rate": 0.0076605774896876845,
+              "weightedHits": 45,
+              "weightedRate": 0.0072992700729927005
+            },
+            "formOnly": {
+              "hits": 10,
+              "rate": 0.0019642506383814574,
+              "weightedHits": 12,
+              "weightedRate": 0.0019464720194647203
+            },
+            "referenceOnly": {
+              "hits": 328,
+              "rate": 0.06442742093891181,
+              "weightedHits": 367,
+              "weightedRate": 0.05952960259529603
+            },
+            "miss": {
+              "hits": 594,
+              "rate": 0.11667648791985857,
+              "weightedHits": 684,
+              "weightedRate": 0.11094890510948906
+            },
+            "candidateMean": 2.0828913769396977
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5066,
+              "rate": 0.9327932240839625,
+              "weightedHits": 51710,
+              "weightedRate": 0.9443196552164941
+            },
+            "independent": {
+              "hits": 4775,
+              "rate": 0.879211931504327,
+              "weightedHits": 50331,
+              "weightedRate": 0.9191365802881718
+            },
+            "zh": {
+              "hits": 4722,
+              "rate": 0.869453139385012,
+              "weightedHits": 50138,
+              "weightedRate": 0.9156120455085008
+            },
+            "englishOnly": {
+              "hits": 53,
+              "rate": 0.009758792119315043,
+              "weightedHits": 193,
+              "weightedRate": 0.0035245347796709217
+            },
+            "formOnly": {
+              "hits": 40,
+              "rate": 0.0073651261277849385,
+              "weightedHits": 908,
+              "weightedRate": 0.016581749118866305
+            },
+            "referenceOnly": {
+              "hits": 268,
+              "rate": 0.049346345056159084,
+              "weightedHits": 479,
+              "weightedRate": 0.008747420515349075
+            },
+            "miss": {
+              "hits": 350,
+              "rate": 0.0644448536181182,
+              "weightedHits": 3024,
+              "weightedRate": 0.05522379882758999
+            },
+            "candidateMean": 2.2360522923955073
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 4714,
+              "rate": 0.9058416602613374,
+              "weightedHits": 55131,
+              "weightedRate": 0.9690977166060223
+            },
+            "independent": {
+              "hits": 4549,
+              "rate": 0.8741352805534205,
+              "weightedHits": 53413,
+              "weightedRate": 0.9388985568387562
+            },
+            "zh": {
+              "hits": 4528,
+              "rate": 0.8700999231360492,
+              "weightedHits": 53288,
+              "weightedRate": 0.9367012955052822
+            },
+            "englishOnly": {
+              "hits": 21,
+              "rate": 0.004035357417371253,
+              "weightedHits": 125,
+              "weightedRate": 0.002197261333473958
+            },
+            "formOnly": {
+              "hits": 40,
+              "rate": 0.007686395080707148,
+              "weightedHits": 1452,
+              "weightedRate": 0.025523387649633498
+            },
+            "referenceOnly": {
+              "hits": 149,
+              "rate": 0.028631821675634127,
+              "weightedHits": 323,
+              "weightedRate": 0.005677723285696708
+            },
+            "miss": {
+              "hits": 470,
+              "rate": 0.090315142198309,
+              "weightedHits": 1709,
+              "weightedRate": 0.030040956951255953
+            },
+            "candidateMean": 2.260568793235972
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 109,
+              "rate": 0.35973597359735976,
+              "weightedHits": 160,
+              "weightedRate": 0.3827751196172249
+            },
+            "independent": {
+              "hits": 68,
+              "rate": 0.22442244224422442,
+              "weightedHits": 95,
+              "weightedRate": 0.22727272727272727
+            },
+            "zh": {
+              "hits": 68,
+              "rate": 0.22442244224422442,
+              "weightedHits": 95,
+              "weightedRate": 0.22727272727272727
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0033003300330033004,
+              "weightedHits": 1,
+              "weightedRate": 0.0023923444976076554
+            },
+            "referenceOnly": {
+              "hits": 41,
+              "rate": 0.1353135313531353,
+              "weightedHits": 65,
+              "weightedRate": 0.15550239234449761
+            },
+            "miss": {
+              "hits": 194,
+              "rate": 0.6402640264026402,
+              "weightedHits": 258,
+              "weightedRate": 0.6172248803827751
+            },
+            "candidateMean": 1.0528052805280528
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 10,
+              "rate": 0.05181347150259067,
+              "weightedHits": 509,
+              "weightedRate": 0.38444108761329304
+            },
+            "independent": {
+              "hits": 5,
+              "rate": 0.025906735751295335,
+              "weightedHits": 51,
+              "weightedRate": 0.03851963746223565
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 0.015544041450777202,
+              "weightedHits": 41,
+              "weightedRate": 0.030966767371601207
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.010362694300518135,
+              "weightedHits": 10,
+              "weightedRate": 0.0075528700906344415
+            },
+            "formOnly": {
+              "hits": 6,
+              "rate": 0.031088082901554404,
+              "weightedHits": 460,
+              "weightedRate": 0.3474320241691843
+            },
+            "referenceOnly": {
+              "hits": 2,
+              "rate": 0.010362694300518135,
+              "weightedHits": 2,
+              "weightedRate": 0.0015105740181268882
+            },
+            "miss": {
+              "hits": 183,
+              "rate": 0.9481865284974094,
+              "weightedHits": 815,
+              "weightedRate": 0.6155589123867069
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 42,
+              "rate": 0.5833333333333334,
+              "weightedHits": 2276,
+              "weightedRate": 0.9229521492295215
+            },
+            "independent": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "zh": {
+              "hits": 9,
+              "rate": 0.125,
+              "weightedHits": 508,
+              "weightedRate": 0.2060016220600162
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 32,
+              "rate": 0.4444444444444444,
+              "weightedHits": 1766,
+              "weightedRate": 0.716139497161395
+            },
+            "referenceOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 2,
+              "weightedRate": 0.0008110300081103001
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.4166666666666667,
+              "weightedHits": 190,
+              "weightedRate": 0.0770478507704785
+            },
+            "candidateMean": 1.0138888888888888
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4126,
+              "rate": 0.992781520692974,
+              "weightedHits": 63918,
+              "weightedRate": 0.9993902153009053
+            },
+            "independent": {
+              "hits": 3900,
+              "rate": 0.9384023099133783,
+              "weightedHits": 63353,
+              "weightedRate": 0.9905561549165846
+            },
+            "zh": {
+              "hits": 3898,
+              "rate": 0.9379210779595765,
+              "weightedHits": 63346,
+              "weightedRate": 0.9904467063808496
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.00048123195380173246,
+              "weightedHits": 7,
+              "weightedRate": 0.00010944853573494692
+            },
+            "formOnly": {
+              "hits": 3,
+              "rate": 0.0007218479307025986,
+              "weightedHits": 121,
+              "weightedRate": 0.0018918961177040825
+            },
+            "referenceOnly": {
+              "hits": 223,
+              "rate": 0.053657362848893164,
+              "weightedHits": 444,
+              "weightedRate": 0.006942164266616633
+            },
+            "miss": {
+              "hits": 30,
+              "rate": 0.007218479307025986,
+              "weightedHits": 39,
+              "weightedRate": 0.0006097846990947043
+            },
+            "candidateMean": 2.467516843118383
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 388,
+              "rate": 0.9872773536895675,
+              "weightedHits": 3197,
+              "weightedRate": 0.9956399875428216
+            },
+            "independent": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "zh": {
+              "hits": 391,
+              "rate": 0.9949109414758269,
+              "weightedHits": 3209,
+              "weightedRate": 0.9993771410775459
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 2,
+              "rate": 0.005089058524173028,
+              "weightedHits": 2,
+              "weightedRate": 0.0006228589224540642
+            },
+            "candidateMean": 3.2213740458015265
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2555,
+              "rate": 0.9880123743232792,
+              "weightedHits": 17570,
+              "weightedRate": 0.9962576547970061
+            },
+            "independent": {
+              "hits": 2574,
+              "rate": 0.9953596287703016,
+              "weightedHits": 17616,
+              "weightedRate": 0.9988659559990928
+            },
+            "zh": {
+              "hits": 2574,
+              "rate": 0.9953596287703016,
+              "weightedHits": 17616,
+              "weightedRate": 0.9988659559990928
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 9,
+              "rate": 0.0034802784222737818,
+              "weightedHits": 16,
+              "weightedRate": 0.0009072352007257881
+            },
+            "miss": {
+              "hits": 3,
+              "rate": 0.001160092807424594,
+              "weightedHits": 4,
+              "weightedRate": 0.00022680880018144704
+            },
+            "candidateMean": 2.2076566125290022
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 593,
+              "rate": 0.43925925925925924,
+              "weightedHits": 22156,
+              "weightedRate": 0.8253613470421696
+            },
+            "independent": {
+              "hits": 386,
+              "rate": 0.2859259259259259,
+              "weightedHits": 19566,
+              "weightedRate": 0.7288779615556549
+            },
+            "zh": {
+              "hits": 315,
+              "rate": 0.23333333333333334,
+              "weightedHits": 19255,
+              "weightedRate": 0.7172925048427954
+            },
+            "englishOnly": {
+              "hits": 71,
+              "rate": 0.052592592592592594,
+              "weightedHits": 311,
+              "weightedRate": 0.011585456712859484
+            },
+            "formOnly": {
+              "hits": 45,
+              "rate": 0.03333333333333333,
+              "weightedHits": 2239,
+              "weightedRate": 0.08340783787811057
+            },
+            "referenceOnly": {
+              "hits": 168,
+              "rate": 0.12444444444444444,
+              "weightedHits": 342,
+              "weightedRate": 0.01274027715690657
+            },
+            "miss": {
+              "hits": 757,
+              "rate": 0.5607407407407408,
+              "weightedHits": 4688,
+              "weightedRate": 0.17463865295783043
+            },
+            "candidateMean": 1.0
+          }
+        }
+      }
+    },
+    "ecdict": {
+      "T0": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 8218,
+            "rate": 0.968532704773129,
+            "weightedHits": 110944,
+            "weightedRate": 0.9936944683290341
+          },
+          "independent": {
+            "hits": 8207,
+            "rate": 0.9672362993517973,
+            "weightedHits": 110541,
+            "weightedRate": 0.9900849097162511
+          },
+          "zh": {
+            "hits": 8096,
+            "rate": 0.9541543901001768,
+            "weightedHits": 105357,
+            "weightedRate": 0.9436532674118658
+          },
+          "englishOnly": {
+            "hits": 111,
+            "rate": 0.013081909251620507,
+            "weightedHits": 5184,
+            "weightedRate": 0.046431642304385214
+          },
+          "formOnly": {
+            "hits": 2,
+            "rate": 0.0002357100766057749,
+            "weightedHits": 281,
+            "weightedRate": 0.0025168386357122385
+          },
+          "referenceOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "miss": {
+            "hits": 267,
+            "rate": 0.03146729522687095,
+            "weightedHits": 704,
+            "weightedRate": 0.006305531670965893
+          },
+          "candidateMean": 1.0
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 840,
+              "rate": 0.9893992932862191,
+              "weightedHits": 91825,
+              "weightedRate": 0.9973498137266615
+            },
+            "independent": {
+              "hits": 837,
+              "rate": 0.9858657243816255,
+              "weightedHits": 91452,
+              "weightedRate": 0.9932985043825826
+            },
+            "zh": {
+              "hits": 808,
+              "rate": 0.9517078916372202,
+              "weightedHits": 86546,
+              "weightedRate": 0.9400123820178344
+            },
+            "englishOnly": {
+              "hits": 29,
+              "rate": 0.03415783274440518,
+              "weightedHits": 4906,
+              "weightedRate": 0.05328612236474818
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.001177856301531213,
+              "weightedHits": 275,
+              "weightedRate": 0.002986890267082297
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 9,
+              "rate": 0.01060070671378092,
+              "weightedHits": 244,
+              "weightedRate": 0.0026501862733384744
+            },
+            "candidateMean": 1.0
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2502,
+              "rate": 0.9831041257367387,
+              "weightedHits": 13201,
+              "weightedRate": 0.9841210675413746
+            },
+            "independent": {
+              "hits": 2498,
+              "rate": 0.981532416502947,
+              "weightedHits": 13176,
+              "weightedRate": 0.9822573430743999
+            },
+            "zh": {
+              "hits": 2456,
+              "rate": 0.9650294695481336,
+              "weightedHits": 12947,
+              "weightedRate": 0.9651856269569107
+            },
+            "englishOnly": {
+              "hits": 42,
+              "rate": 0.016502946954813358,
+              "weightedHits": 229,
+              "weightedRate": 0.01707171611748919
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0003929273084479371,
+              "weightedHits": 6,
+              "weightedRate": 0.0004472938720739526
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 43,
+              "rate": 0.016895874263261296,
+              "weightedHits": 213,
+              "weightedRate": 0.015878932458625317
+            },
+            "candidateMean": 1.0
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4876,
+              "rate": 0.9577686112747986,
+              "weightedHits": 5918,
+              "weightedRate": 0.9599351175993511
+            },
+            "independent": {
+              "hits": 4872,
+              "rate": 0.9569829110194461,
+              "weightedHits": 5913,
+              "weightedRate": 0.9591240875912409
+            },
+            "zh": {
+              "hits": 4832,
+              "rate": 0.9491259084659203,
+              "weightedHits": 5864,
+              "weightedRate": 0.95117599351176
+            },
+            "englishOnly": {
+              "hits": 40,
+              "rate": 0.00785700255352583,
+              "weightedHits": 49,
+              "weightedRate": 0.00794809407948094
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 215,
+              "rate": 0.04223138872520134,
+              "weightedHits": 247,
+              "weightedRate": 0.04006488240064882
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5333,
+              "rate": 0.9819554409869269,
+              "weightedHits": 54396,
+              "weightedRate": 0.9933709527201008
+            },
+            "independent": {
+              "hits": 5326,
+              "rate": 0.9806665439145645,
+              "weightedHits": 54201,
+              "weightedRate": 0.9898098942639566
+            },
+            "zh": {
+              "hits": 5235,
+              "rate": 0.9639108819738538,
+              "weightedHits": 51507,
+              "weightedRate": 0.9406125020544568
+            },
+            "englishOnly": {
+              "hits": 91,
+              "rate": 0.016755661940710733,
+              "weightedHits": 2694,
+              "weightedRate": 0.049197392209499806
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003682563063892469,
+              "weightedHits": 130,
+              "weightedRate": 0.002374038970762797
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 98,
+              "rate": 0.0180445590130731,
+              "weightedHits": 363,
+              "weightedRate": 0.006629047279899195
+            },
+            "candidateMean": 1.0
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 5032,
+              "rate": 0.9669485011529593,
+              "weightedHits": 56548,
+              "weightedRate": 0.994005871082283
+            },
+            "independent": {
+              "hits": 5022,
+              "rate": 0.9650269023827824,
+              "weightedHits": 56340,
+              "weightedRate": 0.9903496282233824
+            },
+            "zh": {
+              "hits": 4947,
+              "rate": 0.9506149116064566,
+              "weightedHits": 53850,
+              "weightedRate": 0.9465801824605812
+            },
+            "englishOnly": {
+              "hits": 75,
+              "rate": 0.014411990776325902,
+              "weightedHits": 2490,
+              "weightedRate": 0.04376944576280124
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003843197540353574,
+              "weightedHits": 151,
+              "weightedRate": 0.002654291690836541
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 172,
+              "rate": 0.033051498847040735,
+              "weightedHits": 341,
+              "weightedRate": 0.005994128917716958
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 211,
+              "rate": 0.6963696369636964,
+              "weightedHits": 293,
+              "weightedRate": 0.7009569377990431
+            },
+            "independent": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "zh": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 92,
+              "rate": 0.30363036303630364,
+              "weightedHits": 125,
+              "weightedRate": 0.29904306220095694
+            },
+            "candidateMean": 1.0
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 77,
+              "rate": 0.39896373056994816,
+              "weightedHits": 997,
+              "weightedRate": 0.7530211480362538
+            },
+            "independent": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "zh": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0051813471502590676,
+              "weightedHits": 275,
+              "weightedRate": 0.20770392749244712
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 116,
+              "rate": 0.6010362694300518,
+              "weightedHits": 327,
+              "weightedRate": 0.24697885196374622
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 61,
+              "rate": 0.8472222222222222,
+              "weightedHits": 2452,
+              "weightedRate": 0.9943227899432279
+            },
+            "independent": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "zh": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 6,
+              "weightedRate": 0.0024330900243309003
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 11,
+              "rate": 0.1527777777777778,
+              "weightedHits": 14,
+              "weightedRate": 0.0056772100567721
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "independent": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "zh": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 1,
+              "weightedRate": 1.5635505104992417e-05
+            },
+            "candidateMean": 1.0
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 390,
+              "rate": 0.9923664122137404,
+              "weightedHits": 3193,
+              "weightedRate": 0.9943942696979134
+            },
+            "englishOnly": {
+              "hits": 3,
+              "rate": 0.007633587786259542,
+              "weightedHits": 18,
+              "weightedRate": 0.005605730302086578
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 2480,
+              "rate": 0.9590100541376644,
+              "weightedHits": 12472,
+              "weightedRate": 0.7071898389657518
+            },
+            "englishOnly": {
+              "hits": 106,
+              "rate": 0.040989945862335654,
+              "weightedHits": 5164,
+              "weightedRate": 0.2928101610342481
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 1084,
+              "rate": 0.802962962962963,
+              "weightedHits": 26141,
+              "weightedRate": 0.9738116525108031
+            },
+            "independent": {
+              "hits": 1073,
+              "rate": 0.7948148148148149,
+              "weightedHits": 25738,
+              "weightedRate": 0.9587989867381911
+            },
+            "zh": {
+              "hits": 1071,
+              "rate": 0.7933333333333333,
+              "weightedHits": 25736,
+              "weightedRate": 0.9587244821934138
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.0014814814814814814,
+              "weightedHits": 2,
+              "weightedRate": 7.450454477723141e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0014814814814814814,
+              "weightedHits": 281,
+              "weightedRate": 0.010467888541201013
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 266,
+              "rate": 0.19703703703703704,
+              "weightedHits": 703,
+              "weightedRate": 0.02618834748919684
+            },
+            "candidateMean": 1.0
+          }
+        }
+      },
+      "T1": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 8218,
+            "rate": 0.968532704773129,
+            "weightedHits": 110944,
+            "weightedRate": 0.9936944683290341
+          },
+          "independent": {
+            "hits": 8207,
+            "rate": 0.9672362993517973,
+            "weightedHits": 110541,
+            "weightedRate": 0.9900849097162511
+          },
+          "zh": {
+            "hits": 8206,
+            "rate": 0.9671184443134944,
+            "weightedHits": 110540,
+            "weightedRate": 0.9900759529951275
+          },
+          "englishOnly": {
+            "hits": 1,
+            "rate": 0.00011785503830288745,
+            "weightedHits": 1,
+            "weightedRate": 8.956721123531098e-06
+          },
+          "formOnly": {
+            "hits": 2,
+            "rate": 0.0002357100766057749,
+            "weightedHits": 281,
+            "weightedRate": 0.0025168386357122385
+          },
+          "referenceOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "miss": {
+            "hits": 267,
+            "rate": 0.03146729522687095,
+            "weightedHits": 704,
+            "weightedRate": 0.006305531670965893
+          },
+          "candidateMean": 1.793753682969947
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 840,
+              "rate": 0.9893992932862191,
+              "weightedHits": 91825,
+              "weightedRate": 0.9973498137266615
+            },
+            "independent": {
+              "hits": 837,
+              "rate": 0.9858657243816255,
+              "weightedHits": 91452,
+              "weightedRate": 0.9932985043825826
+            },
+            "zh": {
+              "hits": 837,
+              "rate": 0.9858657243816255,
+              "weightedHits": 91452,
+              "weightedRate": 0.9932985043825826
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.001177856301531213,
+              "weightedHits": 275,
+              "weightedRate": 0.002986890267082297
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 9,
+              "rate": 0.01060070671378092,
+              "weightedHits": 244,
+              "weightedRate": 0.0026501862733384744
+            },
+            "candidateMean": 1.5371024734982333
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2502,
+              "rate": 0.9831041257367387,
+              "weightedHits": 13201,
+              "weightedRate": 0.9841210675413746
+            },
+            "independent": {
+              "hits": 2498,
+              "rate": 0.981532416502947,
+              "weightedHits": 13176,
+              "weightedRate": 0.9822573430743999
+            },
+            "zh": {
+              "hits": 2498,
+              "rate": 0.981532416502947,
+              "weightedHits": 13176,
+              "weightedRate": 0.9822573430743999
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0003929273084479371,
+              "weightedHits": 6,
+              "weightedRate": 0.0004472938720739526
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 43,
+              "rate": 0.016895874263261296,
+              "weightedHits": 213,
+              "weightedRate": 0.015878932458625317
+            },
+            "candidateMean": 1.7941060903732808
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4876,
+              "rate": 0.9577686112747986,
+              "weightedHits": 5918,
+              "weightedRate": 0.9599351175993511
+            },
+            "independent": {
+              "hits": 4872,
+              "rate": 0.9569829110194461,
+              "weightedHits": 5913,
+              "weightedRate": 0.9591240875912409
+            },
+            "zh": {
+              "hits": 4871,
+              "rate": 0.9567864859556079,
+              "weightedHits": 5912,
+              "weightedRate": 0.9589618815896188
+            },
+            "englishOnly": {
+              "hits": 1,
+              "rate": 0.00019642506383814575,
+              "weightedHits": 1,
+              "weightedRate": 0.00016220600162206002
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 215,
+              "rate": 0.04223138872520134,
+              "weightedHits": 247,
+              "weightedRate": 0.04006488240064882
+            },
+            "candidateMean": 1.8363779218228247
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5333,
+              "rate": 0.9819554409869269,
+              "weightedHits": 54396,
+              "weightedRate": 0.9933709527201008
+            },
+            "independent": {
+              "hits": 5326,
+              "rate": 0.9806665439145645,
+              "weightedHits": 54201,
+              "weightedRate": 0.9898098942639566
+            },
+            "zh": {
+              "hits": 5326,
+              "rate": 0.9806665439145645,
+              "weightedHits": 54201,
+              "weightedRate": 0.9898098942639566
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003682563063892469,
+              "weightedHits": 130,
+              "weightedRate": 0.002374038970762797
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 98,
+              "rate": 0.0180445590130731,
+              "weightedHits": 363,
+              "weightedRate": 0.006629047279899195
+            },
+            "candidateMean": 1.7477444301233658
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 5032,
+              "rate": 0.9669485011529593,
+              "weightedHits": 56548,
+              "weightedRate": 0.994005871082283
+            },
+            "independent": {
+              "hits": 5022,
+              "rate": 0.9650269023827824,
+              "weightedHits": 56340,
+              "weightedRate": 0.9903496282233824
+            },
+            "zh": {
+              "hits": 5021,
+              "rate": 0.9648347425057648,
+              "weightedHits": 56339,
+              "weightedRate": 0.9903320501327146
+            },
+            "englishOnly": {
+              "hits": 1,
+              "rate": 0.0001921598770176787,
+              "weightedHits": 1,
+              "weightedRate": 1.7578090667791665e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003843197540353574,
+              "weightedHits": 151,
+              "weightedRate": 0.002654291690836541
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 172,
+              "rate": 0.033051498847040735,
+              "weightedHits": 341,
+              "weightedRate": 0.005994128917716958
+            },
+            "candidateMean": 1.832628747117602
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 211,
+              "rate": 0.6963696369636964,
+              "weightedHits": 293,
+              "weightedRate": 0.7009569377990431
+            },
+            "independent": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "zh": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 92,
+              "rate": 0.30363036303630364,
+              "weightedHits": 125,
+              "weightedRate": 0.29904306220095694
+            },
+            "candidateMean": 1.099009900990099
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 1.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 77,
+              "rate": 0.39896373056994816,
+              "weightedHits": 997,
+              "weightedRate": 0.7530211480362538
+            },
+            "independent": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "zh": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0051813471502590676,
+              "weightedHits": 275,
+              "weightedRate": 0.20770392749244712
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 116,
+              "rate": 0.6010362694300518,
+              "weightedHits": 327,
+              "weightedRate": 0.24697885196374622
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 61,
+              "rate": 0.8472222222222222,
+              "weightedHits": 2452,
+              "weightedRate": 0.9943227899432279
+            },
+            "independent": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "zh": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 6,
+              "weightedRate": 0.0024330900243309003
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 11,
+              "rate": 0.1527777777777778,
+              "weightedHits": 14,
+              "weightedRate": 0.0056772100567721
+            },
+            "candidateMean": 1.0
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "independent": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "zh": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 1,
+              "weightedRate": 1.5635505104992417e-05
+            },
+            "candidateMean": 1.0336862367661213
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.9669211195928753
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 3.194895591647332
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 1084,
+              "rate": 0.802962962962963,
+              "weightedHits": 26141,
+              "weightedRate": 0.9738116525108031
+            },
+            "independent": {
+              "hits": 1073,
+              "rate": 0.7948148148148149,
+              "weightedHits": 25738,
+              "weightedRate": 0.9587989867381911
+            },
+            "zh": {
+              "hits": 1072,
+              "rate": 0.794074074074074,
+              "weightedHits": 25737,
+              "weightedRate": 0.9587617344658024
+            },
+            "englishOnly": {
+              "hits": 1,
+              "rate": 0.0007407407407407407,
+              "weightedHits": 1,
+              "weightedRate": 3.725227238861571e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0014814814814814814,
+              "weightedHits": 281,
+              "weightedRate": 0.010467888541201013
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 266,
+              "rate": 0.19703703703703704,
+              "weightedHits": 703,
+              "weightedRate": 0.02618834748919684
+            },
+            "candidateMean": 1.108148148148148
+          }
+        }
+      },
+      "T2": {
+        "overall": {
+          "n": 8485,
+          "occurrences": 111648,
+          "indexHit": {
+            "hits": 8218,
+            "rate": 0.968532704773129,
+            "weightedHits": 110944,
+            "weightedRate": 0.9936944683290341
+          },
+          "independent": {
+            "hits": 8207,
+            "rate": 0.9672362993517973,
+            "weightedHits": 110541,
+            "weightedRate": 0.9900849097162511
+          },
+          "zh": {
+            "hits": 8205,
+            "rate": 0.9670005892751915,
+            "weightedHits": 110539,
+            "weightedRate": 0.990066996274004
+          },
+          "englishOnly": {
+            "hits": 2,
+            "rate": 0.0002357100766057749,
+            "weightedHits": 2,
+            "weightedRate": 1.7913442247062196e-05
+          },
+          "formOnly": {
+            "hits": 2,
+            "rate": 0.0002357100766057749,
+            "weightedHits": 281,
+            "weightedRate": 0.0025168386357122385
+          },
+          "referenceOnly": {
+            "hits": 0,
+            "rate": 0.0,
+            "weightedHits": 0,
+            "weightedRate": 0.0
+          },
+          "miss": {
+            "hits": 267,
+            "rate": 0.03146729522687095,
+            "weightedHits": 704,
+            "weightedRate": 0.006305531670965893
+          },
+          "candidateMean": 2.189746611667649
+        },
+        "bands": {
+          "high": {
+            "n": 849,
+            "occurrences": 92069,
+            "indexHit": {
+              "hits": 840,
+              "rate": 0.9893992932862191,
+              "weightedHits": 91825,
+              "weightedRate": 0.9973498137266615
+            },
+            "independent": {
+              "hits": 837,
+              "rate": 0.9858657243816255,
+              "weightedHits": 91452,
+              "weightedRate": 0.9932985043825826
+            },
+            "zh": {
+              "hits": 837,
+              "rate": 0.9858657243816255,
+              "weightedHits": 91452,
+              "weightedRate": 0.9932985043825826
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.001177856301531213,
+              "weightedHits": 275,
+              "weightedRate": 0.002986890267082297
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 9,
+              "rate": 0.01060070671378092,
+              "weightedHits": 244,
+              "weightedRate": 0.0026501862733384744
+            },
+            "candidateMean": 2.425206124852768
+          },
+          "middle": {
+            "n": 2545,
+            "occurrences": 13414,
+            "indexHit": {
+              "hits": 2502,
+              "rate": 0.9831041257367387,
+              "weightedHits": 13201,
+              "weightedRate": 0.9841210675413746
+            },
+            "independent": {
+              "hits": 2498,
+              "rate": 0.981532416502947,
+              "weightedHits": 13176,
+              "weightedRate": 0.9822573430743999
+            },
+            "zh": {
+              "hits": 2498,
+              "rate": 0.981532416502947,
+              "weightedHits": 13176,
+              "weightedRate": 0.9822573430743999
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0003929273084479371,
+              "weightedHits": 6,
+              "weightedRate": 0.0004472938720739526
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 43,
+              "rate": 0.016895874263261296,
+              "weightedHits": 213,
+              "weightedRate": 0.015878932458625317
+            },
+            "candidateMean": 2.324950884086444
+          },
+          "low": {
+            "n": 5091,
+            "occurrences": 6165,
+            "indexHit": {
+              "hits": 4876,
+              "rate": 0.9577686112747986,
+              "weightedHits": 5918,
+              "weightedRate": 0.9599351175993511
+            },
+            "independent": {
+              "hits": 4872,
+              "rate": 0.9569829110194461,
+              "weightedHits": 5913,
+              "weightedRate": 0.9591240875912409
+            },
+            "zh": {
+              "hits": 4870,
+              "rate": 0.9565900608917698,
+              "weightedHits": 5911,
+              "weightedRate": 0.9587996755879967
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.0003928501276762915,
+              "weightedHits": 2,
+              "weightedRate": 0.00032441200324412003
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 215,
+              "rate": 0.04223138872520134,
+              "weightedHits": 247,
+              "weightedRate": 0.04006488240064882
+            },
+            "candidateMean": 2.0828913769396977
+          }
+        },
+        "books": {
+          "163acf8336a4b010": {
+            "n": 5431,
+            "occurrences": 54759,
+            "indexHit": {
+              "hits": 5333,
+              "rate": 0.9819554409869269,
+              "weightedHits": 54396,
+              "weightedRate": 0.9933709527201008
+            },
+            "independent": {
+              "hits": 5326,
+              "rate": 0.9806665439145645,
+              "weightedHits": 54201,
+              "weightedRate": 0.9898098942639566
+            },
+            "zh": {
+              "hits": 5325,
+              "rate": 0.98048241576137,
+              "weightedHits": 54200,
+              "weightedRate": 0.98979163242572
+            },
+            "englishOnly": {
+              "hits": 1,
+              "rate": 0.00018412815319462345,
+              "weightedHits": 1,
+              "weightedRate": 1.82618382366369e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003682563063892469,
+              "weightedHits": 130,
+              "weightedRate": 0.002374038970762797
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 98,
+              "rate": 0.0180445590130731,
+              "weightedHits": 363,
+              "weightedRate": 0.006629047279899195
+            },
+            "candidateMean": 2.2360522923955073
+          },
+          "7dac9b37d5316c84": {
+            "n": 5204,
+            "occurrences": 56889,
+            "indexHit": {
+              "hits": 5032,
+              "rate": 0.9669485011529593,
+              "weightedHits": 56548,
+              "weightedRate": 0.994005871082283
+            },
+            "independent": {
+              "hits": 5022,
+              "rate": 0.9650269023827824,
+              "weightedHits": 56340,
+              "weightedRate": 0.9903496282233824
+            },
+            "zh": {
+              "hits": 5021,
+              "rate": 0.9648347425057648,
+              "weightedHits": 56339,
+              "weightedRate": 0.9903320501327146
+            },
+            "englishOnly": {
+              "hits": 1,
+              "rate": 0.0001921598770176787,
+              "weightedHits": 1,
+              "weightedRate": 1.7578090667791665e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0003843197540353574,
+              "weightedHits": 151,
+              "weightedRate": 0.002654291690836541
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 172,
+              "rate": 0.033051498847040735,
+              "weightedHits": 341,
+              "weightedRate": 0.005994128917716958
+            },
+            "candidateMean": 2.260568793235972
+          }
+        },
+        "special": {
+          "hyphenated": {
+            "n": 303,
+            "occurrences": 418,
+            "indexHit": {
+              "hits": 211,
+              "rate": 0.6963696369636964,
+              "weightedHits": 293,
+              "weightedRate": 0.7009569377990431
+            },
+            "independent": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "zh": {
+              "hits": 210,
+              "rate": 0.693069306930693,
+              "weightedHits": 292,
+              "weightedRate": 0.6985645933014354
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 92,
+              "rate": 0.30363036303630364,
+              "weightedHits": 125,
+              "weightedRate": 0.29904306220095694
+            },
+            "candidateMean": 1.0528052805280528
+          },
+          "archaic": {
+            "n": 3,
+            "occurrences": 5,
+            "indexHit": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 3,
+              "rate": 1.0,
+              "weightedHits": 5,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.0
+          },
+          "apostropheSCandidate": {
+            "n": 193,
+            "occurrences": 1324,
+            "indexHit": {
+              "hits": 77,
+              "rate": 0.39896373056994816,
+              "weightedHits": 997,
+              "weightedRate": 0.7530211480362538
+            },
+            "independent": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "zh": {
+              "hits": 76,
+              "rate": 0.39378238341968913,
+              "weightedHits": 722,
+              "weightedRate": 0.5453172205438066
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.0051813471502590676,
+              "weightedHits": 275,
+              "weightedRate": 0.20770392749244712
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 116,
+              "rate": 0.6010362694300518,
+              "weightedHits": 327,
+              "weightedRate": 0.24697885196374622
+            },
+            "candidateMean": 1.0
+          },
+          "otherApostropheCandidate": {
+            "n": 72,
+            "occurrences": 2466,
+            "indexHit": {
+              "hits": 61,
+              "rate": 0.8472222222222222,
+              "weightedHits": 2452,
+              "weightedRate": 0.9943227899432279
+            },
+            "independent": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "zh": {
+              "hits": 53,
+              "rate": 0.7361111111111112,
+              "weightedHits": 2326,
+              "weightedRate": 0.943227899432279
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 1,
+              "rate": 0.013888888888888888,
+              "weightedHits": 6,
+              "weightedRate": 0.0024330900243309003
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 11,
+              "rate": 0.1527777777777778,
+              "weightedHits": 14,
+              "weightedRate": 0.0056772100567721
+            },
+            "candidateMean": 1.0138888888888888
+          }
+        },
+        "formRoleStrata": {
+          "BASE_CANDIDATE": {
+            "n": 4156,
+            "occurrences": 63957,
+            "indexHit": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "independent": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "zh": {
+              "hits": 4155,
+              "rate": 0.9997593840230992,
+              "weightedHits": 63956,
+              "weightedRate": 0.999984364494895
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 1,
+              "rate": 0.00024061597690086623,
+              "weightedHits": 1,
+              "weightedRate": 1.5635505104992417e-05
+            },
+            "candidateMean": 2.467516843118383
+          },
+          "BOTH": {
+            "n": 393,
+            "occurrences": 3211,
+            "indexHit": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 393,
+              "rate": 1.0,
+              "weightedHits": 3211,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 3.2213740458015265
+          },
+          "INFLECTED_CANDIDATE": {
+            "n": 2586,
+            "occurrences": 17636,
+            "indexHit": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "independent": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "zh": {
+              "hits": 2586,
+              "rate": 1.0,
+              "weightedHits": 17636,
+              "weightedRate": 1.0
+            },
+            "englishOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "formOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "candidateMean": 2.2076566125290022
+          },
+          "UNRESOLVED": {
+            "n": 1350,
+            "occurrences": 26844,
+            "indexHit": {
+              "hits": 1084,
+              "rate": 0.802962962962963,
+              "weightedHits": 26141,
+              "weightedRate": 0.9738116525108031
+            },
+            "independent": {
+              "hits": 1073,
+              "rate": 0.7948148148148149,
+              "weightedHits": 25738,
+              "weightedRate": 0.9587989867381911
+            },
+            "zh": {
+              "hits": 1071,
+              "rate": 0.7933333333333333,
+              "weightedHits": 25736,
+              "weightedRate": 0.9587244821934138
+            },
+            "englishOnly": {
+              "hits": 2,
+              "rate": 0.0014814814814814814,
+              "weightedHits": 2,
+              "weightedRate": 7.450454477723141e-05
+            },
+            "formOnly": {
+              "hits": 2,
+              "rate": 0.0014814814814814814,
+              "weightedHits": 281,
+              "weightedRate": 0.010467888541201013
+            },
+            "referenceOnly": {
+              "hits": 0,
+              "rate": 0.0,
+              "weightedHits": 0,
+              "weightedRate": 0.0
+            },
+            "miss": {
+              "hits": 266,
+              "rate": 0.19703703703703704,
+              "weightedHits": 703,
+              "weightedRate": 0.02618834748919684
+            },
+            "candidateMean": 1.0
+          }
+        }
+      }
+    }
+  },
+  "specialClassificationLimit": "apostrophe-S is an orthographic candidate for possessive OR contraction; other apostrophes include contractions/elisions; no spelling-only POS or named-entity truth is asserted. True context identity is sampled, not full-corpus verified."
+}

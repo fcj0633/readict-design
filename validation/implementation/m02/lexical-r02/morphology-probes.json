@@ -1,0 +1,582 @@
+{
+  "saw": {
+    "dictionary": {
+      "NOUN": [
+        "saw"
+      ],
+      "VERB": [
+        "see",
+        "saw"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "saw"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "see",
+          "saw"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "saw"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "saw"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "saw"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "saw"
+        ]
+      }
+    }
+  },
+  "left": {
+    "dictionary": {
+      "ADJ": [
+        "left"
+      ],
+      "ADV": [
+        "left"
+      ],
+      "NOUN": [
+        "left"
+      ],
+      "VERB": [
+        "leave"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "left"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "leave"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "left"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "left"
+        ]
+      }
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "left"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "left"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "left"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "left"
+        ]
+      }
+    }
+  },
+  "lay": {
+    "dictionary": {
+      "ADJ": [
+        "lay"
+      ],
+      "NOUN": [
+        "lay"
+      ],
+      "VERB": [
+        "lie",
+        "lay"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "lay"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "lie",
+          "lay"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "lay"
+        ]
+      },
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "lay"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "lay"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "lay"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "lay"
+        ]
+      }
+    }
+  },
+  "lying": {
+    "dictionary": {
+      "VERB": [
+        "lie"
+      ]
+    },
+    "byPos": {
+      "NOUN": {},
+      "VERB": {
+        "VERB": [
+          "lie"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "lying"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "lie"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "ly"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "ly"
+        ]
+      }
+    }
+  },
+  "better": {
+    "dictionary": {
+      "ADJ": [
+        "good",
+        "well"
+      ],
+      "ADV": [
+        "well"
+      ],
+      "NOUN": [
+        "better"
+      ],
+      "VERB": [
+        "better"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "better"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "better"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "good",
+          "well"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "well"
+        ]
+      }
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "better"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "better"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "better"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "better"
+        ]
+      }
+    }
+  },
+  "best": {
+    "dictionary": {
+      "ADJ": [
+        "good",
+        "well"
+      ],
+      "ADV": [
+        "well"
+      ],
+      "NOUN": [
+        "best"
+      ],
+      "VERB": [
+        "best"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "best"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "best"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "good",
+          "well"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "well"
+        ]
+      }
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "best"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "best"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "be"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "b"
+        ]
+      }
+    }
+  },
+  "written": {
+    "dictionary": {
+      "VERB": [
+        "write"
+      ]
+    },
+    "byPos": {
+      "NOUN": {},
+      "VERB": {
+        "VERB": [
+          "write"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "written"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "written"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "written"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "written"
+        ]
+      }
+    }
+  },
+  "went": {
+    "dictionary": {
+      "VERB": [
+        "go"
+      ]
+    },
+    "byPos": {
+      "NOUN": {},
+      "VERB": {
+        "VERB": [
+          "go"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "went"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "went"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "went"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "went"
+        ]
+      }
+    }
+  },
+  "books": {
+    "dictionary": {
+      "NOUN": [
+        "book"
+      ],
+      "VERB": [
+        "book"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "book"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "book"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "book"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "book"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "book"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "book"
+        ]
+      }
+    }
+  },
+  "reads": {
+    "dictionary": {
+      "NOUN": [
+        "read"
+      ],
+      "VERB": [
+        "read"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "read"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "read"
+        ]
+      },
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "read"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "read"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "read"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "read"
+        ]
+      }
+    }
+  },
+  "reading": {
+    "dictionary": {
+      "ADJ": [
+        "reading"
+      ],
+      "NOUN": [
+        "reading"
+      ],
+      "VERB": [
+        "read"
+      ]
+    },
+    "byPos": {
+      "NOUN": {
+        "NOUN": [
+          "reading"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "read"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "reading"
+        ]
+      },
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "reading"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "read"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "ready"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "read"
+        ]
+      }
+    }
+  },
+  "readicting": {
+    "dictionary": {},
+    "byPos": {
+      "NOUN": {},
+      "VERB": {},
+      "ADJ": {},
+      "ADV": {}
+    },
+    "oov": {
+      "NOUN": {
+        "NOUN": [
+          "readicting"
+        ]
+      },
+      "VERB": {
+        "VERB": [
+          "readict"
+        ]
+      },
+      "ADJ": {
+        "ADJ": [
+          "readict"
+        ]
+      },
+      "ADV": {
+        "ADV": [
+          "readict"
+        ]
+      }
+    }
+  }
+}

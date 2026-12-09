@@ -1,0 +1,10 @@
+{
+  "statusCounts": {
+    "FOUND": 30,
+    "NOT_FOUND": 17,
+    "AMBIGUOUS": 3
+  },
+  "historicalStatusMatches": 50,
+  "legacyResultHashMatches": 50,
+  "explanation": "current Provider adds sourceOrdinal; legacyR4Hash removes only that field"
+}

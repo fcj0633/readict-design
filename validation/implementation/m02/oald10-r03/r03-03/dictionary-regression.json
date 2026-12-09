@@ -1,0 +1,682 @@
+{
+  "database": "readict_test",
+  "mysqlVersion": "8.0.44",
+  "javaVersion": "21.0.10",
+  "activeBefore": {
+    "datasetId": "NULL",
+    "version": 48
+  },
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "importSeconds": 3.539525,
+  "import": {
+    "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+    "status": "READY",
+    "import_phase": "DONE",
+    "checkpoint_line": 0,
+    "error_code": null,
+    "entryCount": 67696,
+    "senseCount": 100910,
+    "formCount": 212037,
+    "activeVersion": 48,
+    "activeDatasetId": null
+  },
+  "repeatImportSeconds": 2.3706484,
+  "databaseConsistency": {
+    "dictionary_entry": {
+      "records": 67696,
+      "differences": 0,
+      "metadataAndColumnsCompared": 67696
+    },
+    "dictionary_sense": {
+      "records": 100910,
+      "differences": 0,
+      "metadataAndColumnsCompared": 100910
+    },
+    "dictionary_form_mapping": {
+      "records": 212037,
+      "differences": 0,
+      "metadataAndColumnsCompared": 212037
+    },
+    "status": "PASS"
+  },
+  "queryComparison": {
+    "examples": [
+      {
+        "lemmas": [
+          "obscure"
+        ],
+        "entries": [
+          "1e859295-d16c-8bfc-a526-b224fa993c0e",
+          "c93d82c2-6962-81cc-81c8-faeafe2986f0"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "obscure",
+        "resolvedLemmaKey": "obscure",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "reluctant"
+        ],
+        "entries": [
+          "ff50dbe9-4828-81e8-a20e-74927c01620e"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "reluctant",
+        "resolvedLemmaKey": "reluctant",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "apprehension"
+        ],
+        "entries": [
+          "9d3cecf6-3269-83d0-8a82-11aff3a6e5ff"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "apprehension",
+        "resolvedLemmaKey": "apprehension",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "wistful"
+        ],
+        "entries": [
+          "54347983-d89e-8257-80ab-865cef53ffae"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "wistful",
+        "resolvedLemmaKey": "wistful",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "written",
+          "write"
+        ],
+        "entries": [
+          "4100f859-1768-8c72-8970-e51ca9f0e218",
+          "6f3b4a6e-19a1-86e3-b571-d609589223f6"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "written",
+        "resolvedLemmaKey": "NULL",
+        "status": "AMBIGUOUS"
+      },
+      {
+        "lemmas": [
+          "go"
+        ],
+        "entries": [
+          "083ff0c7-3c77-8631-8216-6dc43812dbb4"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "went",
+        "resolvedLemmaKey": "go",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "child"
+        ],
+        "entries": [
+          "8a9f7324-7c82-8a7a-bdbd-be2140fafcd1"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "children",
+        "resolvedLemmaKey": "child",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "people",
+          "person"
+        ],
+        "entries": [
+          "834cc840-8909-8db2-8e78-899222392280",
+          "3f7cca98-8fd3-8948-995f-eddbe3e5f281",
+          "646dd60c-9e79-80f5-8941-3b53cd446f6e",
+          "94c478c0-4ccb-85ca-8120-e82b1a6fc389"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "people",
+        "resolvedLemmaKey": "NULL",
+        "status": "AMBIGUOUS"
+      },
+      {
+        "lemmas": [
+          "ox"
+        ],
+        "entries": [
+          "c4c39ac4-186e-8ce6-a300-b3c3080a4609"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "oxen",
+        "resolvedLemmaKey": "ox",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "saw",
+          "see"
+        ],
+        "entries": [
+          "77ab3272-a537-88d8-a07c-da855084fe05",
+          "613e6a43-9a6a-8d32-afa0-ee9c21ace256",
+          "138dfd9c-7299-83bd-89c0-af52e8510bb1"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "saw",
+        "resolvedLemmaKey": "NULL",
+        "status": "AMBIGUOUS"
+      },
+      {
+        "lemmas": [
+          "left",
+          "leave"
+        ],
+        "entries": [
+          "9f5ac4d1-82d5-87be-b05d-daa6f1251a67",
+          "8df4d468-3733-8f38-a3b1-14f9e160d764",
+          "f449e8e7-b511-8f95-8da4-bc2eea712a6e",
+          "f32141b7-639a-892e-a3d3-e1fb6b6e2665"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "left",
+        "resolvedLemmaKey": "NULL",
+        "status": "AMBIGUOUS"
+      },
+      {
+        "lemmas": [
+          "lie"
+        ],
+        "entries": [
+          "1a9925e1-9650-8827-8300-5be4526c74b3",
+          "baae2a81-7e66-8e9c-97ed-64ce7f8198dd"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "lying",
+        "resolvedLemmaKey": "lie",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "lie"
+        ],
+        "entries": [
+          "1a9925e1-9650-8827-8300-5be4526c74b3",
+          "baae2a81-7e66-8e9c-97ed-64ce7f8198dd",
+          "831d4551-98a7-8c19-ad42-8f8033d59488"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "lie",
+        "resolvedLemmaKey": "lie",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "porch",
+          "veranda"
+        ],
+        "entries": [
+          "a774643b-85d3-8d1f-872f-e4cd21b86744",
+          "67fdb24e-6c32-8271-9a60-0d2330a8c008"
+        ],
+        "resultKind": "REFERENCE_ONLY",
+        "query": "verandah",
+        "resolvedLemmaKey": "NULL",
+        "status": "NOT_FOUND"
+      },
+      {
+        "lemmas": [
+          "ok"
+        ],
+        "entries": [
+          "396ace2c-296f-88da-bb71-ea3a715b6452",
+          "adeb8716-9dbc-8e3c-bb02-95855d4cee71",
+          "fc7d451b-fb90-87fc-adcb-ff7629fd7c96",
+          "d09a83f4-1269-80ab-880c-ed17139707fb"
+        ],
+        "resultKind": "REFERENCE_ONLY",
+        "query": "okay",
+        "resolvedLemmaKey": "NULL",
+        "status": "NOT_FOUND"
+      },
+      {
+        "lemmas": [],
+        "entries": [],
+        "resultKind": "NONE",
+        "query": "an",
+        "resolvedLemmaKey": "NULL",
+        "status": "NOT_FOUND"
+      },
+      {
+        "lemmas": [
+          "can"
+        ],
+        "entries": [
+          "face8604-92bc-810b-a0d1-7a1fbeb3d879"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "can't",
+        "resolvedLemmaKey": "can",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [],
+        "entries": [],
+        "resultKind": "NONE",
+        "query": "zzzznonexistentword",
+        "resolvedLemmaKey": "NULL",
+        "status": "NOT_FOUND"
+      },
+      {
+        "lemmas": [
+          "man"
+        ],
+        "entries": [
+          "f8e0f717-150f-8b48-94ff-e74c9fed261c"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "men",
+        "resolvedLemmaKey": "man",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "goose"
+        ],
+        "entries": [
+          "c16c87ca-a4dd-86c5-a1b6-684c25c8ed10"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "geese",
+        "resolvedLemmaKey": "goose",
+        "status": "FOUND"
+      },
+      {
+        "lemmas": [
+          "knife"
+        ],
+        "entries": [
+          "2db60dce-8ddf-8e06-b69c-7f3d7abff966"
+        ],
+        "resultKind": "TRUSTED",
+        "query": "knives",
+        "resolvedLemmaKey": "knife",
+        "status": "FOUND"
+      }
+    ],
+    "corpus": {
+      "trustedDifferences": 0,
+      "inputSha256": "c4584f90d0aceb08675409b17a07b0c40b99bb5c7da9b5457b1e8c7638bd5299",
+      "types": 8485,
+      "occurrences": 111648,
+      "senseDifferences": 0
+    },
+    "developmentMorphology": {
+      "correctLemmaPos": 300,
+      "independentHoldout": false,
+      "inputSha256": "b3b61dda0be79ff3a01cd3d2ba77d1076b77d5a9a30d4d5ff5e411813fd9ac14",
+      "samples": 300
+    }
+  },
+  "performance": {
+    "source": "Real MySQL and production Java Provider",
+    "databaseBufferPool": "Not flushed; application cold is not database cold",
+    "groups": {
+      "exact": {
+        "applicationWarm": {
+          "p50Ms": 1.0331,
+          "samples": 20,
+          "p95Ms": 1.3975
+        },
+        "rounds": 5,
+        "queries": [
+          "obscure",
+          "reluctant",
+          "apprehension",
+          "wistful"
+        ],
+        "candidateCounts": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "warmMapperCalls": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "applicationCold": {
+          "p50Ms": 4.9955,
+          "samples": 20,
+          "p95Ms": 6.672
+        },
+        "coldMapperCalls": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "inflection": {
+        "applicationWarm": {
+          "p50Ms": 1.3766,
+          "samples": 20,
+          "p95Ms": 2.6387
+        },
+        "rounds": 5,
+        "queries": [
+          "written",
+          "went",
+          "children",
+          "oxen"
+        ],
+        "candidateCounts": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "warmMapperCalls": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "applicationCold": {
+          "p50Ms": 5.6491,
+          "samples": 20,
+          "p95Ms": 11.1524
+        },
+        "coldMapperCalls": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "multiple": {
+        "applicationWarm": {
+          "p50Ms": 0.8875,
+          "samples": 20,
+          "p95Ms": 1.1288
+        },
+        "rounds": 5,
+        "queries": [
+          "saw",
+          "left",
+          "lying",
+          "lie"
+        ],
+        "candidateCounts": [
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3
+        ],
+        "warmMapperCalls": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "applicationCold": {
+          "p50Ms": 6.3061,
+          "samples": 20,
+          "p95Ms": 12.3278
+        },
+        "coldMapperCalls": [
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          4
+        ]
+      },
+      "navigation": {
+        "applicationWarm": {
+          "p50Ms": 0.4738,
+          "samples": 5,
+          "p95Ms": 1.0492
+        },
+        "rounds": 5,
+        "queries": [
+          "verandah"
+        ],
+        "candidateCounts": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "warmMapperCalls": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "applicationCold": {
+          "p50Ms": 5.1437,
+          "samples": 5,
+          "p95Ms": 7.4557
+        },
+        "coldMapperCalls": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "missing": {
+        "applicationWarm": {
+          "p50Ms": 1.1036,
+          "samples": 10,
+          "p95Ms": 3.5701
+        },
+        "rounds": 5,
+        "queries": [
+          "an",
+          "zzzznonexistentword"
+        ],
+        "candidateCounts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "warmMapperCalls": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "applicationCold": {
+          "p50Ms": 4.2676,
+          "samples": 10,
+          "p95Ms": 9.7682
+        },
+        "coldMapperCalls": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "status": "PASS",
+  "activeAfter": {
+    "datasetId": "NULL",
+    "version": 50
+  }
+}

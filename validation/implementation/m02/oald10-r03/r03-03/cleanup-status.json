@@ -1,0 +1,18 @@
+{
+  "databaseTemporaryData": "PASS (test returned to baseline 2 users / 3 books / 0 favorites / 0 translations / 0 audio datasets)",
+  "mainAcceptanceAudioDirectoryRemoved": true,
+  "mainAcceptanceUserBookFilesRemoved": true,
+  "supplementalServerStopped": true,
+  "supplementalAccountBookFavoriteTranslationRemoved": true,
+  "supplementalFiles": {
+    "status": "PASS",
+    "pathRelativeToApp": ".local/r03-03-example",
+    "filesRemaining": 0,
+    "bytesRemaining": 0,
+    "emptyDirectoriesRetained": true,
+    "policyHistory": "Directory-level recursive deletion and variable-based bulk deletion were rejected; after checking the exact four generated file paths, four nonrecursive literal-file deletions were approved and succeeded. No alternate interpreter or permission bypass used."
+  },
+  "devSwitch": "NOT_RUN (out of scope)",
+  "historicalCleanup": "NOT_RUN (R03-04)",
+  "finalState": "database-final-state.json"
+}

@@ -1,0 +1,555 @@
+{
+  "newFailures": 643,
+  "scopeAssessment": {
+    "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES": 63,
+    "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED": 63,
+    "ROOT_REQUIRED_KEEP_ISOLATED": 517
+  },
+  "componentAssessment": {
+    "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES": 66,
+    "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED": 87
+  },
+  "independentPrefixMeaning": "classification requires original-definition audit; no source has been adopted",
+  "examples": [
+    {
+      "sourceOrdinal": 2055,
+      "indexKey": "AGN",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "570def0d292f7a4368182d044e1015ab5cdcde7c6aa51b1ee08501453257df94",
+          "kind": "SEE",
+          "targetLiteral": "active galaxy",
+          "sourceRange": {
+            "startOffset": 1628,
+            "endOffset": 1742,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 447,
+            "endOffset": 1748,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "333afcf64a58b79c27fac817044a78d2ef2a347fdb9530c01504ecde70b4cfb1",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "2becfae607cd96f5fb401a9634b93d53921fdf96037ee43a96abcd5467be5738",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES"
+    },
+    {
+      "sourceOrdinal": 2870,
+      "indexKey": "allowance",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "5e190e48facc160862acc8873b0aa5d0d0e3193e746fbc03be8c0dd778541f0d",
+          "kind": "SEE",
+          "targetLiteral": "pocket money",
+          "sourceRange": {
+            "startOffset": 3379,
+            "endOffset": 3491,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 2315,
+            "endOffset": 3497,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "6cd132a167aadee091f0db5783d082d2d43493ab63c33c623308cfb860f50005",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 5234,
+      "indexKey": "arachnoid",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_TARGET_QUARANTINED"
+      ],
+      "classification": "PROPAGATED_OR_OTHER_FAILURE",
+      "blockedEdges": [
+        {
+          "edgeId": "849aeb038c56a9e07e090e917f5ec0d16af33d12f8b324fc78dd918cdc869306",
+          "kind": "SEE",
+          "targetLiteral": "meninges",
+          "sourceRange": {
+            "startOffset": 1766,
+            "endOffset": 1870,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "TARGET_QUARANTINED"
+          ],
+          "paragraphRange": {
+            "startOffset": 544,
+            "endOffset": 1876,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "db4bb2074b044c769cd47b9c6aca9f835bd3adf14ed7c57d0d74549654993bba",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "f6b7e0c376dfd27812f60a7281e358b4697644654b15846ad847ba6290278ca0",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES"
+    },
+    {
+      "sourceOrdinal": 12919,
+      "indexKey": "brace",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "14ae6150b17ecebe9be823bc30e8dedc7f2d156504fd94fc8fa87d477756eefd",
+          "kind": "SEE",
+          "targetLiteral": "curly brackets",
+          "sourceRange": {
+            "startOffset": 10371,
+            "endOffset": 10487,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9307,
+            "endOffset": 10493,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "dcf30037c8320be0a04c37530395db0914a27469b18bb9031d4b974a2095bedf",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 34113,
+      "indexKey": "economy",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "b3b06cae67e85754060636a1038c231bd53ac5ed0d593c390b2eda87f6ba601f",
+          "kind": "SEE",
+          "targetLiteral": "economy class",
+          "sourceRange": {
+            "startOffset": 6765,
+            "endOffset": 6879,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 5611,
+            "endOffset": 6885,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "4d7774be3c8f1d810332eb2c614110f67c77d0d4a6f5901988ec869f8b6bddaf",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 52719,
+      "indexKey": "hyperthyroidism",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "8c51e20cb2f0f705579de5579aae3cbfb079c93e9101b40733c1be9c422e0830",
+          "kind": "SEE",
+          "targetLiteral": "exophthalmic goitre",
+          "sourceRange": {
+            "startOffset": 1843,
+            "endOffset": 1969,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 525,
+            "endOffset": 1975,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "436574c573604319b7646a3ff73f5be5f7571b1a0b7c0bc91cc88c7db89f5c35",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "a459c71143a06f0439acb1275bcb83eb5409e6bb5295365bcbe9ea481ad81651",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES"
+    },
+    {
+      "sourceOrdinal": 55596,
+      "indexKey": "interact",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "8de532835b888d40597e78cdf88186712e2cb5d84b759abe8a9555d77e35d526",
+          "kind": "SEE",
+          "targetLiteral": "strong interaction",
+          "sourceRange": {
+            "startOffset": 11277,
+            "endOffset": 11401,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        },
+        {
+          "edgeId": "e91cbcb1283218d51d4dd66e5eeb2234350bb75dc80394d52ff51aa6302a9cd1",
+          "kind": "SEE",
+          "targetLiteral": "electromagnetic interaction",
+          "sourceRange": {
+            "startOffset": 12075,
+            "endOffset": 12217,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        },
+        {
+          "edgeId": "a1ea4faf7290ba97bfff22d979c52a6fe375c697c9dbc70ddfefcf3269854019",
+          "kind": "SEE",
+          "targetLiteral": "fundamental interaction",
+          "sourceRange": {
+            "startOffset": 12891,
+            "endOffset": 13025,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        },
+        {
+          "edgeId": "5c61bfbf847390eb903883e79a8ffc1780eb74a07938de3c91c893c22635d3a4",
+          "kind": "SEE",
+          "targetLiteral": "gravitational interaction",
+          "sourceRange": {
+            "startOffset": 13699,
+            "endOffset": 13837,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        },
+        {
+          "edgeId": "cccf83934a050a435bbbb483f98d6a982ec63c34564d65a3ed4af8d34f479ed3",
+          "kind": "SEE",
+          "targetLiteral": "weak interaction",
+          "sourceRange": {
+            "startOffset": 14511,
+            "endOffset": 14631,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        },
+        {
+          "edgeId": "4fd0143068bf480068cfe389c1cec44657ec60f816d3bcad703478f2b2294dcd",
+          "kind": "SEE",
+          "targetLiteral": "electroweak interaction",
+          "sourceRange": {
+            "startOffset": 15305,
+            "endOffset": 15439,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 9937,
+            "endOffset": 15445,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "14a1289c08d27953e4e33c04e1f4f6fdb28b108e9e2d0ab5c77403190a3e2469",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "5bdc49c7b27b1f75b4c8be9ef6902e37567dc42a614c5cf59358c861d95340e7",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 57789,
+      "indexKey": "Jove",
+      "previousOutcome": "ALIAS",
+      "issueCodes": [
+        "REFERENCE_TARGET_QUARANTINED"
+      ],
+      "classification": "PROPAGATED_OR_OTHER_FAILURE",
+      "blockedEdges": [
+        {
+          "edgeId": "7deb4f7b3c4e9d227024f942c60b3e25743da1555f3207437681d096ff42d799",
+          "kind": "VARIANT",
+          "targetLiteral": "Jupiter",
+          "sourceRange": {
+            "startOffset": 1436,
+            "endOffset": 1538,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "TARGET_QUARANTINED"
+          ],
+          "paragraphRange": {
+            "startOffset": 500,
+            "endOffset": 1544,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "78bc816bd2d576e679b4f5580ff0253e464d0fec9a5ebc392c31c5b51f43ed8b",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ROOT_REQUIRED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 66214,
+      "indexKey": "meninges",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE",
+        "REFERENCE_TARGET_QUARANTINED"
+      ],
+      "classification": "PHRASE_AND_OTHER_FAILURE",
+      "blockedEdges": [
+        {
+          "edgeId": "7640b8b1b95ed617940bbe18df73414bf43c0a71a3c281c8ebe9e3733ada2d16",
+          "kind": "SEE",
+          "targetLiteral": "dura mater",
+          "sourceRange": {
+            "startOffset": 1729,
+            "endOffset": 1837,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 510,
+            "endOffset": 3403,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "082b99e67dce48daf379a148f82a8301d1ff4c4bae11842c8725e7c70cc0f6d4",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "2b71ec546f2074e01ee3fb14135e0f9dcd87a584a4cdc9d31d37ce757aa31975",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        },
+        {
+          "edgeId": "7a3e4f477e514a653f2b9bcf6c39912e87fdd500bc6f0cd5edb1a99ff385b8fe",
+          "kind": "SEE",
+          "targetLiteral": "arachnoid",
+          "sourceRange": {
+            "startOffset": 2511,
+            "endOffset": 2617,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "TARGET_QUARANTINED"
+          ],
+          "paragraphRange": {
+            "startOffset": 510,
+            "endOffset": 3403,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "082b99e67dce48daf379a148f82a8301d1ff4c4bae11842c8725e7c70cc0f6d4",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "2b71ec546f2074e01ee3fb14135e0f9dcd87a584a4cdc9d31d37ce757aa31975",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        },
+        {
+          "edgeId": "fd5cfadb9fb51c66bcdbe3f1df91c05cea5ce7efc284a393816bd9c406d6feb7",
+          "kind": "SEE",
+          "targetLiteral": "pia mater",
+          "sourceRange": {
+            "startOffset": 3291,
+            "endOffset": 3397,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 510,
+            "endOffset": 3403,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "082b99e67dce48daf379a148f82a8301d1ff4c4bae11842c8725e7c70cc0f6d4",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "2b71ec546f2074e01ee3fb14135e0f9dcd87a584a4cdc9d31d37ce757aa31975",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES"
+    },
+    {
+      "sourceOrdinal": 101423,
+      "indexKey": "sphenoid",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "a267d4a3ab0eecbbd8a067509907b6da93657dbe4277c95b4a6802b619a4d373",
+          "kind": "SEE",
+          "targetLiteral": "sphenoid bone",
+          "sourceRange": {
+            "startOffset": 2736,
+            "endOffset": 2850,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 1588,
+            "endOffset": 2856,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "41ac331234467dc4a2e833522a42109306097110060bafb3b3f358167a1101ef",
+          "independentBilingualPrefix": false,
+          "prefixSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "relationRole": "NECESSARY_OR_UNDETERMINED"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "NECESSARY_OR_UNDETERMINED_KEEP_ISOLATED"
+    },
+    {
+      "sourceOrdinal": 102779,
+      "indexKey": "state",
+      "previousOutcome": "ENTRY",
+      "issueCodes": [
+        "REFERENCE_OUT_OF_SCOPE_PHRASE"
+      ],
+      "classification": "DIRECT_PHRASE_ONLY",
+      "blockedEdges": [
+        {
+          "edgeId": "054fb1a8807e0378d08dfd6972018c4c9fb8a8cf449f691b1ab157746cbb69eb",
+          "kind": "SEE",
+          "targetLiteral": "state school",
+          "sourceRange": {
+            "startOffset": 7374,
+            "endOffset": 7486,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "statuses": [
+            "OUT_OF_SCOPE_PHRASE"
+          ],
+          "paragraphRange": {
+            "startOffset": 6093,
+            "endOffset": 7492,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "paragraphSha256": "353afa15fa45549acb5a99b4ef228e4e9a51bcd55e6e98448481abde997e5804",
+          "independentBilingualPrefix": true,
+          "prefixSha256": "aecf83be4cc278f2a00330008e239a9d25a16dfefe6f1195019df97821c3e3b5",
+          "relationRole": "APPENDED_NAVIGATION_CANDIDATE"
+        }
+      ],
+      "semanticReview": "AUTOMATED_STRUCTURE_CLASSIFICATION",
+      "scopeAssessment": "ALL_BLOCKERS_APPENDED_NAVIGATION_CANDIDATES"
+    }
+  ]
+}

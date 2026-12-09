@@ -1,0 +1,572 @@
+[
+  {
+    "sourceOrdinal": 96798,
+    "indexKey": "shedding",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 7915,
+      "endOffset": 9202,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "light"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 7915,
+        "endOffset": 9202,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 9129,
+        "endOffset": 9196,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "shed",
+      "matchedForm": "shed",
+      "target": "light",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "916f89fa2726a103bf25ea69c154b9863cebbb4034787fc4873bd40763aa09aa",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 73914,
+    "indexKey": "old",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 14749,
+      "endOffset": 16052,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "good"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 14749,
+        "endOffset": 16052,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 15950,
+        "endOffset": 16046,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "old",
+      "matchedForm": "old",
+      "target": "good",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "a20ebab740735d344830e98c5508746f8c44c8a755a522dab4f895422ed9b2cb",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 102628,
+    "indexKey": "stands",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 36116,
+      "endOffset": 37391,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "trial"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 36116,
+        "endOffset": 37391,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 37318,
+        "endOffset": 37385,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "stand",
+      "matchedForm": "stand",
+      "target": "trial",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "1d55533614707415162738f0cf4675ae7bf35ca873935c72e203fddb2ba54646",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 48492,
+    "indexKey": "hand",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 49744,
+      "endOffset": 51060,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "bare"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 49744,
+        "endOffset": 51060,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 50958,
+        "endOffset": 51054,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "hand",
+      "matchedForm": "hands",
+      "target": "bare",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "1ccea6839ebea48e949b3f22c7cf560b3ea4966f68ed31dbad1f248ef7047727",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 62976,
+    "indexKey": "lose",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 34025,
+      "endOffset": 35340,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "nerve"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 34025,
+        "endOffset": 35340,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 35236,
+        "endOffset": 35334,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "lose",
+      "matchedForm": "lose",
+      "target": "nerve",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 101107,
+    "indexKey": "speak",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 17289,
+      "endOffset": 18604,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "volume"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 17289,
+        "endOffset": 18604,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 18498,
+        "endOffset": 18598,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "speak",
+      "matchedForm": "speak",
+      "target": "volume",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "71f1a4c6fd5dabb4ae686a4862fd33ceda084ac70eea731f3400f1fba9e30692",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 97288,
+    "indexKey": "short",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 21172,
+      "endOffset": 22486,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "notice"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 21172,
+        "endOffset": 22486,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 22380,
+        "endOffset": 22480,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "short",
+      "matchedForm": "short",
+      "target": "notice",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "144cd7d9c0fdae92636b579130fd08af33c202215f1a8bb215532d84ba14e4ee",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 80110,
+    "indexKey": "picked",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 16116,
+      "endOffset": 17401,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "hole"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 16116,
+        "endOffset": 17401,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 17330,
+        "endOffset": 17395,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "pick",
+      "matchedForm": "pick",
+      "target": "hole",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "1f8f60669deb29edb1146518816c376971f979b8646d094af2a4b1410bc82101",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 20147,
+    "indexKey": "cleans",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 20692,
+      "endOffset": 21974,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "nose"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 20692,
+        "endOffset": 21974,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 21903,
+        "endOffset": 21968,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "clean",
+      "matchedForm": "clean",
+      "target": "nose",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "ec9bca483f33d03314f2e470843de7a7b0bc29e9e929a4b5adf35f56c75ccbdc",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 95294,
+    "indexKey": "see",
+    "kind": "SEE",
+    "scope": "PHRASE_NAVIGATION",
+    "required": false,
+    "sourceRange": {
+      "startOffset": 44147,
+      "endOffset": 45454,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "wait"
+    ],
+    "navigation": {
+      "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+      "phraseRange": {
+        "startOffset": 44147,
+        "endOffset": 45454,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "targetRange": {
+        "startOffset": 45352,
+        "endOffset": 45448,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "ownerHeadword": "see",
+      "matchedForm": "see",
+      "target": "wait",
+      "evidence": [
+        "DIRECT_MAJOR_PARAGRAPH",
+        "SINGLE_TERMINAL_ENTRY_LINK",
+        "MULTIWORD_ENGLISH_PREFIX",
+        "EXPLICIT_OWNER_FORM",
+        "NO_POS_OR_DEFINITION"
+      ]
+    },
+    "sourceHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 18530,
+    "indexKey": "chemolithotroph",
+    "kind": "VARIANT",
+    "scope": "ROOT_REDIRECT",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 530,
+      "endOffset": 1586,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "chemautotroph"
+    ],
+    "sourceHash": "45c63fae32603e04b0aa05a2eefce4cb359671d2eb3d3362d1d7cc054e8dae81",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 18773,
+    "indexKey": "chile",
+    "kind": "VARIANT",
+    "scope": "ROOT_REDIRECT",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 502,
+      "endOffset": 1549,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "chilli"
+    ],
+    "sourceHash": "362327a89731c8570cdb0f807b69ed94a80bc62b9f153223c57e831fd6906474",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 52109,
+    "indexKey": "humanise",
+    "kind": "SEE",
+    "scope": "ROOT_REDIRECT",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 316,
+      "endOffset": 852,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "humanize"
+    ],
+    "sourceHash": "4e65d11d69a7c1cf83423120e4467e08074dc1041e37954b0bdcb6e1e7c0763c",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 101421,
+    "indexKey": "sphenodon",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 511,
+      "endOffset": 1565,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "tuatara"
+    ],
+    "sourceHash": "70e0a164b17cdd6b3edcfaa91a4b302c010348083e3c552066d47bbd05a67e6f",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 42072,
+    "indexKey": "formals",
+    "kind": "VARIANT",
+    "scope": "SENSE_REQUIRED_REFERENCE",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 13322,
+      "endOffset": 14332,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "methylal"
+    ],
+    "sourceHash": "735d25af6e3f88eab114035810b3d67eab83edb906f006d315fbb3d687647f17",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 89623,
+    "indexKey": "replevy",
+    "kind": "SAME_AS",
+    "scope": "SENSE_REQUIRED_REFERENCE",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 1621,
+      "endOffset": 2658,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "replevin"
+    ],
+    "sourceHash": "fb447eb14e2d3d0d7c48daa37dbe2be9121e21a4d80b428bef19ba1f773e8eda",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 7260,
+    "indexKey": "ay",
+    "kind": "VARIANT",
+    "scope": "SENSE_REQUIRED_REFERENCE",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 1288,
+      "endOffset": 2338,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "aye"
+    ],
+    "sourceHash": "a43251125e594c0faadc7c03c2300f19b19455313969673f248a9f7a2278aee3",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 17693,
+    "indexKey": "cerebrum",
+    "kind": "SEE",
+    "scope": "UNKNOWN",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 508,
+      "endOffset": 2003,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "telencephalon"
+    ],
+    "sourceHash": "417460cc56e3b3b2563a1d562fb99d9dac6231b46df9e343c2b953cc41729c50",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 95793,
+    "indexKey": "Semito-Hamitic",
+    "kind": "SEE",
+    "scope": "UNKNOWN",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 556,
+      "endOffset": 1884,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "Afro-Asiatic"
+    ],
+    "sourceHash": "2675dffb294c415762321ae26da0ffff160e953a2a63ead350670701e5861c29",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  },
+  {
+    "sourceOrdinal": 25442,
+    "indexKey": "crim",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "UNKNOWN",
+    "required": true,
+    "sourceRange": {
+      "startOffset": 499,
+      "endOffset": 1623,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "targets": [
+      "criminal"
+    ],
+    "sourceHash": "9baa52bb3518c424ca50eff85c05c6781d781bcb736f9740e18835883f1c91dc",
+    "review": "checked against raw source; scope supported; missing target does not imply optionality"
+  }
+]

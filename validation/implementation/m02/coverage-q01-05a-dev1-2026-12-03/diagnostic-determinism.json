@@ -1,0 +1,11 @@
+{
+  "candidates.jsonl": true,
+  "dispositions.jsonl": true,
+  "edges.jsonl": true,
+  "issues.jsonl": true,
+  "quality-report.json": true,
+  "quarantine.jsonl": true,
+  "references.jsonl": true,
+  "representative-review.jsonl": true,
+  "resolution-index.jsonl": true
+}

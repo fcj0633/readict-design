@@ -1,0 +1,1530 @@
+[
+  {
+    "sourceOrdinal": 101122,
+    "label": "recovered",
+    "sourceRecordHash": "ed02de534da8293e6c5fb14d2c6f2afbb6f2caf2380202bc117af81c22914110",
+    "lemmas": [
+      "speak"
+    ]
+  },
+  {
+    "sourceOrdinal": 7188,
+    "label": "recovered",
+    "sourceRecordHash": "7e0f7b141ed2f0a659034cb9fe30868b50effc39f3a7f272fad7dd8f2a1fb6be",
+    "lemmas": [
+      "away"
+    ]
+  },
+  {
+    "sourceOrdinal": 27471,
+    "label": "recovered",
+    "sourceRecordHash": "1de1323d07b41f8e2472bd7d2876aa9ea17c6660be4498232b66f6bd62d47d59",
+    "lemmas": [
+      "dead"
+    ]
+  },
+  {
+    "sourceOrdinal": 107180,
+    "label": "recovered",
+    "sourceRecordHash": "21bc9e4f3289b00f3e8a305081323a9407e6397438da9f1309d75f63447548de",
+    "lemmas": [
+      "tango"
+    ]
+  },
+  {
+    "sourceOrdinal": 68512,
+    "label": "recovered",
+    "sourceRecordHash": "7689c3ed0957fc4cb817ac666c560d6867eac7b21c48b39b23177e6a3856b552",
+    "lemmas": [
+      "moment"
+    ]
+  },
+  {
+    "sourceOrdinal": 120389,
+    "label": "recovered",
+    "sourceRecordHash": "af43ea330dd7d516fb03be26582f1e2b9d4dbcd7d6e8d57998fcf2fbea7939b4",
+    "lemmas": [
+      "worth"
+    ]
+  },
+  {
+    "sourceOrdinal": 16940,
+    "label": "recovered",
+    "sourceRecordHash": "617ded31c792e63cc985a61d49350f2d7359ef7d3a1c62d491cdf90547b19d13",
+    "lemmas": [
+      "catch"
+    ]
+  },
+  {
+    "sourceOrdinal": 118939,
+    "label": "recovered",
+    "sourceRecordHash": "1b77dc6060316ad495f1d4da9e326515f800f5be2a4a2b179ce5d011d21af3f0",
+    "lemmas": [
+      "while"
+    ]
+  },
+  {
+    "sourceOrdinal": 37291,
+    "label": "recovered",
+    "sourceRecordHash": "bea609c2cf16ca821bc8e15fdc197fdb41ac36bda6d910473cbe238c89cca6e7",
+    "lemmas": [
+      "every"
+    ]
+  },
+  {
+    "sourceOrdinal": 95885,
+    "label": "recovered",
+    "sourceRecordHash": "bf764366e8306176f8ee769f0f35962a7c002f17bc35531d553af5f916679b99",
+    "lemmas": [
+      "sense"
+    ]
+  },
+  {
+    "sourceOrdinal": 69611,
+    "label": "recovered",
+    "sourceRecordHash": "da04004f3a5ab2bf4ec3ce9ee3f1ff363df1e28cdf91cd2723c5a7d14a5ab792",
+    "lemmas": [
+      "much"
+    ]
+  },
+  {
+    "sourceOrdinal": 18031,
+    "label": "recovered",
+    "sourceRecordHash": "aad9b1505ebd6160c3ac943658b78b0371f75703bdd4feea70ffd13f8e4b76ad",
+    "lemmas": [
+      "change"
+    ]
+  },
+  {
+    "sourceOrdinal": 39298,
+    "label": "recovered",
+    "sourceRecordHash": "218727f663117d51c6e7888b3e64bfb4457a4188f23900fb3a0cb525dc821047",
+    "lemmas": [
+      "feed"
+    ]
+  },
+  {
+    "sourceOrdinal": 106977,
+    "label": "recovered",
+    "sourceRecordHash": "1d055cd2e6fa21eabe238b0c799677fc982b1bd2e0d1f25f8c6116011a241c4a",
+    "lemmas": [
+      "take"
+    ]
+  },
+  {
+    "sourceOrdinal": 9891,
+    "label": "recovered",
+    "sourceRecordHash": "aa4ae0839f3c072afe53a4f2d39bd1afbe5b1661fabc3f072e8c3782f86d6d03",
+    "lemmas": [
+      "best"
+    ]
+  },
+  {
+    "sourceOrdinal": 62697,
+    "label": "recovered",
+    "sourceRecordHash": "40029e34d970c4acd6d333d3f1c02e8f797a89ab94d5d1e87a921b38e403e7d4",
+    "lemmas": [
+      "long"
+    ]
+  },
+  {
+    "sourceOrdinal": 9269,
+    "label": "recovered",
+    "sourceRecordHash": "7b41feeb9b73c74121b0bc41c53c1d462c86c425facee29e711ee15b27abb3dc",
+    "lemmas": [
+      "bed"
+    ]
+  },
+  {
+    "sourceOrdinal": 53335,
+    "label": "recovered",
+    "sourceRecordHash": "f99f612a3be5011f085e255f6a28ff67df831351db7af66bb107d49ae438c2c1",
+    "lemmas": [
+      "ill"
+    ]
+  },
+  {
+    "sourceOrdinal": 100649,
+    "label": "recovered",
+    "sourceRecordHash": "64d6398b20e8e261961da2df74c0daf108caa96a6f63681bec2b2467dc6ebd49",
+    "lemmas": [
+      "sort"
+    ]
+  },
+  {
+    "sourceOrdinal": 118401,
+    "label": "recovered",
+    "sourceRecordHash": "25b6af226d3a6ed4f7b36654b71f9387400cccb479a673e99f2c6ec2c80ab373",
+    "lemmas": [
+      "weight"
+    ]
+  },
+  {
+    "sourceOrdinal": 110862,
+    "label": "recovered",
+    "sourceRecordHash": "7ae8198447931b9efdbcd86565e6a05454409f120886ac300ff61003f406fc55",
+    "lemmas": [
+      "track"
+    ]
+  },
+  {
+    "sourceOrdinal": 58077,
+    "label": "recovered",
+    "sourceRecordHash": "74bd022630dafa6cdcda265e11e0821916a4aaa970ed001bf3265c00f49b3551",
+    "lemmas": [
+      "just"
+    ]
+  },
+  {
+    "sourceOrdinal": 72052,
+    "label": "recovered",
+    "sourceRecordHash": "1962656ee42209bba25c204a3eada18641f1b9afc4357bb94206bec7e48eeb1c",
+    "lemmas": [
+      "no"
+    ]
+  },
+  {
+    "sourceOrdinal": 119331,
+    "label": "recovered",
+    "sourceRecordHash": "60ae212a317f623626fe0d060e3c59c209ea35577b49f9711e0d2a87431c4c67",
+    "lemmas": [
+      "wide"
+    ]
+  },
+  {
+    "sourceOrdinal": 87159,
+    "label": "recovered",
+    "sourceRecordHash": "cb9270fe74075193297dd4aeccfdf107437438993d84eef35d76978b7f18f271",
+    "lemmas": [
+      "raise"
+    ]
+  },
+  {
+    "sourceOrdinal": 75194,
+    "label": "recovered",
+    "sourceRecordHash": "32a7bcb74fc3d7ccd9d86229985eb08e509e336a021a3019e961189713a5bec4",
+    "lemmas": [
+      "other"
+    ]
+  },
+  {
+    "sourceOrdinal": 96796,
+    "label": "recovered",
+    "sourceRecordHash": "9f5e06aced65dc11ea9cc550030a52fbb28541dd234b7082700a71d9ca580b85",
+    "lemmas": [
+      "shed"
+    ]
+  },
+  {
+    "sourceOrdinal": 71511,
+    "label": "recovered",
+    "sourceRecordHash": "5fac1a225dbf1fe352bcd82007e2a3557fb8fd97b815766e66cf0f4201ca56e5",
+    "lemmas": [
+      "new"
+    ]
+  },
+  {
+    "sourceOrdinal": 72691,
+    "label": "recovered",
+    "sourceRecordHash": "e406cc9fcf14edc24599967f5bbaceeab3861484ec298c4f466b6c08c3b8a9a4",
+    "lemmas": [
+      "nothing"
+    ]
+  },
+  {
+    "sourceOrdinal": 105969,
+    "label": "recovered",
+    "sourceRecordHash": "ba596090093ef20d4891ee22d96e6a269c51582c5446f7736303a64e30e89a2c",
+    "lemmas": [
+      "swallow"
+    ]
+  },
+  {
+    "sourceOrdinal": 113672,
+    "label": "recovered",
+    "sourceRecordHash": "1caccf3ef7ba3bd6b84f3205207052a993162c522f42ab00663e18a98fb40707",
+    "lemmas": [
+      "under"
+    ]
+  },
+  {
+    "sourceOrdinal": 67461,
+    "label": "recovered",
+    "sourceRecordHash": "58e82738702f967d86cc003930a1dade02101d238153883cc0e4e0893f043f5f",
+    "lemmas": [
+      "mind"
+    ]
+  },
+  {
+    "sourceOrdinal": 110632,
+    "label": "recovered",
+    "sourceRecordHash": "459d4f0b55b262f0814f6393986a6720e8def0673cec9bbb2b932c632000182f",
+    "lemmas": [
+      "touch"
+    ]
+  },
+  {
+    "sourceOrdinal": 100703,
+    "label": "recovered",
+    "sourceRecordHash": "af27c3fac1c0bf46d14ae95a08b300f5d018aeaba95938a8e268ab6d23ce490b",
+    "lemmas": [
+      "sound"
+    ]
+  },
+  {
+    "sourceOrdinal": 38255,
+    "label": "recovered",
+    "sourceRecordHash": "58077c74ee1f8478f4e10b6ef33462f5d17cbef487629ea941dd651547b74e78",
+    "lemmas": [
+      "eye"
+    ]
+  },
+  {
+    "sourceOrdinal": 14991,
+    "label": "recovered",
+    "sourceRecordHash": "705dab06853acfb847d6fba310299e2ca5a69ee89c19811984f924ed15c6b401",
+    "lemmas": [
+      "caa"
+    ]
+  },
+  {
+    "sourceOrdinal": 9472,
+    "label": "recovered",
+    "sourceRecordHash": "c3d580e8db9af33092a7bc3d16e90e2f45406866170d5f020fb04fa18ed4409e",
+    "lemmas": [
+      "behind"
+    ]
+  },
+  {
+    "sourceOrdinal": 2957,
+    "label": "recovered",
+    "sourceRecordHash": "5d5a7f2d00a8649e24f72e8994460041516d35c6bec9ebcaf69e8a16b282153e",
+    "lemmas": [
+      "alone"
+    ]
+  },
+  {
+    "sourceOrdinal": 110338,
+    "label": "recovered",
+    "sourceRecordHash": "2a304bb1404a276d355c83cd69d21fcec3419a493b18cf4fac2268bb04b4afac",
+    "lemmas": [
+      "tooth"
+    ]
+  },
+  {
+    "sourceOrdinal": 34264,
+    "label": "recovered",
+    "sourceRecordHash": "97e0026f4155f92d62f23207b5a54c1aefb6504910c468173bf6c418c2fafc45",
+    "lemmas": [
+      "ee"
+    ]
+  },
+  {
+    "sourceOrdinal": 9974,
+    "label": "recovered",
+    "sourceRecordHash": "2a89edf7e28e03be42dd5eebba9ecabc7edbc404893540d1548f9f94c26289e8",
+    "lemmas": [
+      "better"
+    ]
+  },
+  {
+    "sourceOrdinal": 109286,
+    "label": "recovered",
+    "sourceRecordHash": "71dd2f1553e5bcef34638bfbb13d3caa1746d413423b4dc2d69ea9077ab655e1",
+    "lemmas": [
+      "throw"
+    ]
+  },
+  {
+    "sourceOrdinal": 46323,
+    "label": "recovered",
+    "sourceRecordHash": "4d5ce618dbbe3e5668026da85c82d6d9a15df8f9d1d572f9ea931fab4db47cb9",
+    "lemmas": [
+      "grab"
+    ]
+  },
+  {
+    "sourceOrdinal": 46855,
+    "label": "recovered",
+    "sourceRecordHash": "10c029777c817c19d55eb2f4446880d334fa212827ad07ae5553fe4fc920cc8a",
+    "lemmas": [
+      "green"
+    ]
+  },
+  {
+    "sourceOrdinal": 62368,
+    "label": "recovered",
+    "sourceRecordHash": "4785b55132da02566eaaa29356f2acc85fb7f6d7c392791e94132680944894b5",
+    "lemmas": [
+      "load"
+    ]
+  },
+  {
+    "sourceOrdinal": 74247,
+    "label": "recovered",
+    "sourceRecordHash": "fdb1fafbb696f7e18aba8ea42579ccc135a814837ea341ff9c2139dc061688ac",
+    "lemmas": [
+      "only"
+    ]
+  },
+  {
+    "sourceOrdinal": 76059,
+    "label": "recovered",
+    "sourceRecordHash": "8057f162b101d2cabfe63821ba1248ec98f8c01ca6a998d0c93431d1796effb7",
+    "lemmas": [
+      "own"
+    ]
+  },
+  {
+    "sourceOrdinal": 74997,
+    "label": "recovered",
+    "sourceRecordHash": "28cb255d116c4442585999196de561a1383b324615eeebda3423f4534833ea33",
+    "lemmas": [
+      "or"
+    ]
+  },
+  {
+    "sourceOrdinal": 24491,
+    "label": "recovered",
+    "sourceRecordHash": "fade779c62b11b328a5d4d23d2a8d28de0e73b9642dae26337e93128cffc8115",
+    "lemmas": [
+      "could"
+    ]
+  },
+  {
+    "sourceOrdinal": 109336,
+    "label": "recovered",
+    "sourceRecordHash": "62d9ec8987001dede1c7bd3ed8f1b5fbcc6b1a1b06577bafefee8d3e58649e56",
+    "lemmas": [
+      "thumb"
+    ]
+  },
+  {
+    "sourceOrdinal": 16551,
+    "label": "recovered",
+    "sourceRecordHash": "601859a4cdf247061f541284227dd695b12cf50de7a1060c2b6697756abaa364",
+    "lemmas": [
+      "carry"
+    ]
+  },
+  {
+    "sourceOrdinal": 87894,
+    "label": "recovered",
+    "sourceRecordHash": "1df2b69188b1193db7647ecc334e1a892e73f7f2c1c87d44c751644898f6b39f",
+    "lemmas": [
+      "reason"
+    ]
+  },
+  {
+    "sourceOrdinal": 10832,
+    "label": "recovered",
+    "sourceRecordHash": "7080db92c05eb4772c44d6b67bfb76d555f79b4f212c02f488906fbe0620c314",
+    "lemmas": [
+      "bitter"
+    ]
+  },
+  {
+    "sourceOrdinal": 15372,
+    "label": "recovered",
+    "sourceRecordHash": "7d7f6fe9c2780b79d3e4a6056ef9fe215850189b61877ecd5ea1ee14206178a4",
+    "lemmas": [
+      "call"
+    ]
+  },
+  {
+    "sourceOrdinal": 90990,
+    "label": "recovered",
+    "sourceRecordHash": "9e89e6f260124b7b1a3f38c880588dc9a0129969f9898a8af82f8c5bddf34736",
+    "lemmas": [
+      "right"
+    ]
+  },
+  {
+    "sourceOrdinal": 73914,
+    "label": "recovered",
+    "sourceRecordHash": "a20ebab740735d344830e98c5508746f8c44c8a755a522dab4f895422ed9b2cb",
+    "lemmas": [
+      "old"
+    ]
+  },
+  {
+    "sourceOrdinal": 112327,
+    "label": "recovered",
+    "sourceRecordHash": "063ecb6f599a3ba2fde22e9a96713fc2fdad6f6e6f20e221151b78e936189a7b",
+    "lemmas": [
+      "try"
+    ]
+  },
+  {
+    "sourceOrdinal": 25646,
+    "label": "recovered",
+    "sourceRecordHash": "5ff1ece9f6ba2662814944a1cfca348c4639e012f3ba344847213f5c3fd04288",
+    "lemmas": [
+      "cross"
+    ]
+  },
+  {
+    "sourceOrdinal": 251,
+    "label": "recovered",
+    "sourceRecordHash": "cfb6153159f878b9fec5bac56cd6f2a9cf14cb81b8c6ef04f9b4dadf6fcbde5d",
+    "lemmas": [
+      "about"
+    ]
+  },
+  {
+    "sourceOrdinal": 108599,
+    "label": "recovered",
+    "sourceRecordHash": "2c47066c831894028501d785f420c4a26c8594e099b5134b17a0f7f5c34eaf0c",
+    "lemmas": [
+      "than"
+    ]
+  },
+  {
+    "sourceOrdinal": 51017,
+    "label": "recovered",
+    "sourceRecordHash": "a99482c264d0c1b98df91419de873c3772d44b62a6d1501a76fc50b585566be0",
+    "lemmas": [
+      "hold"
+    ]
+  },
+  {
+    "sourceOrdinal": 100456,
+    "label": "recovered",
+    "sourceRecordHash": "15c9645533506f076b1c25bf94952313588bcb9a53eb7e612ac0fc02e28d712c",
+    "lemmas": [
+      "somehow"
+    ]
+  },
+  {
+    "sourceOrdinal": 27370,
+    "label": "recovered",
+    "sourceRecordHash": "aff391f0ebe52758af142822e8f5fc800c2d4bc9ed027dd97bc38a14e2f860fe",
+    "lemmas": [
+      "day"
+    ]
+  },
+  {
+    "sourceOrdinal": 25571,
+    "label": "recovered",
+    "sourceRecordHash": "b4821db1c9feb33111a56e19f90f851f37563c11480948d41fe5847a82cf387d",
+    "lemmas": [
+      "crock"
+    ]
+  },
+  {
+    "sourceOrdinal": 59208,
+    "label": "recovered",
+    "sourceRecordHash": "a7d9c9f3752bd85e0f06138869772a9d8925b733319796776c41663296fa5272",
+    "lemmas": [
+      "know"
+    ]
+  },
+  {
+    "sourceOrdinal": 4671,
+    "label": "recovered",
+    "sourceRecordHash": "2c4eb8b657b1db9ba17491b45918059461c6b2a6596a2f5018c100057622667b",
+    "lemmas": [
+      "any"
+    ]
+  },
+  {
+    "sourceOrdinal": 58405,
+    "label": "recovered",
+    "sourceRecordHash": "d84d429ecf57a0c7f041112f9e19a7fa20a03f7588cbdd6b56fcee75225f11fd",
+    "lemmas": [
+      "keep"
+    ]
+  },
+  {
+    "sourceOrdinal": 109577,
+    "label": "recovered",
+    "sourceRecordHash": "5b965619bf460ae9317afde6e2726fdf6827693e75f18c5d2fb469817feb7328",
+    "lemmas": [
+      "tight"
+    ]
+  },
+  {
+    "sourceOrdinal": 9381,
+    "label": "recovered",
+    "sourceRecordHash": "50f8d3a542ee307748cd440d2104d79b0cb31c6292fde8b0763c9898c2d9842e",
+    "lemmas": [
+      "before"
+    ]
+  },
+  {
+    "sourceOrdinal": 21879,
+    "label": "recovered",
+    "sourceRecordHash": "ff54cdd78115779cb8f01444e6aa7a0baf7252449f4fce41978ba84dc96679e3",
+    "lemmas": [
+      "common"
+    ]
+  },
+  {
+    "sourceOrdinal": 5880,
+    "label": "recovered",
+    "sourceRecordHash": "23dc7d5cb502dd1194ed39ba45d42547489112aa74d2f29def112250ac4bc712",
+    "lemmas": [
+      "as"
+    ]
+  },
+  {
+    "sourceOrdinal": 57943,
+    "label": "recovered",
+    "sourceRecordHash": "245dc31bed2c0e6390b0ad6aef19bef9de0e2434c59d8f1368fa18643efe6aec",
+    "lemmas": [
+      "jump"
+    ]
+  },
+  {
+    "sourceOrdinal": 99907,
+    "label": "recovered",
+    "sourceRecordHash": "a79616dc11e9280025a4e05b47b471df59e137a2c96040007070909340596e45",
+    "lemmas": [
+      "so"
+    ]
+  },
+  {
+    "sourceOrdinal": 80202,
+    "label": "recovered",
+    "sourceRecordHash": "d94162035631437ca374a7126b0879e1bac2ca465eca81e873ff9991bb8cd779",
+    "lemmas": [
+      "piece"
+    ]
+  },
+  {
+    "sourceOrdinal": 89883,
+    "label": "recovered",
+    "sourceRecordHash": "fca96caaaf44871c9c0c8914f81c5ba9477d1a93bab8aab9387df24dacefa0e7",
+    "lemmas": [
+      "reserve"
+    ]
+  },
+  {
+    "sourceOrdinal": 42153,
+    "label": "recovered",
+    "sourceRecordHash": "135b47c3870eb5fb3ca9a7212e5006849c1e933b3b151302b3cff619ce8f4ae0",
+    "lemmas": [
+      "forth"
+    ]
+  },
+  {
+    "sourceOrdinal": 52959,
+    "label": "recovered",
+    "sourceRecordHash": "ccd5ea76a7dd45290e61294dd87801b632c0fbe24a6c790e2397cf5289868b46",
+    "lemmas": [
+      "iceberg"
+    ]
+  },
+  {
+    "sourceOrdinal": 56843,
+    "label": "recovered",
+    "sourceRecordHash": "1e98882e49a9aa5aa91ca601568c6366f3d22c35e5b3b9e7023058759c1f6e75",
+    "lemmas": [
+      "it"
+    ]
+  },
+  {
+    "sourceOrdinal": 103697,
+    "label": "recovered",
+    "sourceRecordHash": "837e7e402547eab1880362f263f46821c238cd1f49bf44ecb1e25ec1816ced64",
+    "lemmas": [
+      "stop"
+    ]
+  },
+  {
+    "sourceOrdinal": 41759,
+    "label": "recovered",
+    "sourceRecordHash": "091fcce0e2cd1929464fae9a89f09f02fead20b5ceabca828ffaacf6465f0832",
+    "lemmas": [
+      "for"
+    ]
+  },
+  {
+    "sourceOrdinal": 74161,
+    "label": "recovered",
+    "sourceRecordHash": "40677536ecc85c8e7a2fc8f82a52cfc21717bc9b176f498eef4ac163fabd9920",
+    "lemmas": [
+      "on"
+    ]
+  },
+  {
+    "sourceOrdinal": 109111,
+    "label": "recovered",
+    "sourceRecordHash": "9d01495d579a229f7363dcb2a8a42cd30acd64ebb3f8ba22303036f379ac435d",
+    "lemmas": [
+      "though"
+    ]
+  },
+  {
+    "sourceOrdinal": 119881,
+    "label": "recovered",
+    "sourceRecordHash": "1fd6977422ad8a86686e48f7ea627aea9bb7d72b55e5aef5e1f99de36957d270",
+    "lemmas": [
+      "within"
+    ]
+  },
+  {
+    "sourceOrdinal": 12754,
+    "label": "old",
+    "sourceRecordHash": "06c930770d53686fb91a4e48d3f7f4c90404d126e24c754e0bf2b10e469bd377",
+    "lemmas": [
+      "boustrophedon"
+    ]
+  },
+  {
+    "sourceOrdinal": 66212,
+    "label": "old",
+    "sourceRecordHash": "b1c2ecd7175a866aea17e9c1d1cfc3252e3f1df60f5b47f54ce1ec3d6c3c52f9",
+    "lemmas": [
+      "menial"
+    ]
+  },
+  {
+    "sourceOrdinal": 92473,
+    "label": "old",
+    "sourceRecordHash": "920f66348023cd4d4dcd4bb26c01030367e9422c4adcca07ed42a25441c7775a",
+    "lemmas": [
+      "run-through"
+    ]
+  },
+  {
+    "sourceOrdinal": 91560,
+    "label": "old",
+    "sourceRecordHash": "e5a07d4ed3a4cc5b5252f1fb65ee9e0c8ad3e17b2b005756d21642eba341862e",
+    "lemmas": [
+      "rollback"
+    ]
+  },
+  {
+    "sourceOrdinal": 79953,
+    "label": "old",
+    "sourceRecordHash": "4763e75f58f0ed526c9c69510045f59b68ebe59991be907cb817b4a0384982fa",
+    "lemmas": [
+      "phut"
+    ]
+  },
+  {
+    "sourceOrdinal": 19189,
+    "label": "old",
+    "sourceRecordHash": "8713ef8f144ce9ab7361597815ac1e7a085902d7a99ee27c859447909db37752",
+    "lemmas": [
+      "chordophone"
+    ]
+  },
+  {
+    "sourceOrdinal": 98727,
+    "label": "old",
+    "sourceRecordHash": "8c7206bec9c7ac7106e9fa6ad2242db0ca09ae8168b18df82b8423302f403596",
+    "lemmas": [
+      "skivvy"
+    ]
+  },
+  {
+    "sourceOrdinal": 111048,
+    "label": "old",
+    "sourceRecordHash": "8e0eb0cb5c3bc7387516ac9b572088f13038ac16333b78473d395f9a7a2258fd",
+    "lemmas": [
+      "traitor"
+    ]
+  },
+  {
+    "sourceOrdinal": 117512,
+    "label": "old",
+    "sourceRecordHash": "a54b3a69ff0ed302d4840e1484b4a933eca5c8abdf809b1bd7e2e635bcd0ad0c",
+    "lemmas": [
+      "walled"
+    ]
+  },
+  {
+    "sourceOrdinal": 76665,
+    "label": "old",
+    "sourceRecordHash": "3931ecd9eff64d450fa2236f7db16a556728f0e3e0f017c402a92e43c3d45fdf",
+    "lemmas": [
+      "pancreatitis"
+    ]
+  },
+  {
+    "sourceOrdinal": 43042,
+    "label": "old",
+    "sourceRecordHash": "3620ce3a74d7a87b1fb0a6c53b45ad32a8d29bbf1a5551e98850d1638aa84d8c",
+    "lemmas": [
+      "frsc"
+    ]
+  },
+  {
+    "sourceOrdinal": 799,
+    "label": "old",
+    "sourceRecordHash": "a48bb448abe2d97acc6eb271216a40c656c9c8a598dd57277baba0f69882c1eb",
+    "lemmas": [
+      "aciculate"
+    ]
+  },
+  {
+    "sourceOrdinal": 101844,
+    "label": "old",
+    "sourceRecordHash": "6c0d4315116b218d019eaa0c8db7eac53300bfa827d83a9512d452e671d8e42e",
+    "lemmas": [
+      "spoofing"
+    ]
+  },
+  {
+    "sourceOrdinal": 103922,
+    "label": "old",
+    "sourceRecordHash": "8a6495b6631d91df52a5047fb3f989827dcf32e6739604a1471aa07ef4070a0d",
+    "lemmas": [
+      "stramonium"
+    ]
+  },
+  {
+    "sourceOrdinal": 897,
+    "label": "old",
+    "sourceRecordHash": "7e28f457cf7ee09741727149378bec8a1f27009021729ea8dfa5ed2aa2a0b39e",
+    "lemmas": [
+      "acquire"
+    ]
+  },
+  {
+    "sourceOrdinal": 53291,
+    "label": "old",
+    "sourceRecordHash": "159b09c388d960572ce770bd64419078a96ace372c8561884ba61229b8642326",
+    "lemmas": [
+      "ignore"
+    ]
+  },
+  {
+    "sourceOrdinal": 30848,
+    "label": "old",
+    "sourceRecordHash": "e72e3099fb654276dd9899ee630d4834de306a64217d0f1c06997c1d07b93bea",
+    "lemmas": [
+      "disenchanted"
+    ]
+  },
+  {
+    "sourceOrdinal": 58762,
+    "label": "old",
+    "sourceRecordHash": "4662133dbd986d2fde6f0d974f073e22a0f1428b1349955d16d35b10717f91d5",
+    "lemmas": [
+      "killing"
+    ]
+  },
+  {
+    "sourceOrdinal": 34456,
+    "label": "old",
+    "sourceRecordHash": "b13580a6037315dc6de77efdbdfe4847d111de7b22ba2053b3a670ebf768c214",
+    "lemmas": [
+      "einsteinium"
+    ]
+  },
+  {
+    "sourceOrdinal": 40272,
+    "label": "old",
+    "sourceRecordHash": "5b6ca0efe0e36932b9ce994034c01ebe72485eab25e25cb28d8fcc394fc652e5",
+    "lemmas": [
+      "fireman"
+    ]
+  },
+  {
+    "sourceOrdinal": 21314,
+    "label": "old",
+    "sourceRecordHash": "02d3c08efe94351670f778d58dd778fbd31330c5a1099a05ce8bf7057aaeb75c",
+    "lemmas": [
+      "collarless"
+    ]
+  },
+  {
+    "sourceOrdinal": 15179,
+    "label": "old",
+    "sourceRecordHash": "1554c13c146c9edc3fc52b77f745394ba3212d83c0a8b1fc4e120ee6c93dc8fb",
+    "lemmas": [
+      "cafeteria"
+    ]
+  },
+  {
+    "sourceOrdinal": 76240,
+    "label": "old",
+    "sourceRecordHash": "ecc6db109db0b95f49dda4ff4ec938f281bd12cd09dda38b657b5b88f0c57dab",
+    "lemmas": [
+      "pacifist"
+    ]
+  },
+  {
+    "sourceOrdinal": 57916,
+    "label": "old",
+    "sourceRecordHash": "b1d573f4f323648a62f3efb4c3f427891c524fee547959ddb53e7bc493e825e5",
+    "lemmas": [
+      "juicy"
+    ]
+  },
+  {
+    "sourceOrdinal": 29004,
+    "label": "old",
+    "sourceRecordHash": "56b66d73483bc561d345c386aaf4d9d80751bb6bfb6ad6975d2a0a7338b855a4",
+    "lemmas": [
+      "depreciate"
+    ]
+  },
+  {
+    "sourceOrdinal": 111389,
+    "label": "old",
+    "sourceRecordHash": "8f3915e8947e1e80120fa75215b71bcf44911cee871d43ac54fdcc8d32af54b4",
+    "lemmas": [
+      "trauma"
+    ]
+  },
+  {
+    "sourceOrdinal": 60857,
+    "label": "old",
+    "sourceRecordHash": "83ff43b5e176f22dd50746380a1fcc9fa3ffb4e58371cc59cddab231aa1c93d9",
+    "lemmas": [
+      "ledge"
+    ]
+  },
+  {
+    "sourceOrdinal": 61203,
+    "label": "old",
+    "sourceRecordHash": "ba881723d77105711324e851f8e60e2ef23bd0d681ce3e864179c7babb865fbc",
+    "lemmas": [
+      "letterbox"
+    ]
+  },
+  {
+    "sourceOrdinal": 120951,
+    "label": "old",
+    "sourceRecordHash": "813ed2da7c6c69ec204f9bbb19046642dd8e2765ffbf9305cedd52aea382c158",
+    "lemmas": [
+      "yemeni"
+    ]
+  },
+  {
+    "sourceOrdinal": 41173,
+    "label": "old",
+    "sourceRecordHash": "4b7b99e875a328c32a6e63ce592d010d9ff1fc21a475253b443ebc1241597c19",
+    "lemmas": [
+      "flourish"
+    ]
+  },
+  {
+    "sourceOrdinal": 29446,
+    "label": "old",
+    "sourceRecordHash": "3199a7e549dd4a5d53e666c03db5daa2d19202d57aeb1dcb869a0110567a11c9",
+    "lemmas": [
+      "detonate"
+    ]
+  },
+  {
+    "sourceOrdinal": 87150,
+    "label": "old",
+    "sourceRecordHash": "3b7e87f4c06a93d2789694882bb1b42b172c4df9adaabd9737249cb9292a7825",
+    "lemmas": [
+      "rainstorm"
+    ]
+  },
+  {
+    "sourceOrdinal": 9256,
+    "label": "old",
+    "sourceRecordHash": "0f09611212d35e72bb1d96b7f23e4ff822b675f6f680171e56d6042c15761829",
+    "lemmas": [
+      "bedplate"
+    ]
+  },
+  {
+    "sourceOrdinal": 63509,
+    "label": "old",
+    "sourceRecordHash": "96677aa3c3289fba66e328c3ff3e839fdc61411c6ca3e3d48c3dabe7475e2beb",
+    "lemmas": [
+      "lusty"
+    ]
+  },
+  {
+    "sourceOrdinal": 116947,
+    "label": "old",
+    "sourceRecordHash": "44c1e5c712122a77673b10a033d570897efa30a7f8c4cae8bb18e268fafe24a8",
+    "lemmas": [
+      "viyella"
+    ]
+  },
+  {
+    "sourceOrdinal": 100419,
+    "label": "old",
+    "sourceRecordHash": "6aed02b859a84d2890345c2f90e30f8ba1cd17bbed55d50736a972a0a5a3b62f",
+    "lemmas": [
+      "solvent"
+    ]
+  },
+  {
+    "sourceOrdinal": 100618,
+    "label": "old",
+    "sourceRecordHash": "e162d3e11cac64964a79a745476fd11c8655c4dd338c2e92951ce0f0ce2fb9d5",
+    "lemmas": [
+      "sorgo"
+    ]
+  },
+  {
+    "sourceOrdinal": 76969,
+    "label": "old",
+    "sourceRecordHash": "d92d1aa7b489412bc193db1f42e83e06df7af671d8896b21d10ffc84feefcf13",
+    "lemmas": [
+      "paraglide"
+    ]
+  },
+  {
+    "sourceOrdinal": 39280,
+    "label": "old",
+    "sourceRecordHash": "1bca4a1d73e2da5298d53e670c0a5c9a31ca24a207f7556a4a334449f098a9e5",
+    "lemmas": [
+      "fedora"
+    ]
+  },
+  {
+    "sourceOrdinal": 34887,
+    "label": "old",
+    "sourceRecordHash": "640ccff07e6144311beec33fa9d9490e6671079fdb535e3bce199be9339ad7c7",
+    "lemmas": [
+      "elkhound"
+    ]
+  },
+  {
+    "sourceOrdinal": 77067,
+    "label": "old",
+    "sourceRecordHash": "226d7f50d320534621d2a789ca29dc0176bd55601970e1e3dd13a475c616ba54",
+    "lemmas": [
+      "parapet"
+    ]
+  },
+  {
+    "sourceOrdinal": 102826,
+    "label": "old",
+    "sourceRecordHash": "abb6dd43efd71abee4384676d30de71ee21f3533b3938592593f490d618f533b",
+    "lemmas": [
+      "statesman"
+    ]
+  },
+  {
+    "sourceOrdinal": 51076,
+    "label": "old",
+    "sourceRecordHash": "8122794ae645566e9877fe43c371e6fe7b734db634e62124e4028bc53e44dd68",
+    "lemmas": [
+      "holocaust"
+    ]
+  },
+  {
+    "sourceOrdinal": 26458,
+    "label": "old",
+    "sourceRecordHash": "ca2917d26b6a31dd4aa03c45ac8ce6676aca1c5f1dfab666667635142dcac5ae",
+    "lemmas": [
+      "curriculum"
+    ]
+  },
+  {
+    "sourceOrdinal": 108020,
+    "label": "old",
+    "sourceRecordHash": "f0d2ee62112a5783debb30ed8047a7be5bd888c013831852cca0cb0696f02eea",
+    "lemmas": [
+      "telomerization"
+    ]
+  },
+  {
+    "sourceOrdinal": 51944,
+    "label": "old",
+    "sourceRecordHash": "40f9de272a8555bad2e502f207226a4af31d3bee15f6cfc97de679c55bcb208f",
+    "lemmas": [
+      "housewarming"
+    ]
+  },
+  {
+    "sourceOrdinal": 10680,
+    "label": "old",
+    "sourceRecordHash": "fdedb944e213dfe7bde61517a59bdd03ece0c4387b0af3a91559a316939274ee",
+    "lemmas": [
+      "birdlime"
+    ]
+  },
+  {
+    "sourceOrdinal": 99362,
+    "label": "old",
+    "sourceRecordHash": "e33180d1bc6318fcd7500b64fd460aa0e2cd7736420555efc9758b7c896031ad",
+    "lemmas": [
+      "smalltown"
+    ]
+  },
+  {
+    "sourceOrdinal": 108586,
+    "label": "old",
+    "sourceRecordHash": "52b82d074f228ba9e802229cdbc1e71b6803efe832836a8eee8a3292fd6e02dc",
+    "lemmas": [
+      "thalassotherapy"
+    ]
+  },
+  {
+    "sourceOrdinal": 22125,
+    "label": "old",
+    "sourceRecordHash": "29a2100e8ec3b90e7c3b723405fa50c01862ad113aa956e033942ad142452cc4",
+    "lemmas": [
+      "complacency"
+    ]
+  },
+  {
+    "sourceOrdinal": 25496,
+    "label": "old",
+    "sourceRecordHash": "46baf6b6929bde3ea0eed719a7dc8f3851b4d615a61006486a066a0cec87d4e5",
+    "lemmas": [
+      "crinum"
+    ]
+  },
+  {
+    "sourceOrdinal": 105120,
+    "label": "old",
+    "sourceRecordHash": "c72ed205839167948c5a8c99568a524a112a49da1c498f235309593efb96b3d6",
+    "lemmas": [
+      "suitcase"
+    ]
+  },
+  {
+    "sourceOrdinal": 61729,
+    "label": "old",
+    "sourceRecordHash": "f914c326b339186b1ef0c80f76aabcf50c1d6396b11c2d2deed897405c833192",
+    "lemmas": [
+      "likeness"
+    ]
+  },
+  {
+    "sourceOrdinal": 93349,
+    "label": "old",
+    "sourceRecordHash": "55531b347993e9ddaf4ec1a237db46d15cd4a7785c39d79bb948987eb10dedbe",
+    "lemmas": [
+      "sanger"
+    ]
+  },
+  {
+    "sourceOrdinal": 2896,
+    "label": "old",
+    "sourceRecordHash": "c4e98e37bfc443d4b1a8533b9279a1b102a8956070304343c89e2390cb62cb58",
+    "lemmas": [
+      "all-time"
+    ]
+  },
+  {
+    "sourceOrdinal": 65570,
+    "label": "old",
+    "sourceRecordHash": "53a300fab4b9af02572fb897a7c51a5b1ad85a7d6f5ffffab966f584c812f83a",
+    "lemmas": [
+      "mausoleum"
+    ]
+  },
+  {
+    "sourceOrdinal": 108765,
+    "label": "old",
+    "sourceRecordHash": "c1b4b203ec6298e7c478c619617c25b53d3d6e892ff884053abc6c88b7c129e6",
+    "lemmas": [
+      "therefore"
+    ]
+  },
+  {
+    "sourceOrdinal": 82520,
+    "label": "old",
+    "sourceRecordHash": "cfbaed4c8a21927a5306ceb9a222e56b0b94548559e5f594ce9bfd4876f57f0b",
+    "lemmas": [
+      "portmanteau"
+    ]
+  },
+  {
+    "sourceOrdinal": 34043,
+    "label": "old",
+    "sourceRecordHash": "ff615b998c52923410713c3a3084bcfb9f9f5df1afe460e4104ec0bdacf87bea",
+    "lemmas": [
+      "echolocation"
+    ]
+  },
+  {
+    "sourceOrdinal": 59846,
+    "label": "old",
+    "sourceRecordHash": "f37bdfe38faabb119fe715386304a5f7cf847a4eb463599c0f36b4ccea3b8897",
+    "lemmas": [
+      "lamasery"
+    ]
+  },
+  {
+    "sourceOrdinal": 121543,
+    "label": "old",
+    "sourceRecordHash": "e07224995c253bf47234781ca06044191b0d5f41096f91f6edbbd954edf8880e",
+    "lemmas": [
+      "écu"
+    ]
+  },
+  {
+    "sourceOrdinal": 41940,
+    "label": "old",
+    "sourceRecordHash": "756f43839a4d555f0d9457fad4fc324db2c7e4b667157ec4bd8252d190f53387",
+    "lemmas": [
+      "foreshank"
+    ]
+  },
+  {
+    "sourceOrdinal": 92910,
+    "label": "old",
+    "sourceRecordHash": "2d7d76303618b00f2ea3b7cb06ff6045bc2a1be4ed8e2803843a24147f5eaaa2",
+    "lemmas": [
+      "sainfoin"
+    ]
+  },
+  {
+    "sourceOrdinal": 74534,
+    "label": "old",
+    "sourceRecordHash": "bc71d915b619ff2b512d4e44a069532b9ea42d79966a484dc5742c0d897cb085",
+    "lemmas": [
+      "opportune"
+    ]
+  },
+  {
+    "sourceOrdinal": 10046,
+    "label": "old",
+    "sourceRecordHash": "d9e37989cec3c7c42b6fc5c2baa910032a26b4fdef9a045fd9a720f396538a24",
+    "lemmas": [
+      "bharal"
+    ]
+  },
+  {
+    "sourceOrdinal": 81124,
+    "label": "old",
+    "sourceRecordHash": "1bd92feb012f7f85b8be3c54c85b5cc9dc919c3a8430f7aab10bc3abaa27c93a",
+    "lemmas": [
+      "plasticky"
+    ]
+  },
+  {
+    "sourceOrdinal": 7023,
+    "label": "old",
+    "sourceRecordHash": "f87d7b22c5a2c39b4d541e89cfa39e656fa8b08575fa9eeb33d91092a93a5133",
+    "lemmas": [
+      "autotoxin"
+    ]
+  },
+  {
+    "sourceOrdinal": 60815,
+    "label": "old",
+    "sourceRecordHash": "3943f18c0fe3fe4cd21496ecfafb245d044c95bda299d9f804f566ce709ff933",
+    "lemmas": [
+      "leave-taking"
+    ]
+  },
+  {
+    "sourceOrdinal": 82433,
+    "label": "old",
+    "sourceRecordHash": "aca399482dcbf0ae84b0e6243ba06160c1d5b07b315c958008d231e9c1e27772",
+    "lemmas": [
+      "poriferous"
+    ]
+  },
+  {
+    "sourceOrdinal": 65857,
+    "label": "old",
+    "sourceRecordHash": "05a7710d7a8ed31998fdf551c885134ba9932b13d617a5d12f5264f4dc362f41",
+    "lemmas": [
+      "medievalism"
+    ]
+  },
+  {
+    "sourceOrdinal": 2837,
+    "label": "old",
+    "sourceRecordHash": "ed074ce91736b76be72b409f93fdce18c0de709d6544c43a54e76bc8fb35c3e5",
+    "lemmas": [
+      "allomorphism"
+    ]
+  },
+  {
+    "sourceOrdinal": 51266,
+    "label": "old",
+    "sourceRecordHash": "640b8da9bf17d2cebd3d8a57672f1d8b39729f84eee48346bd8ff48042b69d10",
+    "lemmas": [
+      "homochromous"
+    ]
+  },
+  {
+    "sourceOrdinal": 28010,
+    "label": "old",
+    "sourceRecordHash": "7199c43001b9fc0b7f8b0424c1ad02285e4603b024958d4817a2327f2944c145",
+    "lemmas": [
+      "decry"
+    ]
+  },
+  {
+    "sourceOrdinal": 69482,
+    "label": "old",
+    "sourceRecordHash": "382f177452ca5e97b08a8969b61b61d482dcbd2dd4faef1d6f7aeb9203dc1721",
+    "lemmas": [
+      "move"
+    ]
+  },
+  {
+    "sourceOrdinal": 117065,
+    "label": "old",
+    "sourceRecordHash": "33c7b99fd06f7002b61ea773903cd56cc5fbddb03721f89ae98a3630191fc51d",
+    "lemmas": [
+      "volcanism"
+    ]
+  },
+  {
+    "sourceOrdinal": 71286,
+    "label": "old",
+    "sourceRecordHash": "f34399f919ec708f714e090fcd6d9c195a36ef5a80c7321a15da70fdc6b41caf",
+    "lemmas": [
+      "nephrotomy"
+    ]
+  },
+  {
+    "sourceOrdinal": 86529,
+    "label": "old",
+    "sourceRecordHash": "e953ad5135f3466dd511b7e25d0e119605b85b9636458c9d5c7191c4b0a00bf2",
+    "lemmas": [
+      "quesadilla"
+    ]
+  },
+  {
+    "sourceOrdinal": 65054,
+    "label": "old",
+    "sourceRecordHash": "9a0b8b3b500fcde46e415bed2367a6af6703e440682c02b737c5c7799afc7132",
+    "lemmas": [
+      "marquee"
+    ]
+  },
+  {
+    "sourceOrdinal": 104992,
+    "label": "old",
+    "sourceRecordHash": "fc962d27f32fd72aa5cf26cfc1541d560dab26e74bd9781b5ac067084fa9def6",
+    "lemmas": [
+      "suction"
+    ]
+  },
+  {
+    "sourceOrdinal": 53249,
+    "label": "old",
+    "sourceRecordHash": "0feb0fc968d0932db7e5607a2824819bc89e9315eb7c5b19e552321e30bb3738",
+    "lemmas": [
+      "ifa"
+    ]
+  },
+  {
+    "sourceOrdinal": 44401,
+    "label": "old",
+    "sourceRecordHash": "905890517909919189da0a8fa7fe78cd201e13496d7191ed114ff13b48325774",
+    "lemmas": [
+      "gdns"
+    ]
+  },
+  {
+    "sourceOrdinal": 35344,
+    "label": "old",
+    "sourceRecordHash": "be4e1c549a1963656c81a0d401c185210fffafe0e71520763336e74fd625448d",
+    "lemmas": [
+      "encapsulate"
+    ]
+  },
+  {
+    "sourceOrdinal": 23061,
+    "label": "old",
+    "sourceRecordHash": "a85344c8b0af23b3098dafb319c01a4300416a6f46ab89a469fdc82e7fb2614f",
+    "lemmas": [
+      "consolidate"
+    ]
+  },
+  {
+    "sourceOrdinal": 19599,
+    "label": "old",
+    "sourceRecordHash": "cabaa3f9720a8fd7b14ab60fb03c0da1dc5a8ab4f32d4e1418fbc8e065f8ec40",
+    "lemmas": [
+      "cincture"
+    ]
+  },
+  {
+    "sourceOrdinal": 64964,
+    "label": "old",
+    "sourceRecordHash": "8f5222abb23cdc46647f75d7264132a9a114f529a8ece3daea73c915fad69ddc",
+    "lemmas": [
+      "marionette"
+    ]
+  },
+  {
+    "sourceOrdinal": 18626,
+    "label": "old",
+    "sourceRecordHash": "5d7af899126530707190e993c853e0c9cdb2397f750a083e3952fb4dea537261",
+    "lemmas": [
+      "cheviot"
+    ]
+  },
+  {
+    "sourceOrdinal": 67345,
+    "label": "old",
+    "sourceRecordHash": "71eaf705d9352704e63a4adeb589e9df8edbbee0a87c4f00307a8030c4917196",
+    "lemmas": [
+      "millenarian"
+    ]
+  },
+  {
+    "sourceOrdinal": 94760,
+    "label": "old",
+    "sourceRecordHash": "54d9658346be6a9e2eac5f85dd3f01d6cb0829c2f8e6799d55a941ba783bc65b",
+    "lemmas": [
+      "scuff"
+    ]
+  },
+  {
+    "sourceOrdinal": 16255,
+    "label": "old",
+    "sourceRecordHash": "a74716d1be41d753c3a0775765e89cdeaf158c506f48fb5bc194a3ede270bd57",
+    "lemmas": [
+      "carcass"
+    ]
+  },
+  {
+    "sourceOrdinal": 10519,
+    "label": "old",
+    "sourceRecordHash": "a826d1302ef67593398c6e112db069a5e1e1f2355c26a1e9f39f7aa0782428ba",
+    "lemmas": [
+      "biodynamics"
+    ]
+  },
+  {
+    "sourceOrdinal": 15722,
+    "label": "old",
+    "sourceRecordHash": "5cbf6281ade5ce35cc3d89eba1883b934cbb01a4080f4a0c1eb3a7e0415c3812",
+    "lemmas": [
+      "candle"
+    ]
+  },
+  {
+    "sourceOrdinal": 73446,
+    "label": "old",
+    "sourceRecordHash": "b7cbacc763d77544e6e887ee7a1f13e9c08a22f867bdf8eb3c0e4a2148fe452a",
+    "lemmas": [
+      "occultist"
+    ]
+  },
+  {
+    "sourceOrdinal": 76755,
+    "label": "old",
+    "sourceRecordHash": "cdf5e733e267fd070eb73f85c50f8e5668e84537080faf794938acce77f6ef80",
+    "lemmas": [
+      "panjandrum"
+    ]
+  },
+  {
+    "sourceOrdinal": 35379,
+    "label": "old",
+    "sourceRecordHash": "282094c437c93c879bdcfc641fb4a11356039d955c4823882f9be3083a3487cd",
+    "lemmas": [
+      "enchantment"
+    ]
+  },
+  {
+    "sourceOrdinal": 47168,
+    "label": "old",
+    "sourceRecordHash": "89603ee777460d0618b99bb58a489fe351ac072e07e9b42ea7090a5efc8a5f90",
+    "lemmas": [
+      "grocery"
+    ]
+  },
+  {
+    "sourceOrdinal": 75323,
+    "label": "old",
+    "sourceRecordHash": "41712e9a0b883488b7671f8cb6bae73b0694bc088400c1092b5ae79f4d6d40f1",
+    "lemmas": [
+      "outfall"
+    ]
+  },
+  {
+    "sourceOrdinal": 54731,
+    "label": "old",
+    "sourceRecordHash": "4bd4e094b42ea79b123923fdba7b4adbd8e97d3ab8c370e1870a2be08c7a3ce4",
+    "lemmas": [
+      "infant"
+    ]
+  },
+  {
+    "sourceOrdinal": 75647,
+    "label": "old",
+    "sourceRecordHash": "101fa4a759637f539ce59f0dd3cbd373111586e722bae9af96ade1b14e90a60f",
+    "lemmas": [
+      "overcapitalize"
+    ]
+  },
+  {
+    "sourceOrdinal": 33610,
+    "label": "old",
+    "sourceRecordHash": "d90f8ec2d832093cefb198d5984fced77d2853011a863e9650af35ec272c7682",
+    "lemmas": [
+      "dyed-in-the-wool"
+    ]
+  },
+  {
+    "sourceOrdinal": 83833,
+    "label": "old",
+    "sourceRecordHash": "1a2ad2b4f850a9df507cd92a093f95e5ae8bf7808af9e921fb339fe02da1c1c6",
+    "lemmas": [
+      "prewar"
+    ]
+  },
+  {
+    "sourceOrdinal": 74352,
+    "label": "focus",
+    "sourceRecordHash": "f020bfee7af0227563f01fc760e9209e9d1a078326c9411ebe30e4089ccc33f9",
+    "lemmas": [
+      "open"
+    ]
+  },
+  {
+    "sourceOrdinal": 95294,
+    "label": "focus",
+    "sourceRecordHash": "2774501250d849b312aa9a8d15191e2ff65ea8ed7b4b7743cc7948310205af97",
+    "lemmas": [
+      "see"
+    ]
+  },
+  {
+    "sourceOrdinal": 108962,
+    "label": "focus",
+    "sourceRecordHash": "c8a504b422034d8e73b2d726a7d0a81f9411c7213b6f5847c89e7a16cbc0a38c",
+    "lemmas": [
+      "think"
+    ]
+  },
+  {
+    "sourceOrdinal": 60803,
+    "label": "focus",
+    "sourceRecordHash": "aed24aa2e3aa74dd17f456df84f569deb3f4039299f56981925f5c8e543fd8f7",
+    "lemmas": [
+      "leave"
+    ]
+  },
+  {
+    "sourceOrdinal": 61511,
+    "label": "focus",
+    "sourceRecordHash": "144d88d07edf1ba6d0dc7fcb882fd3e5d6b8e7d5cff313acd6e9856841c321d0",
+    "lemmas": [
+      "lie"
+    ]
+  },
+  {
+    "sourceOrdinal": 102013,
+    "label": "focus",
+    "sourceRecordHash": "39b75197bc3ecf7e8f369cdcb3ee79590e8016069d056a89f1037176694cfbb0",
+    "lemmas": [
+      "spring"
+    ]
+  },
+  {
+    "sourceOrdinal": 20454,
+    "label": "focus",
+    "sourceRecordHash": "978bee7776188ee580e5a5e4c8bd9dcb954512e57869b4bbec28ba974b879838",
+    "lemmas": [
+      "close"
+    ]
+  },
+  {
+    "sourceOrdinal": 86564,
+    "label": "focus",
+    "sourceRecordHash": "a009c74ec0c52fa5f95375c5c3c6562cf637ba4846676f79408091e3ba57772e",
+    "lemmas": [
+      "quick"
+    ]
+  }
+]

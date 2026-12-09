@@ -1,0 +1,208 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "recordedAtUtc": "2026-12-04T16:22:40.766257+00:00",
+  "implementationCommit": "979c6ba4d893f0df7d030a9b98cbb4a2da6d3ca4",
+  "designBaseline": "be2432ed179c1afb0bdfa5dd2b159693d54ce55d",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "codeHashes": [
+    {
+      "path": ".gitattributes",
+      "sizeBytes": 486,
+      "sha256": "33c6cd8d85840fce2f0a435bdc8b00d9898a95a62ab3f55fa3cc6f3685cdb111"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 27570,
+      "sha256": "b1d87eda49cc5166f4793fdbca4aa3734c9396c8757cf85b29101f2150243125"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/api/DictionaryLookupDtos.java",
+      "sizeBytes": 2190,
+      "sha256": "ffe9e997ce8b5227634a3b1e7f634ae556fec3bbe4a398ab10bc61bc94b8d6b8"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/application/LookupService.java",
+      "sizeBytes": 8953,
+      "sha256": "1a5d9ebac0535826db0c91274729fef61c1ea2bcda3e6e3fbf1c658e18739f3c"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/BundleSchema.java",
+      "sizeBytes": 3340,
+      "sha256": "c695a8c050f6e8fe4d51ec8b65716c29258e524c35462d1b69c5fa1d1a5f06ac"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/BundleValidator.java",
+      "sizeBytes": 20602,
+      "sha256": "c906d69dcb6f386d804434023ea39f88c5151ee025c96e6a400c3e61f42f1ef7"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/DictionaryImporter.java",
+      "sizeBytes": 8410,
+      "sha256": "5d760e9eaba99c919fcc2cf83b07eea78f48d8b4f291f539633330486279c812"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/DictionaryProvider.java",
+      "sizeBytes": 738,
+      "sha256": "9b60000fbfc81b0a27b5d8fb02ff934879989f9f40ea851c784e57800700eaad"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/core/LocalDictionaryProvider.java",
+      "sizeBytes": 8550,
+      "sha256": "640f3c4ebdbc39dec96745820f6dbaddd84d1aa173bb5cc193a784ea63cafdf9"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/infrastructure/persistence/mapper/DictionaryMapper.java",
+      "sizeBytes": 1751,
+      "sha256": "0a2bd45f2be0d4075eb1b9481250fa070d79602d02f20237b5c76c331d229ae5"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/tool/DictionaryQuery.java",
+      "sizeBytes": 8114,
+      "sha256": "b6d753a03b2bbdb42eca393e762c581775b9725df0c2d44c62c5243ffdc9dbc5"
+    },
+    {
+      "path": "backend/src/main/java/com/readict/lexical/tool/DictionaryTool.java",
+      "sizeBytes": 4593,
+      "sha256": "f07e800b0122e68c885329c77ceddda670f09d916b1cda4c25c9d1203ab6a7c8"
+    },
+    {
+      "path": "backend/src/main/resources/db/migration/V12__oald10_dictionary_relations.sql",
+      "sizeBytes": 385,
+      "sha256": "d3bd35c5c787519fc38664d8fc72c629b5bf8cdcd8b6f521950afdd9b9fad709"
+    },
+    {
+      "path": "backend/src/main/resources/lexical/oald10/resource-lock.json",
+      "sizeBytes": 400,
+      "sha256": "8a87fc0af84a942158c20a9fc3ac9117a534e6b5977470d662fe16ea011b9cd1"
+    },
+    {
+      "path": "backend/src/main/resources/lexical/oald10/schema.json",
+      "sizeBytes": 9259,
+      "sha256": "39f1605c8ffbcc2ba6f76629250105bda72138e7b5e3e3e5be83323042d7bd85"
+    },
+    {
+      "path": "backend/src/main/resources/mapper/lexical/DictionaryMapper.xml",
+      "sizeBytes": 5966,
+      "sha256": "495c99703703fbc8b0099bcaf6eddcec4878f028314f2cf9624580f69bacd312"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/FoundationIT.java",
+      "sizeBytes": 12113,
+      "sha256": "eb1d7e44c071fd9e571885d41d28b1d1aa97d5f178b929b8d88c1f2ed42a8d5d"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/application/LookupServiceTest.java",
+      "sizeBytes": 9971,
+      "sha256": "d30ed59f6a2332441396bfd24ebf6da1aa0ebeac2072f8d083f9a73a405e9a28"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/application/NavigationFavoriteSafetyTest.java",
+      "sizeBytes": 3070,
+      "sha256": "d5d22a7e3cb2aa4b838afd11166f6a1f42159342951f244c933ee0bbdbb184ce"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/BundleFixtures.java",
+      "sizeBytes": 3734,
+      "sha256": "28dd91087c4b0dea1a218c23eaa36daf59f46c4babeb50123547b3de22c71c76"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/BundleValidatorTest.java",
+      "sizeBytes": 5107,
+      "sha256": "d7259bb9e029666a8334cdd03809b106f4ed5cd2634e9c283e09a2c92dcb6aae"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/DictionaryIT.java",
+      "sizeBytes": 13687,
+      "sha256": "a1a9f58b8fff2b761619c7ae80e7a7bcb169ee856c784ac513314c05c7462596"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/LocalDictionaryProviderTest.java",
+      "sizeBytes": 8726,
+      "sha256": "da6cf48b20cbc12dc03aaf13aa142d2540458e032e83fc2d1f6a80270397d59d"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/Oald10DatabaseIT.java",
+      "sizeBytes": 15384,
+      "sha256": "04c4584527136b757f46d89286ded41300fdbb699824d5d0013817baacf8e313"
+    },
+    {
+      "path": "backend/src/test/java/com/readict/lexical/core/ProductionBundleContractTest.java",
+      "sizeBytes": 4787,
+      "sha256": "c0022d80134232f0c1e402a3153c481c6ea4f0a6c4434408d3e1739f241c27eb"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "bundle-validation.json",
+      "sizeBytes": 1114,
+      "sha256": "87308b6f258e663f5430b58299e982c0ec073f4f1b68171d4137cb14401fed0d"
+    },
+    {
+      "name": "corpus-reuse-check.json",
+      "sizeBytes": 585,
+      "sha256": "f3f919d48b6373e0adef92bf9abc0719ff53c4512bbb4bc469daec31056c9b5e"
+    },
+    {
+      "name": "database-consistency.json",
+      "sizeBytes": 880,
+      "sha256": "c8aa590de04481bd131bf6d787763851dff0f66a640c1e062d68b05a9679258a"
+    },
+    {
+      "name": "environment-boundary.json",
+      "sizeBytes": 1165,
+      "sha256": "99a52d3da7fa546f67a1c0724e3bef038dd6383c18687cc1e6c3fa42fdcb487d"
+    },
+    {
+      "name": "implementation-summary.md",
+      "sizeBytes": 4109,
+      "sha256": "2609aa35d2de8a602877287eec43ade9d1f2b3a6f6ce6979995da82c0fec7054"
+    },
+    {
+      "name": "import-verification.json",
+      "sizeBytes": 1824,
+      "sha256": "8dc09f0e0d5c49b1c04415c0b204afbdaf05a29d8e29e302b045815d8abe333b"
+    },
+    {
+      "name": "input-manifest.json",
+      "sizeBytes": 1789,
+      "sha256": "98b1612def4c1498d9ac9c1f1410ab220e498b1023755d0de5459ff35d25c042"
+    },
+    {
+      "name": "issues.json",
+      "sizeBytes": 1458,
+      "sha256": "c29854e0d6ed23c30db115f7d1921cb3c02efdffbfc0135bcb1dfd4e714f4fbe"
+    },
+    {
+      "name": "next-stage-conditions.md",
+      "sizeBytes": 1837,
+      "sha256": "6fe54a3829fd7ff9070d75fc647c95733b04ee58746396439f20a0f8c5dda2ba"
+    },
+    {
+      "name": "performance-summary.json",
+      "sizeBytes": 7501,
+      "sha256": "b10d04ebdd20c7d007eda7fd40113738c8087bbe72b884145a2090089a37ddbb"
+    },
+    {
+      "name": "query-comparison.json",
+      "sizeBytes": 7702,
+      "sha256": "ae48c63c0e5bfc22a6704b452bdf2c095b2eaca0ef4c25623f5e7e4f5480defe"
+    },
+    {
+      "name": "README.md",
+      "sizeBytes": 5331,
+      "sha256": "00cd490ab7457cc4edc1ae9b0cecebe66cacb9e8e86a096eda4ad0a16d8bd487"
+    },
+    {
+      "name": "regression-summary.json",
+      "sizeBytes": 11675,
+      "sha256": "109e4a15830e7d3c937612429ffcc0172928d179228f44b9d98997b9f53c2424"
+    },
+    {
+      "name": "reproduction.md",
+      "sizeBytes": 2822,
+      "sha256": "58dc2d93b6aac407e0ed7ab20c7569d46208be6eab396711ce2c917b4b0dcffb"
+    }
+  ],
+  "hashBasis": "Git committed blob bytes for code; working-tree exact bytes for new evidence; private bundles and full logs excluded"
+}

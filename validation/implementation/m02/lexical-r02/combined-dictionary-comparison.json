@@ -1,0 +1,103 @@
+{
+  "offlineStrategy": "explicit native forms + dictionary-backed LemmInflect, without NLP",
+  "singleSources": [
+    "OALD10",
+    "LDOCE",
+    "ECDICT"
+  ],
+  "combinations": {
+    "oald10+ecdict": {
+      "bands": {
+        "all": {
+          "n": 8485,
+          "primaryZh": 7607,
+          "combinedZh": 8210,
+          "newZh": 603,
+          "weightedNewZh": 4858,
+          "extraLemmaOrPosPairs": 3912
+        },
+        "high": {
+          "n": 849,
+          "primaryZh": 792,
+          "combinedZh": 839,
+          "newZh": 47,
+          "weightedNewZh": 3716,
+          "extraLemmaOrPosPairs": 402
+        },
+        "middle": {
+          "n": 2545,
+          "primaryZh": 2367,
+          "combinedZh": 2499,
+          "newZh": 132,
+          "weightedNewZh": 656,
+          "extraLemmaOrPosPairs": 1061
+        },
+        "low": {
+          "n": 5091,
+          "primaryZh": 4448,
+          "combinedZh": 4872,
+          "newZh": 424,
+          "weightedNewZh": 486,
+          "extraLemmaOrPosPairs": 2449
+        }
+      },
+      "supplementPolicy": "main first; supplement missing word or lemma/POS, keep source identities separate; ECDICT absent POS is unknown rather than proof of missing POS",
+      "unverifiedAdditionalContent": "structural increment; semantic success requires context review",
+      "contextSemanticCheck": {
+        "n": 300,
+        "newReviewedRelevantMeanings": 4,
+        "supplementSevereErrorsKnown": 0,
+        "supplementSevereErrorsUnassessed": 300,
+        "uncertainPairs": 40,
+        "scope": "300 T4 contextual samples, distinct from full-corpus offline union"
+      }
+    },
+    "ldoce+ecdict": {
+      "bands": {
+        "all": {
+          "n": 8485,
+          "primaryZh": 7192,
+          "combinedZh": 8206,
+          "newZh": 1014,
+          "weightedNewZh": 6973,
+          "extraLemmaOrPosPairs": 4312
+        },
+        "high": {
+          "n": 849,
+          "primaryZh": 771,
+          "combinedZh": 837,
+          "newZh": 66,
+          "weightedNewZh": 5095,
+          "extraLemmaOrPosPairs": 404
+        },
+        "middle": {
+          "n": 2545,
+          "primaryZh": 2288,
+          "combinedZh": 2498,
+          "newZh": 210,
+          "weightedNewZh": 1038,
+          "extraLemmaOrPosPairs": 1110
+        },
+        "low": {
+          "n": 5091,
+          "primaryZh": 4133,
+          "combinedZh": 4871,
+          "newZh": 738,
+          "weightedNewZh": 840,
+          "extraLemmaOrPosPairs": 2798
+        }
+      },
+      "supplementPolicy": "main first; supplement missing word or lemma/POS, keep source identities separate; ECDICT absent POS is unknown rather than proof of missing POS",
+      "unverifiedAdditionalContent": "structural increment; semantic success requires context review",
+      "contextSemanticCheck": {
+        "n": 300,
+        "newReviewedRelevantMeanings": 4,
+        "supplementSevereErrorsKnown": 0,
+        "supplementSevereErrorsUnassessed": 300,
+        "uncertainPairs": 35,
+        "scope": "300 T4 contextual samples, distinct from full-corpus offline union"
+      }
+    }
+  },
+  "noCrossDictionarySenseMerging": true
+}

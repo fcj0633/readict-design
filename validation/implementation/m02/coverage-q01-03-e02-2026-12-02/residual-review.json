@@ -1,0 +1,1286 @@
+[
+  {
+    "sourceOrdinal": 67535,
+    "indexKey": "mini",
+    "sourceRecordHash": "5f33f4ed4c7eea7594f208b14bbf6bd05b3ca390681e060a14bb448759697b58",
+    "issues": [
+      {
+        "sourceOrdinal": 67535,
+        "indexKey": "mini",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "5f33f4ed4c7eea7594f208b14bbf6bd05b3ca390681e060a14bb448759697b58",
+        "sourceRange": {
+          "startOffset": 857,
+          "endOffset": 1844,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 58541,
+    "indexKey": "kero",
+    "sourceRecordHash": "db64e40d226462b6ffb565383a52f56a35aebf952ad34dad49b072347814143b",
+    "issues": [
+      {
+        "sourceOrdinal": 58541,
+        "indexKey": "kero",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "db64e40d226462b6ffb565383a52f56a35aebf952ad34dad49b072347814143b",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1638,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 108183,
+    "indexKey": "tense",
+    "sourceRecordHash": "fb6b206b12b0f40589ba6c9eae26e9cbfcfbda4f98bb5de234286a72288d61d4",
+    "issues": [
+      {
+        "sourceOrdinal": 108183,
+        "indexKey": "tense",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "fb6b206b12b0f40589ba6c9eae26e9cbfcfbda4f98bb5de234286a72288d61d4",
+        "sourceRange": {
+          "startOffset": 7136,
+          "endOffset": 8047,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 86664,
+    "indexKey": "quint",
+    "sourceRecordHash": "a9212295a1c3fb2e980839cd9a854de9c900be5ebeba2501454af0c7c00bd288",
+    "issues": [
+      {
+        "sourceOrdinal": 86664,
+        "indexKey": "quint",
+        "region": 1,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "a9212295a1c3fb2e980839cd9a854de9c900be5ebeba2501454af0c7c00bd288",
+        "sourceRange": {
+          "startOffset": 1855,
+          "endOffset": 3052,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 109297,
+    "indexKey": "thrown",
+    "sourceRecordHash": "63b28d0f7e4daa0bdb42bf721a1137b84e333b005210061b89ca29eedcad16f6",
+    "issues": [
+      {
+        "sourceOrdinal": 109297,
+        "indexKey": "thrown",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "63b28d0f7e4daa0bdb42bf721a1137b84e333b005210061b89ca29eedcad16f6",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1370,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 25334,
+    "indexKey": "crematory",
+    "sourceRecordHash": "9f0da4bd053b767f6d3666ebc47997ff561a23207c1bc5a96121e3e56e2c0e4f",
+    "issues": [
+      {
+        "sourceOrdinal": 25334,
+        "indexKey": "crematory",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "9f0da4bd053b767f6d3666ebc47997ff561a23207c1bc5a96121e3e56e2c0e4f",
+        "sourceRange": {
+          "startOffset": 873,
+          "endOffset": 1198,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 115928,
+    "indexKey": "veggie",
+    "sourceRecordHash": "edc17d1a5deaacbf3ee547fe1d783f40ece0c67511f22858ef09b3e936f87afd",
+    "issues": [
+      {
+        "sourceOrdinal": 115928,
+        "indexKey": "veggie",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "edc17d1a5deaacbf3ee547fe1d783f40ece0c67511f22858ef09b3e936f87afd",
+        "sourceRange": {
+          "startOffset": 897,
+          "endOffset": 1317,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      },
+      {
+        "sourceOrdinal": 115928,
+        "indexKey": "veggie",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "edc17d1a5deaacbf3ee547fe1d783f40ece0c67511f22858ef09b3e936f87afd",
+        "sourceRange": {
+          "startOffset": 2653,
+          "endOffset": 3004,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 6062,
+    "indexKey": "aspirant",
+    "sourceRecordHash": "0841061efc030497fe0b7ec40d2c3d2ee5c0a2d13ee79db721f9b318017c88ae",
+    "issues": [
+      {
+        "sourceOrdinal": 6062,
+        "indexKey": "aspirant",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "0841061efc030497fe0b7ec40d2c3d2ee5c0a2d13ee79db721f9b318017c88ae",
+        "sourceRange": {
+          "startOffset": 1727,
+          "endOffset": 2188,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 101272,
+    "indexKey": "sped",
+    "sourceRecordHash": "ae043f6fac078a2bcc3d963b7bdfc8f2a1ee5268000dae5bb01472ae8cb201ee",
+    "issues": [
+      {
+        "sourceOrdinal": 101272,
+        "indexKey": "sped",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "ae043f6fac078a2bcc3d963b7bdfc8f2a1ee5268000dae5bb01472ae8cb201ee",
+        "sourceRange": {
+          "startOffset": 499,
+          "endOffset": 1382,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 96378,
+    "indexKey": "sewn",
+    "sourceRecordHash": "da561024683fe99cfb9c9a759d163885641ead4c5ff3d6c7eb957c0f0709ba50",
+    "issues": [
+      {
+        "sourceOrdinal": 96378,
+        "indexKey": "sewn",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "da561024683fe99cfb9c9a759d163885641ead4c5ff3d6c7eb957c0f0709ba50",
+        "sourceRange": {
+          "startOffset": 499,
+          "endOffset": 1363,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 69970,
+    "indexKey": "muon",
+    "sourceRecordHash": "5b9f157c7db58ec6fac9907667d8e079fe754ddbda9f0c1fbc3f72e29fc93052",
+    "issues": [
+      {
+        "sourceOrdinal": 69970,
+        "indexKey": "muon",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "5b9f157c7db58ec6fac9907667d8e079fe754ddbda9f0c1fbc3f72e29fc93052",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 1617,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 33669,
+    "indexKey": "dyspepsia",
+    "sourceRecordHash": "0545dfd441122c4bda7260fbe0830a29dadd11d38a42fcba6563b946074f49ce",
+    "issues": [
+      {
+        "sourceOrdinal": 33669,
+        "indexKey": "dyspepsia",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "0545dfd441122c4bda7260fbe0830a29dadd11d38a42fcba6563b946074f49ce",
+        "sourceRange": {
+          "startOffset": 510,
+          "endOffset": 938,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 101769,
+    "indexKey": "splotches",
+    "sourceRecordHash": "d54a2fa7c587f004ad370d97680901e7fd7e8068375a4aa335cccf6d5324b0e7",
+    "issues": [
+      {
+        "sourceOrdinal": 101769,
+        "indexKey": "splotches",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "d54a2fa7c587f004ad370d97680901e7fd7e8068375a4aa335cccf6d5324b0e7",
+        "sourceRange": {
+          "startOffset": 865,
+          "endOffset": 1184,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 121060,
+    "indexKey": "yon",
+    "sourceRecordHash": "a344b30e64d082f77a77fc8f68e727282d7e184475cb3358318daaef78e203d1",
+    "issues": [
+      {
+        "sourceOrdinal": 121060,
+        "indexKey": "yon",
+        "region": 0,
+        "field": "headword",
+        "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "a344b30e64d082f77a77fc8f68e727282d7e184475cb3358318daaef78e203d1",
+        "sourceRange": {
+          "startOffset": 497,
+          "endOffset": 2064,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SUBENTRY_STRUCTURE_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 34917,
+    "indexKey": "els",
+    "sourceRecordHash": "e3b5f90b3d1a1d89a05e64f21cb28d485f1df52d4492c0ec769c0ada8ef20a85",
+    "issues": [
+      {
+        "sourceOrdinal": 34917,
+        "indexKey": "els",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "e3b5f90b3d1a1d89a05e64f21cb28d485f1df52d4492c0ec769c0ada8ef20a85",
+        "sourceRange": {
+          "startOffset": 495,
+          "endOffset": 1734,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 114002,
+    "indexKey": "unemployment",
+    "sourceRecordHash": "08a3b04b93af61fa786a0a57c2d3326d7f9fafbff7e254917cb46e3ba160a701",
+    "issues": [
+      {
+        "sourceOrdinal": 114002,
+        "indexKey": "unemployment",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "08a3b04b93af61fa786a0a57c2d3326d7f9fafbff7e254917cb46e3ba160a701",
+        "sourceRange": {
+          "startOffset": 1858,
+          "endOffset": 2103,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 64185,
+    "indexKey": "maize",
+    "sourceRecordHash": "4f9c33271a5c133d58b08e637eb61a3d4242acf0fde492d9ca22273e709d1ff9",
+    "issues": [
+      {
+        "sourceOrdinal": 64185,
+        "indexKey": "maize",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "4f9c33271a5c133d58b08e637eb61a3d4242acf0fde492d9ca22273e709d1ff9",
+        "sourceRange": {
+          "startOffset": 583,
+          "endOffset": 818,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 90169,
+    "indexKey": "retail",
+    "sourceRecordHash": "eb964df54554d295e2c3feded70be51da86860c5b444e3f2e9afff7f67657687",
+    "issues": [
+      {
+        "sourceOrdinal": 90169,
+        "indexKey": "retail",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "eb964df54554d295e2c3feded70be51da86860c5b444e3f2e9afff7f67657687",
+        "sourceRange": {
+          "startOffset": 1450,
+          "endOffset": 1907,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 50289,
+    "indexKey": "hex",
+    "sourceRecordHash": "2fcb90070ddc4192461305ca8f03453ef2a9bec4a20c0df7ed0503b3c00f12a6",
+    "issues": [
+      {
+        "sourceOrdinal": 50289,
+        "indexKey": "hex",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "2fcb90070ddc4192461305ca8f03453ef2a9bec4a20c0df7ed0503b3c00f12a6",
+        "sourceRange": {
+          "startOffset": 3537,
+          "endOffset": 4597,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 12685,
+    "indexKey": "bought",
+    "sourceRecordHash": "b7966f0b8ba55a326fd51c77bf10b68aaeebc59339d99c7791bc5abad96c1459",
+    "issues": [
+      {
+        "sourceOrdinal": 12685,
+        "indexKey": "bought",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "b7966f0b8ba55a326fd51c77bf10b68aaeebc59339d99c7791bc5abad96c1459",
+        "sourceRange": {
+          "startOffset": 501,
+          "endOffset": 1386,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 27164,
+    "indexKey": "Danish",
+    "sourceRecordHash": "19e8103fde631d219214961c9b2233da9511f63b83c35141bce69686852b3ed1",
+    "issues": [
+      {
+        "sourceOrdinal": 27164,
+        "indexKey": "Danish",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "19e8103fde631d219214961c9b2233da9511f63b83c35141bce69686852b3ed1",
+        "sourceRange": {
+          "startOffset": 2573,
+          "endOffset": 3584,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 107799,
+    "indexKey": "teed",
+    "sourceRecordHash": "a710f53dc3cdb8bad85e19347702a4a886f5f9f34f4e82b4e26d93364c0038c1",
+    "issues": [
+      {
+        "sourceOrdinal": 107799,
+        "indexKey": "teed",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "a710f53dc3cdb8bad85e19347702a4a886f5f9f34f4e82b4e26d93364c0038c1",
+        "sourceRange": {
+          "startOffset": 3752,
+          "endOffset": 4757,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 87125,
+    "indexKey": "rain",
+    "sourceRecordHash": "a03f3dd5990d5b4291bea95d05b5d48dc3735f6bf9848d448c70e25de65e8a36",
+    "issues": [
+      {
+        "sourceOrdinal": 87125,
+        "indexKey": "rain",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "a03f3dd5990d5b4291bea95d05b5d48dc3735f6bf9848d448c70e25de65e8a36",
+        "sourceRange": {
+          "startOffset": 6174,
+          "endOffset": 7091,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 37968,
+    "indexKey": "expounded",
+    "sourceRecordHash": "1a64fbf1b80e607f28a3501e4d4687e3482faaa303f248b424375ef8f83f63f5",
+    "issues": [
+      {
+        "sourceOrdinal": 37968,
+        "indexKey": "expounded",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "1a64fbf1b80e607f28a3501e4d4687e3482faaa303f248b424375ef8f83f63f5",
+        "sourceRange": {
+          "startOffset": 2264,
+          "endOffset": 3177,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 99287,
+    "indexKey": "slung",
+    "sourceRecordHash": "fcff6cf18d5fc437d8f0f19942b6bd7af11f12e03f704511b55e997d93f04fcc",
+    "issues": [
+      {
+        "sourceOrdinal": 99287,
+        "indexKey": "slung",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "fcff6cf18d5fc437d8f0f19942b6bd7af11f12e03f704511b55e997d93f04fcc",
+        "sourceRange": {
+          "startOffset": 500,
+          "endOffset": 1386,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 95864,
+    "indexKey": "seniors",
+    "sourceRecordHash": "444052682f7fda5924b51cf39d49c0517af7f12fc965cba5c3e3fb553e920a66",
+    "issues": [
+      {
+        "sourceOrdinal": 95864,
+        "indexKey": "seniors",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "444052682f7fda5924b51cf39d49c0517af7f12fc965cba5c3e3fb553e920a66",
+        "sourceRange": {
+          "startOffset": 6563,
+          "endOffset": 7544,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 92355,
+    "indexKey": "rum",
+    "sourceRecordHash": "10ab99ad35f7490eb8917a64a9e458fea56ebe43868e7f4888c82b4e3c292e8b",
+    "issues": [
+      {
+        "sourceOrdinal": 92355,
+        "indexKey": "rum",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "10ab99ad35f7490eb8917a64a9e458fea56ebe43868e7f4888c82b4e3c292e8b",
+        "sourceRange": {
+          "startOffset": 2098,
+          "endOffset": 3140,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 83058,
+    "indexKey": "PPV",
+    "sourceRecordHash": "3eaff327713dd77d914e8d8ff663c27df0c8f11f1e4f19fd3b22845cc36622b5",
+    "issues": [
+      {
+        "sourceOrdinal": 83058,
+        "indexKey": "PPV",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "3eaff327713dd77d914e8d8ff663c27df0c8f11f1e4f19fd3b22845cc36622b5",
+        "sourceRange": {
+          "startOffset": 505,
+          "endOffset": 1427,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 35101,
+    "indexKey": "emceed",
+    "sourceRecordHash": "98f984c9fab7a0953031c103d32897bb4d136268b5312394daacfbd6e2cd2a37",
+    "issues": [
+      {
+        "sourceOrdinal": 35101,
+        "indexKey": "emceed",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "98f984c9fab7a0953031c103d32897bb4d136268b5312394daacfbd6e2cd2a37",
+        "sourceRange": {
+          "startOffset": 1356,
+          "endOffset": 1687,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 1825,
+    "indexKey": "aforesaid",
+    "sourceRecordHash": "9bcf63d7940f0bcb575c948a1027a7c4be39601a171168bc02a5bf4f30cdd799",
+    "issues": [
+      {
+        "sourceOrdinal": 1825,
+        "indexKey": "aforesaid",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "9bcf63d7940f0bcb575c948a1027a7c4be39601a171168bc02a5bf4f30cdd799",
+        "sourceRange": {
+          "startOffset": 509,
+          "endOffset": 1005,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 107798,
+    "indexKey": "tee",
+    "sourceRecordHash": "8c35b383cc3932c5121754a3db433c8a4baab9c7c4e173e53f026ea2fb40f4a0",
+    "issues": [
+      {
+        "sourceOrdinal": 107798,
+        "indexKey": "tee",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "8c35b383cc3932c5121754a3db433c8a4baab9c7c4e173e53f026ea2fb40f4a0",
+        "sourceRange": {
+          "startOffset": 3752,
+          "endOffset": 4757,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 101468,
+    "indexKey": "spice",
+    "sourceRecordHash": "f45b74d2f9966d7d8db32ffeb5ea667182cbfc905ec8872799e0348e1cf0691b",
+    "issues": [
+      {
+        "sourceOrdinal": 101468,
+        "indexKey": "spice",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "f45b74d2f9966d7d8db32ffeb5ea667182cbfc905ec8872799e0348e1cf0691b",
+        "sourceRange": {
+          "startOffset": 4045,
+          "endOffset": 4971,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 85610,
+    "indexKey": "punch",
+    "sourceRecordHash": "4de72e1ea6985a9ab3e291ca3efe5911992a619c48e6077fb90d6fb3ab97571f",
+    "issues": [
+      {
+        "sourceOrdinal": 85610,
+        "indexKey": "punch",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "4de72e1ea6985a9ab3e291ca3efe5911992a619c48e6077fb90d6fb3ab97571f",
+        "sourceRange": {
+          "startOffset": 3898,
+          "endOffset": 4812,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 54285,
+    "indexKey": "incunabula",
+    "sourceRecordHash": "c2b61a04c79002d22ceca4859c414222d17c11fce125ed207521153a35cc8814",
+    "issues": [
+      {
+        "sourceOrdinal": 54285,
+        "indexKey": "incunabula",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "c2b61a04c79002d22ceca4859c414222d17c11fce125ed207521153a35cc8814",
+        "sourceRange": {
+          "startOffset": 515,
+          "endOffset": 1501,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 97187,
+    "indexKey": "shoeing",
+    "sourceRecordHash": "b9db2008aca17e77d99ddf642ab3f2239ff0fd84e14b7d6b32aec9e2b245c50a",
+    "issues": [
+      {
+        "sourceOrdinal": 97187,
+        "indexKey": "shoeing",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "b9db2008aca17e77d99ddf642ab3f2239ff0fd84e14b7d6b32aec9e2b245c50a",
+        "sourceRange": {
+          "startOffset": 2774,
+          "endOffset": 3753,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 15806,
+    "indexKey": "cannot",
+    "sourceRecordHash": "4aa22d7db2408a61188dd524573267b373873d14caa01a51e897626b1c900576",
+    "issues": [
+      {
+        "sourceOrdinal": 15806,
+        "indexKey": "cannot",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "4aa22d7db2408a61188dd524573267b373873d14caa01a51e897626b1c900576",
+        "sourceRange": {
+          "startOffset": 511,
+          "endOffset": 1374,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 80343,
+    "indexKey": "pilaus",
+    "sourceRecordHash": "6af79768accbf15df7f42645554e02641d13460631c58263b31a43789fd94803",
+    "issues": [
+      {
+        "sourceOrdinal": 80343,
+        "indexKey": "pilaus",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "6af79768accbf15df7f42645554e02641d13460631c58263b31a43789fd94803",
+        "sourceRange": {
+          "startOffset": 860,
+          "endOffset": 1784,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 24913,
+    "indexKey": "cowpokes",
+    "sourceRecordHash": "cd1f0f5d74e48984b6ad0e40e5d974bea2c817537ba2ab91d6addb7044920136",
+    "issues": [
+      {
+        "sourceOrdinal": 24913,
+        "indexKey": "cowpokes",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "cd1f0f5d74e48984b6ad0e40e5d974bea2c817537ba2ab91d6addb7044920136",
+        "sourceRange": {
+          "startOffset": 867,
+          "endOffset": 1185,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 43712,
+    "indexKey": "gales",
+    "sourceRecordHash": "84f9675103da12697d29247ee6bcea700013e25b022a7d674a4af98280b35019",
+    "issues": [
+      {
+        "sourceOrdinal": 43712,
+        "indexKey": "gales",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "84f9675103da12697d29247ee6bcea700013e25b022a7d674a4af98280b35019",
+        "sourceRange": {
+          "startOffset": 3081,
+          "endOffset": 4110,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 73549,
+    "indexKey": "October",
+    "sourceRecordHash": "6f6e8bb9857afa17301f3ef954cca1a71c10d9d96cd038687d5e45180cbd7a6b",
+    "issues": [
+      {
+        "sourceOrdinal": 73549,
+        "indexKey": "October",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "6f6e8bb9857afa17301f3ef954cca1a71c10d9d96cd038687d5e45180cbd7a6b",
+        "sourceRange": {
+          "startOffset": 954,
+          "endOffset": 1895,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 23655,
+    "indexKey": "cookouts",
+    "sourceRecordHash": "cf1aac09de9a4893349900d0e0a6978539637fd67e76eee0e7f3f6b893fade3e",
+    "issues": [
+      {
+        "sourceOrdinal": 23655,
+        "indexKey": "cookouts",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "cf1aac09de9a4893349900d0e0a6978539637fd67e76eee0e7f3f6b893fade3e",
+        "sourceRange": {
+          "startOffset": 866,
+          "endOffset": 1187,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 5855,
+    "indexKey": "artsy",
+    "sourceRecordHash": "6387a2179bebfe09f720eb4d1fda4cb8f4d6382f94cac173b3395cfa829fa4b6",
+    "issues": [
+      {
+        "sourceOrdinal": 5855,
+        "indexKey": "artsy",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "6387a2179bebfe09f720eb4d1fda4cb8f4d6382f94cac173b3395cfa829fa4b6",
+        "sourceRange": {
+          "startOffset": 502,
+          "endOffset": 911,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 117443,
+    "indexKey": "waken",
+    "sourceRecordHash": "d388c81ed4c25adf7333e7a94e78683e13ba1edaf88f9e88b7badf4cd8c3a866",
+    "issues": [
+      {
+        "sourceOrdinal": 117443,
+        "indexKey": "waken",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "d388c81ed4c25adf7333e7a94e78683e13ba1edaf88f9e88b7badf4cd8c3a866",
+        "sourceRange": {
+          "startOffset": 2180,
+          "endOffset": 3096,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 32388,
+    "indexKey": "dove",
+    "sourceRecordHash": "be67d7a5babf6f3ff287def079dea717d92cde9992c997b28ef0ad698a145f94",
+    "issues": [
+      {
+        "sourceOrdinal": 32388,
+        "indexKey": "dove",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "be67d7a5babf6f3ff287def079dea717d92cde9992c997b28ef0ad698a145f94",
+        "sourceRange": {
+          "startOffset": 2174,
+          "endOffset": 3255,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      },
+      {
+        "sourceOrdinal": 32388,
+        "indexKey": "dove",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "be67d7a5babf6f3ff287def079dea717d92cde9992c997b28ef0ad698a145f94",
+        "sourceRange": {
+          "startOffset": 3552,
+          "endOffset": 4429,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 62891,
+    "indexKey": "loosie",
+    "sourceRecordHash": "ce0ec082122ef6122c44fedd6931b460d931f0aafcf49be2bf16cba41775cc9e",
+    "issues": [
+      {
+        "sourceOrdinal": 62891,
+        "indexKey": "loosie",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "ce0ec082122ef6122c44fedd6931b460d931f0aafcf49be2bf16cba41775cc9e",
+        "sourceRange": {
+          "startOffset": 503,
+          "endOffset": 1512,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 46009,
+    "indexKey": "gollies",
+    "sourceRecordHash": "711b82aece2bbca0c88407c149f30cf4a6b27b2308f3d9dc3ed71237b40ff5ee",
+    "issues": [
+      {
+        "sourceOrdinal": 46009,
+        "indexKey": "gollies",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "711b82aece2bbca0c88407c149f30cf4a6b27b2308f3d9dc3ed71237b40ff5ee",
+        "sourceRange": {
+          "startOffset": 4186,
+          "endOffset": 5138,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 34486,
+    "indexKey": "ekgs",
+    "sourceRecordHash": "3e82afd0f8103c276215a8446348c3fdfa178bdaaaa6c3314bac9ac546272fc1",
+    "issues": [
+      {
+        "sourceOrdinal": 34486,
+        "indexKey": "ekgs",
+        "region": 0,
+        "field": "zh",
+        "issueCode": "MEANING_BOUNDARY_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "3e82afd0f8103c276215a8446348c3fdfa178bdaaaa6c3314bac9ac546272fc1",
+        "sourceRange": {
+          "startOffset": 861,
+          "endOffset": 1116,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "MEANING_BOUNDARY_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 87140,
+    "indexKey": "rained",
+    "sourceRecordHash": "6e25ab3fe5e670d9c8374a78eb034ca9339d1ce6fdea1cd1fdaa688b3de221c5",
+    "issues": [
+      {
+        "sourceOrdinal": 87140,
+        "indexKey": "rained",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "6e25ab3fe5e670d9c8374a78eb034ca9339d1ce6fdea1cd1fdaa688b3de221c5",
+        "sourceRange": {
+          "startOffset": 6174,
+          "endOffset": 7091,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|OTHER|SINGLE|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 89529,
+    "indexKey": "repaid",
+    "sourceRecordHash": "7f77c97c03982a7a6223156c95dbdfb68d569354ed288408841e4683a9e31778",
+    "issues": [
+      {
+        "sourceOrdinal": 89529,
+        "indexKey": "repaid",
+        "region": 0,
+        "field": "relation",
+        "issueCode": "SOURCE_TEXT_DEFECT",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "7f77c97c03982a7a6223156c95dbdfb68d569354ed288408841e4683a9e31778",
+        "sourceRange": {
+          "startOffset": 504,
+          "endOffset": 1391,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SOURCE_TEXT_DEFECT|LATIN_PAREN_ZH|JOINT|MISSING_EN_TARGET|OTHER_HEAD"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  },
+  {
+    "sourceOrdinal": 47803,
+    "indexKey": "guzzle",
+    "sourceRecordHash": "3ab37f59dd378adcbe38a26f3890b23b35f9750cbeb9640bc77817e18768d16c",
+    "issues": [
+      {
+        "sourceOrdinal": 47803,
+        "indexKey": "guzzle",
+        "region": 0,
+        "field": "headword",
+        "issueCode": "SUBENTRY_STRUCTURE_UNKNOWN",
+        "severity": "ERROR",
+        "rulesVersion": "col-extract-r4-e01",
+        "sourceRecordHash": "3ab37f59dd378adcbe38a26f3890b23b35f9750cbeb9640bc77817e18768d16c",
+        "sourceRange": {
+          "startOffset": 3620,
+          "endOffset": 4027,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "disposition": "PENDING_REVIEW",
+        "signature": "SUBENTRY_STRUCTURE_UNKNOWN|OTHER|SINGLE|NO_MISSING_MARKER|BOUND_FORM"
+      }
+    ],
+    "review": "execution-agent original paragraph review; no correction or exclusion approved"
+  }
+]

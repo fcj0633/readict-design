@@ -1,0 +1,69 @@
+{
+  "e03-a": {
+    "files": {
+      "dispositions.jsonl": "adc92351b4aa9dfef77a571f042f317dcfe2a7951346bde24c6cb097145dd9e6",
+      "issues.jsonl": "61508b8864e3580da73e439b7e44d345e49f5e26feee9d02ed1b89d262a84d9a",
+      "candidates.jsonl": "fc220b260c6ef792972fc4db8afc3e660aa75ea4f5d7826a2471b346993de534",
+      "quarantine.jsonl": "793da31406776f8e4e864d9b19e1f2b5ab428f49251a4880241782eb0ae29c23",
+      "references.jsonl": "4e86ec17ecf6ab99b0168c45151fed98a9326741cadcd5329625c4aabfc0104d",
+      "representative-review.jsonl": "cccddf165279ad756b9f78c96ca7442877e927dd334f018e1d514c96e27f91dc",
+      "edges.jsonl": "7a2267a0cf585835549723afa4342c283fc8596e0643310e01ebf0dd35adacf0",
+      "resolution-index.jsonl": "f4e03dc4b160ed72404eaed08ecacb756bf5244e8c487b93f7fe256853e074cb",
+      "mapping/forms.jsonl": "6a51076db58c1bfe6b5cd62e4a1d071ca933916626b5734851567f2e16f2b985",
+      "mapping/decisions.jsonl": "c71bdbce1cc473a6009a08f7db22564e0df668c8a8b0e20107cf32b0dd190411",
+      "mapping/aliases.jsonl": "c5e3510da7865de236f10229639314533a6407f1be562f72e2bef83527196bce",
+      "mapping/rejected.json": "cd77b1b6c3701337de4dd0aba20449ad6b8e1c00042c20982da34d47efdb17e5",
+      "mapping/identity-warnings.json": "4cbf75b53cbc79cf19b8b4e645bd18383ea06df0e3026df5e8c3fa480ad2a9c4",
+      "mapping/complete.json": "0dc2bf4b27785622db6bd96198b795e203f7aca17412119a7a2b4fe1d33997a2"
+    },
+    "runs": [
+      {
+        "peakRssBytes": 446988288,
+        "durationMs": 222492,
+        "parserVersion": "js-mdict@6.0.6",
+        "nodeVersion": "v24.14.0"
+      },
+      {
+        "peakRssBytes": 577159168,
+        "durationMs": 203920,
+        "parserVersion": "js-mdict@6.0.6",
+        "nodeVersion": "v24.14.0"
+      }
+    ],
+    "finalMappingDirectory": "e03-a-mappings-v2"
+  },
+  "combined-e03-a": {
+    "files": {
+      "dispositions.jsonl": "4602031ce11d6ca07cd750764eae4eee19ac2dfb79155fc7043f4f5384b8ee68",
+      "issues.jsonl": "194a875181699e40f97ffa7bd62cdabae00cd4e1df4bbb2a729020d9f3672d29",
+      "candidates.jsonl": "9a0634c3f66976c9ed142ead3a9a6d25ef9f5f74354d7b5dc719a20377fa9ad3",
+      "quarantine.jsonl": "27924ad87d8083e3a1305c01e651ca01ec7443faafc41bf43c6b6592d77ab0c3",
+      "references.jsonl": "6be6c9eb226fc6e27bbfd507be2b62c58855302b3145db721422ddde030de15a",
+      "representative-review.jsonl": "e671864f5dea11092a8eb7bf4c4509d9386918e4526fd4dcfa446533a4620520",
+      "edges.jsonl": "19b3321495c109f98592742bb286a8be66799db815e9bfbfeb41b8a194ae4636",
+      "resolution-index.jsonl": "0c2ad4bdb6da5578eb47e24aa21495659d8d25df387f8ad38413c44e8f728581",
+      "mapping/forms.jsonl": "381091319214c5bdc3868596eb4cca1c6875d3fe83ec1841017138fe173a522e",
+      "mapping/decisions.jsonl": "4bc43dc6778e4200529708df06d87292fcc8561e9439c7810cd6ce197eb77727",
+      "mapping/aliases.jsonl": "3b0c6d4e62df276f098817ec725f3cfadd4994dda6e72bd46850297cbd35f26f",
+      "mapping/rejected.json": "392c7af234a029f5494f980cad46c7a475d5c58ea9f6172bd1d663ad9d2b89e5",
+      "mapping/identity-warnings.json": "6d1615e660a304bed1e540892ea3fea76d105671ab77e9b178650a368c198bcf",
+      "mapping/complete.json": "bfc77ece0fcb188cd49c9d51a58563cd0f0cf48c8605a891f74d453823928190"
+    },
+    "runs": [
+      {
+        "peakRssBytes": 541413376,
+        "durationMs": 220163,
+        "parserVersion": "js-mdict@6.0.6",
+        "nodeVersion": "v24.14.0"
+      },
+      {
+        "peakRssBytes": 580280320,
+        "durationMs": 217538,
+        "parserVersion": "js-mdict@6.0.6",
+        "nodeVersion": "v24.14.0"
+      }
+    ],
+    "finalMappingDirectory": "combined-e03-a-mappings-v2"
+  },
+  "reviewCorrection": "After the first repeat, added intermediate alias identity guard and corrected rejection/pending metadata. Diagnostic code/output unchanged; final mapping audits rerun twice at frozen final code. Initial audit directories retained, superseded by -mappings-v2."
+}

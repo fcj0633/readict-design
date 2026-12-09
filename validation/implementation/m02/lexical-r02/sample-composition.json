@@ -1,0 +1,26 @@
+{
+  "qualityItems": 200,
+  "qualityDistinctQueries": 197,
+  "qualityCategories": {
+    "high_polysemy": 25,
+    "middle": 35,
+    "low_literary": 35,
+    "inflection": 30,
+    "homograph": 20,
+    "phrase": 20,
+    "contraction_grammar": 15,
+    "complex": 20
+  },
+  "qualityOrigins": {
+    "EPUB": 166,
+    "SUPPLEMENT": 34
+  },
+  "contextItems": 300,
+  "contextDistinctForms": 122,
+  "contextFrequencyBands": {
+    "middle": 79,
+    "high": 202,
+    "low": 19
+  },
+  "meaning": "purposeful fixed sample with reused queries across quality categories and repeated forms in different contexts; not a population-random sample"
+}

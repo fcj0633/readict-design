@@ -1,0 +1,302 @@
+[
+  {
+    "file": "annotated_doc-0.0.6-py3-none-any.whl",
+    "sha256": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53",
+    "bytes": 5293,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "annotated_types-0.8.0-py3-none-any.whl",
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+    "bytes": 13427,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "blis-1.3.4-cp310-cp310-win_amd64.whl",
+    "sha256": "3577d6b893af387d0fc25590c6cf8012ccf8c0eccfee020cf4bc5c3a8bb9ef28",
+    "bytes": 6192189,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "catalogue-2.0.10-py3-none-any.whl",
+    "sha256": "58c2de0020aa90f4a2da7dfad161bf7b3b054c86a5f09fcedc0b2b740c109a9f",
+    "bytes": 17325,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "certifi-2026.11.20-py3-none-any.whl",
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "bytes": 127913,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "charset_normalizer-3.5.3-cp310-cp310-win_amd64.whl",
+    "sha256": "2246873913d7db43ed5a3d98ace398b989b2ae20b77c8d761a7bef5fdb9bed42",
+    "bytes": 213382,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "click-8.1.8-py3-none-any.whl",
+    "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2",
+    "bytes": 98188,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "cloudpathlib-0.26.0-py3-none-any.whl",
+    "sha256": "abcd7f54bcbb2fbb79c0e96b79241f08866760aee6276586882b3558672d571b",
+    "bytes": 66408,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "colorama-0.4.6-py2.py3-none-any.whl",
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "bytes": 25335,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "confection-0.1.5-py3-none-any.whl",
+    "sha256": "e29d3c3f8eac06b3f77eb9dfb4bf2fc6bcc9622a98ca00a698e3d019c6430b14",
+    "bytes": 35451,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "cymem-2.0.16-cp310-cp310-win_amd64.whl",
+    "sha256": "ca2247ef54a9512130d1e442c537708590b6db0f5fb7f756a1a9a847c1f73ec1",
+    "bytes": 41917,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "en_core_web_sm-3.8.0-py3-none-any.whl",
+    "sha256": "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85",
+    "bytes": 12806118,
+    "origin": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
+  },
+  {
+    "file": "exceptiongroup-1.3.2-py3-none-any.whl",
+    "sha256": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af",
+    "bytes": 16854,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "idna-3.21-py3-none-any.whl",
+    "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
+    "bytes": 69750,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "iniconfig-2.3.1-py3-none-any.whl",
+    "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "bytes": 7552,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "bytes": 134899,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "lemminflect-0.2.3-py3-none-any.whl",
+    "sha256": "1cf470efa783733ca5654cc1a6ee1de774e59031e61bf6210467625e84a8cf1c",
+    "bytes": 769698,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "markdown_it_py-4.3.0-py3-none-any.whl",
+    "sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+    "bytes": 96951,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "markupsafe-3.0.4-cp310-cp310-win_amd64.whl",
+    "sha256": "5c22873ad1f0532ba40fa1727f3c0fc1bbbaab6d373d4cbe3f0dc74b2e2521c7",
+    "bytes": 14329,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "mdurl-0.1.2-py3-none-any.whl",
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+    "bytes": 9979,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "murmurhash-1.0.16-cp310-cp310-win_amd64.whl",
+    "sha256": "9e534aa33b3fca2e7240ba80e29256b1425be34721749fc450d01c7c758d3d27",
+    "bytes": 25498,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "numpy-2.2.6-cp310-cp310-win_amd64.whl",
+    "sha256": "f0fd6321b839904e15c46e0d257fdd101dd7f530fe03fd6359c1ea63738703f3",
+    "bytes": 12904620,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "bytes": 140049,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "pluggy-1.7.0-py3-none-any.whl",
+    "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "bytes": 27082,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "preshed-3.0.15-cp310-cp310-win_amd64.whl",
+    "sha256": "5325963411e1ce966cbff90c328dabd89e496ec0d8638da2bcddd0b81d2fdf08",
+    "bytes": 131218,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "psutil-7.1.3-cp37-abi3-win_amd64.whl",
+    "sha256": "f39c2c19fe824b47484b96f9692932248a54c43799a84282cfe58d05a6449efd",
+    "bytes": 247633,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "pydantic-2.14.4-py3-none-any.whl",
+    "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+    "bytes": 494865,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "pydantic_core-2.50.5-cp310-cp310-win_amd64.whl",
+    "sha256": "b7e6a76b77513cd633a08addfda8409623ad884a4d91ee3664fb05cf094b2c35",
+    "bytes": 2275128,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "pygments-2.21.0-py3-none-any.whl",
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "bytes": 1250147,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "pytest-9.0.2-py3-none-any.whl",
+    "sha256": "711ffd45bf766d5264d487b917733b453d917afd2b0ad65223959f59089f875b",
+    "bytes": 374801,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "requests-2.34.2-py3-none-any.whl",
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "bytes": 73075,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "rich-15.0.0-py3-none-any.whl",
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+    "bytes": 310654,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "setuptools-84.2.1-py3-none-any.whl",
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "bytes": 876263,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "shellingham-1.5.4-py2.py3-none-any.whl",
+    "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+    "bytes": 9755,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "smart_open-7.7.1-py3-none-any.whl",
+    "sha256": "cb62dc45f519bf39b612564d326d2a17556f3a6056e3c3a86a07215d670d45bc",
+    "bytes": 65061,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "spacy-3.8.11-cp310-cp310-win_amd64.whl",
+    "sha256": "909d12ff2365c2e7ebf0258ddc566d2b361ef1fd2e7684ce1af5f7022111e366",
+    "bytes": 15346864,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "spacy_legacy-3.0.12-py2.py3-none-any.whl",
+    "sha256": "476e3bd0d05f8c339ed60f40986c07387c0a71479245d6d0f4298dbd52cda55f",
+    "bytes": 29971,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "spacy_loggers-1.0.5-py3-none-any.whl",
+    "sha256": "196284c9c446cc0cdb944005384270d775fdeaf4f494d8e269466cfa497ef645",
+    "bytes": 22343,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "srsly-2.5.6-cp310-cp310-win_amd64.whl",
+    "sha256": "5d329e9b98f18bc0bd611843ceb6229331adde2cb10ca5dd0aa926de44631a26",
+    "bytes": 679174,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "thinc-8.3.6-cp310-cp310-win_amd64.whl",
+    "sha256": "0902314ecb83a225f41ab6121ceaf139b5da8bb6ada9e58031bad6c46134b8d4",
+    "bytes": 1773832,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "tomli-2.5.0-py3-none-any.whl",
+    "sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b",
+    "bytes": 14765,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "tqdm-4.70.1-py3-none-any.whl",
+    "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+    "bytes": 80199,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "typer-0.29.1-py3-none-any.whl",
+    "sha256": "00dbc549c13428bec1be55fe1f4d0fb8c6637a310e4f178ef14abe9534ee7b58",
+    "bytes": 121064,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "typer_slim-0.24.0-py3-none-any.whl",
+    "sha256": "d5d7ee1ee2834d5020c7c616ed5e0d0f29b9a4b1dd283bdebae198ec09778d0e",
+    "bytes": 3394,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "bytes": 45571,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "typing_inspection-0.4.5-py3-none-any.whl",
+    "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+    "bytes": 14874,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "urllib3-2.8.0-py3-none-any.whl",
+    "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+    "bytes": 135717,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "wasabi-1.1.3-py3-none-any.whl",
+    "sha256": "f76e16e8f7e79f8c4c8be49b4024ac725713ab10cd7f19350ad18a8e3f71728c",
+    "bytes": 27880,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "weasel-0.4.3-py3-none-any.whl",
+    "sha256": "08f65b5d0dbded4879e08a64882de9b9514753d9eaa4c4e2a576e33666ac12cf",
+    "bytes": 50757,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  },
+  {
+    "file": "wrapt-2.5.2-cp310-cp310-win_amd64.whl",
+    "sha256": "f01f56a6ddffd89179bf0424c3b5bbd187690cfa2f972472aa2d563a4e0a7fdb",
+    "bytes": 105837,
+    "origin": "PyPI official JSON distribution metadata; hash checked before install"
+  }
+]

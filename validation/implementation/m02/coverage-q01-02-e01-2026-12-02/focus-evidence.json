@@ -1,0 +1,3326 @@
+{
+  "open": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 74352,
+        "indexKey": "open",
+        "outcome": "ENTRY",
+        "issueCodes": []
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s74352:r0:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 14,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74352:r1:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 20,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74352:r2:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 5,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74352:r3:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 4,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74371:r0:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 14,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74371:r1:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 20,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74371:r2:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 5,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74371:r3:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 4,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74413:r0:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 14,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74413:r1:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 20,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74413:r2:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 5,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s74413:r3:c0",
+        "headword": "open",
+        "lemmaKey": "open",
+        "senseCount": 4,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "opening",
+            "display": "opening",
+            "sourceRange": {
+              "startOffset": 47028,
+              "endOffset": 47130,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 46094,
+          "endOffset": 47136,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "opening",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74352,
+                "path": [
+                  "opening"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74371,
+                "path": [
+                  "opening"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74385,
+                "path": [
+                  "opening"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74388,
+                "path": [
+                  "opening"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74413,
+                "path": [
+                  "opening"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "arm",
+            "display": "arm",
+            "sourceRange": {
+              "startOffset": 67715,
+              "endOffset": 67809,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 66508,
+          "endOffset": 67815,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 15,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 66508,
+              "endOffset": 67815,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 67715,
+              "endOffset": 67809,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "arm",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "arm",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 5560,
+                "path": [
+                  "arm"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 5622,
+                "path": [
+                  "arm"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 69121,
+              "endOffset": 69215,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 67906,
+          "endOffset": 69221,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 23,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 67906,
+              "endOffset": 69221,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 69121,
+              "endOffset": 69215,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 70524,
+              "endOffset": 70618,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 69312,
+          "endOffset": 70624,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 20,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 69312,
+              "endOffset": 70624,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 70524,
+              "endOffset": 70618,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 71925,
+              "endOffset": 72019,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 70715,
+          "endOffset": 72025,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 18,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 70715,
+              "endOffset": 72025,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 71925,
+              "endOffset": 72019,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "fire",
+            "display": "fire",
+            "sourceRange": {
+              "startOffset": 73321,
+              "endOffset": 73417,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 72116,
+          "endOffset": 73423,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 13,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 72116,
+              "endOffset": 73423,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 73321,
+              "endOffset": 73417,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "fire",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "fire",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40201,
+                "path": [
+                  "fire"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40238,
+                "path": [
+                  "fire"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40283,
+                "path": [
+                  "fire"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40311,
+                "path": [
+                  "fire"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "heart",
+            "display": "heart",
+            "sourceRange": {
+              "startOffset": 74726,
+              "endOffset": 74824,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 73515,
+          "endOffset": 74830,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 19,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 73515,
+              "endOffset": 74830,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 74726,
+              "endOffset": 74824,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "heart",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "heart",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49421,
+                "path": [
+                  "heart"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "heaven",
+            "display": "heaven",
+            "sourceRange": {
+              "startOffset": 76131,
+              "endOffset": 76231,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 74922,
+          "endOffset": 76237,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 17,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 74922,
+              "endOffset": 76237,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 76131,
+              "endOffset": 76231,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "heaven",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "heaven",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49528,
+                "path": [
+                  "heaven"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49531,
+                "path": [
+                  "heaven"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "mind",
+            "display": "mind",
+            "sourceRange": {
+              "startOffset": 77534,
+              "endOffset": 77630,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 76329,
+          "endOffset": 77636,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 13,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 76329,
+              "endOffset": 77636,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 77534,
+              "endOffset": 77630,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "mind",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "mind",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67461,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67476,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67482,
+                "path": [
+                  "mind"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "mind",
+            "display": "mind",
+            "sourceRange": {
+              "startOffset": 78938,
+              "endOffset": 79034,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 77728,
+          "endOffset": 79040,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 18,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 77728,
+              "endOffset": 79040,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 78938,
+              "endOffset": 79034,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "mind",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "mind",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67461,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67476,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67482,
+                "path": [
+                  "mind"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 74352,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "option",
+            "display": "option",
+            "sourceRange": {
+              "startOffset": 80350,
+              "endOffset": 80450,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 79132,
+          "endOffset": 80456,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 26,
+        "region": 3,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 79132,
+              "endOffset": 80456,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 80350,
+              "endOffset": 80450,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "open",
+            "matchedForm": "open",
+            "target": "option",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "option",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74622,
+                "path": [
+                  "option"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 74625,
+                "path": [
+                  "option"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "see": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 95294,
+        "indexKey": "see",
+        "outcome": "ENTRY",
+        "issueCodes": []
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s95294:r0:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "senseCount": 14,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s95294:r1:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "senseCount": 12,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s95357:r0:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "senseCount": 14,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s95357:r1:c0",
+        "headword": "see",
+        "lemmaKey": "see",
+        "senseCount": 12,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "day",
+            "display": "day",
+            "sourceRange": {
+              "startOffset": 35547,
+              "endOffset": 35641,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 34330,
+          "endOffset": 35647,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 25,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 34330,
+              "endOffset": 35647,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 35547,
+              "endOffset": 35641,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "seen",
+            "target": "day",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "day",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 27370,
+                "path": [
+                  "day"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "dead",
+            "display": "dead",
+            "sourceRange": {
+              "startOffset": 36947,
+              "endOffset": 37043,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 35739,
+          "endOffset": 37049,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 16,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 35739,
+              "endOffset": 37049,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 36947,
+              "endOffset": 37043,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "seen",
+            "target": "dead",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "dead",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 27471,
+                "path": [
+                  "dead"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 38359,
+              "endOffset": 38453,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 37141,
+          "endOffset": 38459,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 26,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 37141,
+              "endOffset": 38459,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 38359,
+              "endOffset": 38453,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 39761,
+              "endOffset": 39855,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 38551,
+          "endOffset": 39861,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 18,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 38551,
+              "endOffset": 39861,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 39761,
+              "endOffset": 39855,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "far",
+            "display": "far",
+            "sourceRange": {
+              "startOffset": 41165,
+              "endOffset": 41259,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 39953,
+          "endOffset": 41265,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 20,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 39953,
+              "endOffset": 41265,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 41165,
+              "endOffset": 41259,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "far",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "far",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38841,
+                "path": [
+                  "far"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "fit",
+            "display": "fit",
+            "sourceRange": {
+              "startOffset": 42560,
+              "endOffset": 42654,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 41357,
+          "endOffset": 42660,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 11,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 41357,
+              "endOffset": 42660,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 42560,
+              "endOffset": 42654,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "fit",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "fit",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40485,
+                "path": [
+                  "fit"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 40496,
+                "path": [
+                  "fit"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "red",
+            "display": "red",
+            "sourceRange": {
+              "startOffset": 43955,
+              "endOffset": 44049,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 42752,
+          "endOffset": 44055,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 11,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 42752,
+              "endOffset": 44055,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 43955,
+              "endOffset": 44049,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "red",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "red",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 88349,
+                "path": [
+                  "red"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 88556,
+                "path": [
+                  "red"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 95294,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "wait",
+            "display": "wait",
+            "sourceRange": {
+              "startOffset": 45352,
+              "endOffset": 45448,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 44147,
+          "endOffset": 45454,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 13,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 44147,
+              "endOffset": 45454,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 45352,
+              "endOffset": 45448,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "see",
+            "matchedForm": "see",
+            "target": "wait",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "wait",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 117409,
+                "path": [
+                  "wait"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 117415,
+                "path": [
+                  "wait"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 117419,
+                "path": [
+                  "wait"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 117427,
+                "path": [
+                  "wait"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "think": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 108962,
+        "indexKey": "think",
+        "outcome": "ENTRY",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s108962:r0:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "senseCount": 16,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s108962:r1:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "senseCount": 7,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s108971:r0:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "senseCount": 16,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s108971:r1:c0",
+        "headword": "think",
+        "lemmaKey": "think",
+        "senseCount": 7,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 108962,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "thinking",
+            "display": "thinking",
+            "sourceRange": {
+              "startOffset": 20634,
+              "endOffset": 20738,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          },
+          {
+            "target": "thought",
+            "display": "thought",
+            "sourceRange": {
+              "startOffset": 21007,
+              "endOffset": 21109,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 19700,
+          "endOffset": 21115,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "thinking",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 108967,
+                "path": [
+                  "thinking"
+                ]
+              }
+            ]
+          },
+          {
+            "target": "thought",
+            "results": [
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 109112,
+                "path": [
+                  "thought"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 109114,
+                "path": [
+                  "thought"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 109120,
+                "path": [
+                  "thought"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 108962,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "hear",
+            "display": "hear",
+            "sourceRange": {
+              "startOffset": 33464,
+              "endOffset": 33560,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 32242,
+          "endOffset": 33566,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 30,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 32242,
+              "endOffset": 33566,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 33464,
+              "endOffset": 33560,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "think",
+            "matchedForm": "think",
+            "target": "hear",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "hear",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49405,
+                "path": [
+                  "hear"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49406,
+                "path": [
+                  "hear"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 49416,
+                "path": [
+                  "hear"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 108962,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "better",
+            "display": "better",
+            "sourceRange": {
+              "startOffset": 34871,
+              "endOffset": 34971,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 33657,
+          "endOffset": 34977,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 22,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 33657,
+              "endOffset": 34977,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 34871,
+              "endOffset": 34971,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "think",
+            "matchedForm": "think",
+            "target": "better",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "better",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 9974,
+                "path": [
+                  "better"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 9975,
+                "path": [
+                  "better"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 9977,
+                "path": [
+                  "better"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 9979,
+                "path": [
+                  "better"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 108962,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "big",
+            "display": "big",
+            "sourceRange": {
+              "startOffset": 36274,
+              "endOffset": 36368,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 35069,
+          "endOffset": 36374,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 13,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 35069,
+              "endOffset": 36374,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 36274,
+              "endOffset": 36368,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "think",
+            "matchedForm": "think",
+            "target": "big",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "big",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 10207,
+                "path": [
+                  "big"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 10242,
+                "path": [
+                  "big"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 10246,
+                "path": [
+                  "big"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 108962,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "twice",
+            "display": "twice",
+            "sourceRange": {
+              "startOffset": 37673,
+              "endOffset": 37771,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 36466,
+          "endOffset": 37777,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 15,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 36466,
+              "endOffset": 37777,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 37673,
+              "endOffset": 37771,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "think",
+            "matchedForm": "think",
+            "target": "twice",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "twice",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 112895,
+                "path": [
+                  "twice"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "leave": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 60803,
+        "indexKey": "leave",
+        "outcome": "ENTRY",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s60803:r0:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 21,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s60803:r1:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 2,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s60803:r2:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 2,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s60816:r0:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 21,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s60816:r1:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 2,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s60816:r2:c0",
+        "headword": "leave",
+        "lemmaKey": "leave",
+        "senseCount": 2,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 60803,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "left",
+            "display": "left",
+            "sourceRange": {
+              "startOffset": 31926,
+              "endOffset": 32022,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 30992,
+          "endOffset": 32028,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "left",
+            "results": [
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 60882,
+                "path": [
+                  "left"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 60803,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "take",
+            "display": "take",
+            "sourceRange": {
+              "startOffset": 40607,
+              "endOffset": 40703,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 39395,
+          "endOffset": 40709,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 20,
+        "region": 2,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 39395,
+              "endOffset": 40709,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 40607,
+              "endOffset": 40703,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "leave",
+            "matchedForm": "leave",
+            "target": "take",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "take",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 106977,
+                "path": [
+                  "take"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 107004,
+                "path": [
+                  "take"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lie": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 61511,
+        "indexKey": "lie",
+        "outcome": "ENTRY",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s61511:r0:c0",
+        "headword": "lie",
+        "lemmaKey": "lie",
+        "senseCount": 8,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s61511:r1:c0",
+        "headword": "lie",
+        "lemmaKey": "lie",
+        "senseCount": 2,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 61511,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "state",
+            "display": "state",
+            "sourceRange": {
+              "startOffset": 13285,
+              "endOffset": 13383,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 12077,
+          "endOffset": 13389,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 16,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 12077,
+              "endOffset": 13389,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 13285,
+              "endOffset": 13383,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "lie",
+            "matchedForm": "lie",
+            "target": "state",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "state",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 102779,
+                "path": [
+                  "state"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 102818,
+                "path": [
+                  "state"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 102841,
+                "path": [
+                  "state"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 61511,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "take",
+            "display": "take",
+            "sourceRange": {
+              "startOffset": 14702,
+              "endOffset": 14798,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 13481,
+          "endOffset": 14804,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 29,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 13481,
+              "endOffset": 14804,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 14702,
+              "endOffset": 14798,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "lie",
+            "matchedForm": "lying",
+            "target": "take",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "take",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 106977,
+                "path": [
+                  "take"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 107004,
+                "path": [
+                  "take"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 61511,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "lying",
+            "display": "lying",
+            "sourceRange": {
+              "startOffset": 21338,
+              "endOffset": 21436,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 20404,
+          "endOffset": 21442,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "lying",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 61511,
+                "path": [
+                  "lying"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 63579,
+                "path": [
+                  "lying"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "spring": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 102013,
+        "indexKey": "spring",
+        "outcome": "ENTRY",
+        "issueCodes": []
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s102013:r0:c0",
+        "headword": "spring",
+        "lemmaKey": "spring",
+        "senseCount": 7,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s102040:r0:c0",
+        "headword": "spring",
+        "lemmaKey": "spring",
+        "senseCount": 7,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 102013,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "mind",
+            "display": "mind",
+            "sourceRange": {
+              "startOffset": 12099,
+              "endOffset": 12195,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 10889,
+          "endOffset": 12201,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 18,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 10889,
+              "endOffset": 12201,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 12099,
+              "endOffset": 12195,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "spring",
+            "matchedForm": "spring",
+            "target": "mind",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "mind",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67461,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67476,
+                "path": [
+                  "mind"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 67482,
+                "path": [
+                  "mind"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "close": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 20454,
+        "indexKey": "close",
+        "outcome": "ENTRY",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s20454:r0:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "senseCount": 11,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s20454:r1:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "senseCount": 15,
+        "componentOrder": 0
+      },
+      {
+        "entryKey": "s20454:r2:c0",
+        "headword": "close",
+        "lemmaKey": "close",
+        "senseCount": 1,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "closing",
+            "display": "closing",
+            "sourceRange": {
+              "startOffset": 18475,
+              "endOffset": 18577,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 17541,
+          "endOffset": 18583,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "closing",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 20454,
+                "path": [
+                  "closing"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 20501,
+                "path": [
+                  "closing"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 20505,
+                "path": [
+                  "closing"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "eye",
+            "display": "eye",
+            "sourceRange": {
+              "startOffset": 19899,
+              "endOffset": 19993,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 18675,
+          "endOffset": 19999,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 32,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 18675,
+              "endOffset": 19999,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 19899,
+              "endOffset": 19993,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "close",
+            "matchedForm": "close",
+            "target": "eye",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "eye",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38239,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38255,
+                "path": [
+                  "eye"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 38307,
+                "path": [
+                  "eye"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "rank",
+            "display": "rank",
+            "sourceRange": {
+              "startOffset": 21298,
+              "endOffset": 21394,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 20091,
+          "endOffset": 21400,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 15,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 20091,
+              "endOffset": 21400,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 21298,
+              "endOffset": 21394,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "close",
+            "matchedForm": "close",
+            "target": "rank",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "rank",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 87327,
+                "path": [
+                  "rank"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 87330,
+                "path": [
+                  "rank"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 87342,
+                "path": [
+                  "rank"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE_ALSO",
+        "targets": [
+          {
+            "target": "close-up",
+            "display": "close-up",
+            "sourceRange": {
+              "startOffset": 49322,
+              "endOffset": 49426,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 48388,
+          "endOffset": 49432,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 0,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "OPTIONAL_REFERENCE",
+        "required": false,
+        "scopeRuleId": "E01_STRICT_REFERENCE_SCOPE",
+        "scopeEvidence": {
+          "ownerHasSenses": true
+        },
+        "resolutions": [
+          {
+            "target": "close-up",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 20499,
+                "path": [
+                  "close-up"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "quarter",
+            "display": "quarter",
+            "sourceRange": {
+              "startOffset": 50734,
+              "endOffset": 50836,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 49524,
+          "endOffset": 50842,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 18,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 49524,
+              "endOffset": 50842,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 50734,
+              "endOffset": 50836,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "close",
+            "matchedForm": "close",
+            "target": "quarter",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "quarter",
+            "results": [
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 86369,
+                "path": [
+                  "quarter"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sourceOrdinal": 20454,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "range",
+            "display": "range",
+            "sourceRange": {
+              "startOffset": 52141,
+              "endOffset": 52239,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 50934,
+          "endOffset": 52245,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 15,
+        "region": 1,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 50934,
+              "endOffset": 52245,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 52141,
+              "endOffset": 52239,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "close",
+            "matchedForm": "close",
+            "target": "range",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "range",
+            "results": [
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 87310,
+                "path": [
+                  "range"
+                ]
+              },
+              {
+                "status": "TARGET_PRESENT",
+                "sourceOrdinal": 87319,
+                "path": [
+                  "range"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quick": {
+    "sourceRecords": [
+      {
+        "sourceOrdinal": 86564,
+        "indexKey": "quick",
+        "outcome": "ENTRY",
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      }
+    ],
+    "components": [
+      {
+        "entryKey": "s86564:r0:c0",
+        "headword": "quick",
+        "lemmaKey": "quick",
+        "senseCount": 7,
+        "componentOrder": 0
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 86564,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "flash",
+            "display": "flash",
+            "sourceRange": {
+              "startOffset": 12661,
+              "endOffset": 12759,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 11452,
+          "endOffset": 12765,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 17,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 11452,
+              "endOffset": 12765,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 12661,
+              "endOffset": 12759,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "quick",
+            "matchedForm": "quick",
+            "target": "flash",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "flash",
+            "results": [
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40709,
+                "path": [
+                  "flash"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40719,
+                "path": [
+                  "flash"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40723,
+                "path": [
+                  "flash"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quickly": {
+    "sourceRecords": [],
+    "components": [
+      {
+        "entryKey": "s86564:r0:c1",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "senseCount": 1,
+        "componentOrder": 1
+      },
+      {
+        "entryKey": "s86564:r0:c2",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "senseCount": 1,
+        "componentOrder": 2
+      },
+      {
+        "entryKey": "s86564:r0:c3",
+        "headword": "quickly",
+        "lemmaKey": "quickly",
+        "senseCount": 1,
+        "componentOrder": 3
+      }
+    ],
+    "references": [
+      {
+        "sourceOrdinal": 86564,
+        "kind": "SEE",
+        "targets": [
+          {
+            "target": "flash",
+            "display": "flash",
+            "sourceRange": {
+              "startOffset": 12661,
+              "endOffset": 12759,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "evidenceType": "ENTRY_HREF"
+          }
+        ],
+        "conflict": false,
+        "sourceRange": {
+          "startOffset": 11452,
+          "endOffset": 12765,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "ruleId": "COL_EXPLICIT_REFERENCE",
+        "marker": 17,
+        "region": 0,
+        "componentOrder": 0,
+        "root": false,
+        "scope": "PHRASE_NAVIGATION",
+        "required": false,
+        "scopeRuleId": "E01_DOM_PHRASE_NAVIGATION",
+        "scopeEvidence": {
+          "ownerHasSenses": true,
+          "navigation": {
+            "ruleId": "E01_DOM_PHRASE_NAVIGATION",
+            "phraseRange": {
+              "startOffset": 11452,
+              "endOffset": 12765,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "targetRange": {
+              "startOffset": 12661,
+              "endOffset": 12759,
+              "unit": "UTF16_CODE_UNIT"
+            },
+            "ownerHeadword": "quick",
+            "matchedForm": "quick",
+            "target": "flash",
+            "evidence": [
+              "DIRECT_MAJOR_PARAGRAPH",
+              "SINGLE_TERMINAL_ENTRY_LINK",
+              "MULTIWORD_ENGLISH_PREFIX",
+              "EXPLICIT_OWNER_FORM",
+              "NO_POS_OR_DEFINITION"
+            ]
+          }
+        },
+        "resolutions": [
+          {
+            "target": "flash",
+            "results": [
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40709,
+                "path": [
+                  "flash"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40719,
+                "path": [
+                  "flash"
+                ]
+              },
+              {
+                "status": "TARGET_QUARANTINED",
+                "sourceOrdinal": 40723,
+                "path": [
+                  "flash"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

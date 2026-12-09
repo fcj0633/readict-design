@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "os": "Windows 11 Pro 10.0.26100",
+  "cpu": "Intel Core i5-13500HX, 20 logical processors",
+  "physicalMemoryBytes": 16886784000,
+  "java": "21.0.10",
+  "mysql": "8.0.44",
+  "node": "24.14.0",
+  "chrome": "158.0.8127.37 (headless channel chrome)",
+  "playwright": "1.65.1",
+  "backend": "test profile; random loopback port; Hikari maximumPoolSize=3",
+  "frontend": "temporary loopback 15173 proxy; official Vite configuration unchanged",
+  "dictionaryDatasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "dictionaryContentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "audioDatasetId": "f6c163ff-131c-8968-8b23-6a1f21db6d4c",
+  "audioNormalizeVersion": "col-normalize-v1",
+  "audioUsageProfile": "LOCAL_MVP (explicit technical option only in test)",
+  "audioAssets": 248283,
+  "audioMappings": 220844,
+  "audioInputManifestSha256": "0d6c66b3a597fb8d30ab5c0f223cd91bbced5d9d571b803fc08664eb9fae0d9a",
+  "audioImportSeconds": 824.5648359,
+  "mediaPreparation": {
+    "method": "same-volume immutable hard links into task-owned directory; importer still verifies complete SHA256",
+    "createdLinks": 179234,
+    "alreadyPresent": 69049,
+    "seconds": 319.4220000000205,
+    "sourceContentModified": false
+  },
+  "audioCostCaveat": "immutable same-volume links prepared locally; importer still checked every complete media hash; not a cold-disk copy benchmark",
+  "browserReview": "AI visual check of one saved screenshot, automated interactions; no human acceptance"
+}

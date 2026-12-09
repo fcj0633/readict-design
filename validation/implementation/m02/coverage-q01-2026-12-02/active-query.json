@@ -1,0 +1,1777 @@
+{
+  "schema": "readict-dictionary-query-1",
+  "profile": "dev",
+  "before": {
+    "version": 1,
+    "datasetHex": "9ebe9056db268dac99c6f45713f0b6d9",
+    "status": "READY",
+    "manifest": {
+      "files": [
+        {
+          "name": "entries.jsonl",
+          "sha256": "56b9677cf02147750bbb2271e8030a625658d29b611ee0b91d3b846f7eaaeef2",
+          "lineCount": 92907,
+          "sizeBytes": 65302279
+        },
+        {
+          "name": "senses.jsonl",
+          "sha256": "7b186201a90edbb7c5ee8c28eab1d7e8bd3a2320eea6229d1d4856efb569e8e4",
+          "lineCount": 149337,
+          "sizeBytes": 79960371
+        },
+        {
+          "name": "forms.jsonl",
+          "sha256": "561e04686960cef9f96add5423336dc682db0f3d9bac7342feae048c1f181996",
+          "lineCount": 73624,
+          "sizeBytes": 21001415
+        },
+        {
+          "name": "dispositions.jsonl",
+          "sha256": "b1bc9daca5a61d3b3b895a1f6849f5f02e932025160745d7becec6411aec1b81",
+          "lineCount": 121872,
+          "sizeBytes": 25851671
+        },
+        {
+          "name": "issues.jsonl",
+          "sha256": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+          "lineCount": 5904,
+          "sizeBytes": 2084777
+        },
+        {
+          "name": "quality-report.json",
+          "sha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+          "lineCount": 1,
+          "sizeBytes": 755
+        }
+      ],
+      "counts": {
+        "formCount": 73624,
+        "entryCount": 92907,
+        "senseCount": 149337,
+        "sourceTotal": 121872,
+        "sourceFailed": 5311,
+        "formGenerated": 73700,
+        "sourceSkipped": 25293,
+        "sourceSucceeded": 91268,
+        "formDeduplicated": 76
+      },
+      "rights": {
+        "status": "UNVERIFIED",
+        "attribution": "���� COL����Դ��ʹ��Ȩ������ʵ",
+        "policyVersion": "unverified",
+        "snapshotAllowed": false,
+        "distributionAllowed": false
+      },
+      "source": {
+        "mddSha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3",
+        "mdxSha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611",
+        "sourceHash": "97338c3885dd6babe864402e6e40435293881758f41c6d176d3b4c9ca705c895"
+      },
+      "quality": {
+        "reportSha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+        "releaseEligible": false,
+        "localMvpEligible": true,
+        "exclusionApprovalHash": null
+      },
+      "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+      "contentHash": "4a54069bf8870053879e632cd68b8dd83b20e3fbf0248390a1f1828c6d01a290",
+      "identityHash": "9ebe9056db268dac19c6f45713f0b6d993ab7a1a3e5e67a5bbec7c5fdec87cac",
+      "rulesVersion": "col-extract-r4",
+      "usageProfile": "LOCAL_MVP",
+      "parserVersion": "js-mdict@6.0.6",
+      "schemaVersion": "readict-col-bundle-2",
+      "adoptionPolicy": "col-local-mvp-v1",
+      "datasetVersion": "col-local-mvp-1",
+      "diagnosticOnly": false,
+      "converterVersion": "readict-col-converter-4",
+      "normalizationVersion": "col-normalize-v1"
+    },
+    "entries": 92907,
+    "senses": 149337,
+    "forms": 73624
+  },
+  "snapshot": {
+    "transactionReadOnly": 1,
+    "active": {
+      "version": 1,
+      "datasetHex": "9ebe9056db268dac99c6f45713f0b6d9",
+      "status": "READY",
+      "manifest": {
+        "files": [
+          {
+            "name": "entries.jsonl",
+            "sha256": "56b9677cf02147750bbb2271e8030a625658d29b611ee0b91d3b846f7eaaeef2",
+            "lineCount": 92907,
+            "sizeBytes": 65302279
+          },
+          {
+            "name": "senses.jsonl",
+            "sha256": "7b186201a90edbb7c5ee8c28eab1d7e8bd3a2320eea6229d1d4856efb569e8e4",
+            "lineCount": 149337,
+            "sizeBytes": 79960371
+          },
+          {
+            "name": "forms.jsonl",
+            "sha256": "561e04686960cef9f96add5423336dc682db0f3d9bac7342feae048c1f181996",
+            "lineCount": 73624,
+            "sizeBytes": 21001415
+          },
+          {
+            "name": "dispositions.jsonl",
+            "sha256": "b1bc9daca5a61d3b3b895a1f6849f5f02e932025160745d7becec6411aec1b81",
+            "lineCount": 121872,
+            "sizeBytes": 25851671
+          },
+          {
+            "name": "issues.jsonl",
+            "sha256": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+            "lineCount": 5904,
+            "sizeBytes": 2084777
+          },
+          {
+            "name": "quality-report.json",
+            "sha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+            "lineCount": 1,
+            "sizeBytes": 755
+          }
+        ],
+        "counts": {
+          "formCount": 73624,
+          "entryCount": 92907,
+          "senseCount": 149337,
+          "sourceTotal": 121872,
+          "sourceFailed": 5311,
+          "formGenerated": 73700,
+          "sourceSkipped": 25293,
+          "sourceSucceeded": 91268,
+          "formDeduplicated": 76
+        },
+        "rights": {
+          "status": "UNVERIFIED",
+          "attribution": "���� COL����Դ��ʹ��Ȩ������ʵ",
+          "policyVersion": "unverified",
+          "snapshotAllowed": false,
+          "distributionAllowed": false
+        },
+        "source": {
+          "mddSha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3",
+          "mdxSha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611",
+          "sourceHash": "97338c3885dd6babe864402e6e40435293881758f41c6d176d3b4c9ca705c895"
+        },
+        "quality": {
+          "reportSha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+          "releaseEligible": false,
+          "localMvpEligible": true,
+          "exclusionApprovalHash": null
+        },
+        "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+        "contentHash": "4a54069bf8870053879e632cd68b8dd83b20e3fbf0248390a1f1828c6d01a290",
+        "identityHash": "9ebe9056db268dac19c6f45713f0b6d993ab7a1a3e5e67a5bbec7c5fdec87cac",
+        "rulesVersion": "col-extract-r4",
+        "usageProfile": "LOCAL_MVP",
+        "parserVersion": "js-mdict@6.0.6",
+        "schemaVersion": "readict-col-bundle-2",
+        "adoptionPolicy": "col-local-mvp-v1",
+        "datasetVersion": "col-local-mvp-1",
+        "diagnosticOnly": false,
+        "converterVersion": "readict-col-converter-4",
+        "normalizationVersion": "col-normalize-v1"
+      },
+      "entries": 92907,
+      "senses": 149337,
+      "forms": 73624
+    },
+    "migrationFingerprint": "c7b7eaec3671c4eab7c5f5d48bbbff722b7ed9014bc9a329fbfb82f793607fe0",
+    "queries": [
+      {
+        "word": "book",
+        "status": "FOUND",
+        "queryKey": "book",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "book",
+        "regionCount": 3,
+        "resultHash": "8757a56bdb7cbdde0319e578746fc726eee68bcd3c8910405af3da6336063c4f",
+        "legacyR4Hash": "cf10fbba153de13f83846dce5ef7a8c2d4ab3bd56c3761ce3bee2dd54c34a22c",
+        "senseCount": 24,
+        "entryIds": [
+          "edef5977-4ccc-8f4c-8db8-182d04623d8f",
+          "bcdd7d63-3c72-845d-9262-dc6ddf9dff91",
+          "375949d9-26a0-879d-905e-1d3b2ab19119"
+        ],
+        "lemmaKeys": [
+          "book"
+        ],
+        "sqlEntryCount": 3,
+        "directLemmaRows": 3,
+        "formRows": 0
+      },
+      {
+        "word": "books",
+        "status": "FOUND",
+        "queryKey": "books",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "book",
+        "regionCount": 3,
+        "resultHash": "d3d902906c3f1dbea573297ac5717adffde20175f0cc0cad03737c95b847a972",
+        "legacyR4Hash": "37e75aefb264d6dfd5ab9dd64d9c8ba5cf475f89d496b6e96f2678541f134172",
+        "senseCount": 24,
+        "entryIds": [
+          "edef5977-4ccc-8f4c-8db8-182d04623d8f",
+          "bcdd7d63-3c72-845d-9262-dc6ddf9dff91",
+          "375949d9-26a0-879d-905e-1d3b2ab19119"
+        ],
+        "lemmaKeys": [
+          "book"
+        ],
+        "sqlEntryCount": 3,
+        "directLemmaRows": 0,
+        "formRows": 3
+      },
+      {
+        "word": "read",
+        "status": "NOT_FOUND",
+        "queryKey": "read",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "6e9f75a606cfce615694ba25172d4cd7836e35d55e11bdb834d5df15f5f1585c",
+        "legacyR4Hash": "6e9f75a606cfce615694ba25172d4cd7836e35d55e11bdb834d5df15f5f1585c",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "reads",
+        "status": "NOT_FOUND",
+        "queryKey": "reads",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "747eb559b3b7c137c9f6f1ec753bd35544c785aad34fc1cccb6ee97a6ec73d6c",
+        "legacyR4Hash": "747eb559b3b7c137c9f6f1ec753bd35544c785aad34fc1cccb6ee97a6ec73d6c",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "reading",
+        "status": "FOUND",
+        "queryKey": "reading",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "reading",
+        "regionCount": 2,
+        "resultHash": "30424baee2c3f9d1414a5d770ce5323701ece75cd624308e1276de2235b11aa6",
+        "legacyR4Hash": "f1a3a6a70bef089ebbc05e665a246cd6aa1cd7af037e39488af5abe071e47893",
+        "senseCount": 8,
+        "entryIds": [
+          "997d3a81-7191-8fb7-b31c-698d1945739c",
+          "dec42c33-c203-82d7-8839-a5bcbfd9a9ad"
+        ],
+        "lemmaKeys": [
+          "reading"
+        ],
+        "sqlEntryCount": 2,
+        "directLemmaRows": 2,
+        "formRows": 0
+      },
+      {
+        "word": "run",
+        "status": "FOUND",
+        "queryKey": "run",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "run",
+        "regionCount": 6,
+        "resultHash": "e150a4bd9078cd2918df564a00a0e2b547d105e06cf1325e3332229f2716e02e",
+        "legacyR4Hash": "2575d17b37119a10283cf1c55f77d4a7fd992ceb51b7c7348ae50661bd0e6351",
+        "senseCount": 106,
+        "entryIds": [
+          "320e7e2b-2fd5-8124-9afb-ae103091283c",
+          "8f932553-e746-80b3-8adf-c8ac172f1494",
+          "d95b7a9c-fb63-8c4a-8f93-ffbe07a1c6fd",
+          "61a0ea35-1a87-8b44-9711-b4969950617f",
+          "a212ba9f-923a-81f7-a35d-e711e0e2a932",
+          "0b095069-d7fd-8b17-b127-e6d70c4f276c"
+        ],
+        "lemmaKeys": [
+          "run"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 6,
+        "formRows": 0
+      },
+      {
+        "word": "runs",
+        "status": "FOUND",
+        "queryKey": "runs",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "run",
+        "regionCount": 6,
+        "resultHash": "cbca04c30f3673c686ae475cd4215c09cbb79d7ae21b009b918e76ecb1601cfe",
+        "legacyR4Hash": "a74b4ebf1a8d0b3e515a01d1c41d616caca9180c988294e757d57b44cd305378",
+        "senseCount": 106,
+        "entryIds": [
+          "320e7e2b-2fd5-8124-9afb-ae103091283c",
+          "8f932553-e746-80b3-8adf-c8ac172f1494",
+          "d95b7a9c-fb63-8c4a-8f93-ffbe07a1c6fd",
+          "61a0ea35-1a87-8b44-9711-b4969950617f",
+          "a212ba9f-923a-81f7-a35d-e711e0e2a932",
+          "0b095069-d7fd-8b17-b127-e6d70c4f276c"
+        ],
+        "lemmaKeys": [
+          "run"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 0,
+        "formRows": 6
+      },
+      {
+        "word": "ran",
+        "status": "FOUND",
+        "queryKey": "ran",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "run",
+        "regionCount": 4,
+        "resultHash": "69c93d85caac8f2d8c52a945a47a6f2c6bf0f0e50e24c3e15f16a44385007747",
+        "legacyR4Hash": "40e3c31246da02dbb47670c59773fab2c36c7383bc78729726b7063883e005ea",
+        "senseCount": 84,
+        "entryIds": [
+          "320e7e2b-2fd5-8124-9afb-ae103091283c",
+          "d95b7a9c-fb63-8c4a-8f93-ffbe07a1c6fd",
+          "61a0ea35-1a87-8b44-9711-b4969950617f",
+          "0b095069-d7fd-8b17-b127-e6d70c4f276c"
+        ],
+        "lemmaKeys": [
+          "run"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 0,
+        "formRows": 4
+      },
+      {
+        "word": "running",
+        "status": "AMBIGUOUS",
+        "queryKey": "running",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 5,
+        "resultHash": "52e44508d0baed9008191a11c549c2018f3b17037cff60523c5fe5fb999e46cf",
+        "legacyR4Hash": "fd19e1ddde3fd9d5f2d8fd3e6e191f861089a9e4fa0b798954bb62633ecdce03",
+        "senseCount": 93,
+        "entryIds": [
+          "320e7e2b-2fd5-8124-9afb-ae103091283c",
+          "d95b7a9c-fb63-8c4a-8f93-ffbe07a1c6fd",
+          "c2538330-7bf1-8276-ae07-b8e35c4d677d",
+          "61a0ea35-1a87-8b44-9711-b4969950617f",
+          "0b095069-d7fd-8b17-b127-e6d70c4f276c"
+        ],
+        "lemmaKeys": [
+          "run",
+          "running"
+        ],
+        "sqlEntryCount": 5,
+        "directLemmaRows": 1,
+        "formRows": 4
+      },
+      {
+        "word": "child",
+        "status": "FOUND",
+        "queryKey": "child",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "child",
+        "regionCount": 1,
+        "resultHash": "ca7c331f4ab0de3ca3b5fcca24c1e675afa8ff216d661d10cf4f8b839a0aa624",
+        "legacyR4Hash": "f0eacad6b88d4aa0dc19ba0822845c01b6d3481bdbffcd23af9b8a0f352e3eda",
+        "senseCount": 2,
+        "entryIds": [
+          "5b60ab89-c0aa-86b7-adf8-4279348fc05d"
+        ],
+        "lemmaKeys": [
+          "child"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "children",
+        "status": "FOUND",
+        "queryKey": "children",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "child",
+        "regionCount": 1,
+        "resultHash": "b4694ca4d58c545e152c74ee8dd2bda0fc288712e4475ef205749beedae89c34",
+        "legacyR4Hash": "efb3d066624aaa54ab17dd8673155d3154efb2248cf9dd32fb8c7ccc1e244f04",
+        "senseCount": 2,
+        "entryIds": [
+          "5b60ab89-c0aa-86b7-adf8-4279348fc05d"
+        ],
+        "lemmaKeys": [
+          "child"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 0,
+        "formRows": 1
+      },
+      {
+        "word": "saw",
+        "status": "NOT_FOUND",
+        "queryKey": "saw",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "f34bb57d13a45460a852fb38bcd27c5d710c7b90ee54891d5c6feae15edcaa7c",
+        "legacyR4Hash": "f34bb57d13a45460a852fb38bcd27c5d710c7b90ee54891d5c6feae15edcaa7c",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "see",
+        "status": "NOT_FOUND",
+        "queryKey": "see",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "b7f21729bbf0fcc6975b720b8dd27b76cc7e3df5b80ab249a663b08dcde2843d",
+        "legacyR4Hash": "b7f21729bbf0fcc6975b720b8dd27b76cc7e3df5b80ab249a663b08dcde2843d",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "seen",
+        "status": "NOT_FOUND",
+        "queryKey": "seen",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "eb199cf7520585bdb1f900518e322bc35db1bb97e8f84354dcb71110d5ab1647",
+        "legacyR4Hash": "eb199cf7520585bdb1f900518e322bc35db1bb97e8f84354dcb71110d5ab1647",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "went",
+        "status": "FOUND",
+        "queryKey": "went",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "go",
+        "regionCount": 6,
+        "resultHash": "b7b0dab0d38a3cca0628b0cb3961053ba0a9b7c8fe6b515f8ccad68d6b1eadd3",
+        "legacyR4Hash": "aa8af0dc096236dcd269e82c922a23ddfab83ee7a4a44e9594e9b2534d32ee34",
+        "senseCount": 72,
+        "entryIds": [
+          "dea118e3-bac0-8e99-9ec4-2ac2143f73bb",
+          "4887cdb8-9068-88c2-bec7-46740563a275",
+          "7803d267-ffcc-8c9e-8866-ba476c6ece56",
+          "a4ae17cb-647f-8524-9a7f-3c6fcc367389",
+          "9f2036cf-e51e-8c4e-80c8-7b708394de2b",
+          "4015499d-df24-8fcf-8f65-0d5c5b7d5be2"
+        ],
+        "lemmaKeys": [
+          "go"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 0,
+        "formRows": 6
+      },
+      {
+        "word": "go",
+        "status": "FOUND",
+        "queryKey": "go",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "go",
+        "regionCount": 6,
+        "resultHash": "9389c2fc7bc6ce59e4f363e0f14c1eb60dcb6e7cfddc751c553d442351c0da71",
+        "legacyR4Hash": "b1c8db7328cc44669084ba194aace8500a3be4f3be4fe63be63071c2cb76f8ca",
+        "senseCount": 72,
+        "entryIds": [
+          "dea118e3-bac0-8e99-9ec4-2ac2143f73bb",
+          "4887cdb8-9068-88c2-bec7-46740563a275",
+          "7803d267-ffcc-8c9e-8866-ba476c6ece56",
+          "a4ae17cb-647f-8524-9a7f-3c6fcc367389",
+          "9f2036cf-e51e-8c4e-80c8-7b708394de2b",
+          "4015499d-df24-8fcf-8f65-0d5c5b7d5be2"
+        ],
+        "lemmaKeys": [
+          "go"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 6,
+        "formRows": 0
+      },
+      {
+        "word": "better",
+        "status": "AMBIGUOUS",
+        "queryKey": "better",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 7,
+        "resultHash": "dd0a7dfa2824a74697f186f7187ea4b149e5eaa8de9d01bbd1a928599430ede3",
+        "legacyR4Hash": "cb4b02b0967585b5e2ca349a0d024b716ad92e7fcc71a6bf4997e0c1c8fad836",
+        "senseCount": 60,
+        "entryIds": [
+          "12bd619f-ea35-88e9-8c09-c150a558ac83",
+          "b6de00d3-c6eb-85be-a7f5-ea25eb5fd56c",
+          "e01c211d-3e12-876f-a336-166891907831",
+          "bd948bf7-4e8a-8860-ac4f-e1e8602740e4",
+          "659cf431-0106-8ed9-98ae-f5c2a91e278a",
+          "5bb7eb6e-a765-811a-9dbf-3252e3c7d389",
+          "b7e61dbd-3a61-8fad-8813-91076d88c3d2"
+        ],
+        "lemmaKeys": [
+          "good",
+          "well"
+        ],
+        "sqlEntryCount": 7,
+        "directLemmaRows": 0,
+        "formRows": 7
+      },
+      {
+        "word": "good",
+        "status": "FOUND",
+        "queryKey": "good",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "good",
+        "regionCount": 4,
+        "resultHash": "d18ac739c830f69162014d92985a705e95156e442df64465906fd952c913c263",
+        "legacyR4Hash": "7afbe82a45e63490ef70344594682f1b5ee38ead5d0ac530de6a25eeeb50b6ca",
+        "senseCount": 27,
+        "entryIds": [
+          "12bd619f-ea35-88e9-8c09-c150a558ac83",
+          "b6de00d3-c6eb-85be-a7f5-ea25eb5fd56c",
+          "e01c211d-3e12-876f-a336-166891907831",
+          "a0a63bc4-a741-8034-85f6-96332e3a0603"
+        ],
+        "lemmaKeys": [
+          "good"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 4,
+        "formRows": 0
+      },
+      {
+        "word": "best",
+        "status": "AMBIGUOUS",
+        "queryKey": "best",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 7,
+        "resultHash": "87dee8c18b9ddd9d65e5f3202b6250bf914405cbd9f0af7f3a97c11aa9dbd85b",
+        "legacyR4Hash": "7991d18dff8bd3e78c0455a0ee44ac6ce4fcd1955e5e6e51993f5a5080e25602",
+        "senseCount": 60,
+        "entryIds": [
+          "12bd619f-ea35-88e9-8c09-c150a558ac83",
+          "b6de00d3-c6eb-85be-a7f5-ea25eb5fd56c",
+          "e01c211d-3e12-876f-a336-166891907831",
+          "bd948bf7-4e8a-8860-ac4f-e1e8602740e4",
+          "659cf431-0106-8ed9-98ae-f5c2a91e278a",
+          "5bb7eb6e-a765-811a-9dbf-3252e3c7d389",
+          "b7e61dbd-3a61-8fad-8813-91076d88c3d2"
+        ],
+        "lemmaKeys": [
+          "good",
+          "well"
+        ],
+        "sqlEntryCount": 7,
+        "directLemmaRows": 0,
+        "formRows": 7
+      },
+      {
+        "word": "feet",
+        "status": "FOUND",
+        "queryKey": "feet",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "foot",
+        "regionCount": 3,
+        "resultHash": "5eb4f661aa6aff133bbd84bf6ecf0148377e1cf4a04cf3dfb75eb25a98040990",
+        "legacyR4Hash": "e14108fe4982af49516c2fb893aada096248dfa512087e9823610db2354c561a",
+        "senseCount": 22,
+        "entryIds": [
+          "bb975623-823f-80e9-9668-53ae2192087f",
+          "3f284620-7bcc-85eb-b035-7e4523eae37b",
+          "846155f8-a275-821c-8847-97e9cc7fffb6"
+        ],
+        "lemmaKeys": [
+          "foot"
+        ],
+        "sqlEntryCount": 3,
+        "directLemmaRows": 0,
+        "formRows": 3
+      },
+      {
+        "word": "foot",
+        "status": "FOUND",
+        "queryKey": "foot",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "foot",
+        "regionCount": 3,
+        "resultHash": "63393d341a270426606e4ca02e57f0095e314c64dbda797e581e7540afd7766a",
+        "legacyR4Hash": "8eb944ac1377fdb789c598be10e24429de03fea18525ef8d4d3d1c7b7e56dffc",
+        "senseCount": 22,
+        "entryIds": [
+          "bb975623-823f-80e9-9668-53ae2192087f",
+          "3f284620-7bcc-85eb-b035-7e4523eae37b",
+          "846155f8-a275-821c-8847-97e9cc7fffb6"
+        ],
+        "lemmaKeys": [
+          "foot"
+        ],
+        "sqlEntryCount": 3,
+        "directLemmaRows": 3,
+        "formRows": 0
+      },
+      {
+        "word": "mice",
+        "status": "FOUND",
+        "queryKey": "mice",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "mouse",
+        "regionCount": 1,
+        "resultHash": "27ec2e502c1ea6865835f0e21b481c965622c8babaa01290374ffe5723ab360e",
+        "legacyR4Hash": "9a516ea06b3557ba7ab5290e85dd2fbbadb4fac8b9f55feca9bc2b2651b0f546",
+        "senseCount": 2,
+        "entryIds": [
+          "d53e5635-e08f-8730-85a5-5576052a7409"
+        ],
+        "lemmaKeys": [
+          "mouse"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 0,
+        "formRows": 1
+      },
+      {
+        "word": "mouse",
+        "status": "FOUND",
+        "queryKey": "mouse",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "mouse",
+        "regionCount": 1,
+        "resultHash": "7f3cf0f93c06f4a8d81e2b13a8dd4f92c0d32f06dcb5e87acd02e61e0916b23d",
+        "legacyR4Hash": "41e9337e5087779ad109436982feb5139d438082f7daa31ced043ba2d594fda8",
+        "senseCount": 2,
+        "entryIds": [
+          "d53e5635-e08f-8730-85a5-5576052a7409"
+        ],
+        "lemmaKeys": [
+          "mouse"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "thought",
+        "status": "NOT_FOUND",
+        "queryKey": "thought",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "4a6585ad1dfb543c143ac641eff41f4c63c1b7eff394246c51eb28a67f5251cf",
+        "legacyR4Hash": "4a6585ad1dfb543c143ac641eff41f4c63c1b7eff394246c51eb28a67f5251cf",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "think",
+        "status": "NOT_FOUND",
+        "queryKey": "think",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "cb7ec7b11c65293dc7bbe7ba1054ec7cac97ec5fa8dd40ac1998cc75e154a40a",
+        "legacyR4Hash": "cb7ec7b11c65293dc7bbe7ba1054ec7cac97ec5fa8dd40ac1998cc75e154a40a",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "left",
+        "status": "NOT_FOUND",
+        "queryKey": "left",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "00691040f2e9be54cd9dac66881a2fd165997b33b82e0f991777dc00ba9074c9",
+        "legacyR4Hash": "00691040f2e9be54cd9dac66881a2fd165997b33b82e0f991777dc00ba9074c9",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "leave",
+        "status": "NOT_FOUND",
+        "queryKey": "leave",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "077dfb3aab840e92e8e61f58bfdd6c23e309148ac62427a4d923c7a72bfa58e7",
+        "legacyR4Hash": "077dfb3aab840e92e8e61f58bfdd6c23e309148ac62427a4d923c7a72bfa58e7",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "lie",
+        "status": "NOT_FOUND",
+        "queryKey": "lie",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "840beb5939c3c20d50692758c2cdc4498066aea964b46660c112379dc0da9fc8",
+        "legacyR4Hash": "840beb5939c3c20d50692758c2cdc4498066aea964b46660c112379dc0da9fc8",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "lay",
+        "status": "FOUND",
+        "queryKey": "lay",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "lay",
+        "regionCount": 6,
+        "resultHash": "89470d8fe41d271edd5ea52e29d75668873a10412d39b561aca2ee4c14153c31",
+        "legacyR4Hash": "473601187110ba4c77339d16f97176ccd6525bf8f4765fb61199e77c473b909a",
+        "senseCount": 27,
+        "entryIds": [
+          "6a277f4c-5e1c-87cd-8e59-fd2127c482d5",
+          "a3894424-47d5-8ca6-b895-e5c14402f1dd",
+          "8c89a74e-26ff-8a15-ac3f-cbc2f896df67",
+          "15effc06-43e9-8024-9103-8681748df00a",
+          "d77f0337-822a-8968-8e7c-168a92379b85",
+          "f5891de6-588b-8967-816d-c4ea6e7ce4fd"
+        ],
+        "lemmaKeys": [
+          "lay"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 6,
+        "formRows": 0
+      },
+      {
+        "word": "lying",
+        "status": "NOT_FOUND",
+        "queryKey": "lying",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "74e54f9ffe5a6be10571d83b6c9de17872971e92d6d5c250329265fe29d4c624",
+        "legacyR4Hash": "74e54f9ffe5a6be10571d83b6c9de17872971e92d6d5c250329265fe29d4c624",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "set",
+        "status": "FOUND",
+        "queryKey": "set",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "set",
+        "regionCount": 4,
+        "resultHash": "9450c90bcc3c9ed7c922d37ef085c75ade0aca1e14510d404189af58e205844a",
+        "legacyR4Hash": "a83e934754620653081816898875e63f203b849a5793c38d531a83a0e3571128",
+        "senseCount": 50,
+        "entryIds": [
+          "98e0e83f-cf00-8fed-86c9-f0311e6f6b11",
+          "22e019d3-92ba-8ca1-beaf-002bc4a26999",
+          "ecb449ef-ca4c-825f-9f9d-989fba4b8dcd",
+          "74858ba5-49f3-89fe-a8de-d3d1694516f4"
+        ],
+        "lemmaKeys": [
+          "set"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 4,
+        "formRows": 0
+      },
+      {
+        "word": "light",
+        "status": "NOT_FOUND",
+        "queryKey": "light",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "3d0e8dec674b2b51854c201cb81ebe511c84611e616df2457782326972c14438",
+        "legacyR4Hash": "3d0e8dec674b2b51854c201cb81ebe511c84611e616df2457782326972c14438",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "well",
+        "status": "FOUND",
+        "queryKey": "well",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "well",
+        "regionCount": 24,
+        "resultHash": "4f7cb4dfa704f66189b14480788a3d6526d868ebacc37bac216e0bf8301ba142",
+        "legacyR4Hash": "b2a9e37ac62d069799c6ce0ff77541ec243a6a5ef882eca9c4cda2de2f0027fc",
+        "senseCount": 112,
+        "entryIds": [
+          "869a2c68-0935-88eb-b112-fa34174dff08",
+          "bd948bf7-4e8a-8860-ac4f-e1e8602740e4",
+          "34aacd92-d1b0-816f-8232-1e3421eeff6c",
+          "62fe4c09-9dfb-8f16-9497-2c340ace2c37",
+          "52e546fc-04e6-80a3-a2d6-49cf82b4ab34",
+          "5766726d-3f40-811f-a064-9ffc55dfad0c",
+          "ce866976-fd82-891d-8b15-1fa302912216",
+          "659cf431-0106-8ed9-98ae-f5c2a91e278a",
+          "22015115-7858-82b4-8a81-71925d1d9884",
+          "6ab4809a-dcb0-8393-a1c9-60bb6c97d74b",
+          "cc430ff7-f36c-8a1b-b289-6d4ce19a4425",
+          "7aa80ad4-b27b-8fb7-b852-b242af7a4d7f",
+          "798c805b-e6b9-80da-8355-5eb37dbb9204",
+          "5bb7eb6e-a765-811a-9dbf-3252e3c7d389",
+          "38621d1b-1b79-813f-aede-d6f1b7c19ba9",
+          "831000de-b998-8a16-b2e1-a9ec135178ae",
+          "45c7ebeb-1e80-88a6-981b-54008ada0cf3",
+          "2b7599ec-c79d-8600-8cd5-d5365720c3f4",
+          "4ce7ee6d-da36-812c-8b25-6282f70cbc49",
+          "b7e61dbd-3a61-8fad-8813-91076d88c3d2",
+          "cd57681e-cf46-8a5d-8da2-e8e71ea74196",
+          "41d7c38c-3bc5-8c9c-a4e6-ff0f37a51197",
+          "71d6b0cc-fb77-87a0-9f14-6d05418eea08",
+          "be2350c4-f82b-8aed-8235-f031464eaf91"
+        ],
+        "lemmaKeys": [
+          "well"
+        ],
+        "sqlEntryCount": 24,
+        "directLemmaRows": 24,
+        "formRows": 0
+      },
+      {
+        "word": "fast",
+        "status": "FOUND",
+        "queryKey": "fast",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "fast",
+        "regionCount": 4,
+        "resultHash": "93a3f55247fd71c753a5fc9985a9bff2eed860c3d8e13352bf556dced0b9e1cf",
+        "legacyR4Hash": "91855eb4a0870cb62d8292e09cb3158b5a0013e76a099b276f76c6558f8d9a8d",
+        "senseCount": 44,
+        "entryIds": [
+          "10e543f4-3263-8a97-9bc4-230d97460766",
+          "e07f68a2-d77c-872d-ba72-894cad8e8937",
+          "e4f148d8-2d5e-8536-9c50-28037eaa9c1b",
+          "1c5e95c1-a290-8503-9b8c-f018234b8ecd"
+        ],
+        "lemmaKeys": [
+          "fast"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 4,
+        "formRows": 0
+      },
+      {
+        "word": "hard",
+        "status": "FOUND",
+        "queryKey": "hard",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "hard",
+        "regionCount": 1,
+        "resultHash": "fed9bca6915338c882172967674aadef5c85d8504a99be0fa2bfa5f6b8b7c3f6",
+        "legacyR4Hash": "9dfe7ea363d0e3d4cd505fdfa5c929164e0d6931d676fee12aa73818314157ce",
+        "senseCount": 20,
+        "entryIds": [
+          "465aa4a4-2729-8306-9a7e-9110272fa819"
+        ],
+        "lemmaKeys": [
+          "hard"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "record",
+        "status": "FOUND",
+        "queryKey": "record",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "record",
+        "regionCount": 3,
+        "resultHash": "5ee6860883f4599f622f38dafab7f184ef92cd5935049604019625154ce33452",
+        "legacyR4Hash": "b63ac6986331b421d8f97dafce7c34d79bef163ca7356f8c650fc5d1b4327299",
+        "senseCount": 45,
+        "entryIds": [
+          "3aaa421a-cfad-89d4-a8be-346134a3f970",
+          "8e40dc0a-4f67-8eed-8cf9-ace5860efe7e",
+          "bc25fe3e-b87b-8f12-b88d-99da6ae76f2b"
+        ],
+        "lemmaKeys": [
+          "record"
+        ],
+        "sqlEntryCount": 3,
+        "directLemmaRows": 3,
+        "formRows": 0
+      },
+      {
+        "word": "present",
+        "status": "FOUND",
+        "queryKey": "present",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "present",
+        "regionCount": 12,
+        "resultHash": "91f55de3731c0aa5cb5556c20324d20c0594220f21426885f92ca3759929885f",
+        "legacyR4Hash": "00c9390e6f2d8851e1bbed03fc6189d31a7151e6cb5f4e099357c3b15dfc1708",
+        "senseCount": 57,
+        "entryIds": [
+          "e102611f-f3ae-8b2b-8b77-844e3b69ab2f",
+          "e2c79281-5ab6-85a2-b497-81f61db15ceb",
+          "ba14b5e8-67b4-84cc-9783-bb9fd46452ba",
+          "3e37e08a-40a9-8ada-9711-7ce4e6d054d0",
+          "df552bfe-9a39-8ba5-9bc4-6696c517f54c",
+          "c2a5eb1d-66f5-8170-b178-5409c31fa4bc",
+          "c115c2ca-e61a-854b-b06b-6091c640eceb",
+          "fc86dc52-2e30-891a-8f69-f573188ca331",
+          "531f7a84-c2b1-8fb8-9ef4-0b4401a78c83",
+          "ec8eef43-d431-8bf6-8a18-b00f4e5a5fe2",
+          "4d61fb55-b7b9-8797-9932-0d87997ce5ee",
+          "a3f95e16-be95-8446-b947-bc0aaddc0d6b"
+        ],
+        "lemmaKeys": [
+          "present"
+        ],
+        "sqlEntryCount": 12,
+        "directLemmaRows": 12,
+        "formRows": 0
+      },
+      {
+        "word": "lead",
+        "status": "FOUND",
+        "queryKey": "lead",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "lead",
+        "regionCount": 4,
+        "resultHash": "b5763d3c7b972922228da56c4d55b06fa21fd3dd32e88d7a259494930894e6ff",
+        "legacyR4Hash": "6044fa38e8ed5ee075c08119b8bf97878a0082f725051543ef145d74d1f4ebd2",
+        "senseCount": 38,
+        "entryIds": [
+          "49db0d69-c8b4-8b8b-a43c-f65c1c71fbaf",
+          "8f782541-cda0-80db-9d04-7ddddca60ae4",
+          "ed6d89f2-af91-8fd9-8e7d-f5133a7db44b",
+          "0900ae31-2574-8d84-8a77-f2b115526517"
+        ],
+        "lemmaKeys": [
+          "lead"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 4,
+        "formRows": 0
+      },
+      {
+        "word": "wind",
+        "status": "FOUND",
+        "queryKey": "wind",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "wind",
+        "regionCount": 4,
+        "resultHash": "40b4a31a6a7e691528759b4283ddd41eef8b7301f7da8516289179e4bb57632e",
+        "legacyR4Hash": "fbe4a1e8cf20dad873fa04685515af810b8af773ab2b90758bc7b56cf24a0efb",
+        "senseCount": 22,
+        "entryIds": [
+          "02e8df72-1e28-8a5d-af03-0d51e9914a84",
+          "bc956fd6-d969-84d0-98f8-439de352594e",
+          "e41cf0e3-5592-86d9-8e9c-d8054b1500c8",
+          "ef97959f-64cb-89f2-b974-ce8937a1c8c3"
+        ],
+        "lemmaKeys": [
+          "wind"
+        ],
+        "sqlEntryCount": 4,
+        "directLemmaRows": 4,
+        "formRows": 0
+      },
+      {
+        "word": "bank",
+        "status": "FOUND",
+        "queryKey": "bank",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "bank",
+        "regionCount": 6,
+        "resultHash": "be623af0c4777d85c0acf237b7bbdfe9b5aec061605dcda03c34a7107001a5c1",
+        "legacyR4Hash": "cf42efaf7fc226765c1cd7d76b3ecc709148a5a2fc1c24bdbf269db5ebf49d04",
+        "senseCount": 24,
+        "entryIds": [
+          "cc017464-7d31-801e-8664-0ee1778f7bee",
+          "3f8e0786-b1be-8b25-aeca-98982cc936d6",
+          "db8b6feb-98bb-8642-8871-9ca0703a6aab",
+          "59195f2e-84aa-8046-9b60-4cab8e5de20e",
+          "7f08b418-0023-8863-95db-0fbf2ca4b960",
+          "e2a8ea90-8ce0-816f-82a0-6e839a8e0635"
+        ],
+        "lemmaKeys": [
+          "bank"
+        ],
+        "sqlEntryCount": 6,
+        "directLemmaRows": 6,
+        "formRows": 0
+      },
+      {
+        "word": "spring",
+        "status": "NOT_FOUND",
+        "queryKey": "spring",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "f56e531e9c4da9251be534b84085c7b2161b2e124cedbf440797db8e3199c7b4",
+        "legacyR4Hash": "f56e531e9c4da9251be534b84085c7b2161b2e124cedbf440797db8e3199c7b4",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "close",
+        "status": "NOT_FOUND",
+        "queryKey": "close",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "86df6a505152100a9bc180099d6a1c887a50e89dfda1b7abeb799d706ce458b2",
+        "legacyR4Hash": "86df6a505152100a9bc180099d6a1c887a50e89dfda1b7abeb799d706ce458b2",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "open",
+        "status": "NOT_FOUND",
+        "queryKey": "open",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "0b68dd3bb7fcd7f7ff5c12b451f0dfb1afaa3e9e0eb02cf5c9f9e8be94995546",
+        "legacyR4Hash": "0b68dd3bb7fcd7f7ff5c12b451f0dfb1afaa3e9e0eb02cf5c9f9e8be94995546",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "beautiful",
+        "status": "FOUND",
+        "queryKey": "beautiful",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "beautiful",
+        "regionCount": 1,
+        "resultHash": "7c8970ab113bce2a982a0e00fcc60547d65cab04cfa9959b562f7d8021bccad9",
+        "legacyR4Hash": "5f71deafeee03ecacedf2e2ba85fb548414d4787dbb993f3de02b513f3dbfff0",
+        "senseCount": 3,
+        "entryIds": [
+          "899bd205-0cf3-8ac2-9127-813f8036b683"
+        ],
+        "lemmaKeys": [
+          "beautiful"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "quickly",
+        "status": "NOT_FOUND",
+        "queryKey": "quickly",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "d6ecfb9b110f58554e1e1a6d50a1ee97b30c91dc3d0ca62b3a325da7a4774c2d",
+        "legacyR4Hash": "d6ecfb9b110f58554e1e1a6d50a1ee97b30c91dc3d0ca62b3a325da7a4774c2d",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "the",
+        "status": "FOUND",
+        "queryKey": "the",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "the",
+        "regionCount": 1,
+        "resultHash": "cd3bfc14f9f14c99f85c1369cc314cb395c2cc7979ddb49b5cc147a667fed140",
+        "legacyR4Hash": "84ff9494f2b8845ce9df5ba783de2db338afc92134c48f9d41d0c32ab01fb049",
+        "senseCount": 19,
+        "entryIds": [
+          "b6a5c327-6887-8562-bbab-30212015c117"
+        ],
+        "lemmaKeys": [
+          "the"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "an",
+        "status": "FOUND",
+        "queryKey": "an",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "an",
+        "regionCount": 1,
+        "resultHash": "83ed7cc162a38110688123403a69bdda3dae5d3a4b858ceab2b6c27ab70909af",
+        "legacyR4Hash": "9d2ecc68c1b185e508508e195a9a2aa4dd07e9a5879bd16658a7d55cab346f0c",
+        "senseCount": 2,
+        "entryIds": [
+          "9f565a50-5852-8a01-93fd-6c47d3f4fc57"
+        ],
+        "lemmaKeys": [
+          "an"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "can't",
+        "status": "NOT_FOUND",
+        "queryKey": "can't",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "c321e9543b5478b4d933094a9f5cb09d178ea41d88c40e5b07ab54ac7fa466ba",
+        "legacyR4Hash": "c321e9543b5478b4d933094a9f5cb09d178ea41d88c40e5b07ab54ac7fa466ba",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "mother-in-law",
+        "status": "FOUND",
+        "queryKey": "mother-in-law",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "mother-in-law",
+        "regionCount": 1,
+        "resultHash": "fd70790bc8868f10175b45b3e4bf2b51c2bd4716a98948c4badee68a08d8abf2",
+        "legacyR4Hash": "ea9d99aed836c6723f3d74813cfa026aa3ce2083e8d508c82776091da70284e2",
+        "senseCount": 1,
+        "entryIds": [
+          "e46afc73-6c1a-86e1-b0ad-0938068ec17d"
+        ],
+        "lemmaKeys": [
+          "mother-in-law"
+        ],
+        "sqlEntryCount": 1,
+        "directLemmaRows": 1,
+        "formRows": 0
+      },
+      {
+        "word": "colour",
+        "status": "FOUND",
+        "queryKey": "colour",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": "colour",
+        "regionCount": 2,
+        "resultHash": "56235e91b8affa3521c7fa01b98427e3f836dd5dcc7132babe22a99830be6091",
+        "legacyR4Hash": "3926f41fb19e4bb40b74cfadb49956288d2dc18a4d9bf2d6e8702a1e490e0d41",
+        "senseCount": 26,
+        "entryIds": [
+          "285a13c0-97a6-8984-8f1a-b6f07af1e062",
+          "19ef5325-1ccb-8fc2-ad4f-e8265c747295"
+        ],
+        "lemmaKeys": [
+          "colour"
+        ],
+        "sqlEntryCount": 2,
+        "directLemmaRows": 2,
+        "formRows": 0
+      },
+      {
+        "word": "quick",
+        "status": "NOT_FOUND",
+        "queryKey": "quick",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "2e3e0dd234cf1dcc7f9d1be485602255874e6ece5e2cae5f34a092339e4b73c8",
+        "legacyR4Hash": "2e3e0dd234cf1dcc7f9d1be485602255874e6ece5e2cae5f34a092339e4b73c8",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "cannot",
+        "status": "NOT_FOUND",
+        "queryKey": "cannot",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "39c23beb91428a5f3a276102e8e06ef9f26a8e53f42de7890600855a36b248d8",
+        "legacyR4Hash": "39c23beb91428a5f3a276102e8e06ef9f26a8e53f42de7890600855a36b248d8",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "flash",
+        "status": "NOT_FOUND",
+        "queryKey": "flash",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "813bddb00bd22a792284d05821c621e7300d3c68bc3ab80417f28a43534d7d5f",
+        "legacyR4Hash": "813bddb00bd22a792284d05821c621e7300d3c68bc3ab80417f28a43534d7d5f",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "eye",
+        "status": "NOT_FOUND",
+        "queryKey": "eye",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "d70d55721e9d783800a7ef4d02713fcd2e9d7449397e022bbc1efb85d03f466f",
+        "legacyR4Hash": "d70d55721e9d783800a7ef4d02713fcd2e9d7449397e022bbc1efb85d03f466f",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "mind",
+        "status": "NOT_FOUND",
+        "queryKey": "mind",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "f7da6db3ddf4715fa8ba34dcfb418d953caa074638f4880fffcc5bf41b437303",
+        "legacyR4Hash": "f7da6db3ddf4715fa8ba34dcfb418d953caa074638f4880fffcc5bf41b437303",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "day",
+        "status": "NOT_FOUND",
+        "queryKey": "day",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "9880c92016a76168a4169a12c74e9ace24fec5412651e3de402a9a054a154b0a",
+        "legacyR4Hash": "9880c92016a76168a4169a12c74e9ace24fec5412651e3de402a9a054a154b0a",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      },
+      {
+        "word": "dead",
+        "status": "NOT_FOUND",
+        "queryKey": "dead",
+        "dataset": {
+          "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+          "datasetVersion": "col-local-mvp-1",
+          "normalizationVersion": "col-normalize-v1",
+          "provider": "local-col",
+          "policyVersion": "unverified"
+        },
+        "resolvedLemmaKey": null,
+        "regionCount": 0,
+        "resultHash": "19de134152891df0d0cccc02acb40dfd879beb1bce83d4cb5dbb4896d480c8d3",
+        "legacyR4Hash": "19de134152891df0d0cccc02acb40dfd879beb1bce83d4cb5dbb4896d480c8d3",
+        "senseCount": 0,
+        "entryIds": [],
+        "lemmaKeys": [],
+        "sqlEntryCount": 0,
+        "directLemmaRows": 0,
+        "formRows": 0
+      }
+    ]
+  },
+  "after": {
+    "version": 1,
+    "datasetHex": "9ebe9056db268dac99c6f45713f0b6d9",
+    "status": "READY",
+    "manifest": {
+      "files": [
+        {
+          "name": "entries.jsonl",
+          "sha256": "56b9677cf02147750bbb2271e8030a625658d29b611ee0b91d3b846f7eaaeef2",
+          "lineCount": 92907,
+          "sizeBytes": 65302279
+        },
+        {
+          "name": "senses.jsonl",
+          "sha256": "7b186201a90edbb7c5ee8c28eab1d7e8bd3a2320eea6229d1d4856efb569e8e4",
+          "lineCount": 149337,
+          "sizeBytes": 79960371
+        },
+        {
+          "name": "forms.jsonl",
+          "sha256": "561e04686960cef9f96add5423336dc682db0f3d9bac7342feae048c1f181996",
+          "lineCount": 73624,
+          "sizeBytes": 21001415
+        },
+        {
+          "name": "dispositions.jsonl",
+          "sha256": "b1bc9daca5a61d3b3b895a1f6849f5f02e932025160745d7becec6411aec1b81",
+          "lineCount": 121872,
+          "sizeBytes": 25851671
+        },
+        {
+          "name": "issues.jsonl",
+          "sha256": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+          "lineCount": 5904,
+          "sizeBytes": 2084777
+        },
+        {
+          "name": "quality-report.json",
+          "sha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+          "lineCount": 1,
+          "sizeBytes": 755
+        }
+      ],
+      "counts": {
+        "formCount": 73624,
+        "entryCount": 92907,
+        "senseCount": 149337,
+        "sourceTotal": 121872,
+        "sourceFailed": 5311,
+        "formGenerated": 73700,
+        "sourceSkipped": 25293,
+        "sourceSucceeded": 91268,
+        "formDeduplicated": 76
+      },
+      "rights": {
+        "status": "UNVERIFIED",
+        "attribution": "���� COL����Դ��ʹ��Ȩ������ʵ",
+        "policyVersion": "unverified",
+        "snapshotAllowed": false,
+        "distributionAllowed": false
+      },
+      "source": {
+        "mddSha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3",
+        "mdxSha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611",
+        "sourceHash": "97338c3885dd6babe864402e6e40435293881758f41c6d176d3b4c9ca705c895"
+      },
+      "quality": {
+        "reportSha256": "3db107faa9b43bd47ebb54aded0001c84e690715f051f1a66ca66293cd7f7006",
+        "releaseEligible": false,
+        "localMvpEligible": true,
+        "exclusionApprovalHash": null
+      },
+      "datasetId": "9ebe9056-db26-8dac-99c6-f45713f0b6d9",
+      "contentHash": "4a54069bf8870053879e632cd68b8dd83b20e3fbf0248390a1f1828c6d01a290",
+      "identityHash": "9ebe9056db268dac19c6f45713f0b6d993ab7a1a3e5e67a5bbec7c5fdec87cac",
+      "rulesVersion": "col-extract-r4",
+      "usageProfile": "LOCAL_MVP",
+      "parserVersion": "js-mdict@6.0.6",
+      "schemaVersion": "readict-col-bundle-2",
+      "adoptionPolicy": "col-local-mvp-v1",
+      "datasetVersion": "col-local-mvp-1",
+      "diagnosticOnly": false,
+      "converterVersion": "readict-col-converter-4",
+      "normalizationVersion": "col-normalize-v1"
+    },
+    "entries": 92907,
+    "senses": 149337,
+    "forms": 73624
+  },
+  "activeUnchanged": true
+}

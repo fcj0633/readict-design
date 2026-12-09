@@ -1,0 +1,20 @@
+{
+  "remainingRelationOnlyFinalFails": 193,
+  "issueSourceCounts": {
+    "REFERENCE_TARGET_QUARANTINED": 175,
+    "REFERENCE_CYCLE": 17,
+    "REFERENCE_DANGLING": 1
+  },
+  "giveAndTakeCandidateTargets": [
+    "s45232:r0:c0",
+    "s45232:r1:c0",
+    "s45232:r2:c0",
+    "s45248:r0:c0",
+    "s45248:r1:c0",
+    "s45248:r2:c0",
+    "s45252:r0:c0",
+    "s45252:r1:c0",
+    "s45252:r2:c0"
+  ],
+  "meaning": "Selected by relation-only final issue codes; equals 193 remaining graph-only failures. Issue counts are distinct source counts, not word damage totals."
+}

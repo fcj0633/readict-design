@@ -1,0 +1,5121 @@
+{
+  "acceptedSourcesWithBlockedRequiredReferences": 0,
+  "violations": [],
+  "original15": [
+    {
+      "sourceOrdinal": 9074,
+      "disposition": {
+        "sourceOrdinal": 9074,
+        "indexKey": "bear",
+        "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "ac76170bb37641c0a3742009a6c5dce1c59871428ff182c8c166a7492fb8294e",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 17558,
+            "endOffset": 17654,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "bore",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 12482,
+              "targetComponentKey": "s12482:r0:c0",
+              "headword": "bore",
+              "pos": [
+                "verb",
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:12482",
+                "s12482:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "35561ce6a1aed7df057379148cdc342cd37db0d8fb356a40e9f164027bdf7f82",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 17923,
+            "endOffset": 18021,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "borne",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 12507,
+              "path": [
+                "source:12507"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "357581577c9e8279e6aca7893fb84c0aa6a9c9b5cee2805361373136a7653090",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19332,
+            "endOffset": 19430,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "brunt",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 13892,
+              "targetComponentKey": "s13892:r0:c0",
+              "headword": "brunt",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:13892",
+                "s13892:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "3beca27e638c47739fc4032ff8ef8ba73dffbcfc8bbfcf3aaa97f4463b1d8492",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20734,
+            "endOffset": 20832,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "fruit",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 43057,
+              "targetComponentKey": "s43057:r0:c0",
+              "headword": "fruit",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:43057",
+                "s43057:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "7b890a068ab5ab3cf0c60649d2420bdbd50df4685e8e66966388856ee03dc1b9",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 22142,
+            "endOffset": 22238,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "grin",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 47096,
+              "targetComponentKey": "s47096:r0:c0",
+              "headword": "grin",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47096",
+                "s47096:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "1cea565bfd340ec85de6ce8916d93e2aea65d592002b8f4724c82622b1b6fed6",
+          "sourceOrdinal": 9074,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23544,
+            "endOffset": 23640,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "e1c6c386150716debc405ddff9dac4c41bb6e5934cc3d38eb1a32f4b2f64856f",
+          "targetLiteral": "mind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r0:c0",
+              "headword": "mind",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r1:c0",
+              "headword": "mind",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 9108,
+      "disposition": {
+        "sourceOrdinal": 9108,
+        "indexKey": "bears",
+        "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "32834d2e3815ebc07d1543311e63cc4059901e4e118ffeae3797615a9547e449",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 17548,
+            "endOffset": 17613,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "bore",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 12482,
+              "targetComponentKey": "s12482:r0:c0",
+              "headword": "bore",
+              "pos": [
+                "verb",
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:12482",
+                "s12482:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "18acf035a3ff7a4b8dde48d8d8ab9bf00e6be6d409767e4c23830d6394a54bcb",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 17882,
+            "endOffset": 17949,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "borne",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 12507,
+              "path": [
+                "source:12507"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "13fe5464ce120d2fecac0c2875cf2ce68e5aecd9680995ce4b191a853226cb23",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19255,
+            "endOffset": 19322,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "brunt",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 13892,
+              "targetComponentKey": "s13892:r0:c0",
+              "headword": "brunt",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:13892",
+                "s13892:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "e8bd8675cb707772a91e3524cfcc9c7f5472018e234272cd02d7656d24cb468c",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20621,
+            "endOffset": 20688,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "fruit",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 43057,
+              "targetComponentKey": "s43057:r0:c0",
+              "headword": "fruit",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:43057",
+                "s43057:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "96823ff2fb1bc11b4e9a7d93d64cea7d5c43e9183b2bc488f6ea742ed2ef0d69",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 21993,
+            "endOffset": 22058,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "grin",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 47096,
+              "targetComponentKey": "s47096:r0:c0",
+              "headword": "grin",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47096",
+                "s47096:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "8afa2f055c85961e3c10ad19a19addb2b9070531997ecdc41dd20625471af1ff",
+          "sourceOrdinal": 9108,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23359,
+            "endOffset": 23424,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "9b6dc5c292ae90c70684e7c886126bec54950dcf1ae806592fa04b39f2e16430",
+          "targetLiteral": "mind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r0:c0",
+              "headword": "mind",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r1:c0",
+              "headword": "mind",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 13218,
+      "disposition": {
+        "sourceOrdinal": 13218,
+        "indexKey": "break",
+        "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "9690ebed9dc85dc9c9bc1af4e166dc86e8b2dda8be97fc75a825d30813e78235",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 43909,
+            "endOffset": 44007,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "broke",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 13696,
+              "targetComponentKey": "s13696:r0:c0",
+              "headword": "broke",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:13696",
+                "s13696:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "2f0eb5eec79cef5dada2a95d014fb7e8968765ba0950fb75e5fe23d12b4c084e",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 44276,
+            "endOffset": 44376,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "broken",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 13697,
+              "targetComponentKey": "s13697:r0:c0",
+              "headword": "broken",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:13697",
+                "s13697:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "3f815aad2100a8e540e8b763e0efebca0df50b2c2d781fd9cc2b21d0378c2a7f",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 44645,
+            "endOffset": 44753,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "heartbreak",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 2,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49427,
+              "targetComponentKey": "s49427:r0:c0",
+              "headword": "heartbreak",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49427",
+                "s49427:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "8b87be2427f4e86c44e9498a0778123405f061ac24da5abee9223bf007e2bc21",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 45022,
+            "endOffset": 45136,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "heartbreaking",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 3,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49429,
+              "targetComponentKey": "s49429:r0:c0",
+              "headword": "heartbreaking",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:49429",
+                "s49429:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "99c8c18fc690862e56404c5084d5fa6f70ef6e4d55ce108a00fe54968290d8ce",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 45405,
+            "endOffset": 45515,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "heartbroken",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 4,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49431,
+              "targetComponentKey": "s49431:r0:c0",
+              "headword": "heartbroken",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:49431",
+                "s49431:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "92869016e11d82947fe33d0626daa5482413fcecb2e99d1a04729c2c75506ccd",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 45784,
+            "endOffset": 45888,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "outbreak",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 5,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 75275,
+              "targetComponentKey": "s75275:r0:c0",
+              "headword": "outbreak",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:75275",
+                "s75275:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "dda87f1c772302effa7f77fba553d173c3e69de74f6315a097383e7f92bc6294",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 47192,
+            "endOffset": 47288,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "even",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 37248,
+              "targetComponentKey": "s37248:r0:c0",
+              "headword": "even",
+              "pos": [
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:37248",
+                "s37248:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 37248,
+              "targetComponentKey": "s37248:r1:c0",
+              "headword": "even",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:37248",
+                "s37248:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "69197234bbe59dbb7379cefbe04212257796697a952ebb1cf2158aa27a9cc351",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 48598,
+            "endOffset": 48698,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "ground",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r0:c0",
+              "headword": "ground",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r1:c0",
+              "headword": "ground",
+              "pos": [
+                "verb",
+                "adjective"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r2:c0",
+              "headword": "ground",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r2:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "1a602258a57bf512de96df4b49186b836a492344cdecaaa4959e7f1b7f289ea9",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 50013,
+            "endOffset": 50111,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "heart",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r0:c0",
+              "headword": "heart",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r1:c0",
+              "headword": "heart",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "7ae3f8a8f840915f1dbf46587bf85232bc416644d7959acbf7955a54fa525bcc",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 51423,
+            "endOffset": 51519,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "hell",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49762,
+              "targetComponentKey": "s49762:r0:c0",
+              "headword": "hell",
+              "pos": [
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:49762",
+                "s49762:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49762,
+              "targetComponentKey": "s49762:r1:c0",
+              "headword": "hell",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49762",
+                "s49762:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "5995f81c234aed1b8b0a25069d14d228d926e8c142f65fc681ccb2e511cc0bc0",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 52826,
+            "endOffset": 52920,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "ice",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 5,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 52952,
+              "targetComponentKey": "s52952:r0:c0",
+              "headword": "ice",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:52952",
+                "s52952:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "c36b73db8e2d49593e02918719425ea0ab66df8e98a22953bc7216baa6cd2019",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 54225,
+            "endOffset": 54321,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "rank",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 6,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 87327,
+              "targetComponentKey": "s87327:r0:c0",
+              "headword": "rank",
+              "pos": [
+                "noun",
+                "verb",
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:87327",
+                "s87327:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "829c63eefa5bfc301744d1cb2457c6f8bea47f2a8521c3c506a2da4c4a2b5e43",
+          "sourceOrdinal": 13218,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 55625,
+            "endOffset": 55721,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "5e04cc8134c1770920b732a3c7a89ef5299bba2f390bd03f7f29b8bb9d9572a2",
+          "targetLiteral": "wind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 7,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 119523,
+              "targetComponentKey": "s119523:r0:c0",
+              "headword": "wind",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:119523",
+                "s119523:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 119523,
+              "targetComponentKey": "s119523:r1:c0",
+              "headword": "wind",
+              "pos": [
+                "verb",
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:119523",
+                "s119523:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 13262,
+      "disposition": {
+        "sourceOrdinal": 13262,
+        "indexKey": "breaks",
+        "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "11d798880451ac3c2a421dcffc049b52486375dbbc4281fde723be5da3097784",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 43889,
+            "endOffset": 43956,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "broke",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 13696,
+              "targetComponentKey": "s13696:r0:c0",
+              "headword": "broke",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:13696",
+                "s13696:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "9875d6324eb988c8808e6ac20842e072b65fca2857c11c8c42cfacceca0a480c",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 44225,
+            "endOffset": 44294,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "broken",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 13697,
+              "targetComponentKey": "s13697:r0:c0",
+              "headword": "broken",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:13697",
+                "s13697:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "9cdcfc6f5aafa22b99fd41edb5aed57a2af067a48331303c043ffeb3f4d6db57",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 44563,
+            "endOffset": 44640,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "heartbreak",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 2,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49427,
+              "targetComponentKey": "s49427:r0:c0",
+              "headword": "heartbreak",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49427",
+                "s49427:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "b22b75eb9941d57472c42da76cb4b482d3f87d2d0e140cf03cd0360c304fb8dd",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 44909,
+            "endOffset": 44992,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "heartbreaking",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 3,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49429,
+              "targetComponentKey": "s49429:r0:c0",
+              "headword": "heartbreaking",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:49429",
+                "s49429:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "fff0863ff78d2a950e58cb87dd483924aaec571298604d537308061771891b5e",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 45261,
+            "endOffset": 45340,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "heartbroken",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 4,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49431,
+              "targetComponentKey": "s49431:r0:c0",
+              "headword": "heartbroken",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:49431",
+                "s49431:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "59c2fafccd93a943966b691077e7ef56e82e233e51623c85e0d3b2548ddd36a5",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 45609,
+            "endOffset": 45682,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "outbreak",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 5,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 75275,
+              "targetComponentKey": "s75275:r0:c0",
+              "headword": "outbreak",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:75275",
+                "s75275:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "d6bf89ca7f95f355e2d9da5bb6678b262432f982439f0958464d7006d920516c",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 46981,
+            "endOffset": 47046,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "even",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 37248,
+              "targetComponentKey": "s37248:r0:c0",
+              "headword": "even",
+              "pos": [
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:37248",
+                "s37248:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 37248,
+              "targetComponentKey": "s37248:r1:c0",
+              "headword": "even",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:37248",
+                "s37248:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "f022fe05a6e8a8414c75eab0f6bbca160257feefef44315fea332c6854117601",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 48351,
+            "endOffset": 48420,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "ground",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r0:c0",
+              "headword": "ground",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r1:c0",
+              "headword": "ground",
+              "pos": [
+                "verb",
+                "adjective"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r2:c0",
+              "headword": "ground",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r2:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "d73e1ddf84adcc13f1e12c7ab7475445e3694a0099c5dddfb7455a6f3c6748be",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 49730,
+            "endOffset": 49797,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "heart",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r0:c0",
+              "headword": "heart",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r1:c0",
+              "headword": "heart",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "d0d6cd068f0aef46776476c0384142046da6505f4ab0d8f877e15203f2b27b1e",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 51104,
+            "endOffset": 51169,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "hell",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49762,
+              "targetComponentKey": "s49762:r0:c0",
+              "headword": "hell",
+              "pos": [
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:49762",
+                "s49762:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49762,
+              "targetComponentKey": "s49762:r1:c0",
+              "headword": "hell",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49762",
+                "s49762:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "4d1b72abda48c2b0debacd07558f1c5c6d42ba951a4495e748d2231ddde5979c",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 52471,
+            "endOffset": 52534,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "ice",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 5,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 52952,
+              "targetComponentKey": "s52952:r0:c0",
+              "headword": "ice",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:52952",
+                "s52952:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "a19680e6b2ee64739d58ea510edc19f794e7fbf1c8af7ce4b00575dc5626413d",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 53834,
+            "endOffset": 53899,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "rank",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 6,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 87327,
+              "targetComponentKey": "s87327:r0:c0",
+              "headword": "rank",
+              "pos": [
+                "noun",
+                "verb",
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:87327",
+                "s87327:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "86c50ac20222dfe5f36181f1279fa1bbbc5ce4a89924a3c97d1c8460c80494c2",
+          "sourceOrdinal": 13262,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 55198,
+            "endOffset": 55263,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "073a450db53dd9b9f72d5f24c23b0494d8502b9a42fc671b66288c652209d15b",
+          "targetLiteral": "wind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 7,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 119523,
+              "targetComponentKey": "s119523:r0:c0",
+              "headword": "wind",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:119523",
+                "s119523:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 119523,
+              "targetComponentKey": "s119523:r1:c0",
+              "headword": "wind",
+              "pos": [
+                "verb",
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:119523",
+                "s119523:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 14548,
+      "disposition": {
+        "sourceOrdinal": 14548,
+        "indexKey": "burn",
+        "sourceRecordHash": "7ac6ed9fe9f211a1a835f48c1f9162d02c61d0c41be7a0bb1765acddbf83df48",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "f88604abcf4d94155a3f402f08ce1ce0f6ffbbaa35f61ddfb26b4258f4ed8c59",
+          "sourceOrdinal": 14548,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 21284,
+            "endOffset": 21386,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "7ac6ed9fe9f211a1a835f48c1f9162d02c61d0c41be7a0bb1765acddbf83df48",
+          "targetLiteral": "burning",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 14557,
+              "targetComponentKey": "s14557:r0:c0",
+              "headword": "burning",
+              "pos": [
+                "adjective",
+                "adverb"
+              ],
+              "path": [
+                "source:14557",
+                "s14557:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "5e41e2e7ab2182200dac4ee731b47fb040bddd542a9eddc2dc3b53e26e551472",
+          "sourceOrdinal": 14548,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23095,
+            "endOffset": 23195,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "7ac6ed9fe9f211a1a835f48c1f9162d02c61d0c41be7a0bb1765acddbf83df48",
+          "targetLiteral": "ground",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r0:c0",
+              "headword": "ground",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r1:c0",
+              "headword": "ground",
+              "pos": [
+                "verb",
+                "adjective"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r2:c0",
+              "headword": "ground",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r2:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "15a6f44ae18239c54d4adad83781578b7702d69d2f064f5e2c888001c1a76109",
+          "sourceOrdinal": 14548,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 24510,
+            "endOffset": 24614,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "7ac6ed9fe9f211a1a835f48c1f9162d02c61d0c41be7a0bb1765acddbf83df48",
+          "targetLiteral": "midnight",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 67145,
+              "targetComponentKey": "s67145:r0:c0",
+              "headword": "midnight",
+              "pos": [
+                "noun",
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:67145",
+                "s67145:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "9284883e4e3cee35b3dba60def43e93d40867bdc6f4668df88ab7dfdb12b1784",
+          "sourceOrdinal": 14548,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25926,
+            "endOffset": 26024,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "7ac6ed9fe9f211a1a835f48c1f9162d02c61d0c41be7a0bb1765acddbf83df48",
+          "targetLiteral": "money",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 68583,
+              "targetComponentKey": "s68583:r0:c0",
+              "headword": "money",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:68583",
+                "s68583:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 14569,
+      "disposition": {
+        "sourceOrdinal": 14569,
+        "indexKey": "burns",
+        "sourceRecordHash": "3cbeb870fd22461b08289315549b7b846226015efe59dd0215da3be9c8add730",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "854cc85df58b11e52e72c6a216dd9f0fdc1b7f5ef9f843eb3f0cc2ffface57f0",
+          "sourceOrdinal": 14569,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 21279,
+            "endOffset": 21350,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "3cbeb870fd22461b08289315549b7b846226015efe59dd0215da3be9c8add730",
+          "targetLiteral": "burning",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 14557,
+              "targetComponentKey": "s14557:r0:c0",
+              "headword": "burning",
+              "pos": [
+                "adjective",
+                "adverb"
+              ],
+              "path": [
+                "source:14557",
+                "s14557:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "6b7b82d81d10cddb5c973d3ae9c5cdf40498fc09075bcf140aecfaf9133ee6f8",
+          "sourceOrdinal": 14569,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23054,
+            "endOffset": 23123,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "3cbeb870fd22461b08289315549b7b846226015efe59dd0215da3be9c8add730",
+          "targetLiteral": "ground",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r0:c0",
+              "headword": "ground",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r1:c0",
+              "headword": "ground",
+              "pos": [
+                "verb",
+                "adjective"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47224,
+              "targetComponentKey": "s47224:r2:c0",
+              "headword": "ground",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:47224",
+                "s47224:r2:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "d01eae977eb188e8c590a5eccbb2be1a3ee9961fbb230d892d3c91ba3c8e702a",
+          "sourceOrdinal": 14569,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 24433,
+            "endOffset": 24506,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "3cbeb870fd22461b08289315549b7b846226015efe59dd0215da3be9c8add730",
+          "targetLiteral": "midnight",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 67145,
+              "targetComponentKey": "s67145:r0:c0",
+              "headword": "midnight",
+              "pos": [
+                "noun",
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:67145",
+                "s67145:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "fde08d13e4cc103378de4376563aee2007839768eae4e3b72d00759aedd73f25",
+          "sourceOrdinal": 14569,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25813,
+            "endOffset": 25880,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "3cbeb870fd22461b08289315549b7b846226015efe59dd0215da3be9c8add730",
+          "targetLiteral": "money",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 68583,
+              "targetComponentKey": "s68583:r0:c0",
+              "headword": "money",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:68583",
+                "s68583:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 39304,
+      "disposition": {
+        "sourceOrdinal": 39304,
+        "indexKey": "feel",
+        "sourceRecordHash": "11878f49b4c4bce792158523fb5f08f71009fa92e4d25baf3262d06d225a564a",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "d070946625582f6a684746cee6c7cb250b9e5f959d6b84020af87bf0d8ced2b9",
+          "sourceOrdinal": 39304,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19053,
+            "endOffset": 19155,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "11878f49b4c4bce792158523fb5f08f71009fa92e4d25baf3262d06d225a564a",
+          "targetLiteral": "feeling",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 39311,
+              "targetComponentKey": "s39311:r0:c0",
+              "headword": "feeling",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:39311",
+                "s39311:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "cda8781b4d6a5aa8e47fa7fd2f37c347f24e132f0810e18a7fd0a61b9e126b7d",
+          "sourceOrdinal": 39304,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19424,
+            "endOffset": 19520,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "11878f49b4c4bce792158523fb5f08f71009fa92e4d25baf3262d06d225a564a",
+          "targetLiteral": "felt",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 39378,
+              "targetComponentKey": "s39378:r0:c0",
+              "headword": "felt",
+              "pos": [
+                "noun",
+                "verb"
+              ],
+              "path": [
+                "source:39378",
+                "s39378:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "dc7ad478b512411c56fa1b0254d99d841823200a94c0119c7a32a247c9a17740",
+          "sourceOrdinal": 39304,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20820,
+            "endOffset": 20916,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "11878f49b4c4bce792158523fb5f08f71009fa92e4d25baf3262d06d225a564a",
+          "targetLiteral": "free",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 42557,
+              "targetComponentKey": "s42557:r0:c0",
+              "headword": "free",
+              "pos": [
+                "adjective",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:42557",
+                "s42557:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 39314,
+      "disposition": {
+        "sourceOrdinal": 39314,
+        "indexKey": "feels",
+        "sourceRecordHash": "f4c7aaca3f226796c8f3c3d2381864018af382ea80e222c89899a2ee97d1c8e6",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "0c4c79d4d940c8c0e402424620bc717eb2293201535c08d62e013a104cc56bef",
+          "sourceOrdinal": 39314,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19048,
+            "endOffset": 19119,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "f4c7aaca3f226796c8f3c3d2381864018af382ea80e222c89899a2ee97d1c8e6",
+          "targetLiteral": "feeling",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 39311,
+              "targetComponentKey": "s39311:r0:c0",
+              "headword": "feeling",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:39311",
+                "s39311:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "938a6bd4010e0d77d604f1f26ca2efdf02a88b047f5ff643b74172fa180ef681",
+          "sourceOrdinal": 39314,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 19388,
+            "endOffset": 19453,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "f4c7aaca3f226796c8f3c3d2381864018af382ea80e222c89899a2ee97d1c8e6",
+          "targetLiteral": "felt",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 39378,
+              "targetComponentKey": "s39378:r0:c0",
+              "headword": "felt",
+              "pos": [
+                "noun",
+                "verb"
+              ],
+              "path": [
+                "source:39378",
+                "s39378:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "edf6129685251c0267eb4caeb552e4369570d80c0e85e8ded17b2d26a60c5969",
+          "sourceOrdinal": 39314,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20748,
+            "endOffset": 20813,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "f4c7aaca3f226796c8f3c3d2381864018af382ea80e222c89899a2ee97d1c8e6",
+          "targetLiteral": "free",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 42557,
+              "targetComponentKey": "s42557:r0:c0",
+              "headword": "free",
+              "pos": [
+                "adjective",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:42557",
+                "s42557:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 45232,
+      "disposition": {
+        "sourceOrdinal": 45232,
+        "indexKey": "give",
+        "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "15d38c4b89ebe2ffce4002c7e0b377fdc6550cd257401b57fa2c1688acf6ccd2",
+          "sourceOrdinal": 45232,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25738,
+            "endOffset": 25836,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+          "targetLiteral": "given",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 45239,
+              "targetComponentKey": "s45239:r0:c0",
+              "headword": "given",
+              "pos": [
+                "adjective",
+                "preposition",
+                "unknown"
+              ],
+              "path": [
+                "source:45239",
+                "s45239:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "fc1237b7ecafda4888c57d4e82a021580c6ffff12e3eed43237d659360506117",
+          "sourceOrdinal": 45232,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 32029,
+            "endOffset": 32125,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+          "targetLiteral": "game",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 43870,
+              "targetComponentKey": "s43870:r0:c0",
+              "headword": "game",
+              "pos": [
+                "noun",
+                "adjective",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:43870",
+                "s43870:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "ce1d591d3f3b69fa50728af39789033859b07b44fbe4d47fc3de478afdc7b0c2",
+          "sourceOrdinal": 45232,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33429,
+            "endOffset": 33529,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+          "targetLiteral": "notice",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 72694,
+              "targetComponentKey": "s72694:r0:c0",
+              "headword": "notice",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:72694",
+                "s72694:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "e59a9dc3109e2c5966908ab9bba79dcee53381f1750c9500ece98e53b67f3e93",
+          "sourceOrdinal": 45232,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 34835,
+            "endOffset": 34931,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+          "targetLiteral": "rise",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 91191,
+              "targetComponentKey": "s91191:r0:c0",
+              "headword": "rise",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:91191",
+                "s91191:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "20b31eb5b3c3383f4cf160dbfe83c56069aaa6f72f7f0a8e839503c36c0449f5",
+          "sourceOrdinal": 45232,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 36233,
+            "endOffset": 36327,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "25c4cfe455438988ad1c63548004733344f94b2bc7b7cf768556ea3ee3e76b1f",
+          "targetLiteral": "way",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r0:c0",
+              "headword": "way",
+              "pos": [
+                "noun",
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r1:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r2:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r2:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r3:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r3:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r4:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r4:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 45248,
+      "disposition": {
+        "sourceOrdinal": 45248,
+        "indexKey": "gives",
+        "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "b614bdaafae2c715cdbc99627b3f6a9ae5e654c35b3e6adc67a286efecd00bf7",
+          "sourceOrdinal": 45248,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25718,
+            "endOffset": 25785,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "given",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 45239,
+              "targetComponentKey": "s45239:r0:c0",
+              "headword": "given",
+              "pos": [
+                "adjective",
+                "preposition",
+                "unknown"
+              ],
+              "path": [
+                "source:45239",
+                "s45239:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "b191a097730bfff987c89f051fd6ab325b46c28c4242bf37f977f818c6a7fcb8",
+          "sourceOrdinal": 45248,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 31973,
+            "endOffset": 32038,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "game",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 43870,
+              "targetComponentKey": "s43870:r0:c0",
+              "headword": "game",
+              "pos": [
+                "noun",
+                "adjective",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:43870",
+                "s43870:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "de4bb982fcfe195958412e034aec7a95276a7b545e9102b85ba1d3f68c3f7889",
+          "sourceOrdinal": 45248,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33337,
+            "endOffset": 33406,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "notice",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 72694,
+              "targetComponentKey": "s72694:r0:c0",
+              "headword": "notice",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:72694",
+                "s72694:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "5df18217963606b9bfd99781d3356c5e7116a48c5fbd160b66a94a0d7213d9e9",
+          "sourceOrdinal": 45248,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 34707,
+            "endOffset": 34772,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "rise",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 91191,
+              "targetComponentKey": "s91191:r0:c0",
+              "headword": "rise",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:91191",
+                "s91191:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "a12e48c92d80de51726f4c0c16d24e38434001d4fee8582f6677cc7dc2e87ec1",
+          "sourceOrdinal": 45248,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 36069,
+            "endOffset": 36132,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "way",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r0:c0",
+              "headword": "way",
+              "pos": [
+                "noun",
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r1:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r2:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r2:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r3:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r3:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r4:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r4:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 45252,
+      "disposition": {
+        "sourceOrdinal": 45252,
+        "indexKey": "giving",
+        "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "d66f7c33f2f3c602b5bf402846640fe40cd37cf942db913a9e55584af2fea8e6",
+          "sourceOrdinal": 45252,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25718,
+            "endOffset": 25785,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "given",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 45239,
+              "targetComponentKey": "s45239:r0:c0",
+              "headword": "given",
+              "pos": [
+                "adjective",
+                "preposition",
+                "unknown"
+              ],
+              "path": [
+                "source:45239",
+                "s45239:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "3292eee7135de17d786728619bae3b6df4578d3ea78b186398b238f101362482",
+          "sourceOrdinal": 45252,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 31973,
+            "endOffset": 32038,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "game",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 43870,
+              "targetComponentKey": "s43870:r0:c0",
+              "headword": "game",
+              "pos": [
+                "noun",
+                "adjective",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:43870",
+                "s43870:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "a7770ee40bba6e13518180d41ebd689ecab0c5306b36cf7f47226e86afda081c",
+          "sourceOrdinal": 45252,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33337,
+            "endOffset": 33406,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "notice",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 72694,
+              "targetComponentKey": "s72694:r0:c0",
+              "headword": "notice",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:72694",
+                "s72694:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "73edc3106606863d1dba6c4f2325f2a8bb2abb5231fd6a99a7a7852ed2a3dcf7",
+          "sourceOrdinal": 45252,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 34707,
+            "endOffset": 34772,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "rise",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 91191,
+              "targetComponentKey": "s91191:r0:c0",
+              "headword": "rise",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:91191",
+                "s91191:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "09828d9d7b3f9308db651cda58379737aaf0c9e7d07771ec549aafc894e2145a",
+          "sourceOrdinal": 45252,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 36069,
+            "endOffset": 36132,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "4d88f870172100ebf29e3cf226a0b69093911419dbc272507efd0d4bdc0b4cb5",
+          "targetLiteral": "way",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r0:c0",
+              "headword": "way",
+              "pos": [
+                "noun",
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r1:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r2:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r2:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r3:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r3:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 118135,
+              "targetComponentKey": "s118135:r4:c0",
+              "headword": "way",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:118135",
+                "s118135:r4:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 46069,
+      "disposition": {
+        "sourceOrdinal": 46069,
+        "indexKey": "good",
+        "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "e36442c91e35a4c9ae9cc2aaaaf443dd518d79181a526e045f430e42d0f813a8",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23609,
+            "endOffset": 23705,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "best",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9891,
+              "targetComponentKey": "s9891:r0:c0",
+              "headword": "best",
+              "pos": [
+                "unknown",
+                "noun",
+                "adverb"
+              ],
+              "path": [
+                "source:9891",
+                "s9891:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "e9414e63ee3d7a17dcbc406d919ee3b5298ec3a8e6e9459f30dc69c51846303d",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 23974,
+            "endOffset": 24074,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "better",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r0:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb",
+                "adjective",
+                "noun",
+                "pronoun"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r1:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r2:c0",
+              "headword": "better",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "75b1e040e9fb6c3c9abf268398acec6b09b1e123af66af6d8c89b1e3d5f957fe",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25378,
+            "endOffset": 25476,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "faith",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38579,
+              "targetComponentKey": "s38579:r0:c0",
+              "headword": "faith",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:38579",
+                "s38579:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "5e7704d5bb198f74dd27485d0c3892fc82cbec211cb86432bcc6b6b706b5888d",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 26781,
+            "endOffset": 26875,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "far",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38841,
+              "targetComponentKey": "s38841:r0:c0",
+              "headword": "far",
+              "pos": [
+                "adverb",
+                "adjective"
+              ],
+              "path": [
+                "source:38841",
+                "s38841:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38841,
+              "targetComponentKey": "s38841:r1:c0",
+              "headword": "far",
+              "pos": [
+                "adverb",
+                "unknown"
+              ],
+              "path": [
+                "source:38841",
+                "s38841:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38841,
+              "targetComponentKey": "s38841:r2:c0",
+              "headword": "far",
+              "pos": [
+                "adverb",
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:38841",
+                "s38841:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "c40f359607acf1b67e4a2dc9fea6d7d70fc5eddcb3fb66077791110b7bbf21e7",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 28183,
+            "endOffset": 28277,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "old",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 73914,
+              "targetComponentKey": "s73914:r0:c0",
+              "headword": "old",
+              "pos": [
+                "adjective",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:73914",
+                "s73914:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "ce402cb956ec6b9b737f75a8e0af6ce49839a5d6bba3da711a7daace7c89a98f",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 29581,
+            "endOffset": 29679,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "shape",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 96650,
+              "targetComponentKey": "s96650:r0:c0",
+              "headword": "shape",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:96650",
+                "s96650:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "e3ceb2c26188997f040eac2cfba8f8ba9222bb7f0ffa0f8a651547947453c3e6",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 31000,
+            "endOffset": 31098,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "stead",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 5,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 102944,
+              "targetComponentKey": "s102944:r0:c0",
+              "headword": "stead",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:102944",
+                "s102944:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "fe43e40e92eb3a9f0270d36949a7993218b3bb51e5a76a66519a095834694559",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 32401,
+            "endOffset": 32497,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "time",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 6,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 109663,
+              "targetComponentKey": "s109663:r0:c0",
+              "headword": "time",
+              "pos": [
+                "noun",
+                "conjunction"
+              ],
+              "path": [
+                "source:109663",
+                "s109663:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 109663,
+              "targetComponentKey": "s109663:r1:c0",
+              "headword": "time",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:109663",
+                "s109663:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 109663,
+              "targetComponentKey": "s109663:r2:c0",
+              "headword": "time",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:109663",
+                "s109663:r2:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 109663,
+              "targetComponentKey": "s109663:r3:c0",
+              "headword": "time",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:109663",
+                "s109663:r3:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 109663,
+              "targetComponentKey": "s109663:r4:c0",
+              "headword": "time",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:109663",
+                "s109663:r4:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "f6d62a3f4ba9d20b873fb1510b449f8636f9c4259dff0ba80e5fa08b32336de5",
+          "sourceOrdinal": 46069,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33807,
+            "endOffset": 33903,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "true",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 7,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 112225,
+              "targetComponentKey": "s112225:r0:c0",
+              "headword": "true",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:112225",
+                "s112225:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "95891c51a7fb4f2c95fb11456a67a5c01e291b88e645a02c105c601cf3501964",
+          "sourceOrdinal": 46069,
+          "region": 1,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 40954,
+            "endOffset": 41050,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "best",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 8,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9891,
+              "targetComponentKey": "s9891:r0:c0",
+              "headword": "best",
+              "pos": [
+                "unknown",
+                "noun",
+                "adverb"
+              ],
+              "path": [
+                "source:9891",
+                "s9891:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "b96d37d525c3239ac31faab2c4477ec58cebb169562cad1f08d7f72b6c93487b",
+          "sourceOrdinal": 46069,
+          "region": 1,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 41319,
+            "endOffset": 41419,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "better",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 8,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r0:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb",
+                "adjective",
+                "noun",
+                "pronoun"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r1:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r2:c0",
+              "headword": "better",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "61680498dd4dcbfb29175cf45dd4d6c677c85b080cd9303ab0300ea9095ffc73",
+          "sourceOrdinal": 46069,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 48807,
+            "endOffset": 48903,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "best",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 9,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9891,
+              "targetComponentKey": "s9891:r0:c0",
+              "headword": "best",
+              "pos": [
+                "unknown",
+                "noun",
+                "adverb"
+              ],
+              "path": [
+                "source:9891",
+                "s9891:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "51302cbf42e9b22f417d6ad2662cfa77ecf47aa83ed1cd7ed8a433c1186703b1",
+          "sourceOrdinal": 46069,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 49172,
+            "endOffset": 49272,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "better",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 9,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r0:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb",
+                "adjective",
+                "noun",
+                "pronoun"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r1:c0",
+              "headword": "better",
+              "pos": [
+                "unknown",
+                "adverb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 9974,
+              "targetComponentKey": "s9974:r2:c0",
+              "headword": "better",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:9974",
+                "s9974:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "20898187d451d2f3a4cc3eab34a106e4e8cfc315f690bee5c6eefaba80e2aba9",
+          "sourceOrdinal": 46069,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 50574,
+            "endOffset": 50670,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "gold",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 10,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 45900,
+              "targetComponentKey": "s45900:r0:c0",
+              "headword": "gold",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:45900",
+                "s45900:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "ecab8d041d91893cdd14bedaa5d449d30b4c20e1043bc89677294f95a85c1ae8",
+          "sourceOrdinal": 46069,
+          "region": 3,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 55368,
+            "endOffset": 55466,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "goods",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 11,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 46101,
+              "targetComponentKey": "s46101:r0:c0",
+              "headword": "goods",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:46101",
+                "s46101:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "7d1f7c9a1981d9a108b1630b049e586714a7730f732e5dbcafec832d965d56bd",
+          "sourceOrdinal": 46069,
+          "region": 3,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 56769,
+            "endOffset": 56873,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "gracious",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 12,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 46342,
+              "targetComponentKey": "s46342:r0:c0",
+              "headword": "gracious",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:46342",
+                "s46342:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "ae02adc33c669cffc92c8dbf6339f6c21a2a96033cae641e955d758ebc69ca0d",
+          "sourceOrdinal": 46069,
+          "region": 3,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 58173,
+            "endOffset": 58271,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "grief",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 13,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 47053,
+              "targetComponentKey": "s47053:r0:c0",
+              "headword": "grief",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47053",
+                "s47053:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "13980ba4f09dff372c9d5bf582cb06973b2d95f128261063b7e29106aadab436",
+          "sourceOrdinal": 46069,
+          "region": 3,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 59573,
+            "endOffset": 59673,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "heaven",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 14,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49528,
+              "targetComponentKey": "s49528:r0:c0",
+              "headword": "heaven",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:49528",
+                "s49528:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "0f04861c1c34741507cbd456ab4bfff930b72e9486e01ee344126424214f2ae9",
+          "sourceOrdinal": 46069,
+          "region": 3,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 60972,
+            "endOffset": 61068,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "2e368595ce51b9dea13e92ac597fcc0cf17803fe5e298630d6c2796ea72f6f45",
+          "targetLiteral": "lord",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 15,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 62923,
+              "targetComponentKey": "s62923:r0:c0",
+              "headword": "lord",
+              "pos": [
+                "unknown",
+                "noun"
+              ],
+              "path": [
+                "source:62923",
+                "s62923:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 62976,
+      "disposition": {
+        "sourceOrdinal": 62976,
+        "indexKey": "lose",
+        "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "14c201a31c7b367a0cac5fc15ee75e8f23af879e52cdec2f73fdbad5e91be116",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 22734,
+            "endOffset": 22830,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "lost",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 62995,
+              "targetComponentKey": "s62995:r0:c0",
+              "headword": "lost",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:62995",
+                "s62995:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "82e645d0b2917cdee6b9ff457d1b4c3e6f766199747629e89152f7b7947b7bff",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25404,
+            "endOffset": 25506,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "balance",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 7825,
+              "targetComponentKey": "s7825:r0:c0",
+              "headword": "balance",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:7825",
+                "s7825:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "b57ca384488b3e9d387cf71ada4ac1771fe567f005eb28432b4946f9a4f80d18",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 26812,
+            "endOffset": 26914,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "contact",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 23216,
+              "targetComponentKey": "s23216:r0:c0",
+              "headword": "contact",
+              "pos": [
+                "noun",
+                "adjective",
+                "unknown",
+                "verb"
+              ],
+              "path": [
+                "source:23216",
+                "s23216:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "a56cc89b6bb0fb44d28f00b095d2c19bce2e1e7d76fd6279345a2c8dc7b87cea",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 28217,
+            "endOffset": 28313,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "face",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38354,
+              "targetComponentKey": "s38354:r0:c0",
+              "headword": "face",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:38354",
+                "s38354:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38354,
+              "targetComponentKey": "s38354:r1:c0",
+              "headword": "face",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:38354",
+                "s38354:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "51a41f3a7bd0b7cbb7dedfa689b3e78f2295212baaf2b2047d643343e5cef4c2",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 29621,
+            "endOffset": 29717,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "grip",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47119,
+              "targetComponentKey": "s47119:r0:c0",
+              "headword": "grip",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47119",
+                "s47119:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "831e3bc31cc5c11e5e8ad6507cfbbb381d3d241e527870d38357db133c4662f2",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 31025,
+            "endOffset": 31121,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "head",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 5,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r0:c0",
+              "headword": "head",
+              "pos": [
+                "noun",
+                "adverb"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r1:c0",
+              "headword": "head",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r2:c0",
+              "headword": "head",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "93633c46450a7d573e3cbce6c7640edce77b67fbd92376113bad78ff707eed3b",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 32425,
+            "endOffset": 32523,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "heart",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 6,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r0:c0",
+              "headword": "heart",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r1:c0",
+              "headword": "heart",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "9f07f60bbe3077f9f68cc9923faa3b669e522cf753015c539391b7fdc2931ecf",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33831,
+            "endOffset": 33927,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "mind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 7,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r0:c0",
+              "headword": "mind",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r1:c0",
+              "headword": "mind",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "5ef3b5f4df82347c88e306835102b29208f1c678241b8f3b05d7e99f4faf860c",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 35236,
+            "endOffset": 35334,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "nerve",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 8,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 71313,
+              "targetComponentKey": "s71313:r0:c0",
+              "headword": "nerve",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:71313",
+                "s71313:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "03f6b2021424e659ef266b002f8e9d681a39778714b2487d4768b1575c890c2c",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 36641,
+            "endOffset": 36739,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "sight",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 9,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 97837,
+              "targetComponentKey": "s97837:r0:c0",
+              "headword": "sight",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:97837",
+                "s97837:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "c2dbb0db1dc00439b653fe360a3f903a018230dc07bde0c982082205c7be5f39",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 38049,
+            "endOffset": 38149,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "temper",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 10,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 108036,
+              "targetComponentKey": "s108036:r0:c0",
+              "headword": "temper",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:108036",
+                "s108036:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "caae3a92a5f3fc78b8047cbb88c431c02fcf3abf72c31020e77b2e16ae103fc8",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 39453,
+            "endOffset": 39551,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "touch",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 11,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110632,
+              "targetComponentKey": "s110632:r0:c0",
+              "headword": "touch",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:110632",
+                "s110632:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110632,
+              "targetComponentKey": "s110632:r1:c0",
+              "headword": "touch",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:110632",
+                "s110632:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "215223cfbdcf8a9565bb61e205ac11f62e6ca8e47f41ecb7643fb118f30858c0",
+          "sourceOrdinal": 62976,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 40858,
+            "endOffset": 40956,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "75054bcdd2d7c57c272c2142462bf11e5c0f2fad88b565d30e74c0ae701f03d8",
+          "targetLiteral": "track",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 12,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110858,
+              "targetComponentKey": "s110858:r0:c0",
+              "headword": "track",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:110858",
+                "s110858:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 62981,
+      "disposition": {
+        "sourceOrdinal": 62981,
+        "indexKey": "loses",
+        "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "ac63339e9671025f4b452c16abd42bbba96c63b084fd8c4a7996be5b4193490c",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 22729,
+            "endOffset": 22794,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "lost",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 62995,
+              "targetComponentKey": "s62995:r0:c0",
+              "headword": "lost",
+              "pos": [
+                "adjective"
+              ],
+              "path": [
+                "source:62995",
+                "s62995:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "8b589ac6a13d7008bad7959d2918c0b659bd5e400fa8aa5b012aadda39d5d336",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 25363,
+            "endOffset": 25434,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "balance",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 7825,
+              "targetComponentKey": "s7825:r0:c0",
+              "headword": "balance",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:7825",
+                "s7825:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "479cf1642b11bc42dc923526d69d420a76cf22cd1e6e930accd585641e68099d",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 26735,
+            "endOffset": 26806,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "contact",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 23216,
+              "targetComponentKey": "s23216:r0:c0",
+              "headword": "contact",
+              "pos": [
+                "noun",
+                "adjective",
+                "unknown",
+                "verb"
+              ],
+              "path": [
+                "source:23216",
+                "s23216:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "81c09591c6aecc904248b8694f33be4db9d020c952ee2f042433836ff8f40f35",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 28104,
+            "endOffset": 28169,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "face",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 3,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38354,
+              "targetComponentKey": "s38354:r0:c0",
+              "headword": "face",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:38354",
+                "s38354:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 38354,
+              "targetComponentKey": "s38354:r1:c0",
+              "headword": "face",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:38354",
+                "s38354:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "cccc986b94e1ddc9632d2a6001da1b1410d74b577643a24bc2549dfd39f3d8be",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 29472,
+            "endOffset": 29537,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "grip",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 4,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 47119,
+              "targetComponentKey": "s47119:r0:c0",
+              "headword": "grip",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:47119",
+                "s47119:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "f9431964845ceaf48d73c53484c3cbd56045b045eb1863556c99a0f2a63c8b32",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 30840,
+            "endOffset": 30905,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "head",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 5,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r0:c0",
+              "headword": "head",
+              "pos": [
+                "noun",
+                "adverb"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r1:c0",
+              "headword": "head",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r1:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49245,
+              "targetComponentKey": "s49245:r2:c0",
+              "headword": "head",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49245",
+                "s49245:r2:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "e4633312d0185daf2f21da4b4c44725c377a5ceec25238877ff8adb5960fb317",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 32204,
+            "endOffset": 32271,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "heart",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 6,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r0:c0",
+              "headword": "heart",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 49421,
+              "targetComponentKey": "s49421:r1:c0",
+              "headword": "heart",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:49421",
+                "s49421:r1:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "60f2e50900841d065e633e5ea5102302323e8d02c68ac882d15e842b7a88bfb3",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 33574,
+            "endOffset": 33639,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "mind",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 7,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r0:c0",
+              "headword": "mind",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 67461,
+              "targetComponentKey": "s67461:r1:c0",
+              "headword": "mind",
+              "pos": [
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:67461",
+                "s67461:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "c45c096781101a677ff12e020603c923e1987ed0a2bdbd5b159588b9985ca9b7",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 34943,
+            "endOffset": 35010,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "nerve",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 8,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 71313,
+              "targetComponentKey": "s71313:r0:c0",
+              "headword": "nerve",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:71313",
+                "s71313:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "156d08c37af147d915db981abc70dba8fce1986680ad1254f542e561ae15a10e",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 36312,
+            "endOffset": 36379,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "sight",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 9,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 97837,
+              "targetComponentKey": "s97837:r0:c0",
+              "headword": "sight",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:97837",
+                "s97837:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "c764c996040c8b607942fd0b6129712d8bfd28f0593170ab3a6996f5aaa7a132",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 37684,
+            "endOffset": 37753,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "temper",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 10,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 108036,
+              "targetComponentKey": "s108036:r0:c0",
+              "headword": "temper",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:108036",
+                "s108036:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "a7b33a8954877de40431e784c31e2119e7c8766e4e21b0217264017b37d49523",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 39052,
+            "endOffset": 39119,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "touch",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 11,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110632,
+              "targetComponentKey": "s110632:r0:c0",
+              "headword": "touch",
+              "pos": [
+                "verb",
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:110632",
+                "s110632:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110632,
+              "targetComponentKey": "s110632:r1:c0",
+              "headword": "touch",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:110632",
+                "s110632:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "0d548bae0a8a6262bbe220720ae79e77b8a209472c52d40e6240126c982ea0a0",
+          "sourceOrdinal": 62981,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 40421,
+            "endOffset": 40488,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "d0fefa0d9d37320d57be3384e45e294fd80df8fafd1f239fa306c317a5f4e482",
+          "targetLiteral": "track",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 12,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 110858,
+              "targetComponentKey": "s110858:r0:c0",
+              "headword": "track",
+              "pos": [
+                "noun",
+                "verb",
+                "unknown"
+              ],
+              "path": [
+                "source:110858",
+                "s110858:r0:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        }
+      ]
+    },
+    {
+      "sourceOrdinal": 65740,
+      "disposition": {
+        "sourceOrdinal": 65740,
+        "indexKey": "mean",
+        "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+        "outcome": "FAIL",
+        "reason": null,
+        "candidateEntryCount": 0,
+        "candidateSenseCount": 0,
+        "issueCodes": [
+          "REFERENCE_TARGET_QUARANTINED"
+        ]
+      },
+      "edges": [
+        {
+          "edgeId": "9db83408f6c932ea336f151ee689a0f4670d167d76b95c4983ef7f28aea06479",
+          "sourceOrdinal": 65740,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20066,
+            "endOffset": 20168,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+          "targetLiteral": "meaning",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 65750,
+              "targetComponentKey": "s65750:r0:c0",
+              "headword": "meaning",
+              "pos": [
+                "noun"
+              ],
+              "path": [
+                "source:65750",
+                "s65750:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "4ee182723fe8c12c04a8498870aba93e46a9c5e799ad328a6467120427225637",
+          "sourceOrdinal": 65740,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20437,
+            "endOffset": 20535,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+          "targetLiteral": "means",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 1,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 65757,
+              "targetComponentKey": "s65757:r0:c0",
+              "headword": "means",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:65757",
+                "s65757:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "a1b58b297d054f2844cf10c26f28281e73c5a232e330a3358cfb52dfe25738c0",
+          "sourceOrdinal": 65740,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 20804,
+            "endOffset": 20902,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+          "targetLiteral": "meant",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 0,
+          "targetIndex": 2,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 65765,
+              "targetComponentKey": "s65765:r0:c0",
+              "headword": "meant",
+              "pos": [
+                "adjective",
+                "unknown"
+              ],
+              "path": [
+                "source:65765",
+                "s65765:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        },
+        {
+          "edgeId": "68f03e1d92434b9da8bfcfe3b71b0b005a461c1093e46bdc3b707a12caf9b1c8",
+          "sourceOrdinal": 65740,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 22213,
+            "endOffset": 22309,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+          "targetLiteral": "know",
+          "required": true,
+          "kind": "SEE",
+          "conflict": false,
+          "refIndex": 1,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 59208,
+              "targetComponentKey": "s59208:r0:c0",
+              "headword": "know",
+              "pos": [
+                "verb"
+              ],
+              "path": [
+                "source:59208",
+                "s59208:r0:c0"
+              ]
+            },
+            {
+              "status": "TARGET_QUARANTINED",
+              "sourceOrdinal": 59208,
+              "targetComponentKey": "s59208:r1:c0",
+              "headword": "know",
+              "pos": [
+                "unknown"
+              ],
+              "path": [
+                "source:59208",
+                "s59208:r1:c0"
+              ]
+            }
+          ],
+          "blocked": true
+        },
+        {
+          "edgeId": "96102ba22eb4024ab437f04b3356ccc2c257b9ab55e03e384bd8d3875b39dd4d",
+          "sourceOrdinal": 65740,
+          "region": 2,
+          "componentOrder": 0,
+          "sourceRange": {
+            "startOffset": 29841,
+            "endOffset": 29939,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "sourceRecordHash": "eb43ccb4c44eee2881cb13501345395153f051e74378083171e71d058fea3176",
+          "targetLiteral": "means",
+          "required": false,
+          "kind": "SEE_ALSO",
+          "conflict": false,
+          "refIndex": 2,
+          "targetIndex": 0,
+          "results": [
+            {
+              "status": "TARGET_PRESENT",
+              "sourceOrdinal": 65757,
+              "targetComponentKey": "s65757:r0:c0",
+              "headword": "means",
+              "pos": [
+                "noun",
+                "unknown"
+              ],
+              "path": [
+                "source:65757",
+                "s65757:r0:c0"
+              ]
+            }
+          ],
+          "blocked": false
+        }
+      ]
+    }
+  ]
+}

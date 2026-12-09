@@ -1,0 +1,6 @@
+{
+  "policy": "orthographic flags only; capitalized is not asserted to be a person or place; raw denominator unchanged",
+  "capitalizedKeys": 1770,
+  "allCapitalizedKeys": 785,
+  "unresolvedIdentityKeys": 785
+}

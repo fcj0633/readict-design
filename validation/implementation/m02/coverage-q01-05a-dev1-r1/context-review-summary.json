@@ -1,0 +1,24 @@
+{
+  "contexts": 134,
+  "byCorpus": {
+    "candidate-1": 53,
+    "candidate-2": 41,
+    "candidate-3": 40
+  },
+  "byStratum": {
+    "PARTIAL_GAIN": 29,
+    "COMPLETE_GAIN": 30,
+    "FOCUS_AMBIGUITY_OR_RELATION": 30,
+    "CONTROL": 30,
+    "TARGETED_FORM_COMPARISON_OR_CONTRACTION": 15
+  },
+  "assessments": {
+    "RELEVANT_LEXICAL_CONTENT_PRESENT_PRELIMINARY": 82,
+    "LEGITIMATE_MULTIPLE_CANDIDATES_NO_CONTEXT_DISAMBIGUATION": 36,
+    "PHRASE_OR_CONTEXT_SPECIFIC_SENSE_SELECTION_NOT_PROVEN;LEXICAL_CANDIDATES_PRESERVED": 4,
+    "RELATION_ONLY_DISPLAY_NOT_INDEPENDENT": 9,
+    "OLD_PSEUDO_INDEPENDENT_CONTRACTION_REMOVED;ALTERNATIVES_PRESERVED": 2,
+    "NO_INDEPENDENT_SOURCE_HIT": 1
+  },
+  "inferenceLimit": "Stratified agent preliminary review, not full-text contextual accuracy or independent expert review."
+}

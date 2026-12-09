@@ -1,0 +1,231 @@
+[
+  {
+    "sourceOrdinal": 1823,
+    "indexKey": "afore",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "before"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 2211,
+    "indexKey": "ain",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "own"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 2211,
+    "indexKey": "ain",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "ayin"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 6759,
+    "indexKey": "auld",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "old"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 24493,
+    "indexKey": "couldst",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "could"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 28365,
+    "indexKey": "deid",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "dead"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 45060,
+    "indexKey": "gie",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "give"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 45233,
+    "indexKey": "give-and-take",
+    "kind": "SEE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "give"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 47524,
+    "indexKey": "guid",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "good"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 49098,
+    "indexKey": "haud",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "hold"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 56889,
+    "indexKey": "ither",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "other"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 60066,
+    "indexKey": "lang",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "long"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 72793,
+    "indexKey": "nowt",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "nothing"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 72793,
+    "indexKey": "nowt",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "bullock",
+      "cattle"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 74231,
+    "indexKey": "onie",
+    "kind": "VARIANT",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "ony"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 74282,
+    "indexKey": "ony",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "any"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 74349,
+    "indexKey": "ope",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "open"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 90869,
+    "indexKey": "richt",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "right"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  },
+  {
+    "sourceOrdinal": 92794,
+    "indexKey": "sae",
+    "kind": "SOURCE_REFERENCE",
+    "scope": "ROOT_REDIRECT",
+    "targets": [
+      "so"
+    ],
+    "statuses": [
+      "TARGET_PRESENT"
+    ]
+  }
+]

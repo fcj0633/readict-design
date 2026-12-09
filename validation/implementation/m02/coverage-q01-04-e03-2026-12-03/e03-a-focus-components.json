@@ -1,0 +1,628 @@
+{
+  "components": [
+    {
+      "componentKey": "s60552:r0:c0",
+      "sourceOrdinal": 60552,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 0,
+      "coreHash": "b54c73ce3f4f7d83c7391bb2aa65ffabc5e11cd36bd85594d7dea646a1a7216f",
+      "senses": 6,
+      "pos": [
+        "verb"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 704,
+        "endOffset": 15250,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "018a7d593e7f0e10591e2d42ed9e7d8b0128c62145a4c69f2017a4772130b9ee"
+    },
+    {
+      "componentKey": "s60552:r1:c0",
+      "sourceOrdinal": 60552,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 1,
+      "coreHash": "d7871f1c09551ab9a9fdc3f7403bf97adb9f563c33e321484f40f08c105442c5",
+      "senses": 3,
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 15252,
+        "endOffset": 18612,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "018a7d593e7f0e10591e2d42ed9e7d8b0128c62145a4c69f2017a4772130b9ee"
+    },
+    {
+      "componentKey": "s60572:r0:c0",
+      "sourceOrdinal": 60572,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 0,
+      "coreHash": "898d672ae4dad593d8806a752078c58e71d35669002faf16600bb6b35498e35c",
+      "senses": 6,
+      "pos": [
+        "verb"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 704,
+        "endOffset": 15101,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "65ca26ed2b8f7125b32142b631ac9f28639dd51807962159372f32dda935d724"
+    },
+    {
+      "componentKey": "s60572:r1:c0",
+      "sourceOrdinal": 60572,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 1,
+      "coreHash": "fb947f9a32c535df6368ecf5a241b45a757363130fcfe9ee75826ecebdc7a21b",
+      "senses": 3,
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 15103,
+        "endOffset": 18458,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "65ca26ed2b8f7125b32142b631ac9f28639dd51807962159372f32dda935d724"
+    },
+    {
+      "componentKey": "s60590:r0:c0",
+      "sourceOrdinal": 60590,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 0,
+      "coreHash": "898d672ae4dad593d8806a752078c58e71d35669002faf16600bb6b35498e35c",
+      "senses": 6,
+      "pos": [
+        "verb"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 704,
+        "endOffset": 15101,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "65ca26ed2b8f7125b32142b631ac9f28639dd51807962159372f32dda935d724"
+    },
+    {
+      "componentKey": "s60590:r1:c0",
+      "sourceOrdinal": 60590,
+      "headword": "lay",
+      "lemmaKey": "lay",
+      "sectionOrder": 1,
+      "coreHash": "fb947f9a32c535df6368ecf5a241b45a757363130fcfe9ee75826ecebdc7a21b",
+      "senses": 3,
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 15103,
+        "endOffset": 18458,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "65ca26ed2b8f7125b32142b631ac9f28639dd51807962159372f32dda935d724"
+    },
+    {
+      "componentKey": "s87743:r0:c0",
+      "sourceOrdinal": 87743,
+      "headword": "reading",
+      "lemmaKey": "reading",
+      "sectionOrder": 0,
+      "coreHash": "61841b18766ff4e7621c7cf27591c5a3071b5ecc360d7ea4a12b8c9dbd87a649",
+      "senses": 4,
+      "pos": [
+        "noun"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 316,
+        "endOffset": 5960,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "21d13e9ab2201af6341a1a82c889508464f7b7e17811806ef8886dbf2d26e281"
+    },
+    {
+      "componentKey": "s87748:r0:c0",
+      "sourceOrdinal": 87748,
+      "headword": "reading",
+      "lemmaKey": "reading",
+      "sectionOrder": 0,
+      "coreHash": "61841b18766ff4e7621c7cf27591c5a3071b5ecc360d7ea4a12b8c9dbd87a649",
+      "senses": 4,
+      "pos": [
+        "noun"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 316,
+        "endOffset": 5960,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "fbe1c56519abb2d68c7a43b4a8cd44e6eb29a49bfe2d886b0528eb1ee4ad5acd"
+    },
+    {
+      "componentKey": "s92446:r0:c0",
+      "sourceOrdinal": 92446,
+      "headword": "running",
+      "lemmaKey": "running",
+      "sectionOrder": 0,
+      "coreHash": "4c84389f58504c62fdcf79207dee30bc4f9e590dbebc9973dde20bc32ffb5ab1",
+      "senses": 9,
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun",
+        "unknown"
+      ],
+      "profiles": [
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        },
+        {
+          "kind": "INDEPENDENT_CONTENT",
+          "category": "UNCLASSIFIED_LEXICAL_CONTENT",
+          "ruleId": "E03_PRESERVE_SOURCE_SENSE"
+        }
+      ],
+      "sourceRange": {
+        "startOffset": 316,
+        "endOffset": 10085,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "sourceRecordHash": "640ac0830fc4a450885b9d8f033d27397e6bc422bf242c5feb60caa3dfcd704d"
+    }
+  ],
+  "queryProjection": [
+    {
+      "word": "best",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "better",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "can't",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "cannot",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "drawn",
+      "status": "FOUND",
+      "lemmaKeys": [
+        "draw"
+      ],
+      "componentKeys": [
+        "s32686:r0:c0",
+        "s32720:r0:c0"
+      ],
+      "exactComponents": 0,
+      "mappedComponents": 2,
+      "senseCandidates": 2
+    },
+    {
+      "word": "feet",
+      "status": "FOUND",
+      "lemmaKeys": [
+        "foot"
+      ],
+      "componentKeys": [
+        "s41674:r1:c0",
+        "s41674:r2:c0"
+      ],
+      "exactComponents": 0,
+      "mappedComponents": 2,
+      "senseCandidates": 3
+    },
+    {
+      "word": "give-and-take",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "lay",
+      "status": "FOUND",
+      "lemmaKeys": [
+        "lay"
+      ],
+      "componentKeys": [
+        "s60552:r0:c0",
+        "s60552:r1:c0",
+        "s60572:r0:c0",
+        "s60572:r1:c0",
+        "s60590:r0:c0",
+        "s60590:r1:c0"
+      ],
+      "exactComponents": 6,
+      "mappedComponents": 0,
+      "senseCandidates": 27
+    },
+    {
+      "word": "leave",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "left",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "lying",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "quick",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "quickly",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "ran",
+      "status": "FOUND",
+      "lemmaKeys": [
+        "run"
+      ],
+      "componentKeys": [
+        "s92410:r0:c0",
+        "s92470:r0:c0"
+      ],
+      "exactComponents": 0,
+      "mappedComponents": 2,
+      "senseCandidates": 62
+    },
+    {
+      "word": "read",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "reading",
+      "status": "FOUND",
+      "lemmaKeys": [
+        "reading"
+      ],
+      "componentKeys": [
+        "s87743:r0:c0",
+        "s87748:r0:c0"
+      ],
+      "exactComponents": 2,
+      "mappedComponents": 0,
+      "senseCandidates": 8
+    },
+    {
+      "word": "running",
+      "status": "AMBIGUOUS",
+      "lemmaKeys": [
+        "run",
+        "running"
+      ],
+      "componentKeys": [
+        "s92410:r0:c0",
+        "s92446:r0:c0",
+        "s92470:r0:c0"
+      ],
+      "exactComponents": 1,
+      "mappedComponents": 2,
+      "senseCandidates": 71
+    },
+    {
+      "word": "saw",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "seen",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    },
+    {
+      "word": "thought",
+      "status": "NOT_FOUND",
+      "lemmaKeys": [],
+      "componentKeys": [],
+      "exactComponents": 0,
+      "mappedComponents": 0,
+      "senseCandidates": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "read-only validation",
+  "queriedKeyClosure": 9652,
+  "replayedEntries": {
+    "oald10": 11914,
+    "ldoce": 8746,
+    "ecdict": 9363
+  },
+  "changedOrMismatchedEntries": 0,
+  "differences": [],
+  "adapterSha256": "c0870bb4c4fd184f96be15eb8a9508bf9faf915cf0fbcb4b1fa16339220d13fb",
+  "status": "PASS",
+  "scope": "all corpus queries, 200 quality samples, dictionary-backed lemma candidates, native targets and 300 context NLP candidates; full unqueried source counts are structural inventory only"
+}

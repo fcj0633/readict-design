@@ -1,0 +1,28 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "status": "PASS",
+  "dev": {
+    "access": "Read-only SQL snapshots only; no dev Spring startup",
+    "activeVersion": 1,
+    "activeDatasetHex": "9EBE9056DB268DAC99C6F45713F0B6D9",
+    "favoriteWords": 11,
+    "favoriteContexts": 11,
+    "migrationRank": 11,
+    "selectedSnapshotFieldsBeforeAfterEqual": true,
+    "beforeSha256": "4944e90a2f15dd4097928dd6cf3a0d59eb02c8b32041f6290fa74df3635e17c9",
+    "afterSha256": "4944e90a2f15dd4097928dd6cf3a0d59eb02c8b32041f6290fa74df3635e17c9",
+    "snapshotScope": "Active pointer, favorites/contexts counts and migration rank; not a full database content audit"
+  },
+  "test": {
+    "migrationRank": 12,
+    "finalActiveDatasetId": null,
+    "finalActiveVersion": 26,
+    "retainedReadyDatasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b"
+  },
+  "productionApplicationFunctionsChanged": [
+    "dictionary validation/import/provider and necessary lookup response/draft guards"
+  ],
+  "frontendAudioTranslationSourcesModified": false
+}

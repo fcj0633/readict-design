@@ -1,0 +1,46 @@
+{
+  "r4": {
+    "dispositions.jsonl": "0e031098a0721b238bae0e45909d63afa39aef3ac878eadd4172e30347147a49",
+    "issues.jsonl": "3a02892edeebb0384e180ddc84297143b668551a1b728cc44507ed6e34dcf5fb",
+    "candidates.jsonl": "71a2d83a4079f725fd71fe4db0a0dd10e847699249d8362adb450a4d0a5deca4",
+    "quarantine.jsonl": "92e95db67158429516919ac82b8043ff8c6a4d2a8010fe3a26bc584534b70c39",
+    "references.jsonl": "52501a258ac3a20b8a0729e30cfb5beb2af01642f1da5c02ac33f71e604de6f8",
+    "representative-review.jsonl": "de2e8121253bbdc4eac884de951e29611c6d8083c9b931686cc4c058ab3b9470",
+    "forms.jsonl": "cca1be95f306f0a52b129131cb24de8de58e7d6b18cc29a00a6caa39f2a8c37e",
+    "rejected.json": "c728ac62b4f44ac9b764a7783552102f3d808f49dd8956131a7ef306ad2126d3",
+    "identity-warnings.json": "90a0c6a863fa91852dde8ed44696017583db5c30edfc20bb6fdfb49724d5f764"
+  },
+  "e01": {
+    "dispositions.jsonl": "ddba29bcfa1ed5f832c0156d8e64bb31a43aaeaaafdb982a8f6699cb817b1742",
+    "issues.jsonl": "aa8bf6157641ddf5c8e8dc9bca4604b07f5d6ec8ff2dd760bac1194257911668",
+    "candidates.jsonl": "8e8b207774226b14550b81fed6964ba96c47296992e85e006f71ed548da0890b",
+    "quarantine.jsonl": "bbfade72b20374444f40cf69b09e888161c582f22fd290453625564159568b9c",
+    "references.jsonl": "fa09ec59fe5b3cb62a28f98738f2af442e0ee073782647127dfd75e4d69c1876",
+    "representative-review.jsonl": "5880e7c9aca47a8b181cbe9a410c3ff915fe8cd2c28fe200d9c43bb8aac7276f",
+    "forms.jsonl": "4de360e952a77589deb732bb5eb9c05435e1f74c0b4cb1ebcd020c8dfc173ad1",
+    "rejected.json": "c728ac62b4f44ac9b764a7783552102f3d808f49dd8956131a7ef306ad2126d3",
+    "identity-warnings.json": "0c38ba67de8f6962254eb31523ba0748d0ccb711692fba4d48f34dd94a135af1"
+  },
+  "e02": {
+    "dispositions.jsonl": "e7e195f8e9d6a58fb1a8923302eb674ad55dc90656aa4c68a92ea81f40b16962",
+    "issues.jsonl": "11ff3f02bdbb2750026883398616a79feeb02f3874da47c382a180fd4fa71a30",
+    "candidates.jsonl": "5bf4f4128a95889f5cb83de82c3e2ed7ff18d0b314f0c28e42923c0058e4b2f1",
+    "quarantine.jsonl": "64d593360f965cdbb5ccf9e89099044621886043278d5db479056f4769cb1ba5",
+    "references.jsonl": "0d8aea4758a4208de6b43fcde747cf464057a4fcf01df319fc97832236370e92",
+    "representative-review.jsonl": "fd8b8cea9596378e2ca4a8b6da074037867df47f071435ac64accb8557a52a0c",
+    "forms.jsonl": "75fe631b8615a776eb9b0ceaa4a68f50f5e0e88c8da786fe92c6d0fae2453110",
+    "rejected.json": "c728ac62b4f44ac9b764a7783552102f3d808f49dd8956131a7ef306ad2126d3",
+    "identity-warnings.json": "90a0c6a863fa91852dde8ed44696017583db5c30edfc20bb6fdfb49724d5f764"
+  },
+  "combined": {
+    "dispositions.jsonl": "364336b51c21700686967333a06e4d68ff2d8d95570666a2b880ac466c9f8f98",
+    "issues.jsonl": "41e67e1af123f4d33405d4ebbeedabd996ce6cea7b2adea808fc4eb036b0665b",
+    "candidates.jsonl": "e95144c8ef3f8bfbf338e76e1d59528648d8c07141d7fd5936fbcdb1c6cf9292",
+    "quarantine.jsonl": "1cd76015072e89d13c54754e4a7498406793aeee7cfdcc6996bb96a535fc051f",
+    "references.jsonl": "34d986a9fea7f3bea4eb0b6f22c6123bd6c7f760db16d028f25b195f348f21ff",
+    "representative-review.jsonl": "ec7ee07cc5f8ce24d54baf834a77bb79c1c0045ad73d824d59502e30097e133f",
+    "forms.jsonl": "df949886871aaca85fac406679f1a175f5f42efef0ebb7d379f5be8a9106fc75",
+    "rejected.json": "c728ac62b4f44ac9b764a7783552102f3d808f49dd8956131a7ef306ad2126d3",
+    "identity-warnings.json": "0c38ba67de8f6962254eb31523ba0748d0ccb711692fba4d48f34dd94a135af1"
+  }
+}

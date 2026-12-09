@@ -1,0 +1,147 @@
+{
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "importable": false,
+  "notice": "Illustrative records with source-derived IDs/ranges; missing full bundle files and actual Chinese definitions; not a generated formal package. Example rule ID is not an approved converter rule.",
+  "datasetIdentity": {
+    "datasetId": "6a31fdc2-ba6a-859f-8dfa-ddeb4454ae02",
+    "identityHash": "6a31fdc2ba6a159f0dfaddeb4454ae02a58a2992d30975783ff3143427cb9f2d",
+    "sourceHash": "97338c3885dd6babe864402e6e40435293881758f41c6d176d3b4c9ca705c895",
+    "schemaVersion": "readict-col-bundle-3",
+    "datasetVersion": "col-local-identity-scope-1",
+    "converterVersion": "readict-col-converter-5",
+    "parserVersion": "js-mdict@6.0.6",
+    "normalizationVersion": "col-normalize-v1",
+    "rulesVersion": "col-extract-r5-identity-scope-1",
+    "adoptionPolicy": "col-local-mvp-v1",
+    "lexicalContractVersion": "col-lexical-scope-v1"
+  },
+  "records": {
+    "entry": {
+      "entryId": "d2c6c96e-2e4a-889d-a740-62b14d96cb0a",
+      "entryKey": "s12286:r0:c0",
+      "headword": "book",
+      "lemmaKey": "book",
+      "lemmaMethod": "EXACT_HEADWORD",
+      "identityStatus": "INDEPENDENT"
+    },
+    "senses": [
+      {
+        "senseId": "68b2c632-3004-83c6-8161-324c88e9699b",
+        "entryId": "d2c6c96e-2e4a-889d-a740-62b14d96cb0a",
+        "senseKey": "p2",
+        "providerOrder": 2,
+        "pos": "verb",
+        "contentRole": "INDEPENDENT",
+        "zh": "<原始中文保留于本机，本样例不公开>",
+        "sourceRange": {
+          "startOffset": 4513,
+          "endOffset": 5574,
+          "unit": "UTF16_CODE_UNIT"
+        }
+      },
+      {
+        "senseId": "2241558e-d6a9-8d16-a2bd-7c1f5a0505ca",
+        "entryId": "d2c6c96e-2e4a-889d-a740-62b14d96cb0a",
+        "senseKey": "p4",
+        "providerOrder": 4,
+        "pos": "verb",
+        "contentRole": "INDEPENDENT",
+        "zh": "<原始中文保留于本机，本样例不公开>",
+        "sourceRange": {
+          "startOffset": 6831,
+          "endOffset": 7907,
+          "unit": "UTF16_CODE_UNIT"
+        }
+      }
+    ],
+    "mapping": {
+      "surfaceKey": "books",
+      "entryId": "d2c6c96e-2e4a-889d-a740-62b14d96cb0a",
+      "relation": "INFLECTION",
+      "priority": 10,
+      "scope": {
+        "kind": "SENSE_SET",
+        "senseKeys": [
+          "p2",
+          "p4"
+        ]
+      },
+      "claims": [
+        {
+          "senseKeys": [
+            "p2",
+            "p4"
+          ],
+          "evidenceIds": [
+            "2a0e3f7f42758a1f6420e55aaf87875db767d853530f281e4ab9642be680bcbf",
+            "2cb6cda4207c9d43b88235cec87d944958594ffe3b200d11a034ebf65dfe8e86",
+            "a3cc83ef1d7bcc962c7e0411bef5d0f97b86df8839b5d8347a196da347ddb8ce"
+          ],
+          "scopeBasis": "REVIEWED_SOURCE_SENSE_SET",
+          "grammaticalFeatures": [
+            "SOURCE_LISTED_FORM"
+          ],
+          "claimId": "6b08d28335b84d12f9673460e8717ca6c9a02152146179f1071bb34ba0185541"
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceKind": "SOURCE_FORM_TABLE",
+          "sourceOrdinal": 12286,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 521,
+            "endOffset": 1335,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "Q01_05A_REVIEWED_SCOPE_EXAMPLE",
+          "edgeId": null,
+          "targetEntryKey": null,
+          "targetSenseKeys": [],
+          "evidenceId": "a3cc83ef1d7bcc962c7e0411bef5d0f97b86df8839b5d8347a196da347ddb8ce"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 12286,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 4513,
+            "endOffset": 5574,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "Q01_05A_REVIEWED_SCOPE_EXAMPLE",
+          "edgeId": null,
+          "targetEntryKey": "s12286:r0:c0",
+          "targetSenseKeys": [
+            "p2"
+          ],
+          "evidenceId": "2a0e3f7f42758a1f6420e55aaf87875db767d853530f281e4ab9642be680bcbf"
+        },
+        {
+          "evidenceKind": "TARGET_SENSE_SCOPE",
+          "sourceOrdinal": 12286,
+          "region": 0,
+          "componentOrder": 0,
+          "sourceRecordHash": "70b13e56a1facf450c676a8e85835cdd2239fc30e6e7777a8f2b3f21f2284da0",
+          "sourceRange": {
+            "startOffset": 6831,
+            "endOffset": 7907,
+            "unit": "UTF16_CODE_UNIT"
+          },
+          "ruleId": "Q01_05A_REVIEWED_SCOPE_EXAMPLE",
+          "edgeId": null,
+          "targetEntryKey": "s12286:r0:c0",
+          "targetSenseKeys": [
+            "p4"
+          ],
+          "evidenceId": "2cb6cda4207c9d43b88235cec87d944958594ffe3b200d11a034ebf65dfe8e86"
+        }
+      ]
+    }
+  }
+}

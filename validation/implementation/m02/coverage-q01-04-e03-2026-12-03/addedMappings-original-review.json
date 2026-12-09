@@ -1,0 +1,294 @@
+{
+  "records": 22,
+  "physicalSources": 22,
+  "recordsReviewedByExecutionAgent": true,
+  "wholeDictionarySemanticReview": false,
+  "items": [
+    {
+      "surfaceKey": "begat",
+      "targetComponentKey": "s9397:r0:c0",
+      "sourceOrdinal": 9396,
+      "sourceRecordHash": "4f6236e0401dae27ffd60ea7a421b72fdc934f6e238bfab1981e2de593525a04",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1633,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "64205b84c4a8545ffc492dcab1cffa3f1740909a0964e90567d95a8c1e9774e1",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "besought",
+      "targetComponentKey": "s9855:r0:c0",
+      "sourceOrdinal": 9877,
+      "sourceRecordHash": "3a40745c0fa0bb6ce66c5ae7a20728b5edcf16539d66400b74c391081314641f",
+      "sourceRange": {
+        "startOffset": 506,
+        "endOffset": 1588,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "7015397c24561503cb363b28c1571e8ee319fc395e6322508f4b204fa7f923a7",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "bethought",
+      "targetComponentKey": "s9950:r0:c0",
+      "sourceOrdinal": 9952,
+      "sourceRecordHash": "b043033fc308d7bebe5e5e620fa391ec557f0f97ca57e86a2b29209f31a4c888",
+      "sourceRange": {
+        "startOffset": 507,
+        "endOffset": 1589,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ec55925e3e1acf6deb3710f1ded3881f12f93cd6154de082abb7ae6f049f2bfb",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "betook",
+      "targetComponentKey": "s9930:r0:c0",
+      "sourceOrdinal": 9961,
+      "sourceRecordHash": "90300a9e8beef3a809f694de0a8e3f9ac1d477c30c48b2f9c177a2293d62ea24",
+      "sourceRange": {
+        "startOffset": 503,
+        "endOffset": 1557,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f5920c24a79fb9aadf1764e1f010a9313fae9a500469e5fc0ea350291c99fb7f",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "clave",
+      "targetComponentKey": "s20194:r0:c0",
+      "sourceOrdinal": 20101,
+      "sourceRecordHash": "ec2978acabd2f2f70f2f88d916d7b1768c502af1994236603b80bac4b6234a3e",
+      "sourceRange": {
+        "startOffset": 1385,
+        "endOffset": 2519,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "2e53de0aeb736f5dae4720072062842e322876e6eb70788ec9484dbc63551cb8",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "clove",
+      "targetComponentKey": "s20194:r0:c0",
+      "sourceOrdinal": 20564,
+      "sourceRecordHash": "d51a5db6313020da2558e47caff26ab8c3884d5ec356a2c620b1508b8e08e861",
+      "sourceRange": {
+        "startOffset": 4388,
+        "endOffset": 5440,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "70aeb7b4e2157c650a9e697775d2ff7e6d53ec1b9ac007bf615871c373132473",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "clove",
+      "targetComponentKey": "s20194:r0:c0",
+      "sourceOrdinal": 20575,
+      "sourceRecordHash": "308311a89d888ad760c7fd5a448a476a5ac8beb564fdc5bf059417a3df09ce60",
+      "sourceRange": {
+        "startOffset": 4388,
+        "endOffset": 5404,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "659cf75b6c78931e9af2a54d37be5c9af4038abc32e3487e336d7c119603df0d",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "cloven",
+      "targetComponentKey": "s20194:r0:c0",
+      "sourceOrdinal": 20566,
+      "sourceRecordHash": "13a0280f7cbad01d74b843388aaa29d794f536d7aa99ef4c7c5b0b68142c7785",
+      "sourceRange": {
+        "startOffset": 540,
+        "endOffset": 1598,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "ed04fffc70ad59c42deb2e3eee161eb17c59971c058e1fac6abb2606ac474a4a",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "forsook",
+      "targetComponentKey": "s42132:r0:c0",
+      "sourceOrdinal": 42136,
+      "sourceRecordHash": "d230ae5089c9547cb35590dc5de71bd38f46c47b9444b374d7947f8b6ce8b7f8",
+      "sourceRange": {
+        "startOffset": 504,
+        "endOffset": 1561,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "028fbb2260ae55b7d4f1d78def78f08402a735b90b8b3ca4fc86e1003ead1154",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "gat",
+      "targetComponentKey": "s44900:r1:c0",
+      "sourceOrdinal": 44257,
+      "sourceRecordHash": "b338808610c0b9a51c4ba5df86f0f2a98c6f2f30560b8b6f35bfd6b24473189b",
+      "sourceRange": {
+        "startOffset": 497,
+        "endOffset": 1622,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0bc78960956c76861c96e9bb449566c045040e2db054db0474e47be121b98f9c",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "holden",
+      "targetComponentKey": "s50991:r1:c0",
+      "sourceOrdinal": 50997,
+      "sourceRecordHash": "78cbea3480cd4b6b026cee0e9275b013dc267b0c4ce791d1768a82da0d882e48",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1648,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "f7cf92a98a37edbc5dd5dafc992042767b9305340ec54074be55e6fc0beddd38",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "methought",
+      "targetComponentKey": "s66708:r0:c0",
+      "sourceOrdinal": 66722,
+      "sourceRecordHash": "d16f69cd6f58ca44c12b16374f85558395254f6db5b2fccff0f6c428310d70c0",
+      "sourceRange": {
+        "startOffset": 507,
+        "endOffset": 1649,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "a50003a8d2f61e54c8a03ba5f40bf260bf281d50f7985a6a26106ed0c7782209",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "shrove",
+      "targetComponentKey": "s97531:r0:c0",
+      "sourceOrdinal": 97543,
+      "sourceRecordHash": "934676086c7be24c9f327abf2e3b4e6ad41258c25f958d3a09b66ce591041607",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1554,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "16869272fd04d441633d4f0273bc9c9fb38d49aeec444fd973b990f6a76780dc",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "slier",
+      "targetComponentKey": "s99306:r0:c0",
+      "sourceOrdinal": 99054,
+      "sourceRecordHash": "fcddf439e62a935fc925528671e6651440883dc05385f355cee0882d84c0e1ff",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1549,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "1b21aa4c1bbd5e2e76812febddbe67ea93d8963e99cb1bc9a1e3485135c6d300",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "sliest",
+      "targetComponentKey": "s99306:r0:c0",
+      "sourceOrdinal": 99055,
+      "sourceRecordHash": "6e5d85db92a5200cec84bc63318a20e6d831a8838aeeabb3d55f7e7d9589b316",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1552,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "89523b7cd52dd66221f3329315a78d3f5b89a2139f5d1cbcc1a682aaf295ff66",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "throve",
+      "targetComponentKey": "s109228:r0:c0",
+      "sourceOrdinal": 109285,
+      "sourceRecordHash": "ed4252a709e9d61e6f62c8cb88d14b6391597353d1ac48bd3090f56ef4b7ff68",
+      "sourceRange": {
+        "startOffset": 502,
+        "endOffset": 1554,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "92974fbb56d740ab59b8eedf0cd8cfd6cb0ab40612a78c3c492e938236094749",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "wrier",
+      "targetComponentKey": "s120584:r0:c0",
+      "sourceOrdinal": 120499,
+      "sourceRecordHash": "12ae4ba82b48855a9af1585a1782a68d31f818bbf31cc4f740b036e931b54e2f",
+      "sourceRange": {
+        "startOffset": 503,
+        "endOffset": 1552,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "39f8a771bb242b8beacfca938e6d6bcf2030505df7199bb19cfd8cff26d18142",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "wrier",
+      "targetComponentKey": "s120584:r0:c0",
+      "sourceOrdinal": 120586,
+      "sourceRecordHash": "8cdf5e5eb8017ac8415b08a61583ddc6674443eb454f96cd1e159c0b2ea18401",
+      "sourceRange": {
+        "startOffset": 503,
+        "endOffset": 1516,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "0f1071f1159e3b05f0b70026a3382bb45ebdd7bef15e8876eeacf536f6aa7f97",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "wriest",
+      "targetComponentKey": "s120584:r0:c0",
+      "sourceOrdinal": 120500,
+      "sourceRecordHash": "1c1edad1e120d3a1d379e29eed842572535d344b759663472ff5bb76f1a815fb",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1554,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "732857e1559c9cff7410dba748c754c3a78d5b16015de911230b68093287c4e5",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "wriest",
+      "targetComponentKey": "s120584:r0:c0",
+      "sourceOrdinal": 120587,
+      "sourceRecordHash": "c26f7aff0109fd78fbd40c7f0f8a2018fd6f8c64b7b3910a9ce3a69cfa28b3e3",
+      "sourceRange": {
+        "startOffset": 505,
+        "endOffset": 1518,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "18d74b4f22d46d11904055c596cc38be48d4c132b7f8935c6e70350c79d3b673",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "writhen",
+      "targetComponentKey": "s120546:r0:c0",
+      "sourceOrdinal": 120548,
+      "sourceRecordHash": "4cf343adb07b041fdcd5b26c822f8e770d463ed3136fdb0aa674e7da1f7345c5",
+      "sourceRange": {
+        "startOffset": 539,
+        "endOffset": 1597,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "26ecf87894e0c951f1ab0987b740fe7b615d4c2358baa98657e30bef6c687856",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    },
+    {
+      "surfaceKey": "yclept",
+      "targetComponentKey": "s20226:r0:c0",
+      "sourceOrdinal": 120862,
+      "sourceRecordHash": "3e4d5baf754911e4f4ee526d1475907e372199b7a8bd98d19934a894446a6a94",
+      "sourceRange": {
+        "startOffset": 539,
+        "endOffset": 1594,
+        "unit": "UTF16_CODE_UNIT"
+      },
+      "fragmentHash": "cc5465d928161654e3bd76d4e6e4effbfe4e4c819938161e8d92495f01cb3577",
+      "ruleId": "E03_EXPLICIT_ZH_RELATION"
+    }
+  ]
+}

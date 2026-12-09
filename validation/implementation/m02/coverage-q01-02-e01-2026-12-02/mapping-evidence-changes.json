@@ -1,0 +1,100 @@
+[
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s46069:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s118571:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s46069:r0:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s118435:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s118517:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s46069:r0:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s46069:r2:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s118435:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s118490:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s118517:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s118571:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s46069:r2:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "best",
+    "targetComponentKey": "s118490:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 1
+  },
+  {
+    "surfaceKey": "better",
+    "targetComponentKey": "s46069:r1:c0",
+    "relation": "INFLECTION",
+    "removedEvidence": 0,
+    "addedEvidence": 4
+  }
+]

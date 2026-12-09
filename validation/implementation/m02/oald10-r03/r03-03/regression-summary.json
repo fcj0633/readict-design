@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "command": "test profile: test-compile failsafe:integration-test failsafe:verify with frozen bundle/corpus/samples",
+  "mysql": {
+    "totals": {
+      "tests": 78,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "classes": [
+      {
+        "name": "com.readict.favorites.FavoriteIT",
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.FoundationIT",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.IdentityIT",
+        "tests": 20,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.lexical.audio.AudioHttpIT",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.lexical.audio.AudioIT",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.lexical.core.DictionaryIT",
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.lexical.core.Oald10ApplicationIT",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      {
+        "name": "com.readict.lexical.core.Oald10DatabaseIT",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.library.LibraryIT",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.library.LibraryRecoveryIT",
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.reading.ReadingProgressIT",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "name": "com.readict.translation.TranslationIT",
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "optInApplicationCase": "Skipped in standard suite; separately enabled main real-application run passed"
+  },
+  "unit": {
+    "tests": 144,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3
+  },
+  "frontend": {
+    "tests": 93,
+    "passed": 93,
+    "build": "PASS",
+    "lint": "PASS"
+  },
+  "independentAudioNode": {
+    "tests": 13,
+    "passed": 13
+  },
+  "realApplication": {
+    "status": "PASS",
+    "functionalAssertions": 87,
+    "queries": 31,
+    "audioImported": {
+      "assets": 248283,
+      "mappings": 220844
+    },
+    "liveFavoriteExampleSupplement": "PASS"
+  },
+  "firstFullSuite": {
+    "tests": 78,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 1,
+    "disposition": "ENVIRONMENT_INTERFERENCE_RESOLVED",
+    "reason": "Oracle Java launcher parent was stopped but its owned JDK child on 18080 continued consuming import tasks under a different private storage root. Exact child identified and stopped; full suite rerun passed. No EPUB source or test scenario disabled."
+  },
+  "notRun": [
+    "ordinary unit opt-in full package tests (2); real full package validated again in actual DB test",
+    "standalone QwenLiveTest; real business external calls separately executed",
+    "dev migration/cutover/historical cleanup",
+    "human semantic/listening acceptance",
+    "complete mobile/cross-browser acceptance"
+  ]
+}

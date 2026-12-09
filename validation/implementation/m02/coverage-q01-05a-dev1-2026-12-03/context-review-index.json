@@ -1,0 +1,2135 @@
+{
+  "reviewer": "Codex preliminary contextual candidate review",
+  "notHumanApproval": true,
+  "sample": [
+    {
+      "corpusId": "candidate-1",
+      "key": "whales",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-211",
+      "start": 35,
+      "end": 41,
+      "textHash": "31d1ac5faa3282d4df82f643f9941c1702df54da7c4f22a63589ff36d4d1cf24",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "whale"
+      ],
+      "status": "FOUND",
+      "contextHash": "41a6412407e013c6fd43b6d19c119b9fa6c0d7878271afe1ba606e747538b450",
+      "postRevisionLemmaKeys": [
+        "whale"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "seemed",
+      "spineHref": "OPS/chapter_003.xhtml",
+      "blockId": "b-10",
+      "start": 29,
+      "end": 35,
+      "textHash": "1ad8fb013f5c9d57329841b5f85a91882a49ce69b2d930774b633ac322816080",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "seem"
+      ],
+      "status": "FOUND",
+      "contextHash": "5352f1a6068378bc07336fed26c3afd9d7b51c33aec088484cecce1d92176825",
+      "postRevisionLemmaKeys": [
+        "seem"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "slipped",
+      "spineHref": "OPS/chapter_003.xhtml",
+      "blockId": "b-48",
+      "start": 1025,
+      "end": 1032,
+      "textHash": "2ebcabee8948897cfd9133274f6fb1230c13c5dbacb2aac8c68519d1af3e9f5f",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "slip"
+      ],
+      "status": "FOUND",
+      "contextHash": "2fead753eb7938f64519195c01dec8c1efd0b59a09d6088e77e39dcf1d44eab0",
+      "postRevisionLemmaKeys": [
+        "slip"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "began",
+      "spineHref": "OPS/chapter_003.xhtml",
+      "blockId": "b-130",
+      "start": 106,
+      "end": 111,
+      "textHash": "05079896cd333043dbf372203916a041624c069bc18d6764ebf287168f33f0a9",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "begin"
+      ],
+      "status": "FOUND",
+      "contextHash": "7f8aa138c6ab6ce3e42f2e1bb05d64b5282cc7e516fefeb5617bb7e89114a7c2",
+      "postRevisionLemmaKeys": [
+        "begin"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "turned",
+      "spineHref": "OPS/chapter_010.xhtml",
+      "blockId": "b-16",
+      "start": 8,
+      "end": 14,
+      "textHash": "fbd85d78a1210a4eca85096f98443374be0867cfbf7f452f159a9da2f2fdd058",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "turn"
+      ],
+      "status": "FOUND",
+      "contextHash": "c37ffb0e8704e3575f1a508e4e18cbb2322da996445cdd327e7f4d9c56cf6a07",
+      "postRevisionLemmaKeys": [
+        "turn"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "ships",
+      "spineHref": "OPS/chapter_014.xhtml",
+      "blockId": "b-14",
+      "start": 757,
+      "end": 762,
+      "textHash": "5c3204fcff05b2f637983ee355ac7020181c3f97b635751296777c456316cfc8",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "ship"
+      ],
+      "status": "FOUND",
+      "contextHash": "6e4c10d581a7c6d3c930577e056cbb856e7832f55cf3087de0f38d43b572cdfa",
+      "postRevisionLemmaKeys": [
+        "ship"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "lies",
+      "spineHref": "OPS/chapter_014.xhtml",
+      "blockId": "b-14",
+      "start": 1070,
+      "end": 1074,
+      "textHash": "5c3204fcff05b2f637983ee355ac7020181c3f97b635751296777c456316cfc8",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "lie"
+      ],
+      "status": "FOUND",
+      "contextHash": "937f22d2515c833998ce2e8e990bf70e52fce058c25a7c2e33825ca6f7b82a40",
+      "postRevisionLemmaKeys": [
+        "lie"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "forgotten",
+      "spineHref": "OPS/chapter_016.xhtml",
+      "blockId": "b-8",
+      "start": 7,
+      "end": 16,
+      "textHash": "2a3af20cbf7e270a1b743911e36b440a39462e83becc37f14dc0bf7726b097f7",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "forget"
+      ],
+      "status": "FOUND",
+      "contextHash": "80297813c2ccdd66ffe44e2953af73fc3bad40564fe2212c333f2127396431b0",
+      "postRevisionLemmaKeys": [
+        "forget"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "seemed",
+      "spineHref": "OPS/chapter_016.xhtml",
+      "blockId": "b-168",
+      "start": 546,
+      "end": 552,
+      "textHash": "69a767e2e8c22673beecd56b26b2bf252f59bba16fef34087608423b1c4320fe",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "seem"
+      ],
+      "status": "FOUND",
+      "contextHash": "afbe46c25d1d3f53bfc359d03f94482e864d86e38487a8d13bdb82ffca5524aa",
+      "postRevisionLemmaKeys": [
+        "seem"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "hinted",
+      "spineHref": "OPS/chapter_017.xhtml",
+      "blockId": "b-54",
+      "start": 17,
+      "end": 23,
+      "textHash": "8c11e1025b488bdc0e993c080751aafd5882243a5cd869eea23fea6ab2cb5863",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "hint"
+      ],
+      "status": "FOUND",
+      "contextHash": "03258da7fdc320a915cfd2b9b69f64874fb1b77952b465b84e52164904775302",
+      "postRevisionLemmaKeys": [
+        "hint"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "thought",
+      "spineHref": "OPS/chapter_003.xhtml",
+      "blockId": "b-114",
+      "start": 1466,
+      "end": 1473,
+      "textHash": "71febd0ea249a48e2c8a91aabd07a49e871ca8f46d6ba80bebd8154d3f2f939a",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "add4548fc0e67faa5895f76a742d5f863a8c03ca83d61dabf297bdf1c75cce2f",
+      "postRevisionLemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "eyes",
+      "spineHref": "OPS/chapter_004.xhtml",
+      "blockId": "b-12",
+      "start": 1373,
+      "end": 1377,
+      "textHash": "e6ba055c762d36d67302a7ee56563e709bf2d9ae37cdb71b582ad10a47b57f33",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "eye",
+        "eyes"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "6e667d639e7e613f87fcc8c4609c017b9432c33e8dcccb165dc460003b9eb6b7",
+      "postRevisionLemmaKeys": [
+        "eye",
+        "eyes"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "civilized",
+      "spineHref": "OPS/chapter_004.xhtml",
+      "blockId": "b-12",
+      "start": 2053,
+      "end": 2062,
+      "textHash": "e6ba055c762d36d67302a7ee56563e709bf2d9ae37cdb71b582ad10a47b57f33",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "civilize",
+        "civilized"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "7a308f4b537b1405d5caaa73c371c70b897b738bbccb53a01bd03f5bc57a0dae",
+      "postRevisionLemmaKeys": [
+        "civilize",
+        "civilized"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "beating",
+      "spineHref": "OPS/chapter_008.xhtml",
+      "blockId": "b-14",
+      "start": 268,
+      "end": 275,
+      "textHash": "1c6755f7b5de20c94df25ed0d554221a410caa0fbac660bf91f3cf68bec50304",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "beat",
+        "beating"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "8d540587c30c6d93d8d42bb69ac93a68040e81f1022744ca0f9870e389480eba",
+      "postRevisionLemmaKeys": [
+        "beat",
+        "beating"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "running",
+      "spineHref": "OPS/chapter_017.xhtml",
+      "blockId": "b-30",
+      "start": 41,
+      "end": 48,
+      "textHash": "75b7622ec7b0f3712540757eedb232e16faf3e0acd804211c1bc2de107b775dc",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "run",
+        "running"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "02a94c7ba40fbea25c63d29271fa38f2e98638b24c4694dd5d6092d1e5367520",
+      "postRevisionLemmaKeys": [
+        "run",
+        "running"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "crew",
+      "spineHref": "OPS/chapter_019.xhtml",
+      "blockId": "b-48",
+      "start": 119,
+      "end": 123,
+      "textHash": "f21fabf3a72b92760000aa52e1db349248b6b67068b0c94b0c81234d00f50eda",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "crew",
+        "crow"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "2ce6b0e5933afda5e102dacfbff22d4243a4a34bce712e1edbf5b579cc20bc65",
+      "postRevisionLemmaKeys": [
+        "crew",
+        "crow"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "crossing",
+      "spineHref": "OPS/chapter_032.xhtml",
+      "blockId": "b-52",
+      "start": 258,
+      "end": 266,
+      "textHash": "fccfe202cb8245c1f4f4d10c7feb10ee84cddb63ac9e7f9d648ed37acb6dc09f",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "cross",
+        "crossing"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "c2a600dfb647992f7c587d1547600c1d9aed46fcdcea8519987c91e29f51292e",
+      "postRevisionLemmaKeys": [
+        "cross",
+        "crossing"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "glancing",
+      "spineHref": "OPS/chapter_036.xhtml",
+      "blockId": "b-24",
+      "start": 210,
+      "end": 218,
+      "textHash": "d30998dbd505b5b222c7ff346614653c38e6c64763aaba08d80050ea1bd4866f",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "glance",
+        "glancing"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "20cd8a7cb31b6ea99247030df380d142ffce7dfba673fcf391fc292cf9b2562c",
+      "postRevisionLemmaKeys": [
+        "glance",
+        "glancing"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "eyes",
+      "spineHref": "OPS/chapter_036.xhtml",
+      "blockId": "b-24",
+      "start": 259,
+      "end": 263,
+      "textHash": "d30998dbd505b5b222c7ff346614653c38e6c64763aaba08d80050ea1bd4866f",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "eye",
+        "eyes"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "ca90389109f2f7914d6f379f676ac7872250e77ef8b5645dc76d20d0ffa14342",
+      "postRevisionLemmaKeys": [
+        "eye",
+        "eyes"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "crew",
+      "spineHref": "OPS/chapter_036.xhtml",
+      "blockId": "b-84",
+      "start": 1600,
+      "end": 1604,
+      "textHash": "0aef3866df339206be3a058d322b8457b30384d326c6f92fb55610a70683f370",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "crew",
+        "crow"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "e26b43152f269125783746600183f21a5b3ba099e486d5992fe8891cacd8c864",
+      "postRevisionLemmaKeys": [
+        "crew",
+        "crow"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "almost",
+      "spineHref": "OPS/introduction_001.xhtml",
+      "blockId": "b-11",
+      "start": 168,
+      "end": 174,
+      "textHash": "7274bd3c870352f8928ebb706a4ebbaafc0eb3519d23b613bc35bfa716e7f645",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "almost"
+      ],
+      "status": "FOUND",
+      "contextHash": "8f6877a4edf9dd61c7e40d86843e8c234a3cfc77e944891976af874ce3240787",
+      "postRevisionLemmaKeys": [
+        "almost"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "from",
+      "spineHref": "OPS/introduction_001.xhtml",
+      "blockId": "b-23",
+      "start": 34,
+      "end": 38,
+      "textHash": "0d14512fc990eec9e02a3ee583e174ad2a79738138d164bd4ed38f0125dc251c",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "from"
+      ],
+      "status": "FOUND",
+      "contextHash": "0d14512fc990eec9e02a3ee583e174ad2a79738138d164bd4ed38f0125dc251c",
+      "postRevisionLemmaKeys": [
+        "from"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "to",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-6",
+      "start": 103,
+      "end": 105,
+      "textHash": "c76159453f5f07bc501d2b62347f708931046516dbf4451ed6847b961846f3e3",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "549291f7d3457b19b80b57d9f299c1fe1faa87185ce114fe0f4f636a54fe25e8",
+      "postRevisionLemmaKeys": [
+        "to"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "and",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-6",
+      "start": 727,
+      "end": 730,
+      "textHash": "c76159453f5f07bc501d2b62347f708931046516dbf4451ed6847b961846f3e3",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "and"
+      ],
+      "status": "FOUND",
+      "contextHash": "15f3d8c6e88e63bf852d99662384025a9192b30808192f514be26a9a4b091ae2",
+      "postRevisionLemmaKeys": [
+        "and"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "ye",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-8",
+      "start": 524,
+      "end": 526,
+      "textHash": "bae2d81121aa83c25361fe963f7f0af0a612d0431bb4e9c8f1b1f4ee1ec9df60",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "4845cb53d89630f95cdf03fe35c3389c513e10364949f6a0c37fca422cafa53c",
+      "postRevisionLemmaKeys": [
+        "ye"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "god",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-13",
+      "start": 5,
+      "end": 8,
+      "textHash": "ca8683b29ae3a37e2385e26bcece5c000e847231f2d4df8caf9efe12f49b0fc3",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "god"
+      ],
+      "status": "FOUND",
+      "contextHash": "ca8683b29ae3a37e2385e26bcece5c000e847231f2d4df8caf9efe12f49b0fc3",
+      "postRevisionLemmaKeys": [
+        "god"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "he",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-61",
+      "start": 266,
+      "end": 268,
+      "textHash": "1bbba168e8c9dc08a620ce6a76d9b9f4bd0330e8f00756ea191ff0c42ce3be44",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "1c0719c72ab06892e33822894fe921bda5b7939844a38981f69468d1f1ef1ef9",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "mouth",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-67",
+      "start": 122,
+      "end": 127,
+      "textHash": "5e713811e19a1f9801a8051754c46ec464c9724c9d878c02272838d8d88a0e4b",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "25422d2a84872b00d7e49a3ec8b60033878e53e5a98ce181a4ac39b7f62c8ae2",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "the",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-128",
+      "start": 52,
+      "end": 55,
+      "textHash": "90d367ec769898a85058ceec66e0748682313d07a6f25e9d75b1d55743b73d43",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "the"
+      ],
+      "status": "FOUND",
+      "contextHash": "3079750e920bae0c9da9ff34e0831a8383834c380dec49006490d02035b2d95b",
+      "postRevisionLemmaKeys": [
+        "the"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "like",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-173",
+      "start": 10,
+      "end": 14,
+      "textHash": "8ecc4a544ba0a3c788054f4163acb6f8ee2db5cfe9bbe54937fe6e0ab14cb654",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "like"
+      ],
+      "status": "FOUND",
+      "contextHash": "8ecc4a544ba0a3c788054f4163acb6f8ee2db5cfe9bbe54937fe6e0ab14cb654",
+      "postRevisionLemmaKeys": [
+        "like"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "nature",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-205",
+      "start": 134,
+      "end": 140,
+      "textHash": "d391bd5d3ed13398010cc2796c6afd1e379fdf577df0fdc11850e87943bc66b8",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "nature"
+      ],
+      "status": "FOUND",
+      "contextHash": "0c045ee98b25802e2adea3f6352a41d48c6c6ead416603daee32f22f9e8ad5df",
+      "postRevisionLemmaKeys": [
+        "nature"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "as",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-223",
+      "start": 128,
+      "end": 130,
+      "textHash": "2fd51005e5db8769c91a99a897d653bd5c2f581643380f5dc7a8976d8a125740",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "as"
+      ],
+      "status": "FOUND",
+      "contextHash": "dbed3fbffdfc5f2c95fe3f3f4bac5a36ebb3c9752489adbe823ac7f4169d6d77",
+      "postRevisionLemmaKeys": [
+        "as"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "vast",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-223",
+      "start": 158,
+      "end": 162,
+      "textHash": "2fd51005e5db8769c91a99a897d653bd5c2f581643380f5dc7a8976d8a125740",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "vast"
+      ],
+      "status": "FOUND",
+      "contextHash": "09b709597cd9e75e77cdf980b4e5320fb3330551f9c700e9d70f386641d057dc",
+      "postRevisionLemmaKeys": [
+        "vast"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-1",
+      "key": "of",
+      "spineHref": "OPS/epigraph_001.xhtml",
+      "blockId": "b-241",
+      "start": 23,
+      "end": 25,
+      "textHash": "a111753e79a46983c20d8861144b3abc9f63e5c43be8c78fe6aabca2730c52e5",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "of"
+      ],
+      "status": "FOUND",
+      "contextHash": "55112fac8ad67020a7f1a89514a92228d2d6bcbfb32368fe639c708060a08089",
+      "postRevisionLemmaKeys": [
+        "of"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "frowned",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-53",
+      "start": 24,
+      "end": 31,
+      "textHash": "a51a2858c7559b0c4735bb49c2bd1f19e21ab24366fc51f4f43e5c30c61e51ac",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "frown"
+      ],
+      "status": "FOUND",
+      "contextHash": "1c1e548bfc1487655b7f81b2bb46a4de2fa18e576695c84f0d2859f8ee49b289",
+      "postRevisionLemmaKeys": [
+        "frown"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "looking",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-419",
+      "start": 37,
+      "end": 44,
+      "textHash": "e7acb674d631f02b80453814f8bf857e1a5e7aad2390c49fddd488d65a241c78",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "look"
+      ],
+      "status": "FOUND",
+      "contextHash": "e7acb674d631f02b80453814f8bf857e1a5e7aad2390c49fddd488d65a241c78",
+      "postRevisionLemmaKeys": [
+        "look"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "looked",
+      "spineHref": "text/part0007.html",
+      "blockId": "b-111",
+      "start": 28,
+      "end": 34,
+      "textHash": "a70aabf2cb380940c8d4625efa3ae15fbe46c85110c3fcf922ff5ca5adf7c3cb",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "look"
+      ],
+      "status": "FOUND",
+      "contextHash": "a70aabf2cb380940c8d4625efa3ae15fbe46c85110c3fcf922ff5ca5adf7c3cb",
+      "postRevisionLemmaKeys": [
+        "look"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "forgotten",
+      "spineHref": "text/part0007.html",
+      "blockId": "b-229",
+      "start": 37,
+      "end": 46,
+      "textHash": "93285a8189d1c1529fa8b02a7dacb43cdae7f7afeb1bf8c33c1a38118d7ff388",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "forget"
+      ],
+      "status": "FOUND",
+      "contextHash": "93285a8189d1c1529fa8b02a7dacb43cdae7f7afeb1bf8c33c1a38118d7ff388",
+      "postRevisionLemmaKeys": [
+        "forget"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "seems",
+      "spineHref": "text/part0007.html",
+      "blockId": "b-513",
+      "start": 26,
+      "end": 31,
+      "textHash": "50edccc47f2df826946c25f034a99d39b90d18d565ecd7460b30f64000733af5",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "seem"
+      ],
+      "status": "FOUND",
+      "contextHash": "50edccc47f2df826946c25f034a99d39b90d18d565ecd7460b30f64000733af5",
+      "postRevisionLemmaKeys": [
+        "seem"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "spoke",
+      "spineHref": "text/part0008.html",
+      "blockId": "b-151",
+      "start": 12,
+      "end": 17,
+      "textHash": "996f60b1ac5f0abadb0c23c233cae405eb1542fd2050b738b8974917f42a357a",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "speak"
+      ],
+      "status": "FOUND",
+      "contextHash": "996f60b1ac5f0abadb0c23c233cae405eb1542fd2050b738b8974917f42a357a",
+      "postRevisionLemmaKeys": [
+        "speak"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "shaking",
+      "spineHref": "text/part0010.html",
+      "blockId": "b-49",
+      "start": 33,
+      "end": 40,
+      "textHash": "245ef5858a15cf3c296833f6ccbb4c2d68cb74a9531c103cc164eede93208aa4",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "shake"
+      ],
+      "status": "FOUND",
+      "contextHash": "f7f7cd55df1f27e5adf01279a1787e017ddb5602b5f194045ea812065c1b45bf",
+      "postRevisionLemmaKeys": [
+        "shake"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "events",
+      "spineHref": "text/part0010.html",
+      "blockId": "b-203",
+      "start": 111,
+      "end": 117,
+      "textHash": "b3040eff9ce49d13ae6a1ca4b5937732da160dcd29087d7c339247f27564dd55",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "event"
+      ],
+      "status": "FOUND",
+      "contextHash": "59a10ae4d1b134398af13c661e83b678636bed8dce20f46ac489794832e0d186",
+      "postRevisionLemmaKeys": [
+        "event"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "noticed",
+      "spineHref": "text/part0010.html",
+      "blockId": "b-477",
+      "start": 88,
+      "end": 95,
+      "textHash": "e18b6058a24adfcc63b23470725ba0eb9e6a28440c750111441244e615ab6b66",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "notice"
+      ],
+      "status": "FOUND",
+      "contextHash": "f267427aadde430026c435435cc21b31184dcb86bbb223bda1732b0dee11972b",
+      "postRevisionLemmaKeys": [
+        "notice"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "brothers",
+      "spineHref": "text/part0011.html",
+      "blockId": "b-101",
+      "start": 11,
+      "end": 19,
+      "textHash": "eb91f04f4eb2a0d43d72769f18d1872aa486f9002d390e2806d109c877ae0450",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "brother"
+      ],
+      "status": "FOUND",
+      "contextHash": "966206bca249e8c10debbfb35661a64efd19c75908e7a93bf2f5bad81402189f",
+      "postRevisionLemmaKeys": [
+        "brother"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "got",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-67",
+      "start": 72,
+      "end": 75,
+      "textHash": "b3c84e791c9ca76f09616135fd45d64f940d407843544c391bde635978ca328e",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "get",
+        "got"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "475db4727e2c1180eb035b96ea7b5aa1e667e5fef31fc14955c8d3c2456c5063",
+      "postRevisionLemmaKeys": [
+        "get",
+        "got"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "added",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-83",
+      "start": 39,
+      "end": 44,
+      "textHash": "acbf4d62666fa16b138215ce90d6f9921f5cb856ac814a78ae48d3008c186e7f",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "add",
+        "added"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "fbe0a135010be6957c0ac605d97089f4f48f7f745ba2ff890e4f969562609b75",
+      "postRevisionLemmaKeys": [
+        "add",
+        "added"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "thinking",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-273",
+      "start": 203,
+      "end": 211,
+      "textHash": "d7eeb1dfd450898ea676aee41e0b656c1c5a992f80410336e45fb7b29bc7e367",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "think",
+        "thinking"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "e4089ae9d60559e9eb2f435b8cce51a51ec129f70cfa76af444263c9cee8b8f1",
+      "postRevisionLemmaKeys": [
+        "think",
+        "thinking"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "thought",
+      "spineHref": "text/part0006.html",
+      "blockId": "b-481",
+      "start": 50,
+      "end": 57,
+      "textHash": "f57095939152438b4e731bfc87aaac8dfed4dbe9e09c1eaab23380854761b4f1",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "bb07944f38f9d6ae3c69e1e8e0e64acd11e493fea7163d7c497a26b54001dfef",
+      "postRevisionLemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "left",
+      "spineHref": "text/part0013.html",
+      "blockId": "b-363",
+      "start": 336,
+      "end": 340,
+      "textHash": "85bcb5381ce8fdf35dddf22784258b7141b550447b323105e97db6b93f558aa5",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "leave",
+        "left"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "bf6da63917836b1489b5fdd04f88fc53820901283237b68bd979634d9510d821",
+      "postRevisionLemmaKeys": [
+        "leave",
+        "left"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "leaning",
+      "spineHref": "text/part0015.html",
+      "blockId": "b-123",
+      "start": 201,
+      "end": 208,
+      "textHash": "999961ac7a96e6ad392af1fdf2f575b879382307eb1bc1eab01f0ea04b0065e6",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "lean",
+        "leaning"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "b7182a6f01c82c7483c8c9b52b011585ad202e19de847669072f714195fd0665",
+      "postRevisionLemmaKeys": [
+        "lean",
+        "leaning"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "drawing",
+      "spineHref": "text/part0017.html",
+      "blockId": "b-31",
+      "start": 79,
+      "end": 86,
+      "textHash": "ebc3c172bd9355539a2c91a443ddf75f208a89df94210c95d498fe52cbe308de",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "draw",
+        "drawing"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "38cd43901b92e9093e826993d008212e6277d68139f7021888188a9a2f28f4cb",
+      "postRevisionLemmaKeys": [
+        "draw",
+        "drawing"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PHRASE_CONTEXT_REQUIRES_FURTHER_REVIEW",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "got",
+      "spineHref": "text/part0018.html",
+      "blockId": "b-215",
+      "start": 87,
+      "end": 90,
+      "textHash": "f4049b58a9969d89162e374b1719d7056da3093717c08eeb832c9bb132dab0e0",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "get",
+        "got"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "3eb2a658775d377ff8aab38f5246d7aedd3c726ac35437fd0d334245c0b3c7a0",
+      "postRevisionLemmaKeys": [
+        "get",
+        "got"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "beginning",
+      "spineHref": "text/part0018.html",
+      "blockId": "b-231",
+      "start": 62,
+      "end": 71,
+      "textHash": "130aa404a0064161dd8880d1b2f8207fcce7e144a40d4ab1bb29ddd3e8d23260",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "begin",
+        "beginning"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "67c7f6697a8cb32872c60a0e757649afb79b3cca75a44bd42693ad7c0779a6bd",
+      "postRevisionLemmaKeys": [
+        "begin",
+        "beginning"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "coming",
+      "spineHref": "text/part0019.html",
+      "blockId": "b-209",
+      "start": 21,
+      "end": 27,
+      "textHash": "1b06484cf806c18d0f3f1b5cf9be30cd26bc2c7ad1dd888a8f4c04aff472839b",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "come",
+        "coming"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "1b06484cf806c18d0f3f1b5cf9be30cd26bc2c7ad1dd888a8f4c04aff472839b",
+      "postRevisionLemmaKeys": [
+        "come",
+        "coming"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "chapter",
+      "spineHref": "text/part0002.html",
+      "blockId": "b-70",
+      "start": 0,
+      "end": 7,
+      "textHash": "e02480b9810ad2142e86b62aa20588b91f43a8e007b1b23fba8d14112a3c41be",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "chapter"
+      ],
+      "status": "FOUND",
+      "contextHash": "e02480b9810ad2142e86b62aa20588b91f43a8e007b1b23fba8d14112a3c41be",
+      "postRevisionLemmaKeys": [
+        "chapter"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "were",
+      "spineHref": "text/part0004.html",
+      "blockId": "b-13",
+      "start": 37,
+      "end": 41,
+      "textHash": "6d82e40a0f39f21d5bce4ae26152ce39d4a626efae409e90508750b8db80963e",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "6d82e40a0f39f21d5bce4ae26152ce39d4a626efae409e90508750b8db80963e",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "from",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-9",
+      "start": 86,
+      "end": 90,
+      "textHash": "919dc53abbb438f270311945fc6aa9e0e180463cd77a4606013e165524976007",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "from"
+      ],
+      "status": "FOUND",
+      "contextHash": "ee4f249f8361ae9f15117a6e0f5488b7791e4db0d9c525e7d82ab4c635aef93c",
+      "postRevisionLemmaKeys": [
+        "from"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "was",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-13",
+      "start": 151,
+      "end": 154,
+      "textHash": "16be073c75b7097df27fb9abe126a627e5cc4261c504b0a4f8f126572c950f7f",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "11165985a73fbc7d709f2fafed51b8d97307efdabf5864f430138ffac7bcb6b7",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "various",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-13",
+      "start": 438,
+      "end": 445,
+      "textHash": "16be073c75b7097df27fb9abe126a627e5cc4261c504b0a4f8f126572c950f7f",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "various"
+      ],
+      "status": "FOUND",
+      "contextHash": "96f71f2d29756cb3778f326f5116884b20220a4a6d8bbc99f5e7cc67dd5f3df3",
+      "postRevisionLemmaKeys": [
+        "various"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "of",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-21",
+      "start": 172,
+      "end": 174,
+      "textHash": "f87124f060ef3f386e6449d1eb5563a7c091510d309c47b43cbde6b0616c81cc",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "of"
+      ],
+      "status": "FOUND",
+      "contextHash": "2c85f556d38986b43350d232cb3ec39627884745578ac759dd140750dc5b765d",
+      "postRevisionLemmaKeys": [
+        "of"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "his",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-21",
+      "start": 175,
+      "end": 178,
+      "textHash": "f87124f060ef3f386e6449d1eb5563a7c091510d309c47b43cbde6b0616c81cc",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "his"
+      ],
+      "status": "FOUND",
+      "contextHash": "2d069cc24b4731322216c633b3468f4ccb808ad5174592510f2c759b42c7918b",
+      "postRevisionLemmaKeys": [
+        "his"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "of",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-27",
+      "start": 216,
+      "end": 218,
+      "textHash": "274c41293db9b8572fd4037082736f4ee77c595ad3793492e8cd1afffc77943a",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "of"
+      ],
+      "status": "FOUND",
+      "contextHash": "864643214d02f91a3632e9a2bae9a3ef2985337f7288aed264a16b5f862d42ec",
+      "postRevisionLemmaKeys": [
+        "of"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "even",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-27",
+      "start": 389,
+      "end": 393,
+      "textHash": "274c41293db9b8572fd4037082736f4ee77c595ad3793492e8cd1afffc77943a",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "even"
+      ],
+      "status": "FOUND",
+      "contextHash": "17ded7d30c9893aadcf40a22de6385710886a545f0bfee9cd1a36591da852ba1",
+      "postRevisionLemmaKeys": [
+        "even"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "the",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-39",
+      "start": 52,
+      "end": 55,
+      "textHash": "d3025ef96412282418ca3b9491b4ffe50ae3028f7d712f5d152f8887fdbde028",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "the"
+      ],
+      "status": "FOUND",
+      "contextHash": "f4bb5e7787d44d21e33a46cc3b9e4af69588e936c38374833fcca40a3d45a470",
+      "postRevisionLemmaKeys": [
+        "the"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "the",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-39",
+      "start": 160,
+      "end": 163,
+      "textHash": "d3025ef96412282418ca3b9491b4ffe50ae3028f7d712f5d152f8887fdbde028",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "the"
+      ],
+      "status": "FOUND",
+      "contextHash": "29f50ae9f0e3d04d49c2e889293d48e5b57c2ec3772317bcf5c9d8cc1f47ee2a",
+      "postRevisionLemmaKeys": [
+        "the"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "some",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-41",
+      "start": 182,
+      "end": 186,
+      "textHash": "6dd28153c67b787faf5bb7080cde91531e4429e5d1a9070f63b1091d85fd8f46",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "some"
+      ],
+      "status": "FOUND",
+      "contextHash": "7da32929883d4280cf393af806986a88f0dc9f4ecf90d4bc6ef15fdfab277ac8",
+      "postRevisionLemmaKeys": [
+        "some"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-2",
+      "key": "the",
+      "spineHref": "text/part0005.html",
+      "blockId": "b-43",
+      "start": 152,
+      "end": 155,
+      "textHash": "1ff0f7dbdaeaf42c3ecd3462ba29f5bc19d3d657630dcabe94add619d8ab2610",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "the"
+      ],
+      "status": "FOUND",
+      "contextHash": "cefa8573b33736201874afc9d5f2eedcd44a597443701479b1decd59ad5462ed",
+      "postRevisionLemmaKeys": [
+        "the"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "kids",
+      "spineHref": "FLIPPED_split_007.html",
+      "blockId": "b-10",
+      "start": 139,
+      "end": 143,
+      "textHash": "4e489e9d83f473de4b1327dd991360fee4f2decebf63dd79ef87f82008ed9849",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "kid"
+      ],
+      "status": "FOUND",
+      "contextHash": "289c8de37f58325b74d6bf401dd794a7c40189008afa6af070457c76581a6c29",
+      "postRevisionLemmaKeys": [
+        "kid"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "stories",
+      "spineHref": "FLIPPED_split_008.html",
+      "blockId": "b-52",
+      "start": 321,
+      "end": 328,
+      "textHash": "8b89e14dfae33a284ef1a2edccfc1dfd1bbb7ff7ec41df855ed93cf6c53a9ae2",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "story"
+      ],
+      "status": "FOUND",
+      "contextHash": "298bac55722a38c5ac70692b299a5ae738ab1b9e4eee034ab00f130a9fafbad1",
+      "postRevisionLemmaKeys": [
+        "story"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "guys",
+      "spineHref": "FLIPPED_split_009.html",
+      "blockId": "b-164",
+      "start": 445,
+      "end": 449,
+      "textHash": "1bb50f09116e77916040815e2410b2dc0e41e99d21b2c7f56f871fa3cf1b6e6f",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "guy"
+      ],
+      "status": "FOUND",
+      "contextHash": "1c578e2bc6e9d09ae7a6eafd3f40a6dbadfe640c3e8a4da79d90f823a8204ce0",
+      "postRevisionLemmaKeys": [
+        "guy"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "eggs",
+      "spineHref": "FLIPPED_split_011.html",
+      "blockId": "b-116",
+      "start": 42,
+      "end": 46,
+      "textHash": "ced3dab23dc3f72a29ae4a41b019ade290ac98bab729a507ed2cd015804461ce",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "egg"
+      ],
+      "status": "FOUND",
+      "contextHash": "18ee6e1ef874e292db7fb0b373c172731951d72fa0745c21426f05865c727661",
+      "postRevisionLemmaKeys": [
+        "egg"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "eggs",
+      "spineHref": "FLIPPED_split_011.html",
+      "blockId": "b-258",
+      "start": 188,
+      "end": 192,
+      "textHash": "7704c1a5393816ad8f5831dd4623d16da31de3a961895c4477d6f210602da0a8",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "egg"
+      ],
+      "status": "FOUND",
+      "contextHash": "0c5bfcf948df7803172411cd98b57a73a85af7979f5cf626fd45f7c0c3eccc37",
+      "postRevisionLemmaKeys": [
+        "egg"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "looked",
+      "spineHref": "FLIPPED_split_011.html",
+      "blockId": "b-304",
+      "start": 61,
+      "end": 67,
+      "textHash": "e8cdb2a4e6558c560c7d7238b32839a268cc2bb4f17836c15cefac2997357d3f",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "look"
+      ],
+      "status": "FOUND",
+      "contextHash": "c3c775e635dd249ba1e95daa9969aa14ae56da1bae4d13b22d6a5273a16f7ad8",
+      "postRevisionLemmaKeys": [
+        "look"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "watched",
+      "spineHref": "FLIPPED_split_012.html",
+      "blockId": "b-92",
+      "start": 207,
+      "end": 214,
+      "textHash": "cb5e6ba59b8b2bb27444cd99a6d483cc1ff3b9da0e3802c15c09f7638608cb6a",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "watch"
+      ],
+      "status": "FOUND",
+      "contextHash": "cc827d00de903bf4d68ed8911bf26093481417bd080c5799f298be02427d330e",
+      "postRevisionLemmaKeys": [
+        "watch"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "looked",
+      "spineHref": "FLIPPED_split_012.html",
+      "blockId": "b-98",
+      "start": 419,
+      "end": 425,
+      "textHash": "9579d32ad384021137d13aeda788751cf7da7a2aca5769019bae383fd6bc9268",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "look"
+      ],
+      "status": "FOUND",
+      "contextHash": "680b09d57df431c93451e7e34bd2ff0debc11ae3526684b47eb973e235f279f5",
+      "postRevisionLemmaKeys": [
+        "look"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "found",
+      "spineHref": "FLIPPED_split_013.html",
+      "blockId": "b-156",
+      "start": 43,
+      "end": 48,
+      "textHash": "9d6eb399a15c41c9f9a127e069e17df131c1734d4b6ed4bd4cb91fd669aaf74e",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "find"
+      ],
+      "status": "FOUND",
+      "contextHash": "170111167bb603c5ca67ae1a37ed04803328bffec52276be37101a474a0fffa3",
+      "postRevisionLemmaKeys": [
+        "find"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "felt",
+      "spineHref": "FLIPPED_split_013.html",
+      "blockId": "b-248",
+      "start": 85,
+      "end": 89,
+      "textHash": "4468c98b1d2bda4fea1c5c549ad6e86ce837cb8e7a860a2ab541c99288cc1682",
+      "stratum": "RECOVERED",
+      "lemmaKeys": [
+        "feel"
+      ],
+      "status": "FOUND",
+      "contextHash": "15721ef626d6f89bb37a1f950a4b9f3e620f11de0511b6442a9b488424eb424b",
+      "postRevisionLemmaKeys": [
+        "feel"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "got",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-66",
+      "start": 66,
+      "end": 69,
+      "textHash": "4aa8c07ed677e90af41c0d5bab0e03e8d7a37be26ceff7da81c54ea0b944e4f1",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "get",
+        "got"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "9c6e99e34da2ded34d8d207fb4e377312f2296e4b358de162c4f97aafd0bb19a",
+      "postRevisionLemmaKeys": [
+        "get",
+        "got"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "got",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-76",
+      "start": 361,
+      "end": 364,
+      "textHash": "dec1c41a009168175ca6bd09067b1f354e5e8e16c213da0fe6c279f22fb1966f",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "get",
+        "got"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "65df4ffa89dd9243279dacd559c6875bc000984525b229bd24fa7312babb5c84",
+      "postRevisionLemmaKeys": [
+        "get",
+        "got"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "trying",
+      "spineHref": "FLIPPED_split_012.html",
+      "blockId": "b-184",
+      "start": 57,
+      "end": 63,
+      "textHash": "3e74e8f4b11ca27a55acbccc331dea3740d8b7df890cb4d38cde80d3743952f3",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "try",
+        "trying"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "e384c9fe9d6684e2dd2798b4117bf3be88a9139a601087cfa1e67ef8d36de06e",
+      "postRevisionLemmaKeys": [
+        "try",
+        "trying"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "saw",
+      "spineHref": "FLIPPED_split_013.html",
+      "blockId": "b-24",
+      "start": 21,
+      "end": 24,
+      "textHash": "12127f9ee9a4d513ef4898442f1adff9e548a68f2e7c72f5b8ade1811b5c76ea",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "saw",
+        "see"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "12127f9ee9a4d513ef4898442f1adff9e548a68f2e7c72f5b8ade1811b5c76ea",
+      "postRevisionLemmaKeys": [
+        "saw",
+        "see"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Context uses the independent tool noun saw; see past-tense alternative is correctly retained rather than forced."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "thought",
+      "spineHref": "FLIPPED_split_013.html",
+      "blockId": "b-252",
+      "start": 13,
+      "end": 20,
+      "textHash": "d4895fcee36fb57bfc303ecc441d37ceb0b52ec2bcb51c59932bd5e7faed0ebf",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "fe82e3abf07115dd2c49775e9d2d66c53a182b2d5ede2779a7a60bee8f938f0f",
+      "postRevisionLemmaKeys": [
+        "think",
+        "thought"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "stopped",
+      "spineHref": "FLIPPED_split_014.html",
+      "blockId": "b-90",
+      "start": 49,
+      "end": 56,
+      "textHash": "1ac35128b8a0bceebbc8c12602afc9cff2ebe00e3792722cb159a189c1c0a7c3",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "stop",
+        "stopped"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "1ac35128b8a0bceebbc8c12602afc9cff2ebe00e3792722cb159a189c1c0a7c3",
+      "postRevisionLemmaKeys": [
+        "stop",
+        "stopped"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "got",
+      "spineHref": "FLIPPED_split_019.html",
+      "blockId": "b-296",
+      "start": 9,
+      "end": 12,
+      "textHash": "25d4a66cdff65eb0ba0cce46ef03b4c5b50519d83fe46214c830db6fbfd01363",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "get",
+        "got"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "25d4a66cdff65eb0ba0cce46ef03b4c5b50519d83fe46214c830db6fbfd01363",
+      "postRevisionLemmaKeys": [
+        "get",
+        "got"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "going",
+      "spineHref": "FLIPPED_split_019.html",
+      "blockId": "b-300",
+      "start": 71,
+      "end": 76,
+      "textHash": "87ee2bcad46acfc42827cfeaf7437af9d1dbac825e7975ae496c40c3473627dd",
+      "stratum": "AMBIGUOUS",
+      "lemmaKeys": [
+        "go",
+        "going"
+      ],
+      "status": "AMBIGUOUS",
+      "contextHash": "b47748920b9bf2a6b56048ad452311dc63eecfad4138bfb2abb8a07be898ae5b",
+      "postRevisionLemmaKeys": [
+        "go",
+        "going"
+      ],
+      "postRevisionStatus": "AMBIGUOUS",
+      "reviewVerdict": "PHRASE_CONTEXT_REQUIRES_FURTHER_REVIEW",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "and",
+      "spineHref": "FLIPPED_split_001.html",
+      "blockId": "b-11",
+      "start": 24,
+      "end": 27,
+      "textHash": "daac544fd4f3f4b17e423f334e9053678fcc0028635a58ea12591c4ad5b3c15b",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "and"
+      ],
+      "status": "FOUND",
+      "contextHash": "daac544fd4f3f4b17e423f334e9053678fcc0028635a58ea12591c4ad5b3c15b",
+      "postRevisionLemmaKeys": [
+        "and"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "friend",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-6",
+      "start": 159,
+      "end": 165,
+      "textHash": "22095e18b4047b0304f1ea17d114708d61fd8e7fc529a4ee86786f94aae51d8c",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "friend"
+      ],
+      "status": "FOUND",
+      "contextHash": "63263c856835e82fb10ee4645ff16995b86192ffe1606dd42256eaa4c972bdad",
+      "postRevisionLemmaKeys": [
+        "friend"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "but",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-8",
+      "start": 175,
+      "end": 178,
+      "textHash": "edd91d9f19a50f6c30012adf1e514d6887a7260fded30f469d26dc81d6b8933e",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "but"
+      ],
+      "status": "FOUND",
+      "contextHash": "9a59d7245ea6847f9b70fd9e9c985e3cefdec9b2fead68a1ec31b0d86f3e8c65",
+      "postRevisionLemmaKeys": [
+        "but"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "exactly",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-8",
+      "start": 186,
+      "end": 193,
+      "textHash": "edd91d9f19a50f6c30012adf1e514d6887a7260fded30f469d26dc81d6b8933e",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "exactly"
+      ],
+      "status": "FOUND",
+      "contextHash": "8c44a1a579ebb681eb4e1e5239ea379571c754230055996e0f3210726ee4b87c",
+      "postRevisionLemmaKeys": [
+        "exactly"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "with",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-12",
+      "start": 105,
+      "end": 109,
+      "textHash": "51d2e4cbf4f9395628063f6a9fac8654afbedf342c2cf63bd49c38758c026783",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "with"
+      ],
+      "status": "FOUND",
+      "contextHash": "9ebbae9e0afdfd2fdf437d45f9536a2e2bc882081baf88f6cec958cb74fea58d",
+      "postRevisionLemmaKeys": [
+        "with"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "it",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-16",
+      "start": 111,
+      "end": 113,
+      "textHash": "a476e7c282deab4a22f69afbd064350dc9fe0808fd55566466f0d0603d70b75d",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "589936c5a20b3fc979376e883bc43f4f6f43f22898c7ed81026ea8ddc047314c",
+      "postRevisionLemmaKeys": [
+        "it"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "says",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-18",
+      "start": 21,
+      "end": 25,
+      "textHash": "230e2a22211b5273c380a200a8d8193a30650533cee89989209183eb510eec2b",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "29207b9de89cbe829d9adb94a191a550378a7e64f24125e128e4aa5f77f0897a",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "her",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-28",
+      "start": 8,
+      "end": 11,
+      "textHash": "25b8a1f7cd47c7f193dd76310001f9fa94ae8ee195d2b3d416f77c5a46d8e926",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "her"
+      ],
+      "status": "FOUND",
+      "contextHash": "6121881210c6555b5e8cc9d351840bfb810a36cd48775cae701482a944c86702",
+      "postRevisionLemmaKeys": [
+        "her"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "and",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-32",
+      "start": 56,
+      "end": 59,
+      "textHash": "1f65d09f8fa742fc6c4939fb971aa849ef37443c435f698986f505922bd723b2",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "and"
+      ],
+      "status": "FOUND",
+      "contextHash": "1f65d09f8fa742fc6c4939fb971aa849ef37443c435f698986f505922bd723b2",
+      "postRevisionLemmaKeys": [
+        "and"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "wasn't",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-54",
+      "start": 137,
+      "end": 143,
+      "textHash": "00508d963b19af80d10a7d15bbea86e61a4cb9ff2cb61156e5bf6b7a2fb65b28",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "5d7d997cae9a9b136f8e5fecccf44c11978bb4be3966bd05af05aa583aa33b0e",
+      "postRevisionLemmaKeys": [],
+      "postRevisionStatus": "NOT_FOUND",
+      "reviewVerdict": "NO_INDEPENDENT_CANDIDATE",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "something",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-62",
+      "start": 347,
+      "end": 356,
+      "textHash": "5477594326d956fc31ff0b2b38675ec4cc87c3207c5cca2ac2017a677f462213",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "something"
+      ],
+      "status": "FOUND",
+      "contextHash": "32d66bd3a2841375fc7be05c0364eb806a5c972ad07d4ac25a12bbb18c8b2bfd",
+      "postRevisionLemmaKeys": [
+        "something"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "dad",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-64",
+      "start": 17,
+      "end": 20,
+      "textHash": "ce5c00bed83733edbc67ba1b3dbad9d93421bd7c69a968cea1aabdb14a5b4f53",
+      "stratum": "OTHER",
+      "lemmaKeys": [
+        "dad"
+      ],
+      "status": "FOUND",
+      "contextHash": "67825c283802b0beb76e1ecb3acfbfc1f9224afe6ba541a6d9d0dcc4c43e1a0f",
+      "postRevisionLemmaKeys": [
+        "dad"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "no",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-68",
+      "start": 271,
+      "end": 273,
+      "textHash": "2f949e81510fcc1fe1f6b22e24c072ec8ce5193aae79cecb256aa3b17973660c",
+      "stratum": "OTHER",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "b1efb80c18e98d0c3b28758c184ee09ab71ad502a95d099bc6d305d4441f23fc",
+      "postRevisionLemmaKeys": [
+        "no"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "at",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-76",
+      "start": 299,
+      "end": 301,
+      "textHash": "dec1c41a009168175ca6bd09067b1f354e5e8e16c213da0fe6c279f22fb1966f",
+      "stratum": "FILL_AVAILABLE",
+      "lemmaKeys": [],
+      "status": "NOT_FOUND",
+      "contextHash": "51ebb145323d844c7f0327238d077e1f738146827249dfc515fa6be0f0904e7f",
+      "postRevisionLemmaKeys": [
+        "at"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    },
+    {
+      "corpusId": "candidate-3",
+      "key": "stuff",
+      "spineHref": "FLIPPED_split_006.html",
+      "blockId": "b-78",
+      "start": 68,
+      "end": 73,
+      "textHash": "4653b55a0a4fb5364ec4174277042383f00ba0d6fc7130a94a681e793897765c",
+      "stratum": "FILL_AVAILABLE",
+      "lemmaKeys": [
+        "stuff"
+      ],
+      "status": "FOUND",
+      "contextHash": "eddc7b472e017c83c87e711a36b93633aba7b8a4fd818e6157e8086f57ad0222",
+      "postRevisionLemmaKeys": [
+        "stuff"
+      ],
+      "postRevisionStatus": "FOUND",
+      "reviewVerdict": "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED",
+      "reviewNote": "Lemma plausibility only; returned senses are alternatives, not automatic context disambiguation."
+    }
+  ],
+  "limitation": "Context-candidate plausibility, no forced disambiguation and no extrapolation to whole-book accuracy.",
+  "uniqueContextCount": 100,
+  "reviewCounts": {
+    "PLAUSIBLE_LEMMA_CANDIDATE_CONTEXT_NOT_FORCED": 92,
+    "NO_INDEPENDENT_CANDIDATE": 6,
+    "PHRASE_CONTEXT_REQUIRES_FURTHER_REVIEW": 2
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "devSelectedSnapshotByteIdentical": true,
+  "devSnapshotSha256": "12ba607a0ff92980e954e6e74d527b0162f60ad31462880d8d8bb8f8ab4ce1d1",
+  "dev": {
+    "dictionaryActiveHex": "9EBE9056DB268DAC99C6F45713F0B6D9",
+    "dictionaryActiveVersion": 1,
+    "audioActiveHex": "F6C163FF131C89688B236A1F21DB6D4C",
+    "audioActiveVersion": 1,
+    "favorites": 11,
+    "examples": 11,
+    "audioDatasets": 1,
+    "audioAssets": 248283,
+    "migration": 11
+  },
+  "test": {
+    "dictionaryActive": null,
+    "dictionaryActiveVersionBefore": 26,
+    "dictionaryActiveVersionAfter": 50,
+    "audioActive": null,
+    "audioActiveVersionBefore": 11,
+    "audioActiveVersionAfter": 37,
+    "usersBeforeAndAfter": 2,
+    "booksBeforeAndAfter": 3,
+    "favorites": 0,
+    "examples": 0,
+    "translations": 0,
+    "audioDatasets": 0,
+    "audioAssets": 0,
+    "audioMappings": 0,
+    "migration": 12,
+    "dictionaryDatasetsReady": 1,
+    "retainedEntries": 67696,
+    "retainedSenses": 100910,
+    "retainedForms": 212037
+  },
+  "scope": "Selected pointers, counters and migration snapshots; no claim of a full byte-level snapshot of every dev row. No dev application or write command used.",
+  "casRecovery": "All task activations guarded by actual dataset/version; interrupted preparation restored with matching target and version, affected row count=1; no version rollback.",
+  "processCleanup": "The launcher shim and its identified JDK child were both stopped; 18080 and 15173 released.",
+  "fileCleanup": "Full acceptance audio directory removed; four supplemental generated files removed individually; empty directories and ignored reproduction logs retained."
+}

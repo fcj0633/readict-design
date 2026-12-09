@@ -1,0 +1,45 @@
+{
+  "sourceOrdinal": 65740,
+  "indexKey": "mean",
+  "r4": {
+    "outcome": "ENTRY",
+    "warningTarget": "meant",
+    "maskedRequiredTarget": "know"
+  },
+  "e02": {
+    "outcome": "FAIL",
+    "missingComponents": [
+      "s65740:r0:c0",
+      "s65740:r1:c0",
+      "s65740:r2:c0"
+    ],
+    "missingSenseCount": 22,
+    "removedForms": [
+      "meaner",
+      "meanest",
+      "meaning",
+      "means",
+      "meant"
+    ]
+  },
+  "combined": {
+    "outcome": "ENTRY",
+    "preservedComponents": 3,
+    "preservedSenseCount": 22,
+    "reason": "E01 proves phrase navigation optional; E01+E02 also restores know target"
+  },
+  "cause": "diagnose issue dedup by issueCode and region ignores edge and severity. r4 optional meant warning suppresses later required know error; E02 restores meant so no warning masks know error. Shared issue accounting remains unchanged in Q01-03.",
+  "sourceRanges": {
+    "optional": {
+      "startOffset": 19132,
+      "endOffset": 20908,
+      "unit": "UTF16_CODE_UNIT"
+    },
+    "required": {
+      "startOffset": 21000,
+      "endOffset": 22315,
+      "unit": "UTF16_CODE_UNIT"
+    }
+  },
+  "status": "EXPLAINED_STANDALONE_REGRESSION; FOLLOW_UP_Q01_04; NO_DATABASE_CHANGE"
+}

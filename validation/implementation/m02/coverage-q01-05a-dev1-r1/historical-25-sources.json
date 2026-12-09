@@ -1,0 +1,577 @@
+[
+  {
+    "sourceOrdinal": 3392,
+    "indexKey": "AMM",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "69628feff9a277f81dd0d3fb01c51e52e4940b4e369ad1e1719a2fd4d760c47d",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 3392,
+      "indexKey": "AMM",
+      "sourceRecordHash": "69628feff9a277f81dd0d3fb01c51e52e4940b4e369ad1e1719a2fd4d760c47d",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 11342,
+    "indexKey": "blinking",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "b8377714e8d84002e82db2a3d4d6c54e2f3970198242f2f8563121fbc9b15c4d",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 11342,
+      "indexKey": "blinking",
+      "sourceRecordHash": "b8377714e8d84002e82db2a3d4d6c54e2f3970198242f2f8563121fbc9b15c4d",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 12908,
+    "indexKey": "Bq",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "f73bc80aa79d5bcd174bd6b55c5008e515142a00868151ffe4eac3ea22009ca1",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 12908,
+      "indexKey": "Bq",
+      "sourceRecordHash": "f73bc80aa79d5bcd174bd6b55c5008e515142a00868151ffe4eac3ea22009ca1",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 14971,
+    "indexKey": "Bé",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "4670606ba34d9a921f9ae6a1c574d32b4b0c16165531139dcbabdc2c19d5d685",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 14971,
+      "indexKey": "Bé",
+      "sourceRecordHash": "4670606ba34d9a921f9ae6a1c574d32b4b0c16165531139dcbabdc2c19d5d685",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 19436,
+    "indexKey": "chuffing",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "3fc5f03d66553194b213ca3d3a2152d4a9060af631cef2bec298c49b48e1b553",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 19436,
+      "indexKey": "chuffing",
+      "sourceRecordHash": "3fc5f03d66553194b213ca3d3a2152d4a9060af631cef2bec298c49b48e1b553",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 27013,
+    "indexKey": "dal",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "4268c9f29cdf4e9cf112cc1cd5b99597086690810c09dbd9c8a1ee3ba406ba43",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 27013,
+      "indexKey": "dal",
+      "sourceRecordHash": "4268c9f29cdf4e9cf112cc1cd5b99597086690810c09dbd9c8a1ee3ba406ba43",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 2,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 27042,
+    "indexKey": "dam",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "8b258f8db2bdcae791eed8992f5f37527eefcd20167449de2066231c32e47fad",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 27042,
+      "indexKey": "dam",
+      "sourceRecordHash": "8b258f8db2bdcae791eed8992f5f37527eefcd20167449de2066231c32e47fad",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 4,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 27064,
+    "indexKey": "dammed",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 27064,
+      "indexKey": "dammed",
+      "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 4,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 27065,
+    "indexKey": "damming",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 27065,
+      "indexKey": "damming",
+      "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 4,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 27098,
+    "indexKey": "dams",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 27098,
+      "indexKey": "dams",
+      "sourceRecordHash": "8873cbd1ada2157b1e432d78deef670877559dfec9f99a2628bd58c0b292def1",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 2,
+      "candidateSenseCount": 4,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 31621,
+    "indexKey": "dl",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "be1d0ae9ae8d4dba8f9be89893df0623ce2b95f730732ddc9610da7b6329d52a",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 31621,
+      "indexKey": "dl",
+      "sourceRecordHash": "be1d0ae9ae8d4dba8f9be89893df0623ce2b95f730732ddc9610da7b6329d52a",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 37774,
+    "indexKey": "exp",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "0df102e68d06bd6d506fd46d4f52add22467a10a2dacfec37a44a3338dd2690a",
+    "preliminarySemanticAssessment": "NAVIGATION_SCOPE_UNRESOLVED",
+    "r1Complete": {
+      "sourceOrdinal": 37774,
+      "indexKey": "exp",
+      "sourceRecordHash": "0df102e68d06bd6d506fd46d4f52add22467a10a2dacfec37a44a3338dd2690a",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "RELATION_ONLY"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 39247,
+    "indexKey": "feckin",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "2c3fcd86c3f04027ba241bcbddc0a38d3eaec6dc48d459eab86e16aee1ca5f46",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 39247,
+      "indexKey": "feckin",
+      "sourceRecordHash": "2c3fcd86c3f04027ba241bcbddc0a38d3eaec6dc48d459eab86e16aee1ca5f46",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 39248,
+    "indexKey": "fecking",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "104f81cccc15703886f054d8f77a52dfc48af3f4dad66e3505e1c642515823b3",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 39248,
+      "indexKey": "fecking",
+      "sourceRecordHash": "104f81cccc15703886f054d8f77a52dfc48af3f4dad66e3505e1c642515823b3",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 41010,
+    "indexKey": "flipping",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "fee20b9c909e6a8d34cf5df8a3642a3a310164e60fdff94e4d643371ae563e64",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 41010,
+      "indexKey": "flipping",
+      "sourceRecordHash": "fee20b9c909e6a8d34cf5df8a3642a3a310164e60fdff94e4d643371ae563e64",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 42547,
+    "indexKey": "freaking",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "36f53dd61103308b1d42efbeb29e502d8d1196c37da55138242171c80cd95e74",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 42547,
+      "indexKey": "freaking",
+      "sourceRecordHash": "36f53dd61103308b1d42efbeb29e502d8d1196c37da55138242171c80cd95e74",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 53259,
+    "indexKey": "IG",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "25175ddf49739fcc8df900c71bca3a1c89c29898f8269625b0b10804a3b4bc48",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 53259,
+      "indexKey": "IG",
+      "sourceRecordHash": "25175ddf49739fcc8df900c71bca3a1c89c29898f8269625b0b10804a3b4bc48",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 57089,
+    "indexKey": "jai",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "ab72041e3b004cfd283032cdc8fa84cddf4e90903a760b404d5dfbe296f7c1c7",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 57089,
+      "indexKey": "jai",
+      "sourceRecordHash": "ab72041e3b004cfd283032cdc8fa84cddf4e90903a760b404d5dfbe296f7c1c7",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 68408,
+    "indexKey": "mol",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "e0f80927b4bd0e8651d87022236dd8c771cf16e65fe3675c7286bdbb9f979be8",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 68408,
+      "indexKey": "mol",
+      "sourceRecordHash": "e0f80927b4bd0e8651d87022236dd8c771cf16e65fe3675c7286bdbb9f979be8",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 91800,
+    "indexKey": "ro-ro",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "6ad2b5fc5507774a7d1686742614bd7abe04ec4b454ac6a1b23f5b4e4c53706c",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 91800,
+      "indexKey": "ro-ro",
+      "sourceRecordHash": "6ad2b5fc5507774a7d1686742614bd7abe04ec4b454ac6a1b23f5b4e4c53706c",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 102317,
+    "indexKey": "Sra",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "763eb00ac1098508aa1e2fd40d681fbdb3f77d1667896dc2a225ff5b7d967826",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 102317,
+      "indexKey": "Sra",
+      "sourceRecordHash": "763eb00ac1098508aa1e2fd40d681fbdb3f77d1667896dc2a225ff5b7d967826",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 102324,
+    "indexKey": "Srta",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "b6f00e1fab0480728d8ba1faa2cff26667ffcad978f462879ccb61058cf6424d",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 102324,
+      "indexKey": "Srta",
+      "sourceRecordHash": "b6f00e1fab0480728d8ba1faa2cff26667ffcad978f462879ccb61058cf6424d",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 102943,
+    "indexKey": "Ste",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "0119261c49c6998274a94e22cc493d9fcd96231b68d4681b643a643e934d8914",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 102943,
+      "indexKey": "Ste",
+      "sourceRecordHash": "0119261c49c6998274a94e22cc493d9fcd96231b68d4681b643a643e934d8914",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 105617,
+    "indexKey": "suppletion",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "771e81c37f8df70a8e646fd65213f771732ce550a13a2be35b18f4a9e6365d89",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 105617,
+      "indexKey": "suppletion",
+      "sourceRecordHash": "771e81c37f8df70a8e646fd65213f771732ce550a13a2be35b18f4a9e6365d89",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  },
+  {
+    "sourceOrdinal": 121374,
+    "indexKey": "Zl",
+    "previousOutcome": "ENTRY",
+    "outcome": "FAIL",
+    "issueCodes": [
+      "LEXICAL_ROLE_UNRESOLVED"
+    ],
+    "sourceRecordHash": "a014ef0973281db401666f36b8b12e5d421a798b1c15d660c7b10365a33ef28f",
+    "preliminarySemanticAssessment": "CREDIBLE_INDEPENDENT_CONTENT_OVER_ISOLATED_REQUIRES_RULE_IMPROVEMENT",
+    "r1Complete": {
+      "sourceOrdinal": 121374,
+      "indexKey": "Zl",
+      "sourceRecordHash": "a014ef0973281db401666f36b8b12e5d421a798b1c15d660c7b10365a33ef28f",
+      "outcome": "ENTRY",
+      "reason": null,
+      "candidateEntryCount": 1,
+      "candidateSenseCount": 1,
+      "issueCodes": [],
+      "adoptionClass": "COMPLETE"
+    },
+    "partialEntryKeys": []
+  }
+]

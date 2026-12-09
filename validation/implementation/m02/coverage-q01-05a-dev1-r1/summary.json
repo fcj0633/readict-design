@@ -1,0 +1,116 @@
+{
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "historicalCountsPreserved": {
+    "misses": 292,
+    "regressionKeys": 103,
+    "regressionSources": 25
+  },
+  "mappingCounts": {
+    "original-dev1": 65774,
+    "r1-complete": 65803,
+    "r1-partial": 68371
+  },
+  "mappingDiffs": {
+    "complete-vs-dev1": {
+      "EVIDENCE_CHANGED": 65629,
+      "ADDED": 147,
+      "REMOVED": 118,
+      "SHRUNK": 22,
+      "EXPANDED": 5
+    },
+    "partial-vs-complete": {
+      "UNCHANGED": 65803,
+      "ADDED": 2568
+    }
+  },
+  "sourceChanges": 476,
+  "scopeAndAttemptCounts": {
+    "original-dev1": {
+      "aliasTotal": 3381,
+      "aliasResolved": 3379,
+      "aliasMapped": 346,
+      "aliasUnmapped": 3035,
+      "formCandidates": 72241,
+      "formAccepted": 65807,
+      "formPending": 6434,
+      "scopeKinds": {
+        "ENTRY_ALL": 43927,
+        "SENSE_SET": 21847
+      }
+    },
+    "r1-complete": {
+      "attemptStates": {
+        "PENDING": 6299,
+        "ACCEPTED": 66018,
+        "EVIDENCE_ONLY": 120
+      },
+      "identityStates": {
+        "UNRESOLVED_IDENTITY": 2395,
+        "NON_IDENTITY": 748,
+        "PROVEN_IDENTITY": 69294
+      },
+      "scopeStates": {
+        "NOT_AUTHORIZED": 3143,
+        "PROVEN_SCOPE": 66018,
+        "SCOPE_INSUFFICIENT": 3156,
+        "EVIDENCE_ONLY": 120
+      },
+      "contributions": {
+        "NO_VALID_PROOF": 6419,
+        "NEW_CLAIM": 66016,
+        "REPEATED_VALID_PROOF": 2
+      },
+      "aliasPartial": 2,
+      "aliasTotal": 3392,
+      "aliasResolved": 3390,
+      "aliasMapped": 345,
+      "aliasUnmapped": 3047,
+      "formCandidates": 72437,
+      "formAccepted": 66018,
+      "formPending": 6419,
+      "scopeKinds": {
+        "ENTRY_ALL": 43885,
+        "SENSE_SET": 21918
+      }
+    },
+    "r1-partial": {
+      "attemptStates": {
+        "PENDING": 6432,
+        "ACCEPTED": 68586,
+        "EVIDENCE_ONLY": 125
+      },
+      "identityStates": {
+        "UNRESOLVED_IDENTITY": 2395,
+        "NON_IDENTITY": 748,
+        "PROVEN_IDENTITY": 72000
+      },
+      "scopeStates": {
+        "NOT_AUTHORIZED": 3143,
+        "PROVEN_SCOPE": 68586,
+        "SCOPE_INSUFFICIENT": 3289,
+        "EVIDENCE_ONLY": 125
+      },
+      "contributions": {
+        "NO_VALID_PROOF": 6557,
+        "NEW_CLAIM": 68584,
+        "REPEATED_VALID_PROOF": 2
+      },
+      "aliasPartial": 2,
+      "aliasTotal": 3392,
+      "aliasResolved": 3390,
+      "aliasMapped": 345,
+      "aliasUnmapped": 3047,
+      "formCandidates": 75143,
+      "formAccepted": 68586,
+      "formPending": 6557,
+      "scopeKinds": {
+        "ENTRY_ALL": 44829,
+        "SENSE_SET": 23542
+      }
+    }
+  },
+  "partialIndependentSenses": 5200,
+  "partialExtraWeightedTokens": 7233,
+  "partialDeltaPercentagePoints": 2.2201622532513565
+}

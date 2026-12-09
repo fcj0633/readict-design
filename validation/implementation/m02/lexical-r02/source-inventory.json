@@ -1,0 +1,565 @@
+{
+  "sources": [
+    {
+      "sourceId": "oald10",
+      "directory": "dictionary-data/OALD10",
+      "format": "Yomitan format 3 (unpacked)",
+      "packageMetadata": {
+        "title": "OALD 10",
+        "format": 3,
+        "revision": "2026.08.23",
+        "sequenced": true,
+        "author": "shoujocyber",
+        "url": "https://github.com/shoujocyber/OALD10-Yomitan-Converter",
+        "description": "牛津高阶英汉双解词典(第10版) 纯净优化版；源数据 2026.08.23.1432；转换器 v3.3.0；FreeMdict 发布页：https://forum.freemdict.com/t/topic/44052。",
+        "attribution": "Oxford Advanced Learner's Dictionary, 10th Edition (Oxford University Press)；OALDPEX 数据由 xingxingla 分享：https://forum.freemdict.com/t/topic/43710",
+        "sourceLanguage": "en",
+        "targetLanguage": "zh"
+      },
+      "versionVerification": "DECLARED_ONLY",
+      "contentAuthorization": "UNKNOWN",
+      "conversionCommit": "UNKNOWN",
+      "originVerification": "package self-description only; acquisition chain UNKNOWN",
+      "files": [
+        {
+          "file": "index.json",
+          "bytes": 566,
+          "sha256": "fa297ccebb00ec3b06d871ed0805afbccbcf73ac441fa3b963e75863d127c7b8"
+        },
+        {
+          "file": "styles.css",
+          "bytes": 17110,
+          "sha256": "fc4cb7cdc953440800aa54391ee67eb7efc6eec95084837aba023ac34cd20b65"
+        },
+        {
+          "file": "tag_bank_1.json",
+          "bytes": 1862,
+          "sha256": "37eddff90366b7c8d04d53f8acedb59a4b638e64f5ce1531546ba15005c68d10"
+        },
+        {
+          "file": "term_bank_1.json",
+          "bytes": 35522385,
+          "sha256": "6a1c57edfd081e73b36c109bbdeb40618f4b44fc5702727f566175dffe3dfb4d"
+        },
+        {
+          "file": "term_bank_10.json",
+          "bytes": 854846,
+          "sha256": "7c0d487316bbfac66be2524484c1c1284fbcb40dab38cdaed539de9707b49681"
+        },
+        {
+          "file": "term_bank_11.json",
+          "bytes": 841429,
+          "sha256": "9db8046812fb73d08d3415ad8923b861f047ab17f52ed462294cbea3cd620160"
+        },
+        {
+          "file": "term_bank_12.json",
+          "bytes": 823894,
+          "sha256": "6028ac7d64362b60376e63712f71c79eb60351eee2ebe08345ba9a3ce8c5c2d1"
+        },
+        {
+          "file": "term_bank_13.json",
+          "bytes": 806596,
+          "sha256": "1df66d56770fc6aaa3159ee1a2fb30a0114a858f11176ef6c27e5e73f2f0ec05"
+        },
+        {
+          "file": "term_bank_14.json",
+          "bytes": 818042,
+          "sha256": "33948f40f568d4d06cfd3843af92d1067dad7f52190e913bf0312a6b1ac69948"
+        },
+        {
+          "file": "term_bank_15.json",
+          "bytes": 823606,
+          "sha256": "b979daf59da91323a2bd13534fde9e7a6d58d6a4e1ca4bca1932da3ba9a7859b"
+        },
+        {
+          "file": "term_bank_16.json",
+          "bytes": 851499,
+          "sha256": "e9dcc3874675649cf086921f315ceac06ed3e1156c7c557084e7945a0f783444"
+        },
+        {
+          "file": "term_bank_17.json",
+          "bytes": 859837,
+          "sha256": "da59eedbdb4bb6b0bc92e12f5b05a4eb18edc9f176f30b1808a3dd549e127418"
+        },
+        {
+          "file": "term_bank_18.json",
+          "bytes": 863066,
+          "sha256": "8e699b505166a42e7fde59ff0bbdc534f2718e864c47ec4ba5c09219d56cae52"
+        },
+        {
+          "file": "term_bank_19.json",
+          "bytes": 857332,
+          "sha256": "e73215d80e48189cd44d89cdb03e0fc4258c1c77adaa7ba75c8778db509bd065"
+        },
+        {
+          "file": "term_bank_2.json",
+          "bytes": 44984615,
+          "sha256": "f24d73f7626bc4c0fe2f1ed218d096deabb1386f605ddf91c85b7113c8b208cd"
+        },
+        {
+          "file": "term_bank_20.json",
+          "bytes": 810061,
+          "sha256": "a3712f9acbbb830050a40dfa21c02b63280fde4994328c24983812550dffd988"
+        },
+        {
+          "file": "term_bank_21.json",
+          "bytes": 843035,
+          "sha256": "e8fb752c078239d504ae9ac40e84a6d6212419356d55fac501a92c128bf961c1"
+        },
+        {
+          "file": "term_bank_22.json",
+          "bytes": 819862,
+          "sha256": "1a3f569d2463170a8b07daa1b15321f75527235d72d304a4e9842be968fe4e5a"
+        },
+        {
+          "file": "term_bank_23.json",
+          "bytes": 843175,
+          "sha256": "5479b55ec073eafe43c47a8c790f66ad76f41b4cae615e609308bfc7b527c88f"
+        },
+        {
+          "file": "term_bank_24.json",
+          "bytes": 818116,
+          "sha256": "308960f9cb8a072259a26ddc6243c435ce4dcc7c7112d151a34d5c7df9d6e224"
+        },
+        {
+          "file": "term_bank_25.json",
+          "bytes": 832400,
+          "sha256": "67e3dd61419315f9135c1b95719dfec35eb3ba134f6910f73640c8534b02027b"
+        },
+        {
+          "file": "term_bank_26.json",
+          "bytes": 841996,
+          "sha256": "f8c54b547bda6c77878b9f74aee54f60262a5db547ea844c96a9cd83655e202e"
+        },
+        {
+          "file": "term_bank_27.json",
+          "bytes": 909507,
+          "sha256": "712d906dd41045e477af8e3e7802a6e7d5a22c7f9626635c287e6caa1b83b6dc"
+        },
+        {
+          "file": "term_bank_28.json",
+          "bytes": 867036,
+          "sha256": "9ba0bc5dac3e8721396bebf1cca81f71166d066a11255d28fc58ea0ef3aaec8d"
+        },
+        {
+          "file": "term_bank_29.json",
+          "bytes": 821153,
+          "sha256": "085e5dd5bbbd702c28e9e3aa5642ad0484e58655dcf66119e2a94382979bfd14"
+        },
+        {
+          "file": "term_bank_3.json",
+          "bytes": 41110871,
+          "sha256": "43ef9f47f51bd2c7d86d007ebcdb02e632650e1b4078a3f53adeb6bb29f1827c"
+        },
+        {
+          "file": "term_bank_30.json",
+          "bytes": 300908,
+          "sha256": "455f3f9b92fc867e44aa444e449d9010d88f6edad86640f35945a1c60341d2dd"
+        },
+        {
+          "file": "term_bank_4.json",
+          "bytes": 37716086,
+          "sha256": "6f63d94ea4083b419099406b4bff1f995f1dffaec712f80c00dec8ff259fbe45"
+        },
+        {
+          "file": "term_bank_5.json",
+          "bytes": 37694456,
+          "sha256": "b4d8f6311dfddf6b99bbd5adf076a088f2b6cfd41426b62d42c28b93a646cdf3"
+        },
+        {
+          "file": "term_bank_6.json",
+          "bytes": 44477285,
+          "sha256": "bfc6a19aa9c1c9b8638b164d86e0f6a9bee68b981126e4c8bdbb25ef6d8ac553"
+        },
+        {
+          "file": "term_bank_7.json",
+          "bytes": 35945763,
+          "sha256": "919b332e213e047d60798ad2357b3cc4d3c88b02bbe9f8ec394699e15c40535a"
+        },
+        {
+          "file": "term_bank_8.json",
+          "bytes": 25923466,
+          "sha256": "4f74e1a53d21d93e02d77bf0a85a84140907b6284971c978f87ac6315219d579"
+        },
+        {
+          "file": "term_bank_9.json",
+          "bytes": 822267,
+          "sha256": "a9a87f54dad202dafacee351c3d3002de27cd2639f78b93cdadf875e5900f926"
+        }
+      ],
+      "bytes": 321324128,
+      "upstreamCodeReview": "upstream-lock.json; not proof of package generation commit",
+      "dataSourceVerified": "UNKNOWN",
+      "contentLicenseVerified": "UNKNOWN",
+      "converterDeclared": "v3.3.0 (package self-description)",
+      "capabilities": {
+        "chineseTranslations": true,
+        "englishDefinitions": true,
+        "posInformation": true,
+        "nativeMorphology": true,
+        "phonetics": true,
+        "packagedAudioResources": false,
+        "phrases": true,
+        "idiomsAndExamples": true,
+        "grammarLabels": true,
+        "senseLevelAlignment": true,
+        "translationProvenance": "PARTIAL markers; not verified source ownership"
+      },
+      "capabilityLimits": "presence only; audio text/column does not establish actual playable resources; ECDICT POS/definition alignment remains entry-level"
+    },
+    {
+      "sourceId": "ldoce",
+      "directory": "dictionary-data/LDOCE",
+      "format": "Yomitan format 3 (unpacked)",
+      "packageMetadata": {
+        "title": "LDOCE5++ (LM5pp)",
+        "format": 3,
+        "revision": "2026.10.19",
+        "sequenced": true,
+        "author": "LDOCE5++ Yomitan converter",
+        "url": "https://forum.freemdict.com/",
+        "description": "Longman Dictionary of Contemporary English 5++ V2.15；朗文当代高级英语辞典 · 双语增强版；converter v1.1.0",
+        "attribution": "Longman Dictionary of Contemporary English (Pearson); LM5pp HTML edition; data: https://forum.freemdict.com/",
+        "sourceLanguage": "en",
+        "targetLanguage": "zh"
+      },
+      "versionVerification": "DECLARED_ONLY",
+      "contentAuthorization": "UNKNOWN",
+      "conversionCommit": "UNKNOWN",
+      "originVerification": "package self-description only; acquisition chain UNKNOWN",
+      "files": [
+        {
+          "file": "index.json",
+          "bytes": 495,
+          "sha256": "dc513b244b66baad77280bd528a4abbb8e926527f17ba1d0ec7d946b90936fef"
+        },
+        {
+          "file": "styles.css",
+          "bytes": 30157,
+          "sha256": "79667f764f8d166fd3a0227504c8368dcf79899247d7c414f29bf5dfd3d32a79"
+        },
+        {
+          "file": "tag_bank_1.json",
+          "bytes": 1421,
+          "sha256": "ef2706ee1896cb52bb1bd4d4fe4cf928440a99ac6d6ed7e0bbf7555ed9599246"
+        },
+        {
+          "file": "term_bank_1.json",
+          "bytes": 18682577,
+          "sha256": "5a1e8248e5560daeac017e5ed8595fd936c2f086cf062350e37d85549cc2a157"
+        },
+        {
+          "file": "term_bank_10.json",
+          "bytes": 18746218,
+          "sha256": "2d675c5acd021632acbcc598aba4a3f8f56be754307b439357b9c1bc58add262"
+        },
+        {
+          "file": "term_bank_11.json",
+          "bytes": 19195878,
+          "sha256": "e39d4642815bf40a3736c46e47ff948df9c649fef9e04811861e2f580d4f3cc2"
+        },
+        {
+          "file": "term_bank_12.json",
+          "bytes": 17188809,
+          "sha256": "103296b0d43a1f34ebe54b901167ff1e28183a02869396adee1913fda3285846"
+        },
+        {
+          "file": "term_bank_13.json",
+          "bytes": 18179838,
+          "sha256": "7b9a76a40b2408b11b08abc1c72753cdad0f72d00f0dbb935837e6663722813c"
+        },
+        {
+          "file": "term_bank_14.json",
+          "bytes": 17557285,
+          "sha256": "54babba5727d36098c137d87366508dcc8e8ae71e16eda3baaba0e41102011d9"
+        },
+        {
+          "file": "term_bank_15.json",
+          "bytes": 17421531,
+          "sha256": "ee16b235b4c8257791dc711114637c28ebf379afb40198636b36b5ce74b85e3e"
+        },
+        {
+          "file": "term_bank_16.json",
+          "bytes": 18988192,
+          "sha256": "671b7594bd96ffcf10a7ded7b656f5af72421b26ed5484205800c68c93401857"
+        },
+        {
+          "file": "term_bank_17.json",
+          "bytes": 18584059,
+          "sha256": "7710e07f8b7ad97a55cf227f4159a00b44bc08c24c18b23b3865050b15b5b118"
+        },
+        {
+          "file": "term_bank_18.json",
+          "bytes": 17719735,
+          "sha256": "201950d7492d5d51ccc8722044c85a7c9fba5e346e4c92c99ef54bc51f91a7b3"
+        },
+        {
+          "file": "term_bank_19.json",
+          "bytes": 18607392,
+          "sha256": "e41cf1ffba29e08a85bea7c92e0f50f00bbc647a7fd85de78a662565c6347197"
+        },
+        {
+          "file": "term_bank_2.json",
+          "bytes": 18454469,
+          "sha256": "a69822998bfb60d5db0e0b0bd75fb4e4dc4deac090f9f702929a561f896f855f"
+        },
+        {
+          "file": "term_bank_20.json",
+          "bytes": 18717914,
+          "sha256": "02be7c7adddae570b37d6746a4b60a46d4d4f131283edea3c41b96378bec392e"
+        },
+        {
+          "file": "term_bank_21.json",
+          "bytes": 19078729,
+          "sha256": "edeea5f4225603ae885f034dddb38ba6f2ed7dab436c62947eca7021197ccc45"
+        },
+        {
+          "file": "term_bank_22.json",
+          "bytes": 18975247,
+          "sha256": "d94cfb6f5bfeed672c9f8eef86c9a6264176e5427c92451cc75d6df1727cde8f"
+        },
+        {
+          "file": "term_bank_23.json",
+          "bytes": 17569370,
+          "sha256": "fbb7b8647ef33641d1a00d63590260118ba3c02cc85eacffb1f7dc270428a61a"
+        },
+        {
+          "file": "term_bank_24.json",
+          "bytes": 17587871,
+          "sha256": "08826fb376a79b4e0c9161c80062ce4187e1c64baa61ee02ed33065d47b98113"
+        },
+        {
+          "file": "term_bank_25.json",
+          "bytes": 18403907,
+          "sha256": "91e037df6d783f6e8d742a06f832b169fee6c3d3c3a491589165f669d3ab4742"
+        },
+        {
+          "file": "term_bank_26.json",
+          "bytes": 17187550,
+          "sha256": "5f54b50f9f653db0d60e6090cdf325d18ba1519547801651253b80efb420cd2a"
+        },
+        {
+          "file": "term_bank_27.json",
+          "bytes": 17489431,
+          "sha256": "a38fd02b0603aea8418d5b53be4263593b293359e11796ed701a5676cd1e638a"
+        },
+        {
+          "file": "term_bank_28.json",
+          "bytes": 18206394,
+          "sha256": "1278c7f5425e09a08fc515616889781722c6efc9a27c53f0c5a5237a345c749f"
+        },
+        {
+          "file": "term_bank_29.json",
+          "bytes": 17235655,
+          "sha256": "5eab31e10f870e3460de7aee4407dea4c85aff9d49ccd802e614e154aa4712db"
+        },
+        {
+          "file": "term_bank_3.json",
+          "bytes": 17436756,
+          "sha256": "18bd44c7248f9c3287341440353ca8fa77869452d0a4afbe3d7a509293cc1ebe"
+        },
+        {
+          "file": "term_bank_30.json",
+          "bytes": 18107903,
+          "sha256": "b769dceb1e620e885f7319a34d6b0daad05290edba39549df1b4986cf6d82b73"
+        },
+        {
+          "file": "term_bank_31.json",
+          "bytes": 18119670,
+          "sha256": "faecc0e71996fa3d8415f5dd7d4adae4ed0720cc1b3bf6260c22725516088911"
+        },
+        {
+          "file": "term_bank_32.json",
+          "bytes": 17686269,
+          "sha256": "55e7df31983ed686fe3b26b76d28a8f5dcc73dd2c3d5b094a33758b179a80bf4"
+        },
+        {
+          "file": "term_bank_33.json",
+          "bytes": 15272871,
+          "sha256": "f020b4e117ef7ce3c8afbd020dc3310ed60ea849b1f1af141d755bb58ba6830f"
+        },
+        {
+          "file": "term_bank_34.json",
+          "bytes": 1217854,
+          "sha256": "ed583a6322898c2348dc40a5afe33ac41d305b3704859877edb9339150a6ae6f"
+        },
+        {
+          "file": "term_bank_35.json",
+          "bytes": 1235991,
+          "sha256": "0057139d7086bd4932e2518ddb8da263d7fda135c8cc5e6edf16a655b574ef40"
+        },
+        {
+          "file": "term_bank_36.json",
+          "bytes": 911954,
+          "sha256": "2ec3b80b2d8992e5acfd24d6c9e0d11c078d90d9bbb0c15f072c508b1512b86b"
+        },
+        {
+          "file": "term_bank_37.json",
+          "bytes": 916532,
+          "sha256": "2b9bc8c4a37ff5dd95308c2b428feb11676641afd8b06b017b42e2e67326b4f3"
+        },
+        {
+          "file": "term_bank_38.json",
+          "bytes": 857196,
+          "sha256": "2c6407ce0ab18a82b23a0503f977ec0e2789f4c118f64bc679dc3817a22f1d45"
+        },
+        {
+          "file": "term_bank_39.json",
+          "bytes": 840721,
+          "sha256": "2fefc4a8a3c8e8c7e1318d8b8b6dcb72b17c0aaa0ba91eab2c0393177b00948f"
+        },
+        {
+          "file": "term_bank_4.json",
+          "bytes": 17635165,
+          "sha256": "cffb826f605cb65e4ecb18dd1ca24eeb6b0b5742c13c2e5904997515d1737014"
+        },
+        {
+          "file": "term_bank_40.json",
+          "bytes": 848914,
+          "sha256": "6b75aa7aa9b646e37c0d4efabda5e813e4739c7d15cc352ffbfddc10aea265fb"
+        },
+        {
+          "file": "term_bank_41.json",
+          "bytes": 883020,
+          "sha256": "43918956ced06861f886e5e4436e0b28697e1fdabd8f1ff40a6db3aa2904fab7"
+        },
+        {
+          "file": "term_bank_42.json",
+          "bytes": 875317,
+          "sha256": "683b380c8012fac4cb2183766ba2f43c7c2b19b91653c4279d52114353d16e32"
+        },
+        {
+          "file": "term_bank_43.json",
+          "bytes": 866551,
+          "sha256": "5e648eb45ddcfbeebf16038fbe3571c83b95aec41a2add015599d448e1c5a91d"
+        },
+        {
+          "file": "term_bank_44.json",
+          "bytes": 858095,
+          "sha256": "bf7ef284014e39b1a1788de35e8ee8928cc45ad9e89f30cfe0b7adbfea5e91e9"
+        },
+        {
+          "file": "term_bank_45.json",
+          "bytes": 845695,
+          "sha256": "b6563b066297e374d2805715514589d7a531412292331509deb5e79853b35efb"
+        },
+        {
+          "file": "term_bank_46.json",
+          "bytes": 847490,
+          "sha256": "1c82f4e7376dc0a399c6209143d9ed8740e64af5f9fa4f9c30558c0b0103f052"
+        },
+        {
+          "file": "term_bank_47.json",
+          "bytes": 860203,
+          "sha256": "abeb61e5b2aeced1c70b1867c4a4a3955d142fda23018c16504080b9f200cc88"
+        },
+        {
+          "file": "term_bank_48.json",
+          "bytes": 871090,
+          "sha256": "8d1c178aca14be6efcdb8a31e4898fcd6e1bc8f9c85fbc9ffb16d4c47ee424e4"
+        },
+        {
+          "file": "term_bank_49.json",
+          "bytes": 937535,
+          "sha256": "40588a4246dfe0a25c0dcbe883a1e72a0fcf86aa7dc0e9e353cc838184df4a35"
+        },
+        {
+          "file": "term_bank_5.json",
+          "bytes": 17523204,
+          "sha256": "58a6e4dcb2b732e13351da881052dcc5714dde23eb87fc191675c261c1ce215c"
+        },
+        {
+          "file": "term_bank_50.json",
+          "bytes": 843556,
+          "sha256": "acbdd833f68102709585335796c9c8dbe0cf12331f3572992b1bb96aa205fcc7"
+        },
+        {
+          "file": "term_bank_51.json",
+          "bytes": 279974,
+          "sha256": "d7803e55d791963235e0779830227509382e4d17c07027c2869e58ba6c840ee1"
+        },
+        {
+          "file": "term_bank_6.json",
+          "bytes": 18542659,
+          "sha256": "117045fc920d8703c4dbf7a8aea3aafdad541a43834e9c2e2996ffa6ed2499c4"
+        },
+        {
+          "file": "term_bank_7.json",
+          "bytes": 17838015,
+          "sha256": "210d9e2b0d94b011ef615aba7cff63f59e4052903049154ebb5e230e52c6e2a6"
+        },
+        {
+          "file": "term_bank_8.json",
+          "bytes": 18029074,
+          "sha256": "090976f06fda124eb7e418d8599e08a4b6aa63c23f6cdeeb135f049595e10798"
+        },
+        {
+          "file": "term_bank_9.json",
+          "bytes": 18363730,
+          "sha256": "6d1ecac45123304467113974b31f1c623f3cc370b41e0327afda7cb90333cceb"
+        },
+        {
+          "file": "term_meta_bank_1.json",
+          "bytes": 317526,
+          "sha256": "1a1c775d55c4e459e7cf2ed6e67b2fcbc262d8b66f12a0648511e341839a00fb"
+        }
+      ],
+      "bytes": 610480654,
+      "upstreamCodeReview": "upstream-lock.json; not proof of package generation commit",
+      "dataSourceVerified": "UNKNOWN",
+      "contentLicenseVerified": "UNKNOWN",
+      "converterDeclared": "v1.1.0 (package self-description)",
+      "capabilities": {
+        "chineseTranslations": true,
+        "englishDefinitions": true,
+        "posInformation": true,
+        "nativeMorphology": true,
+        "phonetics": true,
+        "packagedAudioResources": false,
+        "phrases": true,
+        "idiomsAndExamples": true,
+        "grammarLabels": true,
+        "senseLevelAlignment": true,
+        "translationProvenance": "UNKNOWN"
+      },
+      "capabilityLimits": "presence only; audio text/column does not establish actual playable resources; ECDICT POS/definition alignment remains entry-level"
+    },
+    {
+      "sourceId": "ecdict",
+      "directory": "dictionary-data/ECDICT",
+      "format": "SQLite",
+      "packageMetadata": null,
+      "versionVerification": "UNKNOWN",
+      "contentAuthorization": "UNKNOWN",
+      "conversionCommit": "UNKNOWN",
+      "originVerification": "package self-description only; acquisition chain UNKNOWN",
+      "files": [
+        {
+          "file": "stardict.db",
+          "bytes": 851288064,
+          "sha256": "2b5b40c2bdba04da0a51c8672e090f166987d5d895f32eb3fbfc5a516455fc75"
+        }
+      ],
+      "bytes": 851288064,
+      "upstreamCodeReview": "upstream-lock.json; not proof of package generation commit",
+      "dataSourceVerified": "UNKNOWN",
+      "contentLicenseVerified": "UNKNOWN",
+      "converterDeclared": "UNKNOWN",
+      "capabilities": {
+        "chineseTranslations": true,
+        "englishDefinitions": true,
+        "posInformation": true,
+        "nativeMorphology": true,
+        "phonetics": true,
+        "packagedAudioResources": false,
+        "phrases": true,
+        "idiomsAndExamples": false,
+        "grammarLabels": false,
+        "senseLevelAlignment": false,
+        "translationProvenance": "UNKNOWN"
+      },
+      "capabilityLimits": "presence only; audio text/column does not establish actual playable resources; ECDICT POS/definition alignment remains entry-level"
+    }
+  ],
+  "notice": "Code licenses do not establish rights in dictionary content."
+}

@@ -1,0 +1,94 @@
+{
+  "prototype": true,
+  "passed": 20,
+  "checks": [
+    {
+      "id": "books_verb_scope_excludes_noun",
+      "passed": true
+    },
+    {
+      "id": "reads_excludes_read_noun_and_relation",
+      "passed": true
+    },
+    {
+      "id": "reading_excludes_no_cont",
+      "passed": true
+    },
+    {
+      "id": "ran_excludes_only_cont",
+      "passed": true
+    },
+    {
+      "id": "seen_excludes_imperative",
+      "passed": true
+    },
+    {
+      "id": "seen_no_bishop_noun",
+      "passed": true
+    },
+    {
+      "id": "reading_has_both_identities",
+      "passed": true
+    },
+    {
+      "id": "saw_has_both_identities",
+      "passed": true
+    },
+    {
+      "id": "thought_has_both_identities",
+      "passed": true
+    },
+    {
+      "id": "left_has_both_identities",
+      "passed": true
+    },
+    {
+      "id": "lay_does_not_map_to_lie_untruth",
+      "passed": true
+    },
+    {
+      "id": "lying_keeps_independent_child",
+      "passed": true
+    },
+    {
+      "id": "better_retains_three_lemmas",
+      "passed": true
+    },
+    {
+      "id": "well_comparative_excludes_discourse_and_water",
+      "passed": true
+    },
+    {
+      "id": "pure_relation_no_ran_subject",
+      "passed": true
+    },
+    {
+      "id": "pure_relation_no_feet_subject",
+      "passed": true
+    },
+    {
+      "id": "exact_read_still_contains_noun",
+      "passed": true
+    },
+    {
+      "id": "same_form_read_no_redirect_duplicate",
+      "passed": true
+    },
+    {
+      "id": "unknown_contraction_stays_unresolved",
+      "passed": true
+    },
+    {
+      "id": "all_reviewed_scopes_nonempty",
+      "passed": true
+    }
+  ],
+  "scopeSerializationEstimate": {
+    "rows": 42729,
+    "originalCompactBytes": 17271412,
+    "expandedScopeAndClaimsBytes": 21794652,
+    "maxExpandedLineBytes": 1849,
+    "lineBudgetBytes": 524288,
+    "meaning": "size estimate on E03 mappings with provisional scope; not formal bundle size, DB benchmark, or semantic approval"
+  }
+}

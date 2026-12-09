@@ -1,0 +1,62 @@
+{
+  "sourceFingerprintsAtEnd": {
+    "../readict-design/dict/col/col.mdx": {
+      "sizeBytes": 24594337,
+      "sha256": "60045536048014fa8f137ef2d1f1e85f31f0329715bb5749a4b1fb1b5f49f611"
+    },
+    "../readict-design/dict/col/col.mdd": {
+      "sizeBytes": 1853,
+      "sha256": "3fc9d9e79e09dc1766880c7755291893d9b1b3e723e1a61a34fef5829ffeaaa3"
+    },
+    "../readict-design/dict/col/result-min.css": {
+      "sizeBytes": 2537,
+      "sha256": "8e7df4686258fc5eae1e9e5c13aab8ba0a5afe39f8d35306f0625695b141316b"
+    },
+    "tools/dictionary-import/package-lock.json": {
+      "sizeBytes": 2517,
+      "sha256": "69e1a74be3f15781059ff7dd17defc82ca5a6da68795db791b8b081db2fa041d"
+    }
+  },
+  "sourceFilesFrozen": {
+    "files": {
+      "tools\\dictionary-import\\src\\bundle.mjs": "f8affd272f48e1410f7410bc31e70172eb7e9e6c6a6dd25d5908c114b393741f",
+      "tools\\dictionary-import\\src\\cli.mjs": "15d938c47e7db74e5a3c7337e3bffdffd1b82b5b8516a06677bc3406149efe0f",
+      "tools\\dictionary-import\\src\\diagnose.mjs": "355fbe149c174c1b5bbebc6baafa9697ec5a7bf1c37e9adcd61af6de3317335a",
+      "tools\\dictionary-import\\src\\evidence.mjs": "47a09ec2ec0a582fc31987689149095d31ba06febd4f661cbcfcfd7290ff2e76",
+      "tools\\dictionary-import\\src\\experiment.mjs": "32872c4a8704fb4c25db8e83436ef6f3755698e5c39badc6c50b56bf2db3fb99",
+      "tools\\dictionary-import\\src\\extract.mjs": "9f3e5d95a1b72180423fe27d63169f0ded421fc98ead480dd570839d9ccaa775",
+      "tools\\dictionary-import\\src\\forms.mjs": "eb9989140b99bedd8ba1ead0d95613373c1dc609ecec1e8cbd98f28488122b14",
+      "tools\\dictionary-import\\src\\identity.mjs": "e537e98c13f8cb8c46e645de68efb2071a8f399698274bd8ad39c58900ee5ef0",
+      "tools\\dictionary-import\\src\\mapping-audit.mjs": "ee888d919ca99352b2cb6bc9b1935ef98e00d2c5a7b2b2e41122f391f51a32a5",
+      "tools\\dictionary-import\\src\\normalize.mjs": "92ab13742be8da4a08ec576a3a764dd22bef895ca7508e90c811eb422459147e",
+      "tools\\dictionary-import\\src\\parser-adapter.mjs": "46d98c11db2644b331f324cb9ef32dc1ee4b2f6d48f67ff868d52f3fc62b2abc",
+      "tools\\dictionary-import\\src\\references.mjs": "c8cec3a9a9d3a024329c7761b3dad5fc096809859efe33b30d321d228a23e018",
+      "tools\\dictionary-import\\src\\segment.mjs": "7726029c80e022f1c51f878ad542ef36af2e20dcbc3ef86a873c110492cb1774",
+      "tools\\dictionary-import\\src\\trace.mjs": "e5c7e8441fb31aa51cb2659f28991847a195642ad624f6954982c0722c3aec49"
+    }
+  },
+  "nodeTests": {
+    "total": 156,
+    "passed": 156,
+    "failed": 0,
+    "logSha256": "0e35e6a0757f8e5df11736b6a656d3ebfc4c17ab0f7555312723a45cc4d049ef"
+  },
+  "databaseAccess": false,
+  "formalBundleGenerated": false,
+  "partialEntryEnabled": false,
+  "independentHoldout": {
+    "negativeGroups": 100,
+    "negativePhysicalRecords": 159,
+    "positiveGroups": 19,
+    "positivePhysicalRecords": 20,
+    "positiveSenses": 25,
+    "parenPositiveGroups": 7,
+    "formPositiveGroups": 12
+  },
+  "remainingRisks": [
+    "ROOT SEE identity equivalence",
+    "leave original semantic mismatch",
+    "drawn original tense mismatch",
+    "shared diagnose issue severity collision"
+  ]
+}

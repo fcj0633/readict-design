@@ -1,0 +1,3405 @@
+[
+  {
+    "key": "had",
+    "oldLemmas": [
+      "have"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 47977,
+        "entryKey": "s47977:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "r1Complete": {
+      "key": "had",
+      "occurrences": 1474,
+      "status": "AMBIGUOUS",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": true,
+      "lemmaKeys": [
+        "had",
+        "have"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s47977:r0:c0",
+          "lemmaKey": "had",
+          "senseKeys": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "entryKey": "s49134:r0:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "entryKey": "s49134:r1:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        {
+          "entryKey": "s49134:r2:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "entryKey": "s49153:r0:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "entryKey": "s49153:r1:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        {
+          "entryKey": "s49153:r2:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        }
+      ]
+    },
+    "r1Partial": {
+      "key": "had",
+      "occurrences": 1474,
+      "status": "AMBIGUOUS",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": true,
+      "lemmaKeys": [
+        "had",
+        "have"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s47977:r0:c0",
+          "lemmaKey": "had",
+          "senseKeys": [
+            "p2",
+            "p3",
+            "p4"
+          ]
+        },
+        {
+          "entryKey": "s49134:r0:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "entryKey": "s49134:r1:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        {
+          "entryKey": "s49134:r2:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "entryKey": "s49153:r0:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "entryKey": "s49153:r1:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        },
+        {
+          "entryKey": "s49153:r2:c0",
+          "lemmaKey": "have",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "p7",
+            "p8",
+            "p9",
+            "p10",
+            "p11"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "hugest",
+    "oldLemmas": [
+      "huge"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "hugest",
+      "occurrences": 4,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "huge"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s52072:r0:c0",
+          "lemmaKey": "huge",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        }
+      ]
+    },
+    "r1Partial": {
+      "key": "hugest",
+      "occurrences": 4,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "huge"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s52072:r0:c0",
+          "lemmaKey": "huge",
+          "senseKeys": [
+            "p0",
+            "p1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "dreamiest",
+    "oldLemmas": [
+      "dreamy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "dreamiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "dreamiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "shadiest",
+    "oldLemmas": [
+      "shady"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "shadiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "shadiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "conceits",
+    "oldLemmas": [
+      "conceit"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "conceits",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "conceits",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "cheapest",
+    "oldLemmas": [
+      "cheap"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "cheapest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "cheapest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "cheeriest",
+    "oldLemmas": [
+      "cheery"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "cheeriest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "cheeriest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "lodgings",
+    "oldLemmas": [
+      "lodging"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "lodgings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "lodgings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "worse",
+    "oldLemmas": [
+      "badly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120375,
+        "entryKey": "s120375:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "r1Complete": {
+      "key": "worse",
+      "occurrences": 30,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "worse",
+      "occurrences": 30,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "resembling",
+    "oldLemmas": [
+      "resemble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "resembling",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "resembling",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "hastier",
+    "oldLemmas": [
+      "hasty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "hastier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "hastier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "strangest",
+    "oldLemmas": [
+      "strange"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "strangest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "strangest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "staving",
+    "oldLemmas": [
+      "stave"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "staving",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "staving",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "girdled",
+    "oldLemmas": [
+      "girdle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "girdled",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "girdled",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "yarns",
+    "oldLemmas": [
+      "yarn"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "yarns",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "yarns",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "meanest",
+    "oldLemmas": [
+      "mean"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "meanest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "meanest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "manliest",
+    "oldLemmas": [
+      "manly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "manliest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "manliest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "happier",
+    "oldLemmas": [
+      "happy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "happier",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "happier",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "chowders",
+    "oldLemmas": [
+      "chowder"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "chowders",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "chowders",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "minutest",
+    "oldLemmas": [
+      "minute"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "minutest",
+      "occurrences": 3,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "minute"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s67665:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67666:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67673:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67676:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        }
+      ]
+    },
+    "r1Partial": {
+      "key": "minutest",
+      "occurrences": 3,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "minute"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s67665:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67666:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67673:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s67676:r1:c0",
+          "lemmaKey": "minute",
+          "senseKeys": [
+            "p0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "strictest",
+    "oldLemmas": [
+      "strict"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "strictest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "strictest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "humanities",
+    "oldLemmas": [
+      "humanity"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "humanities",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "humanities",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "profoundest",
+    "oldLemmas": [
+      "profound"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "profoundest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "profoundest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "bitterest",
+    "oldLemmas": [
+      "bitter"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "bitterest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "bitterest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "anxieties",
+    "oldLemmas": [
+      "anxiety"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "anxieties",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "anxieties",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "costliest",
+    "oldLemmas": [
+      "costly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "costliest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "costliest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "loftiest",
+    "oldLemmas": [
+      "lofty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "loftiest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "loftiest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "velvets",
+    "oldLemmas": [
+      "velvet"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "velvets",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "velvets",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "fullest",
+    "oldLemmas": [
+      "full"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "fullest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "fullest",
+      "occurrences": 5,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "bunched",
+    "oldLemmas": [
+      "bunch"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "bunched",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "bunched",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "profounder",
+    "oldLemmas": [
+      "profound"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "profounder",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "profounder",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "shabbiest",
+    "oldLemmas": [
+      "shabby"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "shabbiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "shabbiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "shallowest",
+    "oldLemmas": [
+      "shallow"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "shallowest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "shallowest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "gazettes",
+    "oldLemmas": [
+      "gazette"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "gazettes",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "gazettes",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "girdling",
+    "oldLemmas": [
+      "girdle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "girdling",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "girdling",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "fungi",
+    "oldLemmas": [
+      "fungus"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "fungi",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "fungi",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "subtler",
+    "oldLemmas": [
+      "subtle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "subtler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "subtler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "nobler",
+    "oldLemmas": [
+      "noble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "nobler",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "nobler",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sadder",
+    "oldLemmas": [
+      "sad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sadder",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sadder",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "prouder",
+    "oldLemmas": [
+      "proud"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "prouder",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "prouder",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sympathies",
+    "oldLemmas": [
+      "sympathy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sympathies",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sympathies",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "holiest",
+    "oldLemmas": [
+      "holy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "holiest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "holiest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "purest",
+    "oldLemmas": [
+      "pure"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "purest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "purest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "ugliest",
+    "oldLemmas": [
+      "ugly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "ugliest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "ugliest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sleepiest",
+    "oldLemmas": [
+      "sleepy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sleepiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sleepiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "saddest",
+    "oldLemmas": [
+      "sad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "saddest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "saddest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sunniest",
+    "oldLemmas": [
+      "sunny"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sunniest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sunniest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "shadings",
+    "oldLemmas": [
+      "shading"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "shadings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "shadings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "severest",
+    "oldLemmas": [
+      "severe"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "severest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "severest",
+      "occurrences": 4,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sufferings",
+    "oldLemmas": [
+      "suffering"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sufferings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sufferings",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "gloomiest",
+    "oldLemmas": [
+      "gloomy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "gloomiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "gloomiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "privations",
+    "oldLemmas": [
+      "privation"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "privations",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "privations",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "noblest",
+    "oldLemmas": [
+      "noble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "noblest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "noblest",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "worst",
+    "oldLemmas": [
+      "badly"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 120384,
+        "entryKey": "s120384:r0:c0",
+        "issueCodes": [
+          "SOURCE_TEXT_DEFECT"
+        ]
+      }
+    ],
+    "r1Complete": {
+      "key": "worst",
+      "occurrences": 7,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "worst",
+      "occurrences": 7,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "speediest",
+    "oldLemmas": [
+      "speedy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "speediest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "speediest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "loveliest",
+    "oldLemmas": [
+      "lovely"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "loveliest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "loveliest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "dam",
+    "oldLemmas": [
+      "dam"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 27042,
+        "entryKey": "s27042:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27042,
+        "entryKey": "s27042:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27064,
+        "entryKey": "s27064:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27064,
+        "entryKey": "s27064:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27065,
+        "entryKey": "s27065:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27065,
+        "entryKey": "s27065:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27098,
+        "entryKey": "s27098:r0:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      },
+      {
+        "sourceOrdinal": 27098,
+        "entryKey": "s27098:r1:c0",
+        "issueCodes": [
+          "LEXICAL_ROLE_UNRESOLVED"
+        ]
+      }
+    ],
+    "r1Complete": {
+      "key": "dam",
+      "occurrences": 14,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "dam"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s27042:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27042:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27064:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27064:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27065:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27065:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27098:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27098:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        }
+      ]
+    },
+    "r1Partial": {
+      "key": "dam",
+      "occurrences": 14,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "dam"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s27042:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27042:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27064:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27064:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27065:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27065:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        },
+        {
+          "entryKey": "s27098:r0:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0",
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "entryKey": "s27098:r1:c0",
+          "lemmaKey": "dam",
+          "senseKeys": [
+            "p0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "tougher",
+    "oldLemmas": [
+      "tough"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "tougher",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "tougher",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "mosses",
+    "oldLemmas": [
+      "moss"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "mosses",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "mosses",
+      "occurrences": 3,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "softest",
+    "oldLemmas": [
+      "soft"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "softest",
+      "occurrences": 1,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "soft"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s100145:r0:c0",
+          "lemmaKey": "soft",
+          "senseKeys": [
+            "p3"
+          ]
+        }
+      ]
+    },
+    "r1Partial": {
+      "key": "softest",
+      "occurrences": 1,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "soft"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s100145:r0:c0",
+          "lemmaKey": "soft",
+          "senseKeys": [
+            "p3"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "key": "toughest",
+    "oldLemmas": [
+      "tough"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "toughest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "toughest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "wines",
+    "oldLemmas": [
+      "wine"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "wines",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "wines",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "daintiest",
+    "oldLemmas": [
+      "dainty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "daintiest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "daintiest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "stoutest",
+    "oldLemmas": [
+      "stout"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "stoutest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "stoutest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "knottiest",
+    "oldLemmas": [
+      "knotty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "knottiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "knottiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "silks",
+    "oldLemmas": [
+      "silk"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "silks",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "silks",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "subtlest",
+    "oldLemmas": [
+      "subtle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "subtlest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "subtlest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "fobbing",
+    "oldLemmas": [
+      "fob"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "fobbing",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "fobbing",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "constituting",
+    "oldLemmas": [
+      "constitute"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "constituting",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "constituting",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "gentler",
+    "oldLemmas": [
+      "gentle"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "gentler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "gentler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "fresher",
+    "oldLemmas": [
+      "fresh"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [
+      {
+        "sourceOrdinal": 42751,
+        "entryKey": "s42751:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      },
+      {
+        "sourceOrdinal": 42752,
+        "entryKey": "s42752:r0:c0",
+        "issueCodes": [
+          "MEANING_BOUNDARY_UNKNOWN"
+        ]
+      }
+    ],
+    "r1Complete": {
+      "key": "fresher",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "fresher",
+      "occurrences": 1,
+      "status": "FOUND",
+      "structuralHit": true,
+      "independentHit": true,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [
+        "fresher"
+      ],
+      "candidates": [
+        {
+          "entryKey": "s42751:r0:c0",
+          "lemmaKey": "fresher",
+          "senseKeys": [
+            "p0"
+          ],
+          "adoptionClass": "PARTIAL_TRUSTED_CANDIDATE"
+        },
+        {
+          "entryKey": "s42752:r0:c0",
+          "lemmaKey": "fresher",
+          "senseKeys": [
+            "p0"
+          ],
+          "adoptionClass": "PARTIAL_TRUSTED_CANDIDATE"
+        }
+      ]
+    }
+  },
+  {
+    "key": "weightiest",
+    "oldLemmas": [
+      "weighty"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "weightiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "weightiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "lotions",
+    "oldLemmas": [
+      "lotion"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "lotions",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "lotions",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "clumsiest",
+    "oldLemmas": [
+      "clumsy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "clumsiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "clumsiest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "holier",
+    "oldLemmas": [
+      "holy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "holier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "holier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "weariest",
+    "oldLemmas": [
+      "weary"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "weariest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "weariest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "dumbest",
+    "oldLemmas": [
+      "dumb"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "dumbest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "dumbest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "cruellest",
+    "oldLemmas": [
+      "cruel"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "cruellest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "cruellest",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "feebler",
+    "oldLemmas": [
+      "feeble"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "feebler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "feebler",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "staved",
+    "oldLemmas": [
+      "stave"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "staved",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "staved",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "fiercer",
+    "oldLemmas": [
+      "fierce"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "fiercer",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "fiercer",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "summing",
+    "oldLemmas": [
+      "sum"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "summing",
+      "occurrences": 6,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "summing",
+      "occurrences": 6,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "summed",
+    "oldLemmas": [
+      "sum"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "summed",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "summed",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "vaguest",
+    "oldLemmas": [
+      "vague"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "vaguest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "vaguest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sheerest",
+    "oldLemmas": [
+      "sheer"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sheerest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sheerest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "sanest",
+    "oldLemmas": [
+      "sane"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "sanest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "sanest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "coarser",
+    "oldLemmas": [
+      "coarse"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "coarser",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "coarser",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "clumsier",
+    "oldLemmas": [
+      "clumsy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "clumsier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "clumsier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "cleverer",
+    "oldLemmas": [
+      "clever"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "cleverer",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "cleverer",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "longest-running",
+    "oldLemmas": [
+      "long-running"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "longest-running",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "longest-running",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "dads",
+    "oldLemmas": [
+      "dad"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "dads",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "dads",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "weirdest",
+    "oldLemmas": [
+      "weird"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "weirdest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "weirdest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "a's",
+    "oldLemmas": [
+      "a"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "a's",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "a's",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "b's",
+    "oldLemmas": [
+      "b"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "b's",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "b's",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "creepier",
+    "oldLemmas": [
+      "creepy"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "creepier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "creepier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "shiniest",
+    "oldLemmas": [
+      "shiny"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "shiniest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "shiniest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "messed",
+    "oldLemmas": [
+      "mess"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "messed",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "messed",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "grandparents",
+    "oldLemmas": [
+      "grandparent"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "grandparents",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "grandparents",
+      "occurrences": 2,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "newer",
+    "oldLemmas": [
+      "new"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "newer",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "newer",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "angrier",
+    "oldLemmas": [
+      "angry"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "angrier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "angrier",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "moms",
+    "oldLemmas": [
+      "mom"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "moms",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "moms",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "latched",
+    "oldLemmas": [
+      "latch"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "latched",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "latched",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  },
+  {
+    "key": "newest",
+    "oldLemmas": [
+      "new"
+    ],
+    "newLemmas": [],
+    "quarantinedExact": [],
+    "r1Complete": {
+      "key": "newest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    },
+    "r1Partial": {
+      "key": "newest",
+      "occurrences": 1,
+      "status": "NOT_FOUND",
+      "structuralHit": false,
+      "independentHit": false,
+      "relationDisplayAvailable": false,
+      "lemmaKeys": [],
+      "candidates": []
+    }
+  }
+]

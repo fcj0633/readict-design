@@ -1,0 +1,5791 @@
+{
+  "contextSha256": "5c38d3bb4e596ea19eb381bc7255848ed9ac08b7e7ddbed9d801b73ff1432c56",
+  "answers": [
+    {
+      "id": "b09f4674398ac3918503",
+      "index": 0,
+      "lemmas": [
+        "downstairs"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "往楼下",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "d232dfaaa698b17e3429",
+      "index": 1,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "认为；觉得有必要",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "cf6ce16e19612b91e31d",
+      "index": 2,
+      "lemmas": [
+        "face"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "脸；面部",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "558ca6769b1176dbe7a3",
+      "index": 3,
+      "lemmas": [
+        "draw"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "划定界限；draw the line 表示拒绝逾越某界限",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "f24ff2b2fe8f48c7cb8a",
+      "index": 4,
+      "lemmas": [
+        "good"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "更好的故事",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "503d7f01de5257bfc337",
+      "index": 5,
+      "lemmas": [
+        "go"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "上楼去",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "dfeaf791c1ae84836776",
+      "index": 6,
+      "lemmas": [
+        "night"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "昨晚",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "c8e7c2e0bddd6da8b6d6",
+      "index": 7,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "对事情抱有某种感受或态度",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "14097c3bb0ecf03fad6f",
+      "index": 8,
+      "lemmas": [
+        "garden"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "花园",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "fa6c402deb3c2aeb94b0",
+      "index": 9,
+      "lemmas": [
+        "write"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "写信",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "c1c65bacfa2585a61b04",
+      "index": 10,
+      "lemmas": [
+        "street"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "街道",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "b28432623c263dcdf0d1",
+      "index": 11,
+      "lemmas": [
+        "minute"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "此刻；目前",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "f96953fbab46d502ce82",
+      "index": 12,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "bring home to 表示使罪行得到证实或归责",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "7bf94535d57c98af85e6",
+      "index": 13,
+      "lemmas": [
+        "book"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "书籍；小说",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "64c1dc6ab8961c908c69",
+      "index": 14,
+      "lemmas": [
+        "door"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "门",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "15304d4a774431a3d2e0",
+      "index": 15,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "把东西带来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "164c19d40ce50f0e0729",
+      "index": 16,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "find out 表示查明；了解",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "f41e413c82f70cc7d1b1",
+      "index": 17,
+      "lemmas": [
+        "written",
+        "write"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "书面的许可",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "e1773ef56ad5e6031b21",
+      "index": 18,
+      "lemmas": [
+        "shadow"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "影子；这里夸张形容胆小",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "f77197d68db3aa735ca9",
+      "index": 19,
+      "lemmas": [
+        "look"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "look out 表示警觉；留意观察",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "9990dc3a9c9178088f32",
+      "index": 20,
+      "lemmas": [
+        "know"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "知道；拿不准",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "1f8ad4ad207d47b8cb02",
+      "index": 21,
+      "lemmas": [
+        "wind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "风",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "1eab8d32b0b318e62d88",
+      "index": 22,
+      "lemmas": [
+        "morning"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "早晨",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "0aa9f263077e6e6b898e",
+      "index": 23,
+      "lemmas": [
+        "room"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房间",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "76c6158c5ae4a79633e6",
+      "index": 24,
+      "lemmas": [
+        "surreptitious"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "偷偷摸摸的；不让人察觉的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "b5dd363ec116f0538fc7",
+      "index": 25,
+      "lemmas": [
+        "break"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "强行打开",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "067111191beb74064c4d",
+      "index": 26,
+      "lemmas": [
+        "evasive"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "躲闪的；回避的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "e6151d54592d7a2c4e69",
+      "index": 27,
+      "lemmas": [
+        "can",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不能理解",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "b66d4929c45abacb8716",
+      "index": 28,
+      "lemmas": [
+        "know"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "知道",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "73ab7ad394745db7136a",
+      "index": 29,
+      "lemmas": [
+        "voice"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "嗓音；说话声",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "2c9a929da65464c21d22",
+      "index": 30,
+      "lemmas": [
+        "wind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "get the wind up 表示害怕；惊慌",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c7e7ebd8752ce412ee01",
+      "index": 31,
+      "lemmas": [
+        "could",
+        "can",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不可能做过",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "363c23c028b069aead7b",
+      "index": 32,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "找到某人",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "38ae943c89345935aef7",
+      "index": 33,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不是",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a35db7baa12dd7b0112c",
+      "index": 34,
+      "lemmas": [
+        "time"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "到某时；by the time",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e0b26f7db895bd2f68f3",
+      "index": 35,
+      "lemmas": [
+        "mind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "脑海；记忆",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "275104b850010b8f669c",
+      "index": 36,
+      "lemmas": [
+        "nevertheless"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "尽管如此；仍然",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a0435fd808931874ce03",
+      "index": 37,
+      "lemmas": [
+        "fine"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "天气晴朗的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ff2b71f6f7669b53c41b",
+      "index": 38,
+      "lemmas": [
+        "neither"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "两个人都不",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d97f425d46cf2959f3b0",
+      "index": 39,
+      "lemmas": [
+        "will",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不会奏效；不行",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "bc9fbd227cc8e3c6da25",
+      "index": 40,
+      "lemmas": [
+        "morning"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "上午；早晨",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b9d0a655b4771069d961",
+      "index": 41,
+      "lemmas": [
+        "broken",
+        "break"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "身体受损或倒下的状态",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1b4993281e73371b5716",
+      "index": 42,
+      "lemmas": [
+        "think"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "认为；预料",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5d1b0603bfc858118e31",
+      "index": 43,
+      "lemmas": [
+        "window"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "窗户",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "698552d1b8d5fd89d3d6",
+      "index": 44,
+      "lemmas": [
+        "whoever"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "无论这个人是谁",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "327c78e49486e71c7b4a",
+      "index": 45,
+      "lemmas": [
+        "child"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "孩子们",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a22544aa9b98c895bcbe",
+      "index": 46,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "感到震惊和痛苦",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "eb3dee8f319306ce63f6",
+      "index": 47,
+      "lemmas": [
+        "sinister"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "阴险可怕的；不祥的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b51e562a41b42b0257a8",
+      "index": 48,
+      "lemmas": [
+        "ourselves"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "我们自己",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3b85576e5aca4d2ac618",
+      "index": 49,
+      "lemmas": [
+        "he",
+        "have"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他已经；he had 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9bf940707f296184ff13",
+      "index": 50,
+      "lemmas": [
+        "call"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "把某种情况称为",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "6bc5037b5fa03809863a",
+      "index": 51,
+      "lemmas": [
+        "would",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "委婉表示不会这样说",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "84cbda067252f63db507",
+      "index": 52,
+      "lemmas": [
+        "people"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "人们",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f048f626416f0ef649ea",
+      "index": 53,
+      "lemmas": [
+        "whom"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "关系代词；指谈话对象",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9de6453b91bcfbfd98cb",
+      "index": 54,
+      "lemmas": [
+        "hand"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "手",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "6ce80e0d3f320a9e7769",
+      "index": 55,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "向下挥落斧子",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5964e368d58883ba0129",
+      "index": 56,
+      "lemmas": [
+        "night"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "夜间",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b0f22d85d3ca004c7f73",
+      "index": 57,
+      "lemmas": [
+        "upstairs"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "在楼上",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d28369ab60c63aa0fbce",
+      "index": 58,
+      "lemmas": [
+        "exquisite"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "极其强烈而美妙的；这里指快感",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "57b07ae71bcbd5965373",
+      "index": 59,
+      "lemmas": [
+        "give"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "作出解释",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d5d5dbd1736e05404cdf",
+      "index": 60,
+      "lemmas": [
+        "whose"
+      ],
+      "pos": [
+        "DET"
+      ],
+      "meaningZh": "某人的；关系限定词",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5b2d139032c32f08e6d4",
+      "index": 61,
+      "lemmas": [
+        "leave"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "把某人留在原处",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "419b9f5c20c887b084cf",
+      "index": 62,
+      "lemmas": [
+        "garden"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "花园；此处修饰害虫",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3d6b9adedd9fc5791621",
+      "index": 63,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不是",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5cc173b441ed81c66dd0",
+      "index": 64,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "find out 表示查明",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2008c8606706bd52dd0a",
+      "index": 65,
+      "lemmas": [
+        "upstairs"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "往楼上",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d199014669badd1c3c3e",
+      "index": 66,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "阅读",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "10925b7324a7f1282687",
+      "index": 67,
+      "lemmas": [
+        "house"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房屋",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f7ee3bddde76f4f9a73e",
+      "index": 68,
+      "lemmas": [
+        "reproach"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "责备；自责",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "7ca783432353105e19ba",
+      "index": 69,
+      "lemmas": [
+        "present"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "当前的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fae5c84bb4e944089c44",
+      "index": 70,
+      "lemmas": [
+        "foot"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "双脚；get to one's feet 表示站起",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2eefc64d5377e20d6caa",
+      "index": 71,
+      "lemmas": [
+        "bewildered"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "困惑不解的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c37a1108087e0ef2efff",
+      "index": 72,
+      "lemmas": [
+        "reproach"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "责备；自责",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "39b138974ede979a50e3",
+      "index": 73,
+      "lemmas": [
+        "call"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "称作",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "6fbbee0c6967129eef4c",
+      "index": 74,
+      "lemmas": [
+        "come"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "来到这里",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d5cb57e789c7b44b3465",
+      "index": 75,
+      "lemmas": [
+        "stand"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "站立",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f8220c7ab7f67f2dc90e",
+      "index": 76,
+      "lemmas": [
+        "record"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "记录；档案",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9526b1ca4ce52dd14458",
+      "index": 77,
+      "lemmas": [
+        "keep"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "保持体力",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "67e552416261d8472b87",
+      "index": 78,
+      "lemmas": [
+        "ourselves"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "我们自己",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "09ff497ae0a10ec67914",
+      "index": 79,
+      "lemmas": [
+        "bewildered"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "迷惑不解的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "62121568e2e1e3a17e6d",
+      "index": 80,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不知道",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c0e32a890ce0ba28cf62",
+      "index": 81,
+      "lemmas": [
+        "stand"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "底座；支架",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fe2e07e4267fb78f7839",
+      "index": 82,
+      "lemmas": [
+        "hold"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "get hold of 表示找到或取得",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9b21f322ee193e149eb2",
+      "index": 83,
+      "lemmas": [
+        "either"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "也不",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "63a04b1fa0cff86e0d6a",
+      "index": 84,
+      "lemmas": [
+        "door"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "门",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "42b534db84b00d10d985",
+      "index": 85,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "觉得需要",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2c70fe5a7360e145a376",
+      "index": 86,
+      "lemmas": [
+        "downstairs"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "在楼下",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1ecbc63c582e59754137",
+      "index": 87,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "犯了错误",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4e1d24c22639cb65f65a",
+      "index": 88,
+      "lemmas": [
+        "content"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "满足于；甘心于",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3819ed4d1eff9ae74b7b",
+      "index": 89,
+      "lemmas": [
+        "pass"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "通过；走进去",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2403637504139868ef17",
+      "index": 90,
+      "lemmas": [
+        "hand"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "手",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1f13693abb5f5b4b5c19",
+      "index": 91,
+      "lemmas": [
+        "pass"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "pass out 表示昏过去",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "53678a6b49e60a7a509f",
+      "index": 92,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "拿走",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "8b7f5a4d06d4ee40ef08",
+      "index": 93,
+      "lemmas": [
+        "present"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "在场的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "198217744a678d26e7cb",
+      "index": 94,
+      "lemmas": [
+        "shrewd"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "精明的；判断敏锐的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c387070f69f82c584f42",
+      "index": 95,
+      "lemmas": [
+        "story"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "说法；叙述",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e94b5fcd1bc88aa9e7db",
+      "index": 96,
+      "lemmas": [
+        "friend"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "朋友；称呼语",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fc4a8aaddbedf82ecf5f",
+      "index": 97,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "并非指；不意味着",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b7ae3ac70f825363fd11",
+      "index": 98,
+      "lemmas": [
+        "time"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "每一次；每当",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9a360a7911cfccf2dace",
+      "index": 99,
+      "lemmas": [
+        "whose"
+      ],
+      "pos": [
+        "DET"
+      ],
+      "meaningZh": "他们的；关系限定词",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "aa6be97630ddca558207",
+      "index": 100,
+      "lemmas": [
+        "whoever"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "无论他是谁",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4f84b3afde02a1ca7237",
+      "index": 101,
+      "lemmas": [
+        "letter"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "信件",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c51476e21e632d134ada",
+      "index": 102,
+      "lemmas": [
+        "go"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "出去",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a5c8bb318a819cde252e",
+      "index": 103,
+      "lemmas": [
+        "apprehension"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "忧虑；担心将有坏事发生",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b16ba9ce0fda1aa59837",
+      "index": 104,
+      "lemmas": [
+        "break"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "打破；折断安瓿",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b3e80bda7ac9c6931314",
+      "index": 105,
+      "lemmas": [
+        "solemn"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "庄严的；肃穆的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d2efd629a943a62e8b09",
+      "index": 106,
+      "lemmas": [
+        "book"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "书籍；著作",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "300a8eef404d6c4ca265",
+      "index": 107,
+      "lemmas": [
+        "right"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "正义；公正",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4c5425b66c5beb81ddd1",
+      "index": 108,
+      "lemmas": [
+        "people"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "那些人",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ff4636e9b83e720cac31",
+      "index": 109,
+      "lemmas": [
+        "smile"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "笑容",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3d173afe5d8c747537e2",
+      "index": 110,
+      "lemmas": [
+        "will",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不会",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a8fa84b569218f0a7a80",
+      "index": 111,
+      "lemmas": [
+        "mind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "思绪；记忆",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2928211ab1f2fd7cd23f",
+      "index": 112,
+      "lemmas": [
+        "stand"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "站在椅子上",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "67fd185e1cddab8e69a2",
+      "index": 113,
+      "lemmas": [
+        "look"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "look forward to 表示期待",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ef5ad83634f2dc96ad7b",
+      "index": 114,
+      "lemmas": [
+        "whom"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "关系代词；陪伴的对象",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b7f2b3b8f35a3f36c161",
+      "index": 115,
+      "lemmas": [
+        "quarter"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "一刻钟；十五分钟",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "78500f9faab8a3ec2966",
+      "index": 116,
+      "lemmas": [
+        "gone",
+        "go"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "消失了；不复存在",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "55e30b2328f4d61d5bda",
+      "index": 117,
+      "lemmas": [
+        "quarter"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "一刻钟",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a871812f75ff92d66367",
+      "index": 118,
+      "lemmas": [
+        "window"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "窗户；可供出入的落地窗",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0b076b1fe7b75dfd6cb7",
+      "index": 119,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "找到；发现",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "65b7447c089d799a849a",
+      "index": 120,
+      "lemmas": [
+        "solemn"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "郑重其事的；严肃的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1193e415424f008c30f1",
+      "index": 121,
+      "lemmas": [
+        "fall"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "落下；垂下",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4d81c8e0454877a71947",
+      "index": 122,
+      "lemmas": [
+        "exquisite"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "极其强烈而令人愉悦的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3399e33ea1f75eaffa1b",
+      "index": 123,
+      "lemmas": [
+        "table"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "桌；这里是梳妆台",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b0e5e100b2c3d1660f4e",
+      "index": 124,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "take it 表示认为；假定",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f77f7626d7121a1b8dce",
+      "index": 125,
+      "lemmas": [
+        "think"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "想到",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "789d232a0a460203cd52",
+      "index": 126,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "把人带离",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a0b2e50b5176fde7093f",
+      "index": 127,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有责备",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "370651d5c6f7a2a9b52f",
+      "index": 128,
+      "lemmas": [
+        "indignant"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "愤愤不平的；愤慨的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a1a960dcac2466b30f11",
+      "index": 129,
+      "lemmas": [
+        "shadow"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "阴影；暗处",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d647840215d2decf4390",
+      "index": 130,
+      "lemmas": [
+        "house"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房子",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "64f37694f83b7ce03feb",
+      "index": 131,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "阅读",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d01660f60f78cabaa532",
+      "index": 132,
+      "lemmas": [
+        "towards"
+      ],
+      "pos": [
+        "ADP"
+      ],
+      "meaningZh": "朝；向",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3b042e0ae1536e956e84",
+      "index": 133,
+      "lemmas": [
+        "indignant"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "愤慨的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2c7dffc294ea27d28842",
+      "index": 134,
+      "lemmas": [
+        "they",
+        "will"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他们将会",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "8fd113712621df64d5b6",
+      "index": 135,
+      "lemmas": [
+        "placid"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "平静的；安然自若的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2c129f101f941e6e41ba",
+      "index": 136,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "使某人认为",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "49de02d2f9a3e75da97d",
+      "index": 137,
+      "lemmas": [
+        "come"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "时机到来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "36fb082034ce9feb232e",
+      "index": 138,
+      "lemmas": [
+        "leave"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "剩下；被独自留下",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "872301e3a4ad3c40178e",
+      "index": 139,
+      "lemmas": [
+        "towards"
+      ],
+      "pos": [
+        "ADP"
+      ],
+      "meaningZh": "朝向",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ee9fe12b659933daf47b",
+      "index": 140,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "bring up 表示养育；教养",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "330a3aeab696245a6193",
+      "index": 141,
+      "lemmas": [
+        "go"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "go through 表示逐一检查",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "95891579f32ff96658c4",
+      "index": 142,
+      "lemmas": [
+        "you",
+        "be"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "你正要；you are 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "effe1f3bd9d94f6b0487",
+      "index": 143,
+      "lemmas": [
+        "shrewd"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "精明敏锐的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0ef186eb7c7a356dd867",
+      "index": 144,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有；不存在",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "56efe2464bfcc5b152f5",
+      "index": 145,
+      "lemmas": [
+        "minute"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "分钟",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e0bb2fd3ba45bb055684",
+      "index": 146,
+      "lemmas": [
+        "room"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房间",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9f371115abea0718e4af",
+      "index": 147,
+      "lemmas": [
+        "he",
+        "have"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他曾经；he had 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "67053292cd15e03966cc",
+      "index": 148,
+      "lemmas": [
+        "neither"
+      ],
+      "pos": [
+        "CCONJ"
+      ],
+      "meaningZh": "既非；与 nor 构成并列否定",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "7c24aefa977b974eb6ce",
+      "index": 149,
+      "lemmas": [
+        "face"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "on the face of it 表示表面看来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f1d50ef565cd8b86c16b",
+      "index": 150,
+      "lemmas": [
+        "reluctant"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "不情愿的；不愿意的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "c01f4e9450fd0e760011",
+      "index": 151,
+      "lemmas": [
+        "street"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "街道",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "7c64a30b4a0e036a189b",
+      "index": 152,
+      "lemmas": [
+        "ourselves"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "我们自己；by ourselves 表示单独",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "248e8ac9f96f239e52aa",
+      "index": 153,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "阅读",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "e3c3f345d021667a6cd0",
+      "index": 154,
+      "lemmas": [
+        "go"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "前往",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "ed5696c8a8a47cc70c5c",
+      "index": 155,
+      "lemmas": [
+        "house"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房子",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "de511917bd6f8065ba78",
+      "index": 156,
+      "lemmas": [
+        "school"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "学校；此处修饰校车",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "a653baabadd5bd4014f6",
+      "index": 157,
+      "lemmas": [
+        "book"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "书籍",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "a4aecdc52a4f859cbbe4",
+      "index": 158,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "感觉像",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "5c5c8f3ab74955ec3b12",
+      "index": 159,
+      "lemmas": [
+        "think"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "想出；想到",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "7eb08a612d2ffe9f4a3c",
+      "index": 160,
+      "lemmas": [
+        "they",
+        "will"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他们会",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "2553b964ba4b57cb95ef",
+      "index": 161,
+      "lemmas": [
+        "brother"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "兄弟",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "e4cd2806d88212064caa",
+      "index": 162,
+      "lemmas": [
+        "good"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "最好的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "db2b418b480e18fb32fa",
+      "index": 163,
+      "lemmas": [
+        "either"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "也不",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "abf604365456acad84a3",
+      "index": 164,
+      "lemmas": [
+        "tell"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "告诉",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "651947e1e4be9588119b",
+      "index": 165,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不知道",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "74fea44f58fdb9840cdc",
+      "index": 166,
+      "lemmas": [
+        "child"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "孩子们",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "ea6c8fdfc6a7f1d1932f",
+      "index": 167,
+      "lemmas": [
+        "break"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "break away 表示挣脱",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "25c2c66c6a960c885973",
+      "index": 168,
+      "lemmas": [
+        "tear"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "猛夺；扯走",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "e7ca1c21aa54b8306a23",
+      "index": 169,
+      "lemmas": [
+        "see"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "看见",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "90517e1a7c04392bd6b4",
+      "index": 170,
+      "lemmas": [
+        "mind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "脑海；念头",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "da87c31af6d069fcb913",
+      "index": 171,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "65133bf9d1041871d52b",
+      "index": 172,
+      "lemmas": [
+        "night"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "夜晚",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "6e0debffa5d68d22c7e2",
+      "index": 173,
+      "lemmas": [
+        "father"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "父亲",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "50be5f2c1fc2d533942a",
+      "index": 174,
+      "lemmas": [
+        "work"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "劳动；庭院活计",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "3bbcec70299c4a857253",
+      "index": 175,
+      "lemmas": [
+        "know"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "认识；了解",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "6dadae6721b89055ff5b",
+      "index": 176,
+      "lemmas": [
+        "kind"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "种类",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "da597c57c41bda910faa",
+      "index": 177,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "端来；带来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "860fc765b351bbec2bdf",
+      "index": 178,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "阅读过",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "8186fe570fea4cd21b3a",
+      "index": 179,
+      "lemmas": [
+        "reading"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "阅读；此处修饰眼镜",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "holdout"
+    },
+    {
+      "id": "d13e38c3ac884a6cf5d7",
+      "index": 180,
+      "lemmas": [
+        "give"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "给了",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a597595855037cd81204",
+      "index": 181,
+      "lemmas": [
+        "write"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "写着；带有某种鲜明特征",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5f8fd171b48e43341274",
+      "index": 182,
+      "lemmas": [
+        "would",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不肯；不愿意",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "861daa5b665d804519ea",
+      "index": 183,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有空间",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "642a0a1be2c6dd151a83",
+      "index": 184,
+      "lemmas": [
+        "well",
+        "good"
+      ],
+      "pos": [
+        "ADV",
+        "ADJ"
+      ],
+      "meaningZh": "better off 表示境况更好",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d0f0f54735f0fee1d345",
+      "index": 185,
+      "lemmas": [
+        "write"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "写成的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "415dc9c2babe15e17b79",
+      "index": 186,
+      "lemmas": [
+        "tooth"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "牙齿",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "dee8882380ae2afece96",
+      "index": 187,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "带过来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c8219e46fc44cb76ef27",
+      "index": 188,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "遇到；发现",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0f3b667c40e6f7eb7363",
+      "index": 189,
+      "lemmas": [
+        "house"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房子",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "8612931f97aea9a9558e",
+      "index": 190,
+      "lemmas": [
+        "good"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "更好的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "bb0e691273472731e19a",
+      "index": 191,
+      "lemmas": [
+        "leave"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "使某人处于某位置或状态",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a40c6caa91ac8f5196bf",
+      "index": 192,
+      "lemmas": [
+        "fall"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "fall in love 表示爱上",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0f6f12cc4f62df1c6ba6",
+      "index": 193,
+      "lemmas": [
+        "people"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "人们",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f3e37e52564765950f1a",
+      "index": 194,
+      "lemmas": [
+        "can",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不能",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fd588de2f3681eb76702",
+      "index": 195,
+      "lemmas": [
+        "they",
+        "will"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "它们会；此处指鸡",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e19f2f9a69050ed3301e",
+      "index": 196,
+      "lemmas": [
+        "present"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "表现；展示自己",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0acf2364a487600cc5a4",
+      "index": 197,
+      "lemmas": [
+        "would",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "就不会",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ec61431c8964ac8cf8a6",
+      "index": 198,
+      "lemmas": [
+        "shadow"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "形影不离的跟随者",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0c490dc7d0f8a5f31fa4",
+      "index": 199,
+      "lemmas": [
+        "tell"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "讲述",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1362a5f9c5918cf664f6",
+      "index": 200,
+      "lemmas": [
+        "morning"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "早晨",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "961fb34b06cb2e72dc5c",
+      "index": 201,
+      "lemmas": [
+        "ourselves"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "我们自己；亲自",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "458b64ed9b093bf6b807",
+      "index": 202,
+      "lemmas": [
+        "underneath"
+      ],
+      "pos": [
+        "ADP",
+        "ADV"
+      ],
+      "meaningZh": "在下面；这里比喻外表之下",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3dbeaed9675fae3ee176",
+      "index": 203,
+      "lemmas": [
+        "keep"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "保持精神",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b654a802d7dbdf2e3065",
+      "index": 204,
+      "lemmas": [
+        "broken",
+        "break"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "破碎的；破了",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "13d9dcd0f9afd8aba32a",
+      "index": 205,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "抓住机会",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0ff0d9d8ffd6ddd7b009",
+      "index": 206,
+      "lemmas": [
+        "look"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "看",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "6e1f4ee8367d70d87e81",
+      "index": 207,
+      "lemmas": [
+        "right"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "直接；强调来源",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1636426acc1329da5080",
+      "index": 208,
+      "lemmas": [
+        "know"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "知道；了解",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "cce2b1625df11612328c",
+      "index": 209,
+      "lemmas": [
+        "right"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "一下子；直接；加强动作语气",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "df2a7b4022342d6992f5",
+      "index": 210,
+      "lemmas": [
+        "father"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "父亲",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "98d1a2da3f5140e7636c",
+      "index": 211,
+      "lemmas": [
+        "room"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房间",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "7c4a2bf1dd90636d2195",
+      "index": 212,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "难道不是",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "7a01ba3c334040e2cade",
+      "index": 213,
+      "lemmas": [
+        "close"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "靠近地",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "83a997fb323f7b13e0a1",
+      "index": 214,
+      "lemmas": [
+        "refuse"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "拒绝",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a34e03c26318c433581e",
+      "index": 215,
+      "lemmas": [
+        "kitchen"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "厨房",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ecb06c911e3af01affd8",
+      "index": 216,
+      "lemmas": [
+        "thought"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "想到某人的念头",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "934c0bbdf74607bc67e5",
+      "index": 217,
+      "lemmas": [
+        "hand"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "手",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c18b5818b47aaad7035e",
+      "index": 218,
+      "lemmas": [
+        "will",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "附加问句；请求对方同意",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "896de5363e7fcfc6a3ec",
+      "index": 219,
+      "lemmas": [
+        "minute"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "一会儿",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d619aa6ae0da29a1b619",
+      "index": 220,
+      "lemmas": [
+        "melancholy"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "忧郁的；伤感的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "55032db2773220be50b2",
+      "index": 221,
+      "lemmas": [
+        "find"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "想出；找到办法",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4235408236d046e9729d",
+      "index": 222,
+      "lemmas": [
+        "fall"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "fall in love 表示爱上",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f51756a93bb896d7af42",
+      "index": 223,
+      "lemmas": [
+        "look"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "看起来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "768285bf212b80e58fef",
+      "index": 224,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "take a dive 表示急剧下降",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "aa239b0901164930404b",
+      "index": 225,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "感到",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "beb13c91a6af5a03e597",
+      "index": 226,
+      "lemmas": [
+        "could",
+        "can",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不能；无法",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4abc0261ef873c1a92a0",
+      "index": 227,
+      "lemmas": [
+        "friend"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "朋友",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "bd61146884f815eee064",
+      "index": 228,
+      "lemmas": [
+        "be",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有处于某状态",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e2d99535e3974e89a528",
+      "index": 229,
+      "lemmas": [
+        "hand"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "手",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3ed4a16e2487ec552602",
+      "index": 230,
+      "lemmas": [
+        "hold"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "举着；抓住",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0b507d56b2a80ee95ba6",
+      "index": 231,
+      "lemmas": [
+        "refuse"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "拒绝；不肯",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a0c4d9f5c9ac6f56448f",
+      "index": 232,
+      "lemmas": [
+        "neither"
+      ],
+      "pos": [
+        "ADV"
+      ],
+      "meaningZh": "也不",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "96b525ddd7b315e59790",
+      "index": 233,
+      "lemmas": [
+        "mother"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "母亲",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2cff2042f2c130c32ae4",
+      "index": 234,
+      "lemmas": [
+        "go"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "过去；前往",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9f22e9e9f039b5fc1998",
+      "index": 235,
+      "lemmas": [
+        "school"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "学校",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5aa4ce5684ea3cedf159",
+      "index": 236,
+      "lemmas": [
+        "feel"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "觉得",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b12aabe7858b097c6205",
+      "index": 237,
+      "lemmas": [
+        "answer"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "回答",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1ebf2fb618c8203bc133",
+      "index": 238,
+      "lemmas": [
+        "whoever"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "任何你认为合适的人",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "51dd511e98c9ed8005b6",
+      "index": 239,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不能；此处否定能否留下",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d2616df4d2586b614a8e",
+      "index": 240,
+      "lemmas": [
+        "see"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "见到",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d0b2d24d413ff1187c27",
+      "index": 241,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "make up 表示编造",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "56ea02ee9f72cc941cb2",
+      "index": 242,
+      "lemmas": [
+        "time"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "一段日子；困难时期",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9b624cab22c8df808b43",
+      "index": 243,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "开玩笑；说笑话",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "8c352cca95a28e00b56f",
+      "index": 244,
+      "lemmas": [
+        "mean"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "意思是说",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c64931ad8372b54d8098",
+      "index": 245,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "文字写着；内容为",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "221657783b9b48b2d6ba",
+      "index": 246,
+      "lemmas": [
+        "garden"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "花园；此处修饰花园聚会",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e7c75d49d094da44367c",
+      "index": 247,
+      "lemmas": [
+        "wind"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "wind up 表示最终来到或处于",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "40055f6a220fe2dc2295",
+      "index": 248,
+      "lemmas": [
+        "he",
+        "have"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他已经；he had 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "efabe65e2039c0a26580",
+      "index": 249,
+      "lemmas": [
+        "time"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "次数；第一次",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "eba41280c960bfe44bf1",
+      "index": 250,
+      "lemmas": [
+        "bring"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "带过来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1b30c71257d53bced8a1",
+      "index": 251,
+      "lemmas": [
+        "table"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "餐桌",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c2882a7fc5f55ff87219",
+      "index": 252,
+      "lemmas": [
+        "give"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "给；赠送",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "76cfde1bbfa574ea99a0",
+      "index": 253,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "作出发现；发现",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b7f0f32d682ba6253625",
+      "index": 254,
+      "lemmas": [
+        "break"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "摔断；骨折",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ea953094e0980fb6072f",
+      "index": 255,
+      "lemmas": [
+        "morning"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "早晨",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "388b42b732400367ccc0",
+      "index": 256,
+      "lemmas": [
+        "smile"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "笑容",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "a0a652f6ed4a9c26eb99",
+      "index": 257,
+      "lemmas": [
+        "draw"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "得出结论",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ee77d64c311702f1c239",
+      "index": 258,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "从报纸上读到",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3a09c50d56d4b02101a2",
+      "index": 259,
+      "lemmas": [
+        "pass"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "递过来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "32308c64627a7223d9b1",
+      "index": 260,
+      "lemmas": [
+        "brother"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "兄弟",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b42d7dc69ae65b4de675",
+      "index": 261,
+      "lemmas": [
+        "whom"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "关系代词；重新命名的对象",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c192fd6e7ab3fbc86849",
+      "index": 262,
+      "lemmas": [
+        "either"
+      ],
+      "pos": [
+        "DET"
+      ],
+      "meaningZh": "两边各一；任何一边",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f0e0ac8b240e4852c5b7",
+      "index": 263,
+      "lemmas": [
+        "picture"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "脑海中的画面；mental picture",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "6f8a7e8a0ddc8dead795",
+      "index": 264,
+      "lemmas": [
+        "gone",
+        "go"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "不见了；丢失了",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "073794c5f5ddaa097168",
+      "index": 265,
+      "lemmas": [
+        "room"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "房间",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3b914f1012bcd5ee3fd9",
+      "index": 266,
+      "lemmas": [
+        "mother"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "母亲",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "4a03773e2c53b09058ff",
+      "index": 267,
+      "lemmas": [
+        "book"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "书籍",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "0899fb7b6bb3a6364b2e",
+      "index": 268,
+      "lemmas": [
+        "present"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "礼物",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "2d84c9f7c12cec951c65",
+      "index": 269,
+      "lemmas": [
+        "mean"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "I mean 表示解释或强调",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "5cadfa3526bb2458e23d",
+      "index": 270,
+      "lemmas": [
+        "it",
+        "be"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "它是；这里是；it is 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c750945776f5c6c83668",
+      "index": 271,
+      "lemmas": [
+        "he",
+        "have"
+      ],
+      "pos": [
+        "PRON",
+        "AUX"
+      ],
+      "meaningZh": "他曾有；he had 的缩约",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b84bbf1f4ce21a2ad0b7",
+      "index": 272,
+      "lemmas": [
+        "broken",
+        "break"
+      ],
+      "pos": [
+        "ADJ",
+        "VERB"
+      ],
+      "meaningZh": "破损的",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f676e8d87a672819e90e",
+      "index": 273,
+      "lemmas": [
+        "do",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "没有这样做",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "b282ce9e351f2fb56c16",
+      "index": 274,
+      "lemmas": [
+        "street"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "街道",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "148b0ae682f27587aedc",
+      "index": 275,
+      "lemmas": [
+        "whose"
+      ],
+      "pos": [
+        "DET"
+      ],
+      "meaningZh": "谁的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9520ce3b4dd4a1563745",
+      "index": 276,
+      "lemmas": [
+        "read"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "阅读",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3725cee4c4160d9eb418",
+      "index": 277,
+      "lemmas": [
+        "make"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "使成为；把某事当作",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "cf7c56e5e51b2af0f58d",
+      "index": 278,
+      "lemmas": [
+        "neither"
+      ],
+      "pos": [
+        "PRON"
+      ],
+      "meaningZh": "两个人都不",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "abae6b395402d01da6f6",
+      "index": 279,
+      "lemmas": [
+        "leave"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "leave out 表示排除；冷落",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "7494aebe9b16fea2fe4d",
+      "index": 280,
+      "lemmas": [
+        "catch"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "catch wind of 表示听到风声；得知",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1de177ae24a3292881ff",
+      "index": 281,
+      "lemmas": [
+        "come"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "下来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3de5284199e81de6131a",
+      "index": 282,
+      "lemmas": [
+        "come"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "出来",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fba6770c8909050fe0e0",
+      "index": 283,
+      "lemmas": [
+        "give"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "给",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c0e451acf3cdb00bbaa4",
+      "index": 284,
+      "lemmas": [
+        "take"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "take it easy 表示别紧张；放轻松",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "ae6baf752160382de12d",
+      "index": 285,
+      "lemmas": [
+        "night"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "夜晚",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "80f12f27fbe0b5f59f23",
+      "index": 286,
+      "lemmas": [
+        "smile"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "笑容",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "605df86ae8be085c82dc",
+      "index": 287,
+      "lemmas": [
+        "keep"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "使保持整洁",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "3ea12050866af04cf0ac",
+      "index": 288,
+      "lemmas": [
+        "catch"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "撞见；发现某人正在做某事",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "552f36602af5298b0ef8",
+      "index": 289,
+      "lemmas": [
+        "minute"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "片刻；某一时刻",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "d3b07642ca9197652368",
+      "index": 290,
+      "lemmas": [
+        "good"
+      ],
+      "pos": [
+        "ADJ"
+      ],
+      "meaningZh": "最好的",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "209ffe904d8241fc5c85",
+      "index": 291,
+      "lemmas": [
+        "wind"
+      ],
+      "pos": [
+        "VERB"
+      ],
+      "meaningZh": "wind up 表示最终做了某事",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f0209cef8609127f366c",
+      "index": 292,
+      "lemmas": [
+        "work"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "工作；上班",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "c8a390aaecbe9188bd90",
+      "index": 293,
+      "lemmas": [
+        "table"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "餐桌",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "f0754a22a3fd1dc5de2a",
+      "index": 294,
+      "lemmas": [
+        "kind"
+      ],
+      "pos": [
+        "NOUN",
+        "ADV"
+      ],
+      "meaningZh": "kind of 表示有点；稍微",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "e9e6c76fab434bd43e14",
+      "index": 295,
+      "lemmas": [
+        "underneath"
+      ],
+      "pos": [
+        "ADP"
+      ],
+      "meaningZh": "在下面；表情背后",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "be01d3c48a749b592d12",
+      "index": 296,
+      "lemmas": [
+        "child"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "孩子们",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "9a9c98ae534d0915bc9c",
+      "index": 297,
+      "lemmas": [
+        "could",
+        "can",
+        "not"
+      ],
+      "pos": [
+        "AUX",
+        "PART"
+      ],
+      "meaningZh": "不能；无法",
+      "ambiguity": true,
+      "acceptableOtherExplanations": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "1a1733b3f41a7a2f7942",
+      "index": 298,
+      "lemmas": [
+        "voice"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "人说话的声音",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    },
+    {
+      "id": "fe31e3dd50e1a3697559",
+      "index": 299,
+      "lemmas": [
+        "dinner"
+      ],
+      "pos": [
+        "NOUN"
+      ],
+      "meaningZh": "晚餐",
+      "ambiguity": false,
+      "acceptableOtherExplanations": [],
+      "confidence": "HIGH",
+      "reviewStatus": "AI_PRELIMINARY",
+      "humanReviewed": false,
+      "model": "GPT-6 (session model family; exact snapshot unavailable)",
+      "provenance": "authored from original sentence before dictionary candidate extraction; no dictionary or NLP prediction used as gold",
+      "split": "development"
+    }
+  ],
+  "limitations": "Same session model will review candidates; no independent human audit. POS alternatives include genuine analysis ambiguity and contraction components."
+}

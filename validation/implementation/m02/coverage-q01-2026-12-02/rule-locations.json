@@ -1,0 +1,123 @@
+{
+  "extract.mjs": {
+    "sha256": "6153ca6ec8bc093807e7dbfa0af344ba6aca523934c4c466f0f21315d0795e8a",
+    "anchors": [
+      {
+        "line": 20,
+        "code": "const finish = (outcome, extra = {}) => ({ outcome, regions: outcome === 'FAIL' ? [] : regions, quarantinedRegions: outcome === 'FAIL' ? regions : [], references, notes, evidence, issues, ...extra });"
+      },
+      {
+        "line": 52,
+        "code": "const paragraphs = nodes(major, n => n.tagName === 'p');"
+      },
+      {
+        "line": 53,
+        "code": "if (!paragraphs.length) { issue('MEANING_BOUNDARY_UNKNOWN', region, 'zh', range(major)); continue; }"
+      },
+      {
+        "line": 78,
+        "code": "if (/\\b(?:(?:plural|past tense|past participle|comparative|superlative|abbreviation) of|same as(?:\\s+(?:a|an|the|to))*|compare)\\s*\\./iu.test(body)) { issue('SOURCE_TEXT_DEFECT', region, 'relation', range(p)); continue; }"
+      },
+      {
+        "line": 81,
+        "code": "if (explicitForm) notes.push({ kind: 'EXPLICIT_INFLECTION', relation: explicitForm[1].toLowerCase(), target: explicitForm[2], region, componentOrder: current.componentOrder, sourceRange: range(p), ruleId: 'COL_EXPLICIT_ENGLISH_FORM', approvedMapping: false });"
+      },
+      {
+        "line": 82,
+        "code": "const ref = reference(p, body);"
+      },
+      {
+        "line": 86,
+        "code": "body = body.slice(0, ref.marker).trim();"
+      },
+      {
+        "line": 94,
+        "code": "const split = marked.length === 1 ? segment(compact(text(marked[0])), { localized: true }) : marked.length > 1 ? null : segment(body);"
+      },
+      {
+        "line": 95,
+        "code": "if (!split) { issue('MEANING_BOUNDARY_UNKNOWN', region, 'zh', range(p)); continue; }"
+      },
+      {
+        "line": 102,
+        "code": "const body = compact(text(root, n => n === header)); const ref = reference(root, body);"
+      }
+    ]
+  },
+  "segment.mjs": {
+    "sha256": "cd12fb4a06f742532512c723be8fc7ca552a1afe0d0019bbf764373974a13709",
+    "anchors": [
+      {
+        "line": 4,
+        "code": "export function lexicalUnits(value) {"
+      },
+      {
+        "line": 19,
+        "code": "export function segment(value, { localized = false } = {}) {"
+      },
+      {
+        "line": 33,
+        "code": "if (candidates.length !== 1) return null;"
+      }
+    ]
+  },
+  "diagnose.mjs": {
+    "sha256": "37c215eacfbe05b3cd6a2e9f0d5509794a8cbf6512f1a9a0677ae3f742ce6e2e",
+    "anchors": [
+      {
+        "line": 9,
+        "code": "export const optionalReference = ref => ['SEE_ALSO', 'COMPARE'].includes(ref.kind) && !ref.root;"
+      },
+      {
+        "line": 27,
+        "code": "const row = { sourceOrdinal: record.sourceOrdinal, available: result.outcome === 'ENTRY', redirects, dependencies: [...result.references.filter(r => !optionalReference(r)).flatMap(r => r.targets.map(t => t.target)), ...result.notes.filter(n=>n.kind==='EXPLICIT_INFLECTION').map(n=>n.target)] };"
+      },
+      {
+        "line": 40,
+        "code": "for (const row of indexedRows) if (row.available && row.dependencies.some(target => resolveReference(target, index).some(r => !['TARGET_PRESENT', 'OUT_OF_SCOPE_PHRASE'].includes(r.status)))) { row.available = false; changed = true; }"
+      },
+      {
+        "line": 66,
+        "code": "if (result.issues.some(i => i.severity === 'ERROR') && result.outcome !== 'FAIL') { result.quarantinedRegions = result.regions; result.regions = []; result.outcome = 'FAIL'; }"
+      }
+    ]
+  },
+  "references.mjs": {
+    "sha256": "c7495b949aef18a124f82eab696a33da68c06b9579e88efc9983b94484309278",
+    "anchors": [
+      {
+        "line": 10,
+        "code": "export function reference(node, body = compact(text(node))) {"
+      },
+      {
+        "line": 20,
+        "code": "const fragment = body.slice(marker).replace(/^→\\s*/u, '');"
+      },
+      {
+        "line": 24,
+        "code": "const kind = !match ? 'SOURCE_REFERENCE' : /^compare$/iu.test(match[1]) ? 'COMPARE' : /^see also$/iu.test(match[1]) ? 'SEE_ALSO' : /spelling|name for|common term|obsolete word/iu.test(match[1]) ? 'VARIANT' : /^same/iu.test(match[1]) ? 'SAME_AS' : 'SEE';"
+      },
+      {
+        "line": 33,
+        "code": "export function resolveReference(target, index, maxHops = 8) {"
+      }
+    ]
+  },
+  "bundle.mjs": {
+    "sha256": "399533cd00fa0d5955ae4f763fedb577327d9d0fd01ea28b1b879f7c9574fe2b",
+    "anchors": [
+      {
+        "line": 56,
+        "code": "export function explicitForms(raw) {"
+      },
+      {
+        "line": 72,
+        "code": "const entry={entryId,entryKey:candidate.entryKey,sourceOrdinal:candidate.sourceOrdinal,indexKey:candidate.indexKey,sectionOrder:candidate.sectionOrder,componentOrder:candidate.componentOrder,parentEntryKey:candidate.parentEntryKey,headword:candidate.headword,lemmaKey:normalize(candidate.headword),lemmaMethod:'EXACT_HEADWORD',phonetics:candidate.phonetics,sourceRecordHash:candidate.sourceRecordHash,sourceRange:candidate.sourceRange,notes:candidate.notes,references:candidate.references.map(r=>({...r,usable:r.targets.every(t=>r.resolutions?.find(x=>x.target===t.target)?.results.every(x=>x.status==='TARGET_PRESENT')) && !r.conflict}))};"
+      },
+      {
+        "line": 82,
+        "code": "function add(surface,target,relation,evidence) { const surfaceKey=keyOrNull(surface); if(!surfaceKey) return; const results=resolveReference(target,literalIndex); if(results.some(r=>r.status!=='TARGET_PRESENT')) return;"
+      }
+    ]
+  }
+}

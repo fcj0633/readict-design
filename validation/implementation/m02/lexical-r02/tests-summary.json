@@ -1,0 +1,8 @@
+{
+  "command": "python -m pytest -q",
+  "tests": 11,
+  "passed": 11,
+  "failed": 0,
+  "dependencyCheck": "python -m pip check: No broken requirements found",
+  "scope": "lab regression tests; not human semantic acceptance, production integration, audio playback or public content authorization"
+}

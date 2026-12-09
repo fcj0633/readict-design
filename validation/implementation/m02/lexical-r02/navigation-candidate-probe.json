@@ -1,0 +1,7694 @@
+{
+  "scope": "same frozen 200 quality queries; one hop through source-supplied references; not added to T0..T4 or identity/coverage counts",
+  "results": [
+    {
+      "index": 0,
+      "query": "set",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 0,
+      "query": "set",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 0,
+      "query": "set",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 1,
+      "query": "run",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 1,
+      "query": "run",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 1,
+      "query": "run",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "run",
+          "targetEntryId": "2618957",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 2,
+      "query": "take",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 2,
+      "query": "take",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 2,
+      "query": "take",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 3,
+      "query": "make",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 3,
+      "query": "make",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 3,
+      "query": "make",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 4,
+      "query": "get",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 4,
+      "query": "get",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 4,
+      "query": "get",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 5,
+      "query": "go",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 5,
+      "query": "go",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 5,
+      "query": "go",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 6,
+      "query": "come",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 6,
+      "query": "come",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 6,
+      "query": "come",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 7,
+      "query": "put",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 7,
+      "query": "put",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 7,
+      "query": "put",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 8,
+      "query": "give",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 8,
+      "query": "give",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 8,
+      "query": "give",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 9,
+      "query": "turn",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 9,
+      "query": "turn",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 9,
+      "query": "turn",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 10,
+      "query": "hold",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 10,
+      "query": "hold",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 10,
+      "query": "hold",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 11,
+      "query": "keep",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 11,
+      "query": "keep",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 11,
+      "query": "keep",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 12,
+      "query": "leave",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 12,
+      "query": "leave",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 12,
+      "query": "leave",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 13,
+      "query": "stand",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 13,
+      "query": "stand",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 13,
+      "query": "stand",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 14,
+      "query": "find",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 14,
+      "query": "find",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 14,
+      "query": "find",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 15,
+      "query": "call",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 15,
+      "query": "call",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 15,
+      "query": "call",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 16,
+      "query": "look",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 16,
+      "query": "look",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 16,
+      "query": "look",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 17,
+      "query": "work",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 17,
+      "query": "work",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 17,
+      "query": "work",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 18,
+      "query": "mean",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 18,
+      "query": "mean",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 18,
+      "query": "mean",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 19,
+      "query": "feel",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 19,
+      "query": "feel",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 19,
+      "query": "feel",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 20,
+      "query": "pass",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 20,
+      "query": "pass",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 20,
+      "query": "pass",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 21,
+      "query": "break",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 21,
+      "query": "break",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 21,
+      "query": "break",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 22,
+      "query": "bring",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 22,
+      "query": "bring",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 22,
+      "query": "bring",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 23,
+      "query": "draw",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 23,
+      "query": "draw",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 23,
+      "query": "draw",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 24,
+      "query": "fall",
+      "category": "high_polysemy",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 24,
+      "query": "fall",
+      "category": "high_polysemy",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 24,
+      "query": "fall",
+      "category": "high_polysemy",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 25,
+      "query": "garden",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 25,
+      "query": "garden",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 25,
+      "query": "garden",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 26,
+      "query": "window",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 26,
+      "query": "window",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 26,
+      "query": "window",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 27,
+      "query": "dinner",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 27,
+      "query": "dinner",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 27,
+      "query": "dinner",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 28,
+      "query": "kitchen",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 28,
+      "query": "kitchen",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 28,
+      "query": "kitchen",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 29,
+      "query": "street",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 29,
+      "query": "street",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 29,
+      "query": "street",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 30,
+      "query": "smile",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 30,
+      "query": "smile",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 30,
+      "query": "smile",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 31,
+      "query": "voice",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 31,
+      "query": "voice",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 31,
+      "query": "voice",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 32,
+      "query": "letter",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 32,
+      "query": "letter",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 32,
+      "query": "letter",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 33,
+      "query": "school",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 33,
+      "query": "school",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 33,
+      "query": "school",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 34,
+      "query": "family",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 34,
+      "query": "family",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 34,
+      "query": "family",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 35,
+      "query": "shadow",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 35,
+      "query": "shadow",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 35,
+      "query": "shadow",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 36,
+      "query": "brother",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 36,
+      "query": "brother",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 36,
+      "query": "brother",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 37,
+      "query": "mother",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 37,
+      "query": "mother",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 37,
+      "query": "mother",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 38,
+      "query": "father",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 38,
+      "query": "father",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 38,
+      "query": "father",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 39,
+      "query": "friend",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 39,
+      "query": "friend",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 39,
+      "query": "friend",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 40,
+      "query": "table",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 40,
+      "query": "table",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 40,
+      "query": "table",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 41,
+      "query": "minute",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 41,
+      "query": "minute",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 41,
+      "query": "minute",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 42,
+      "query": "door",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 42,
+      "query": "door",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 42,
+      "query": "door",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 43,
+      "query": "house",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 43,
+      "query": "house",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 43,
+      "query": "house",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 44,
+      "query": "morning",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 44,
+      "query": "morning",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 44,
+      "query": "morning",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 45,
+      "query": "evening",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 45,
+      "query": "evening",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 45,
+      "query": "evening",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 46,
+      "query": "picture",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 46,
+      "query": "picture",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 46,
+      "query": "picture",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 47,
+      "query": "money",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 47,
+      "query": "money",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 47,
+      "query": "money",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 48,
+      "query": "thought",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 48,
+      "query": "thought",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "think",
+          "targetEntryId": "term_bank_30.json:1988",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 48,
+      "query": "thought",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "think",
+          "targetEntryId": "3062550",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 49,
+      "query": "answer",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 49,
+      "query": "answer",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 49,
+      "query": "answer",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 50,
+      "query": "question",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 50,
+      "query": "question",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 50,
+      "query": "question",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 51,
+      "query": "people",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 51,
+      "query": "people",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 51,
+      "query": "people",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 52,
+      "query": "room",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 52,
+      "query": "room",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 52,
+      "query": "room",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 53,
+      "query": "hand",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 53,
+      "query": "hand",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 53,
+      "query": "hand",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 54,
+      "query": "face",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 54,
+      "query": "face",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 54,
+      "query": "face",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 55,
+      "query": "mind",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 55,
+      "query": "mind",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 55,
+      "query": "mind",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 56,
+      "query": "time",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 56,
+      "query": "time",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 56,
+      "query": "time",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 57,
+      "query": "story",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 57,
+      "query": "story",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 57,
+      "query": "story",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 58,
+      "query": "night",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 58,
+      "query": "night",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 58,
+      "query": "night",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 59,
+      "query": "road",
+      "category": "middle",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 59,
+      "query": "road",
+      "category": "middle",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 59,
+      "query": "road",
+      "category": "middle",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 60,
+      "query": "wistful",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 60,
+      "query": "wistful",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 60,
+      "query": "wistful",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 61,
+      "query": "incredulous",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 61,
+      "query": "incredulous",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 61,
+      "query": "incredulous",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 62,
+      "query": "apprehension",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 62,
+      "query": "apprehension",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 62,
+      "query": "apprehension",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 63,
+      "query": "obscure",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 63,
+      "query": "obscure",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 63,
+      "query": "obscure",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 64,
+      "query": "solemn",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 64,
+      "query": "solemn",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 64,
+      "query": "solemn",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 65,
+      "query": "furtive",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 65,
+      "query": "furtive",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 65,
+      "query": "furtive",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 66,
+      "query": "melancholy",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 66,
+      "query": "melancholy",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 66,
+      "query": "melancholy",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 67,
+      "query": "indignant",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 67,
+      "query": "indignant",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 67,
+      "query": "indignant",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 68,
+      "query": "bewildered",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 68,
+      "query": "bewildered",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 68,
+      "query": "bewildered",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 69,
+      "query": "contemptuous",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 69,
+      "query": "contemptuous",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 69,
+      "query": "contemptuous",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 70,
+      "query": "sinister",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 70,
+      "query": "sinister",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 70,
+      "query": "sinister",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 71,
+      "query": "shrewd",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 71,
+      "query": "shrewd",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 71,
+      "query": "shrewd",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 72,
+      "query": "reproach",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 72,
+      "query": "reproach",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 72,
+      "query": "reproach",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 73,
+      "query": "exquisite",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 73,
+      "query": "exquisite",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 73,
+      "query": "exquisite",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 74,
+      "query": "tremulous",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 74,
+      "query": "tremulous",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 74,
+      "query": "tremulous",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 75,
+      "query": "reluctant",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 75,
+      "query": "reluctant",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 75,
+      "query": "reluctant",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 76,
+      "query": "incredulity",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 76,
+      "query": "incredulity",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 76,
+      "query": "incredulity",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 77,
+      "query": "scrutiny",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 77,
+      "query": "scrutiny",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 77,
+      "query": "scrutiny",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 78,
+      "query": "veranda",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 78,
+      "query": "veranda",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 78,
+      "query": "veranda",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 79,
+      "query": "acquiescence",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 79,
+      "query": "acquiescence",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "acquiesce",
+          "targetEntryId": "term_bank_1.json:491",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "acquiescent",
+          "targetEntryId": "term_bank_1.json:492",
+          "pos": "ADJ",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 79,
+      "query": "acquiescence",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 80,
+      "query": "conjecture",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 80,
+      "query": "conjecture",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 80,
+      "query": "conjecture",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 81,
+      "query": "disconcerted",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 81,
+      "query": "disconcerted",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "disconcert",
+          "targetEntryId": "term_bank_8.json:1667",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 81,
+      "query": "disconcerted",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 82,
+      "query": "placid",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 82,
+      "query": "placid",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 82,
+      "query": "placid",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 83,
+      "query": "resolute",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 83,
+      "query": "resolute",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 83,
+      "query": "resolute",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 84,
+      "query": "poignant",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 84,
+      "query": "poignant",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 84,
+      "query": "poignant",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 85,
+      "query": "obstinate",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 85,
+      "query": "obstinate",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 85,
+      "query": "obstinate",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 86,
+      "query": "misgiving",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 86,
+      "query": "misgiving",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 86,
+      "query": "misgiving",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 87,
+      "query": "languid",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 87,
+      "query": "languid",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 87,
+      "query": "languid",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 88,
+      "query": "exasperation",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 88,
+      "query": "exasperation",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 88,
+      "query": "exasperation",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 89,
+      "query": "nonchalant",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 89,
+      "query": "nonchalant",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 89,
+      "query": "nonchalant",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 90,
+      "query": "desolate",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 90,
+      "query": "desolate",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 90,
+      "query": "desolate",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 91,
+      "query": "evasive",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 91,
+      "query": "evasive",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 91,
+      "query": "evasive",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 92,
+      "query": "surreptitious",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 92,
+      "query": "surreptitious",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 92,
+      "query": "surreptitious",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 93,
+      "query": "reticent",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 93,
+      "query": "reticent",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 93,
+      "query": "reticent",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 94,
+      "query": "consternation",
+      "category": "low_literary",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 94,
+      "query": "consternation",
+      "category": "low_literary",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 94,
+      "query": "consternation",
+      "category": "low_literary",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 95,
+      "query": "saw",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 95,
+      "query": "saw",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "see",
+          "targetEntryId": "term_bank_26.json:63",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 95,
+      "query": "saw",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "see",
+          "targetEntryId": "2691287",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 96,
+      "query": "left",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 96,
+      "query": "left",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "leave",
+          "targetEntryId": "term_bank_16.json:2593",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 96,
+      "query": "left",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "leave",
+          "targetEntryId": "1680793",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 97,
+      "query": "lay",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 97,
+      "query": "lay",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "lie",
+          "targetEntryId": "term_bank_17.json:425",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 97,
+      "query": "lay",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "lie",
+          "targetEntryId": "1701078",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 98,
+      "query": "lying",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 98,
+      "query": "lying",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "lie",
+          "targetEntryId": "term_bank_17.json:425",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 98,
+      "query": "lying",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 99,
+      "query": "better",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 99,
+      "query": "better",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 99,
+      "query": "better",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 100,
+      "query": "best",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 100,
+      "query": "best",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 100,
+      "query": "best",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 101,
+      "query": "written",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 101,
+      "query": "written",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "write",
+          "targetEntryId": "term_bank_33.json:1328",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 101,
+      "query": "written",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "write",
+          "targetEntryId": "3368386",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 102,
+      "query": "went",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 102,
+      "query": "went",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "go",
+          "targetEntryId": "term_bank_13.json:14",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 102,
+      "query": "went",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "go",
+          "targetEntryId": "1261687",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 103,
+      "query": "books",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "book",
+          "targetEntryId": "term_bank_1.json:8031",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "book",
+          "targetEntryId": "term_bank_1.json:8032",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 103,
+      "query": "books",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "book",
+          "targetEntryId": "term_bank_4.json:494",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 103,
+      "query": "books",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 104,
+      "query": "reads",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "read",
+          "targetEntryId": "term_bank_6.json:3639",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "read",
+          "targetEntryId": "term_bank_6.json:3640",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "read",
+          "targetEntryId": "term_bank_6.json:3641",
+          "pos": "ADJ",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 104,
+      "query": "reads",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "read",
+          "targetEntryId": "term_bank_24.json:94",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 104,
+      "query": "reads",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 105,
+      "query": "reading",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 105,
+      "query": "reading",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 105,
+      "query": "reading",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 106,
+      "query": "took",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 106,
+      "query": "took",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "take",
+          "targetEntryId": "term_bank_29.json:841",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 106,
+      "query": "took",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "take",
+          "targetEntryId": "2994804",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 107,
+      "query": "made",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 107,
+      "query": "made",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "make",
+          "targetEntryId": "term_bank_17.json:1950",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 107,
+      "query": "made",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "make",
+          "targetEntryId": "1795549",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 108,
+      "query": "gone",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 108,
+      "query": "gone",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "go",
+          "targetEntryId": "term_bank_13.json:14",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 108,
+      "query": "gone",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "go",
+          "targetEntryId": "1261687",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 109,
+      "query": "seen",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 109,
+      "query": "seen",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "see",
+          "targetEntryId": "term_bank_26.json:63",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 109,
+      "query": "seen",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "see",
+          "targetEntryId": "2691287",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 110,
+      "query": "thought",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 110,
+      "query": "thought",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "think",
+          "targetEntryId": "term_bank_30.json:1988",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 110,
+      "query": "thought",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "think",
+          "targetEntryId": "3062550",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 111,
+      "query": "brought",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 111,
+      "query": "brought",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "bring",
+          "targetEntryId": "term_bank_4.json:1122",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 111,
+      "query": "brought",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "bring",
+          "targetEntryId": "393339",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 112,
+      "query": "stood",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 112,
+      "query": "stood",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "stand",
+          "targetEntryId": "term_bank_28.json:398",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 112,
+      "query": "stood",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "stand",
+          "targetEntryId": "2876135",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 113,
+      "query": "held",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 113,
+      "query": "held",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "hold",
+          "targetEntryId": "term_bank_14.json:1180",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 113,
+      "query": "held",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "hold",
+          "targetEntryId": "1397538",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 114,
+      "query": "felt",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 114,
+      "query": "felt",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "feel",
+          "targetEntryId": "term_bank_11.json:284",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 114,
+      "query": "felt",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "feel",
+          "targetEntryId": "1077394",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 115,
+      "query": "ran",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 115,
+      "query": "ran",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "run",
+          "targetEntryId": "term_bank_25.json:734",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 115,
+      "query": "ran",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "run",
+          "targetEntryId": "2618957",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 116,
+      "query": "told",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 116,
+      "query": "told",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "tell",
+          "targetEntryId": "term_bank_29.json:1558",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 116,
+      "query": "told",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "tell",
+          "targetEntryId": "3023319",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 117,
+      "query": "caught",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 117,
+      "query": "caught",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "catch",
+          "targetEntryId": "term_bank_5.json:856",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 117,
+      "query": "caught",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "catch",
+          "targetEntryId": "480828",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 118,
+      "query": "knew",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 118,
+      "query": "knew",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "know",
+          "targetEntryId": "term_bank_16.json:1862",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 118,
+      "query": "knew",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "know",
+          "targetEntryId": "1627468",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 119,
+      "query": "found",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 119,
+      "query": "found",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "find",
+          "targetEntryId": "term_bank_11.json:659",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 119,
+      "query": "found",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "find",
+          "targetEntryId": "1099821",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 120,
+      "query": "given",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 120,
+      "query": "given",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "give",
+          "targetEntryId": "term_bank_12.json:1675",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 120,
+      "query": "given",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "give",
+          "targetEntryId": "1247745",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 121,
+      "query": "broken",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 121,
+      "query": "broken",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "break",
+          "targetEntryId": "term_bank_4.json:938",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 121,
+      "query": "broken",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "break",
+          "targetEntryId": "386112",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 122,
+      "query": "children",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "child",
+          "targetEntryId": "term_bank_2.json:1744",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 122,
+      "query": "children",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "child",
+          "targetEntryId": "term_bank_5.json:1613",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 122,
+      "query": "children",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 123,
+      "query": "feet",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 123,
+      "query": "feet",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "foot",
+          "targetEntryId": "term_bank_11.json:1492",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 123,
+      "query": "feet",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 124,
+      "query": "teeth",
+      "category": "inflection",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 124,
+      "query": "teeth",
+      "category": "inflection",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "tooth",
+          "targetEntryId": "term_bank_30.json:2849",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 124,
+      "query": "teeth",
+      "category": "inflection",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 125,
+      "query": "lead",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 125,
+      "query": "lead",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 125,
+      "query": "lead",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 126,
+      "query": "wind",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 126,
+      "query": "wind",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 126,
+      "query": "wind",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 127,
+      "query": "tear",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 127,
+      "query": "tear",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 127,
+      "query": "tear",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 128,
+      "query": "close",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 128,
+      "query": "close",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 128,
+      "query": "close",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 129,
+      "query": "live",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 129,
+      "query": "live",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 129,
+      "query": "live",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 130,
+      "query": "read",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 130,
+      "query": "read",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 130,
+      "query": "read",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 131,
+      "query": "bow",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 131,
+      "query": "bow",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 131,
+      "query": "bow",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 132,
+      "query": "row",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 132,
+      "query": "row",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 132,
+      "query": "row",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 133,
+      "query": "minute",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 133,
+      "query": "minute",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 133,
+      "query": "minute",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 134,
+      "query": "object",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 134,
+      "query": "object",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 134,
+      "query": "object",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 135,
+      "query": "present",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 135,
+      "query": "present",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 135,
+      "query": "present",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 136,
+      "query": "refuse",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 136,
+      "query": "refuse",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 136,
+      "query": "refuse",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 137,
+      "query": "content",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 137,
+      "query": "content",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 137,
+      "query": "content",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 138,
+      "query": "record",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 138,
+      "query": "record",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 138,
+      "query": "record",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 139,
+      "query": "wound",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 139,
+      "query": "wound",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "wind",
+          "targetEntryId": "term_bank_33.json:620",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 139,
+      "query": "wound",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "wind",
+          "targetEntryId": "3346769",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 140,
+      "query": "fine",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 140,
+      "query": "fine",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 140,
+      "query": "fine",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 141,
+      "query": "kind",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 141,
+      "query": "kind",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 141,
+      "query": "kind",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 142,
+      "query": "right",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 142,
+      "query": "right",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 142,
+      "query": "right",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 143,
+      "query": "mean",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 143,
+      "query": "mean",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 143,
+      "query": "mean",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 144,
+      "query": "fair",
+      "category": "homograph",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 144,
+      "query": "fair",
+      "category": "homograph",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 144,
+      "query": "fair",
+      "category": "homograph",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 145,
+      "query": "make up",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "make-up",
+          "targetEntryId": "term_bank_5.json:131",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "make-up",
+          "targetEntryId": "term_bank_5.json:132",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 145,
+      "query": "make up",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 145,
+      "query": "make up",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 146,
+      "query": "look after",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "look-after",
+          "targetEntryId": "term_bank_4.json:9116",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 146,
+      "query": "look after",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "look after somebody/something",
+          "targetEntryId": "term_bank_17.json:1191",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 146,
+      "query": "look after",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 147,
+      "query": "take for granted",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "take somebody/something for granted",
+          "targetEntryId": "term_bank_7.json:5057",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 147,
+      "query": "take for granted",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "take somebody/something for granted",
+          "targetEntryId": "term_bank_29.json:955",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 147,
+      "query": "take for granted",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 148,
+      "query": "give up",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "give-up",
+          "targetEntryId": "term_bank_3.json:7453",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "give-up-on",
+          "targetEntryId": "term_bank_3.json:7454",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 148,
+      "query": "give up",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 148,
+      "query": "give up",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 149,
+      "query": "find out",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "find-out",
+          "targetEntryId": "term_bank_3.json:3891",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 149,
+      "query": "find out",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 149,
+      "query": "find out",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 150,
+      "query": "come back",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "come-back",
+          "targetEntryId": "term_bank_2.json:3293",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 150,
+      "query": "come back",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 150,
+      "query": "come back",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 151,
+      "query": "go on",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "go-on",
+          "targetEntryId": "term_bank_3.json:8093",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 151,
+      "query": "go on",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 151,
+      "query": "go on",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 152,
+      "query": "look at",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "look-at",
+          "targetEntryId": "term_bank_4.json:9127",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 152,
+      "query": "look at",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "look at somebody/something",
+          "targetEntryId": "term_bank_17.json:1197",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 152,
+      "query": "look at",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 153,
+      "query": "get up",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "get-up",
+          "targetEntryId": "term_bank_3.json:7126",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "get-up",
+          "targetEntryId": "term_bank_3.json:7127",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 153,
+      "query": "get up",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 153,
+      "query": "get up",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 154,
+      "query": "turn out",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "turn-out",
+          "targetEntryId": "term_bank_8.json:993",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 154,
+      "query": "turn out",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 154,
+      "query": "turn out",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 155,
+      "query": "put down",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "put-down",
+          "targetEntryId": "term_bank_6.json:2585",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "put-down",
+          "targetEntryId": "term_bank_6.json:2586",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 155,
+      "query": "put down",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 155,
+      "query": "put down",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 156,
+      "query": "take off",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "take-off",
+          "targetEntryId": "term_bank_7.json:5030",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "take-off",
+          "targetEntryId": "term_bank_7.json:5031",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 156,
+      "query": "take off",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 156,
+      "query": "take off",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 157,
+      "query": "at once",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 157,
+      "query": "at once",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 157,
+      "query": "at once",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 158,
+      "query": "in fact",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "in (actual) fact",
+          "targetEntryId": "term_bank_4.json:2978",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 158,
+      "query": "in fact",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "in (actual) fact",
+          "targetEntryId": "term_bank_15.json:656",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 158,
+      "query": "in fact",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 159,
+      "query": "of course",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 159,
+      "query": "of course",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 159,
+      "query": "of course",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 160,
+      "query": "after all",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 160,
+      "query": "after all",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 160,
+      "query": "after all",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 161,
+      "query": "as well",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "as well (as somebody/something)",
+          "targetEntryId": "term_bank_1.json:3831",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 161,
+      "query": "as well",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 161,
+      "query": "as well",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 162,
+      "query": "a little",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "little",
+          "targetEntryId": "term_bank_4.json:8711",
+          "pos": "ADJ",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "little",
+          "targetEntryId": "term_bank_4.json:8712",
+          "pos": "DET",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "little",
+          "targetEntryId": "term_bank_4.json:8713",
+          "pos": "ADV",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 162,
+      "query": "a little",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 162,
+      "query": "a little",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 163,
+      "query": "in front of",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 163,
+      "query": "in front of",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 163,
+      "query": "in front of",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 164,
+      "query": "by the way",
+      "category": "phrase",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "by the by/bye",
+          "targetEntryId": "term_bank_1.json:9742",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 164,
+      "query": "by the way",
+      "category": "phrase",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 164,
+      "query": "by the way",
+      "category": "phrase",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 165,
+      "query": "can't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "can-t",
+          "targetEntryId": "term_bank_2.json:167",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:60",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:61",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:62",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can-t",
+          "targetEntryId": "term_bank_2.json:167",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 165,
+      "query": "can't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [
+        {
+          "targetHead": "cannot",
+          "targetEntryId": "term_bank_5.json:314",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 165,
+      "query": "can't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 166,
+      "query": "don't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8882",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8883",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8884",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8885",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8886",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "don-t",
+          "targetEntryId": "term_bank_2.json:9130",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8882",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8883",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8884",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8885",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8886",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "don-t",
+          "targetEntryId": "term_bank_2.json:9130",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 166,
+      "query": "don't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 166,
+      "query": "don't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 167,
+      "query": "he'd",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "he-d",
+          "targetEntryId": "term_bank_4.json:462",
+          "pos": null,
+          "zh": true,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "he-d",
+          "targetEntryId": "term_bank_4.json:462",
+          "pos": null,
+          "zh": true,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 167,
+      "query": "he'd",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 167,
+      "query": "he'd",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 168,
+      "query": "it's",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "it-s",
+          "targetEntryId": "term_bank_4.json:5100",
+          "pos": null,
+          "zh": true,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "it-s",
+          "targetEntryId": "term_bank_4.json:5100",
+          "pos": null,
+          "zh": true,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 168,
+      "query": "it's",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 168,
+      "query": "it's",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 169,
+      "query": "didn't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "didn-t",
+          "targetEntryId": "term_bank_2.json:7949",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8882",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8883",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8884",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8885",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8886",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "didn-t",
+          "targetEntryId": "term_bank_2.json:7949",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8882",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8883",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8884",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8885",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "do",
+          "targetEntryId": "term_bank_2.json:8886",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 169,
+      "query": "didn't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 169,
+      "query": "didn't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 170,
+      "query": "wasn't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5467",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5468",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5469",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "wasn-t",
+          "targetEntryId": "term_bank_8.json:4114",
+          "pos": "VERB",
+          "zh": false,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5467",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5468",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5469",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "wasn-t",
+          "targetEntryId": "term_bank_8.json:4114",
+          "pos": "VERB",
+          "zh": false,
+          "en": false,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 170,
+      "query": "wasn't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 170,
+      "query": "wasn't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 171,
+      "query": "isn't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5467",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5468",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5469",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "isn-t",
+          "targetEntryId": "term_bank_4.json:5012",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5467",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5468",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "be",
+          "targetEntryId": "term_bank_1.json:5469",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "isn-t",
+          "targetEntryId": "term_bank_4.json:5012",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 171,
+      "query": "isn't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 171,
+      "query": "isn't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 172,
+      "query": "wouldn't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5197",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5198",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5199",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5200",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5201",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "would",
+          "targetEntryId": "term_bank_8.json:5957",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5197",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5198",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5199",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5200",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5201",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "would",
+          "targetEntryId": "term_bank_8.json:5957",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 172,
+      "query": "wouldn't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "would not",
+          "targetEntryId": "term_bank_33.json:1239",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 172,
+      "query": "wouldn't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 173,
+      "query": "couldn't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "could",
+          "targetEntryId": "term_bank_2.json:4944",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:60",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:61",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "can",
+          "targetEntryId": "term_bank_2.json:62",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "could",
+          "targetEntryId": "term_bank_2.json:4944",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 173,
+      "query": "couldn't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 173,
+      "query": "couldn't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 174,
+      "query": "I've",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "i-ve",
+          "targetEntryId": "term_bank_4.json:5163",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "i-ve",
+          "targetEntryId": "term_bank_4.json:5163",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 174,
+      "query": "I've",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 174,
+      "query": "I've",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 175,
+      "query": "you're",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "you-re",
+          "targetEntryId": "term_bank_8.json:6417",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "you-re",
+          "targetEntryId": "term_bank_8.json:6417",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 175,
+      "query": "you're",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 175,
+      "query": "you're",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 176,
+      "query": "they'll",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "they-ll",
+          "targetEntryId": "term_bank_7.json:8703",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "they-ll",
+          "targetEntryId": "term_bank_7.json:8703",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 176,
+      "query": "they'll",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 176,
+      "query": "they'll",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 177,
+      "query": "won't",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5197",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5198",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5199",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5200",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5201",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "won-t",
+          "targetEntryId": "term_bank_8.json:5709",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5197",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5198",
+          "pos": "VERB",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5199",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5200",
+          "pos": "NOUN",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "will",
+          "targetEntryId": "term_bank_8.json:5201",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        },
+        {
+          "targetHead": "won-t",
+          "targetEntryId": "term_bank_8.json:5709",
+          "pos": null,
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 177,
+      "query": "won't",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 177,
+      "query": "won't",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 178,
+      "query": "thou",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 178,
+      "query": "thou",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 178,
+      "query": "thou",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 179,
+      "query": "whence",
+      "category": "contraction_grammar",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 179,
+      "query": "whence",
+      "category": "contraction_grammar",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 179,
+      "query": "whence",
+      "category": "contraction_grammar",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 180,
+      "query": "quarter",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 180,
+      "query": "quarter",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 180,
+      "query": "quarter",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 181,
+      "query": "two",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 181,
+      "query": "two",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 181,
+      "query": "two",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 182,
+      "query": "well-being",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 182,
+      "query": "well-being",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 182,
+      "query": "well-being",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 183,
+      "query": "self-conscious",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 183,
+      "query": "self-conscious",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 183,
+      "query": "self-conscious",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 184,
+      "query": "mother-in-law",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 184,
+      "query": "mother-in-law",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 184,
+      "query": "mother-in-law",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 185,
+      "query": "nevertheless",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 185,
+      "query": "nevertheless",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 185,
+      "query": "nevertheless",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 186,
+      "query": "whoever",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 186,
+      "query": "whoever",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 186,
+      "query": "whoever",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 187,
+      "query": "ought",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "ought-to",
+          "targetEntryId": "term_bank_5.json:6680",
+          "pos": "AUX",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 187,
+      "query": "ought",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": false,
+      "navigationTargets": [
+        {
+          "targetHead": "aught",
+          "targetEntryId": "term_bank_2.json:1319",
+          "pos": "PRON",
+          "zh": true,
+          "en": true,
+          "relation": "UNVERIFIED_NAVIGATION",
+          "sameLexicalIdentity": null
+        }
+      ],
+      "additionalChineseCandidate": true,
+      "semanticSuccess": null
+    },
+    {
+      "index": 187,
+      "query": "ought",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 188,
+      "query": "shall",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 188,
+      "query": "shall",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 188,
+      "query": "shall",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 189,
+      "query": "lest",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 189,
+      "query": "lest",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 189,
+      "query": "lest",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 190,
+      "query": "whom",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 190,
+      "query": "whom",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 190,
+      "query": "whom",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 191,
+      "query": "whose",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 191,
+      "query": "whose",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 191,
+      "query": "whose",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 192,
+      "query": "neither",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 192,
+      "query": "neither",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 192,
+      "query": "neither",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 193,
+      "query": "either",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 193,
+      "query": "either",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 193,
+      "query": "either",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 194,
+      "query": "despite",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 194,
+      "query": "despite",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 194,
+      "query": "despite",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 195,
+      "query": "underneath",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 195,
+      "query": "underneath",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 195,
+      "query": "underneath",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 196,
+      "query": "upstairs",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 196,
+      "query": "upstairs",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 196,
+      "query": "upstairs",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 197,
+      "query": "downstairs",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 197,
+      "query": "downstairs",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 197,
+      "query": "downstairs",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 198,
+      "query": "ourselves",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 198,
+      "query": "ourselves",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 198,
+      "query": "ourselves",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 199,
+      "query": "themselves",
+      "category": "complex",
+      "source": "oald10",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 199,
+      "query": "themselves",
+      "category": "complex",
+      "source": "ldoce",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    },
+    {
+      "index": 199,
+      "query": "themselves",
+      "category": "complex",
+      "source": "ecdict",
+      "exactZh": true,
+      "navigationTargets": [],
+      "additionalChineseCandidate": false,
+      "semanticSuccess": null
+    }
+  ],
+  "interpretation": "additional candidate is not proof of same lemma, same POS or context meaning; e.g. derived noun may point to a verb; retain original query and source target independently"
+}

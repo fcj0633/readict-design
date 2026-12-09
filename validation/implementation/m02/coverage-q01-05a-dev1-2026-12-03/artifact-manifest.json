@@ -1,0 +1,182 @@
+[
+  {
+    "name": "alias-results.tsv",
+    "sizeBytes": 387681,
+    "sha256": "fefc737ae04886a000c313a2a0245634cb1be7b8ac927e49665f0cb792ec4d79"
+  },
+  {
+    "name": "appended-navigation.json",
+    "sizeBytes": 79582,
+    "sha256": "6946e7f32b7afb63509741f40380cfb8a4825160458b653c991098c24a10c178"
+  },
+  {
+    "name": "code-fingerprints.json",
+    "sizeBytes": 6115,
+    "sha256": "ba6a2fd7f315d79091b9902a56852a169ff008be442f5c6e0a8355f4f15034a4"
+  },
+  {
+    "name": "context-review-index.json",
+    "sizeBytes": 74369,
+    "sha256": "c31925abb2ca18e908d31533959487954824db3c3fff20516d7782a5dd970241"
+  },
+  {
+    "name": "corpus-processing.json",
+    "sizeBytes": 1186,
+    "sha256": "7a3da970c0575119d4a5b0e9d68941d16254cab9bc4575eaed569d55dec76591"
+  },
+  {
+    "name": "coverage-regressions.json",
+    "sizeBytes": 14384,
+    "sha256": "3fdd75b9c04b5aa8fb422f31d4266a22c27c3fd821811f8da09042a1c551b81b"
+  },
+  {
+    "name": "coverage-run.json",
+    "sizeBytes": 32,
+    "sha256": "8f3127c5665324e02be5a50b64b19a465f7ea052a802e5e3e754c6e8292e6eb6"
+  },
+  {
+    "name": "coverage.json",
+    "sizeBytes": 8040020,
+    "sha256": "ade5287d504e1ff03175b49d0ffab0ca19410abd5ad74c699d6eee1b09cbebb0"
+  },
+  {
+    "name": "diagnostic-determinism.json",
+    "sizeBytes": 268,
+    "sha256": "5226ac6545c7e17c9284dbbe29979be686695968b6d20231c99417922cebccdc"
+  },
+  {
+    "name": "evaluation-catalog.json",
+    "sizeBytes": 1978679,
+    "sha256": "c2b753b074c90d46c35c46129ceff76345ff29f3a216aef31524da315f8ca84f"
+  },
+  {
+    "name": "evaluation-manifest.template.json",
+    "sizeBytes": 1850,
+    "sha256": "280b984141afedf1e1cad5f0f6d3930cfa77843659d7f94048f6362da07d2499"
+  },
+  {
+    "name": "focus-checks.json",
+    "sizeBytes": 1911,
+    "sha256": "1062a11cdca47f746a7d80dd25105a2960bec6b64ea6a44310017cc27c686adb"
+  },
+  {
+    "name": "focus-mappings.json",
+    "sizeBytes": 319275,
+    "sha256": "52f3d20323cc9ce1d973389a07197f6959024685d2f87d3a8872022d1930af44"
+  },
+  {
+    "name": "focus-projection.json",
+    "sizeBytes": 1977937,
+    "sha256": "2cc4305c03c3a541bdd1b775e605a985153f204b0f7312f541cdea4c29bfeeb8"
+  },
+  {
+    "name": "frequency-freeze.json",
+    "sizeBytes": 246258,
+    "sha256": "4dfb939837882a25ce81c7d4722dc4d4410c6ac079aec3612e333e39f898dbb7"
+  },
+  {
+    "name": "high-frequency-misses.json",
+    "sizeBytes": 102536,
+    "sha256": "879f8a5b81b2c6893994f974aa993ed64b4f106281361bc824403bab6fb8057c"
+  },
+  {
+    "name": "historical-components.json",
+    "sizeBytes": 53457,
+    "sha256": "fc4bf56242c78a92e29cdb297e936786835372a19f5c9594894b8fca2a5d833f"
+  },
+  {
+    "name": "historical-failures.json",
+    "sizeBytes": 128647,
+    "sha256": "1bbd9f0502604760868e69353d394e0879cdf3c20c45ee92886356284e22ec1a"
+  },
+  {
+    "name": "holdout-freeze.json",
+    "sizeBytes": 26924,
+    "sha256": "1bc3a24f5a6eec69310ddba6bbf62cef9898e375612b2968308057d5309ec25f"
+  },
+  {
+    "name": "holdout-regression-freeze-v1.json",
+    "sizeBytes": 26556,
+    "sha256": "974d30142b0377cf749ef1c060adcd304c2de6b552fbeb2833b58f015396b25e"
+  },
+  {
+    "name": "holdout-review.json",
+    "sizeBytes": 58553,
+    "sha256": "599c749617cb3a87b62e42873bc5ab69e48e8f1a837947622af1b429657456d1"
+  },
+  {
+    "name": "iteration-1.json",
+    "sizeBytes": 8532,
+    "sha256": "74c101339373ccb6694a6c308569d64c860be9b1b4e6b821ca7b32375958a926"
+  },
+  {
+    "name": "legacy-compatibility.json",
+    "sizeBytes": 4696,
+    "sha256": "bb638d3b12de011db7283070e77dc4d7370df6650be55612dda87b762513567b"
+  },
+  {
+    "name": "local-artifact-manifest.json",
+    "sizeBytes": 9274,
+    "sha256": "88c02be198d611b93fae0e00456da388dc46ff721ecd66bd735cbdaf265436b6"
+  },
+  {
+    "name": "mapping-complete.json",
+    "sizeBytes": 1303,
+    "sha256": "4849dddd74744a4007ea2806873751aceb1ee6757c25d7becfe594acb63fed95"
+  },
+  {
+    "name": "mapping-determinism.json",
+    "sizeBytes": 973,
+    "sha256": "52fb113969f2f8a4dcfd9ba04ddb64d15800b83b5be576d90f540b1eb077e582"
+  },
+  {
+    "name": "mapping-diff.tsv",
+    "sizeBytes": 11269146,
+    "sha256": "c858711a8493a009ce9a3f2857f16409c1a636f3e784901353d5e1f6ece90870"
+  },
+  {
+    "name": "new-source-regressions.json",
+    "sizeBytes": 9357,
+    "sha256": "3eb1ae656c99c7969c6f07f3aa5e99baeafc74d25defb8f6e837e027cca6d7f0"
+  },
+  {
+    "name": "pipeline-fingerprints.json",
+    "sizeBytes": 696,
+    "sha256": "39a92e7d21b76e30ab6cbfa88bf760ca61ec2bb0e9616071edb5a3ab4797abe8"
+  },
+  {
+    "name": "README.md",
+    "sizeBytes": 18425,
+    "sha256": "79033058953c6a73df3943afb46604deb4ac8df07fc7c6972884b18b64b1eedc"
+  },
+  {
+    "name": "removed-mapping-results.tsv",
+    "sizeBytes": 4734674,
+    "sha256": "8ab303a7aa86656273eaf5a5b6e0d185f2e532047c83c835e2c9819d32bfa49c"
+  },
+  {
+    "name": "reproduction.md",
+    "sizeBytes": 7827,
+    "sha256": "3eabfedfaef5f239dae5536256b7eafa52e589b37c3f8cf20615a9a3d8201405"
+  },
+  {
+    "name": "runs.json",
+    "sizeBytes": 829,
+    "sha256": "9a94c3d899487d9971f1bf030355c63b210877b243d3192e7b86f3c3741f5a9b"
+  },
+  {
+    "name": "summary.json",
+    "sizeBytes": 6287,
+    "sha256": "52a10ee0ed3749c1451714034ff2496fb6b42f9be9426c6b6f0eaf0e174421c0"
+  },
+  {
+    "name": "supplementary-source-categories.json",
+    "sizeBytes": 1661985,
+    "sha256": "8d9f35300aca984f433690934d67c5ff08d4b4c0bf293d614fcef03261c72f53"
+  },
+  {
+    "name": "verification.json",
+    "sizeBytes": 743,
+    "sha256": "c531418915d440ffd6da3e6920fe0e922d170307ce9ca299652c62b50186963f"
+  }
+]

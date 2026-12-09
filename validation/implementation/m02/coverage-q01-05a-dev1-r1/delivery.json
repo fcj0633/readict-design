@@ -1,0 +1,20 @@
+{
+  "task": "05A-DEV1-R1",
+  "branch": "q01-04-shared-index-identity-e03",
+  "applicationBase": "bc9319dd9b72544d497df8fe892c190401aacb8c",
+  "designBase": "0bf048014532e062c6348bb1161062533058bb5d",
+  "applicationCommit": "0267967f8fc1652b5a3c3a4c169444975c371d6d",
+  "applicationPushed": true,
+  "designCommitBinding": "This record is bound by the enclosing design repository commit; no self-referential hash.",
+  "executionDates": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "recommendation": "B_POLICY_AND_CONTRACT_REVIEW_REQUIRED",
+  "diagnosticOnly": true,
+  "releaseEligible": false,
+  "formalPartialEntryEnabled": false,
+  "formalBundleGenerated": false,
+  "databaseAccess": false,
+  "dev2To6Executed": false
+}

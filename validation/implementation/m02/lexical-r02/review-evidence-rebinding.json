@@ -1,0 +1,8 @@
+{
+  "reason": "recover OALD inline English definition container after source audit; no semantic judgment generated automatically; reference answers unchanged",
+  "indexRebindings": [],
+  "chineseCandidateViewsChanged": [],
+  "cleanHoldoutChineseViewsChanged": [],
+  "newBlindEvidenceSha256": "dbaaff50a8df3733460019716b622d7e84367e894cc252a43c08a671cd3d93da",
+  "policy": "preserve reviewed source sense addresses; unmatched or new-first Chinese content becomes uncertain"
+}

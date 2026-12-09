@@ -1,0 +1,51 @@
+{
+  "runId": "r03-02-20261205-oald10-backend",
+  "datasetId": "3ebef0c1-175b-8611-98cf-9bc9e33e938b",
+  "contentHash": "4d5b65df48690f53052dcc4983bd82d49bba5c2c0f240af1c141a0850f26b78b",
+  "applicationBaseline": "d7aaef342feea813a9d3bfd32b296c4bef0669e6",
+  "designBaseline": "be2432ed179c1afb0bdfa5dd2b159693d54ce55d",
+  "package": "R03-01 package-06; reused unchanged",
+  "manifestSha256": "25c13d476bcf936143b4fc19586047737635fd6c53e17705f7d51beb5436d6aa",
+  "contract": {
+    "schemaVersion": "readict-oald10-bundle-1",
+    "provider": "local-oald10",
+    "datasetVersion": "2026.08.23-r03.1",
+    "converterVersion": "oald10-import-1.0.2",
+    "normalizationVersion": "lexical-normalize-v1",
+    "morphologyVersion": "lemminflect-0.2.3-corroborated-v1",
+    "rulesVersion": "oald10-structure-v3",
+    "policyVersion": "oald10-policy-v1"
+  },
+  "sourceHash": "7dfa3705de9dd5010ff8182cda3a06d65dfc87a4130c58d152f50c0fd12cce51",
+  "packageRevision": "2026.08.23",
+  "versionStatus": "PACKAGE_DECLARATION",
+  "payloads": [
+    {
+      "name": "entries.jsonl",
+      "sizeBytes": 33255183,
+      "sha256": "ec3851be6f9eb9f7324f4e7fb9548d16f9f8c0479c95f53229e438aa74fff894"
+    },
+    {
+      "name": "senses.jsonl",
+      "sizeBytes": 54249300,
+      "sha256": "7d31e394d558a39e60df1e78c65d40005f855ff51ac9bd2e19fc11f157977b25"
+    },
+    {
+      "name": "forms.jsonl",
+      "sizeBytes": 90465566,
+      "sha256": "386317e654154c3b55c73b744f15beedcdcff97a1a6f6edd1b5ff1ca241dd56b"
+    },
+    {
+      "name": "quality-report.json",
+      "sizeBytes": 1251,
+      "sha256": "23191b605672e4764b245d6a97cfade9d5920c3175bce574f2e74b84cbdbdcbe"
+    }
+  ],
+  "counts": {
+    "sourceRows": 293550,
+    "rowsWithEntry": 67696,
+    "entries": 67696,
+    "senses": 100910,
+    "forms": 212037
+  }
+}

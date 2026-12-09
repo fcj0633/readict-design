@@ -1,0 +1,234 @@
+[
+  {
+    "sourceOrdinal": 23,
+    "surface": "aah",
+    "classification": "IDENTITY_UNKNOWN",
+    "ledgerCategories": [
+      "UNKNOWN"
+    ],
+    "decisionIds": [
+      "a510b60b29f0fc92c54692f5483d7923ded716ebceee2032f65a0f2fde3662ee"
+    ],
+    "targetComponentKeys": [
+      "s2144:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 559,
+    "surface": "acclimatise",
+    "classification": "SPELLING_VARIANT",
+    "ledgerCategories": [
+      "UNKNOWN"
+    ],
+    "decisionIds": [
+      "5d7a065135f31643c0995d4f1a2a302301f8a2a7db6ce86fefa2c829fa89044c"
+    ],
+    "targetComponentKeys": [
+      "s561:r0:c0"
+    ],
+    "targetCrossEvidence": [
+      {
+        "targetComponentKey": "s561:r0:c0",
+        "sourceOrdinal": 561,
+        "sourceRecordHash": "5aa16128944055a9acf1cdf5f71c578cf07ddf27d518e440bc7e056ffeda72d1",
+        "sourceRange": {
+          "startOffset": 1292,
+          "endOffset": 1343,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "type": "ALSO_VARIANT",
+        "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+      }
+    ],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 3116,
+    "surface": "aluminum",
+    "classification": "SPELLING_VARIANT",
+    "ledgerCategories": [
+      "UNKNOWN"
+    ],
+    "decisionIds": [
+      "b3105a0f725aa0bed83e1673082d3167a5cc33501d2ffa244548d8293e3484a0"
+    ],
+    "targetComponentKeys": [
+      "s3106:r0:c0"
+    ],
+    "targetCrossEvidence": [
+      {
+        "targetComponentKey": "s3106:r0:c0",
+        "sourceOrdinal": 3106,
+        "sourceRecordHash": "36c8f4a9590ca7699230bbc5e4010a2ba8201a6968a830fedc7c2fc53a8c794a",
+        "sourceRange": {
+          "startOffset": 535,
+          "endOffset": 606,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "type": "AM_VARIANT",
+        "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+      }
+    ],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 3720,
+    "surface": "analyze",
+    "classification": "SPELLING_VARIANT",
+    "ledgerCategories": [
+      "UNKNOWN"
+    ],
+    "decisionIds": [
+      "14e83b9d3439688774d3199563f9a1056e1dee54c45faf88693fb617fe738967"
+    ],
+    "targetComponentKeys": [
+      "s3703:r0:c0"
+    ],
+    "targetCrossEvidence": [
+      {
+        "targetComponentKey": "s3703:r0:c0",
+        "sourceOrdinal": 3703,
+        "sourceRecordHash": "aeb74a7fd67cfdfca1818b5057d899776a2b62f3021c05025b7527e9175466bf",
+        "sourceRange": {
+          "startOffset": 1312,
+          "endOffset": 1381,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "type": "AM_VARIANT",
+        "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+      }
+    ],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 9453,
+    "surface": "behavior",
+    "classification": "SPELLING_VARIANT",
+    "ledgerCategories": [
+      "UNKNOWN"
+    ],
+    "decisionIds": [
+      "3c71df4600b7722ed3a3b48a5cfe0b5450a25c0e50b3eddbe4fb750f3c871e8d"
+    ],
+    "targetComponentKeys": [
+      "s9456:r0:c0"
+    ],
+    "targetCrossEvidence": [
+      {
+        "targetComponentKey": "s9456:r0:c0",
+        "sourceOrdinal": 9456,
+        "sourceRecordHash": "df804ab513bc163c4a8542066ebf3d034f44e5ca4605a586648400ff6c0c8452",
+        "sourceRange": {
+          "startOffset": 894,
+          "endOffset": 965,
+          "unit": "UTF16_CODE_UNIT"
+        },
+        "type": "AM_VARIANT",
+        "review": "TARGET_DECLARATION_CANDIDATE_NOT_EQUIVALENCE_APPROVAL"
+      }
+    ],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 34278,
+    "surface": "e'en",
+    "classification": "CONTRACTION",
+    "ledgerCategories": [
+      "CONTRACTION"
+    ],
+    "decisionIds": [
+      "962af505949666acd88d047344ec24c16b971cf83225b8080cceeaea03573f20"
+    ],
+    "targetComponentKeys": [
+      "s37252:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 51980,
+    "surface": "howe'er",
+    "classification": "CONTRACTION",
+    "ledgerCategories": [
+      "CONTRACTION"
+    ],
+    "decisionIds": [
+      "78e49fdca35219a2b437a848f38df981639594cecc4b4cb3a59ea97ec168b1ac"
+    ],
+    "targetComponentKeys": [
+      "s51981:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 71097,
+    "surface": "ne'er",
+    "classification": "CONTRACTION",
+    "ledgerCategories": [
+      "CONTRACTION"
+    ],
+    "decisionIds": [
+      "341138f937c9376803253d6b66f7dc31a596fa4c1f001676aafc3ac92ae6ee5c"
+    ],
+    "targetComponentKeys": [
+      "s71504:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 118885,
+    "surface": "whene'er",
+    "classification": "CONTRACTION",
+    "ledgerCategories": [
+      "CONTRACTION"
+    ],
+    "decisionIds": [
+      "e6c63792e4e07b66002806171eed54f3d297ae1afd7e911114e9ad8c50c87a6f"
+    ],
+    "targetComponentKeys": [
+      "s118886:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  },
+  {
+    "sourceOrdinal": 118896,
+    "surface": "where'er",
+    "classification": "CONTRACTION",
+    "ledgerCategories": [
+      "CONTRACTION"
+    ],
+    "decisionIds": [
+      "e0c5d56117ca6dc52942d475ffa87582b045fae1055199bfc19ff49f459fc85a"
+    ],
+    "targetComponentKeys": [
+      "s118907:r0:c0"
+    ],
+    "targetCrossEvidence": [],
+    "multiBranch": false,
+    "semanticReview": "NOT_INDIVIDUALLY_REVIEWED",
+    "mapped": false
+  }
+]

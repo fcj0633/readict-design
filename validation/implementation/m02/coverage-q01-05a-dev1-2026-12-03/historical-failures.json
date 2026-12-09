@@ -1,0 +1,5775 @@
+[
+  {
+    "sourceOrdinal": 126,
+    "indexKey": "abele",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 354,
+    "indexKey": "absorber",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 431,
+    "indexKey": "academicals",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 588,
+    "indexKey": "accompli",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 1273,
+    "indexKey": "adjoint",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 1647,
+    "indexKey": "aeroembolism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2055,
+    "indexKey": "AGN",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2153,
+    "indexKey": "ahi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2186,
+    "indexKey": "aight",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2228,
+    "indexKey": "airboat",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2447,
+    "indexKey": "al-Aqsa",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2553,
+    "indexKey": "aleck",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2686,
+    "indexKey": "alison",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2794,
+    "indexKey": "Allhallows",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2795,
+    "indexKey": "all hallows",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2870,
+    "indexKey": "allowance",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 2871,
+    "indexKey": "allowances",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3011,
+    "indexKey": "alright",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3089,
+    "indexKey": "alto-relievo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3090,
+    "indexKey": "alto-rilievo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3100,
+    "indexKey": "alula",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3102,
+    "indexKey": "alumina",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3222,
+    "indexKey": "ambisonics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 3751,
+    "indexKey": "anaplasty",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 4210,
+    "indexKey": "annum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 5011,
+    "indexKey": "apples",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 5172,
+    "indexKey": "aquaceutical",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 5234,
+    "indexKey": "arachnoid",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 5298,
+    "indexKey": "arc-boutant",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 5491,
+    "indexKey": "argonon",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6320,
+    "indexKey": "astronavigation",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6428,
+    "indexKey": "at-home",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6659,
+    "indexKey": "aua",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6924,
+    "indexKey": "autoexposure",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6925,
+    "indexKey": "autofocus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6997,
+    "indexKey": "autopilot",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 6998,
+    "indexKey": "autopilots",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 7259,
+    "indexKey": "axseed",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 7630,
+    "indexKey": "bacon-and-eggs",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 8527,
+    "indexKey": "barrette",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 8528,
+    "indexKey": "barrettes",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 8579,
+    "indexKey": "baryta",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 8763,
+    "indexKey": "batata",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 9079,
+    "indexKey": "bearcat",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 9179,
+    "indexKey": "beaux-arts",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 9763,
+    "indexKey": "benzin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 9764,
+    "indexKey": "benzine",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 9973,
+    "indexKey": "betta",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10493,
+    "indexKey": "bioastronautics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10528,
+    "indexKey": "bioflavonoid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10562,
+    "indexKey": "biomarker",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10599,
+    "indexKey": "bioscience",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10625,
+    "indexKey": "bio-warfare",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10709,
+    "indexKey": "birefringence",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 10784,
+    "indexKey": "bissextile",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 11079,
+    "indexKey": "bladdernose",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 11707,
+    "indexKey": "blueweed",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 11891,
+    "indexKey": "bobweight",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 12033,
+    "indexKey": "bogwood",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 12680,
+    "indexKey": "bouffe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 12868,
+    "indexKey": "boxthorn",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 12919,
+    "indexKey": "brace",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 12921,
+    "indexKey": "braced",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 13735,
+    "indexKey": "bronchia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14016,
+    "indexKey": "Buchmanism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14340,
+    "indexKey": "bumfreezer",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14343,
+    "indexKey": "bummalo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14895,
+    "indexKey": "buzz saw",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14896,
+    "indexKey": "buzzsaw",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14897,
+    "indexKey": "buzzsaws",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 14948,
+    "indexKey": "byrnie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15052,
+    "indexKey": "caboose",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15053,
+    "indexKey": "cabooses",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15069,
+    "indexKey": "cachalot",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15461,
+    "indexKey": "calque",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15464,
+    "indexKey": "calumet",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15590,
+    "indexKey": "camper",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15591,
+    "indexKey": "campers",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15693,
+    "indexKey": "cancrizans",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15711,
+    "indexKey": "candleberries",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15712,
+    "indexKey": "candleberry",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15724,
+    "indexKey": "candle-tree",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15815,
+    "indexKey": "canoewood",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 15970,
+    "indexKey": "capita",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 16116,
+    "indexKey": "carabao",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 16679,
+    "indexKey": "cascara",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 16714,
+    "indexKey": "caseworm",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 17089,
+    "indexKey": "cat's-tail",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 17354,
+    "indexKey": "celandine",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 17523,
+    "indexKey": "centimetre-gram-second",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 17704,
+    "indexKey": "ceria",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 17755,
+    "indexKey": "ceruse",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 18333,
+    "indexKey": "chatterati",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 18416,
+    "indexKey": "checkrein",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 18556,
+    "indexKey": "chequerboard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 18930,
+    "indexKey": "chippie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 18934,
+    "indexKey": "chippy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19003,
+    "indexKey": "Chloe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19110,
+    "indexKey": "cholecyst",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19140,
+    "indexKey": "chondrichthyan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19195,
+    "indexKey": "chorea",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19432,
+    "indexKey": "chuddy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 19815,
+    "indexKey": "citrin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 20525,
+    "indexKey": "clothespin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 20526,
+    "indexKey": "clothespins",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 20889,
+    "indexKey": "cockhorse",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 20970,
+    "indexKey": "codeclination",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 21219,
+    "indexKey": "cola",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 21223,
+    "indexKey": "colas",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 21276,
+    "indexKey": "coletit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 21573,
+    "indexKey": "colugo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 22845,
+    "indexKey": "conic",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 22898,
+    "indexKey": "conker",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 23339,
+    "indexKey": "continuo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 23399,
+    "indexKey": "contrail",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 23792,
+    "indexKey": "copperas",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 23867,
+    "indexKey": "coquelicot",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 23911,
+    "indexKey": "corbicula",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24151,
+    "indexKey": "corposant",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24278,
+    "indexKey": "corticotrophin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24412,
+    "indexKey": "cotransport",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24444,
+    "indexKey": "cottonmouth",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24830,
+    "indexKey": "Coverley",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 24995,
+    "indexKey": "cracka",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25271,
+    "indexKey": "credenza",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25368,
+    "indexKey": "creps",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25438,
+    "indexKey": "crier",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25656,
+    "indexKey": "crossbones",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25751,
+    "indexKey": "crosswalk",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25752,
+    "indexKey": "crosswalks",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25893,
+    "indexKey": "cruiserweight",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 25948,
+    "indexKey": "Crusoe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26002,
+    "indexKey": "cryptaesthesia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26004,
+    "indexKey": "cryptesthesia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26149,
+    "indexKey": "cuckooflower",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26526,
+    "indexKey": "cushat",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26527,
+    "indexKey": "cushie-doo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26674,
+    "indexKey": "CW",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26728,
+    "indexKey": "cyberwar",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 26929,
+    "indexKey": "dabster",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 27036,
+    "indexKey": "dalton",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 27731,
+    "indexKey": "Decalogue",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 28357,
+    "indexKey": "dehydroretinol",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 28609,
+    "indexKey": "demi-pension",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 28822,
+    "indexKey": "dentalium",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 29071,
+    "indexKey": "derbies",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 29072,
+    "indexKey": "derby",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 29125,
+    "indexKey": "dermatophytosis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30008,
+    "indexKey": "diesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30081,
+    "indexKey": "digenesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30280,
+    "indexKey": "dinger",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30350,
+    "indexKey": "dioxide",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30946,
+    "indexKey": "dishtowel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30947,
+    "indexKey": "dish towel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 30948,
+    "indexKey": "dishtowels",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 31782,
+    "indexKey": "dog-end",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 32536,
+    "indexKey": "DPN",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 32537,
+    "indexKey": "DPNH",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 32626,
+    "indexKey": "drainboard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 32627,
+    "indexKey": "drainboards",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 33252,
+    "indexKey": "duffle",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 33381,
+    "indexKey": "dunnock",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 33560,
+    "indexKey": "dwale",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 33690,
+    "indexKey": "dystrophy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 33959,
+    "indexKey": "ebonics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 34099,
+    "indexKey": "economies",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 34113,
+    "indexKey": "economy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 34153,
+    "indexKey": "ectomycorrhiza",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 35812,
+    "indexKey": "enol",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 36592,
+    "indexKey": "ern",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 36593,
+    "indexKey": "erne",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 36740,
+    "indexKey": "eschscholtzia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 36741,
+    "indexKey": "eschscholzia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 37063,
+    "indexKey": "Eulenspiegel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 37174,
+    "indexKey": "Eurotunnel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 37705,
+    "indexKey": "exitance",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 38184,
+    "indexKey": "extremis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 38403,
+    "indexKey": "facie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 38931,
+    "indexKey": "fartlek",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 39517,
+    "indexKey": "ferroconcrete",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 39729,
+    "indexKey": "ficus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 39813,
+    "indexKey": "fieldpiece",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 40196,
+    "indexKey": "fiorin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 40277,
+    "indexKey": "fireplug",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 40448,
+    "indexKey": "fishway",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 40655,
+    "indexKey": "flame-of-the-forest",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 40797,
+    "indexKey": "flattop",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41068,
+    "indexKey": "floe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41366,
+    "indexKey": "fly-fish",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41522,
+    "indexKey": "folacin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41541,
+    "indexKey": "foley",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41542,
+    "indexKey": "foley artist",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41672,
+    "indexKey": "foo-pah",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 41723,
+    "indexKey": "foot-pound-second",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42245,
+    "indexKey": "fosterling",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42379,
+    "indexKey": "foxie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42533,
+    "indexKey": "fraxinella",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42546,
+    "indexKey": "freak",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42550,
+    "indexKey": "freaks",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42587,
+    "indexKey": "Freedomites",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 42944,
+    "indexKey": "fro-ing",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 43941,
+    "indexKey": "gamogenesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 44056,
+    "indexKey": "garda",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 44400,
+    "indexKey": "g'day",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 44417,
+    "indexKey": "gearshift",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 44418,
+    "indexKey": "gearshifts",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45047,
+    "indexKey": "gibus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45051,
+    "indexKey": "gidday",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45172,
+    "indexKey": "Gioconda",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45196,
+    "indexKey": "girdle scone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45197,
+    "indexKey": "girdlescone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45282,
+    "indexKey": "gladdon",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45475,
+    "indexKey": "globefish",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45545,
+    "indexKey": "glossolalia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45609,
+    "indexKey": "glutamate",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45719,
+    "indexKey": "gnow",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 45767,
+    "indexKey": "goatfish",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 46027,
+    "indexKey": "gonadotrophin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 46028,
+    "indexKey": "gonadotropin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 46665,
+    "indexKey": "gratinated",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 47021,
+    "indexKey": "Greys",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 47275,
+    "indexKey": "groundsill",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 47559,
+    "indexKey": "guillemet",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 47712,
+    "indexKey": "gunship",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 47713,
+    "indexKey": "gunships",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 48004,
+    "indexKey": "haemangioma",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 48579,
+    "indexKey": "handphone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 48896,
+    "indexKey": "harelip",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 48904,
+    "indexKey": "Harijan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49162,
+    "indexKey": "hawkbill",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49232,
+    "indexKey": "HCG",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 49348,
+    "indexKey": "headstall",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49454,
+    "indexKey": "heart's-ease",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49455,
+    "indexKey": "heartsease",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49496,
+    "indexKey": "heathfowl",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49645,
+    "indexKey": "heeler",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49847,
+    "indexKey": "hemangioma",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49874,
+    "indexKey": "hemerocallis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49897,
+    "indexKey": "hemipod",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 49898,
+    "indexKey": "hemipode",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50169,
+    "indexKey": "Herrenvolk",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50233,
+    "indexKey": "heterogenesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50261,
+    "indexKey": "heterosis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50332,
+    "indexKey": "hexone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50378,
+    "indexKey": "hickey",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50379,
+    "indexKey": "hickeys",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50691,
+    "indexKey": "hipbone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50909,
+    "indexKey": "hobson-jobson",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50912,
+    "indexKey": "hochmagandy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50928,
+    "indexKey": "hodman",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50929,
+    "indexKey": "hodmen",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 50980,
+    "indexKey": "hoka",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 51095,
+    "indexKey": "holotype",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 51619,
+    "indexKey": "horripilation",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 51830,
+    "indexKey": "houghmagandie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52405,
+    "indexKey": "hydrant",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52407,
+    "indexKey": "hydrants",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52662,
+    "indexKey": "hypericum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52664,
+    "indexKey": "hyperinsulinism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52719,
+    "indexKey": "hyperthyroidism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52823,
+    "indexKey": "hypophysis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 52964,
+    "indexKey": "iceboat",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 53032,
+    "indexKey": "ichnite",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 53033,
+    "indexKey": "ichnofossil",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 53035,
+    "indexKey": "ichnolite",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 53185,
+    "indexKey": "idioplasm",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 53550,
+    "indexKey": "immerser",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 54093,
+    "indexKey": "inchworm",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 54525,
+    "indexKey": "Indo-Caribbean",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 54821,
+    "indexKey": "infinitum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 54889,
+    "indexKey": "informatics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 55596,
+    "indexKey": "interact",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 55597,
+    "indexKey": "interacted",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 55598,
+    "indexKey": "interacting",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 55604,
+    "indexKey": "interacts",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 55770,
+    "indexKey": "interlunation",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 56989,
+    "indexKey": "jack-by-the-hedge",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57029,
+    "indexKey": "jackscrew",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57353,
+    "indexKey": "jequerity",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57354,
+    "indexKey": "jequirities",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57355,
+    "indexKey": "jequirity",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57374,
+    "indexKey": "jerries",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57375,
+    "indexKey": "jerry",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57467,
+    "indexKey": "jew's-ear",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57518,
+    "indexKey": "jimjams",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57789,
+    "indexKey": "Jove",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ALIAS",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 57884,
+    "indexKey": "jugal",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 57887,
+    "indexKey": "Jugendstil",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58035,
+    "indexKey": "Jupiter",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58156,
+    "indexKey": "kaffee klatch",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58157,
+    "indexKey": "kaffeeklatch",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58161,
+    "indexKey": "kaffirboom",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58197,
+    "indexKey": "kaki",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58238,
+    "indexKey": "kanae",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58258,
+    "indexKey": "Kannon",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58307,
+    "indexKey": "karuhiruhi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58355,
+    "indexKey": "kawau",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58383,
+    "indexKey": "keck",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58385,
+    "indexKey": "ked",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58442,
+    "indexKey": "kekeno",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58443,
+    "indexKey": "kekerengu",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58527,
+    "indexKey": "kereru",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58824,
+    "indexKey": "kinescope",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 58904,
+    "indexKey": "kiore",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59102,
+    "indexKey": "knell",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59322,
+    "indexKey": "korora",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59390,
+    "indexKey": "krummholz",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59415,
+    "indexKey": "kuku",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59425,
+    "indexKey": "kumbaloi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59620,
+    "indexKey": "lachrymator",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ALIAS",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 59651,
+    "indexKey": "lacrimator",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59750,
+    "indexKey": "lady's-thumb",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 59877,
+    "indexKey": "lamb's-quarters",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60074,
+    "indexKey": "langouste",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60183,
+    "indexKey": "lar",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60367,
+    "indexKey": "Latin-1",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60436,
+    "indexKey": "launce",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60823,
+    "indexKey": "LEC",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 60942,
+    "indexKey": "legerdemain",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 61276,
+    "indexKey": "level",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 61279,
+    "indexKey": "leveled",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 61289,
+    "indexKey": "levels",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 61358,
+    "indexKey": "leylandi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 61359,
+    "indexKey": "leylandii",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62170,
+    "indexKey": "litharge",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62173,
+    "indexKey": "lithia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62433,
+    "indexKey": "lobo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62518,
+    "indexKey": "locoism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62569,
+    "indexKey": "logan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62573,
+    "indexKey": "logan-stone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62634,
+    "indexKey": "logopaedics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 62635,
+    "indexKey": "logopedics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63051,
+    "indexKey": "loup",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63088,
+    "indexKey": "love-in-idleness",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63116,
+    "indexKey": "lowan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63182,
+    "indexKey": "lowp",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63361,
+    "indexKey": "lumberyard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63362,
+    "indexKey": "lumber yard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63418,
+    "indexKey": "lunation",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63895,
+    "indexKey": "Magdalene",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 63949,
+    "indexKey": "magnesia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 64041,
+    "indexKey": "Magog",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 64285,
+    "indexKey": "malar",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 64389,
+    "indexKey": "malonylurea",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 64408,
+    "indexKey": "maltha",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 65267,
+    "indexKey": "masse",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 65498,
+    "indexKey": "matryoshka",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 65580,
+    "indexKey": "mavis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 65851,
+    "indexKey": "medfly",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66214,
+    "indexKey": "meninges",
+    "classification": "PHRASE_AND_OTHER_FAILURE",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66431,
+    "indexKey": "mesembryanthemum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66569,
+    "indexKey": "metagenesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66710,
+    "indexKey": "metho",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66724,
+    "indexKey": "meths",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66764,
+    "indexKey": "metre-kilogram-second",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 66909,
+    "indexKey": "microcircuit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 67442,
+    "indexKey": "mimulus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 67608,
+    "indexKey": "minium",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68327,
+    "indexKey": "Mods",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68335,
+    "indexKey": "modulus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68618,
+    "indexKey": "mongolism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68837,
+    "indexKey": "monoxide",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68962,
+    "indexKey": "moorfowl",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68973,
+    "indexKey": "moorwort",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 68987,
+    "indexKey": "mopboard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 69210,
+    "indexKey": "mossie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 69538,
+    "indexKey": "mozzie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 69601,
+    "indexKey": "mtDNA",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 69641,
+    "indexKey": "mucosa",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70274,
+    "indexKey": "mycetozoan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70282,
+    "indexKey": "mycorhiza",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70283,
+    "indexKey": "mycorrhiza",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70681,
+    "indexKey": "nashi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70702,
+    "indexKey": "natalities",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 70703,
+    "indexKey": "natality",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71182,
+    "indexKey": "nelson",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71183,
+    "indexKey": "nelumbo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71190,
+    "indexKey": "Nembutal",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71212,
+    "indexKey": "neogothic",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71215,
+    "indexKey": "Neo-Latin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71834,
+    "indexKey": "night-night",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71960,
+    "indexKey": "niter",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71974,
+    "indexKey": "nitre",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 71991,
+    "indexKey": "nitrocellulose",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 72846,
+    "indexKey": "nubecula",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 73068,
+    "indexKey": "nutraceutical",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 73621,
+    "indexKey": "odontolite",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 73656,
+    "indexKey": "oenothera",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 73847,
+    "indexKey": "oi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 73999,
+    "indexKey": "oldwife",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74000,
+    "indexKey": "oldwives",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74009,
+    "indexKey": "olea",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74014,
+    "indexKey": "olearia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74029,
+    "indexKey": "oleum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74441,
+    "indexKey": "operandi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74857,
+    "indexKey": "organogram",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 74964,
+    "indexKey": "ornithorhynchus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75137,
+    "indexKey": "osteichthyan",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75239,
+    "indexKey": "ounce",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75240,
+    "indexKey": "ounces",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75251,
+    "indexKey": "ousel",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ALIAS",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 75264,
+    "indexKey": "outasight",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75367,
+    "indexKey": "out-half",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75432,
+    "indexKey": "out-of-sight",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 75568,
+    "indexKey": "ouzel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76188,
+    "indexKey": "ozonosphere",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76442,
+    "indexKey": "pakirikiri",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76447,
+    "indexKey": "pakthong",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76819,
+    "indexKey": "pantsuit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76820,
+    "indexKey": "pant suit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 76925,
+    "indexKey": "parabrake",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 77123,
+    "indexKey": "parathyroid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 77130,
+    "indexKey": "paratyphoid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 77321,
+    "indexKey": "parotid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 77327,
+    "indexKey": "parousia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 77843,
+    "indexKey": "patutuki",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78277,
+    "indexKey": "peetweet",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78292,
+    "indexKey": "pegging",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78400,
+    "indexKey": "penates",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78661,
+    "indexKey": "perborate",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78925,
+    "indexKey": "perk",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78926,
+    "indexKey": "perked",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78928,
+    "indexKey": "perking",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 78930,
+    "indexKey": "perks",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79076,
+    "indexKey": "persicaria",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79131,
+    "indexKey": "personalties",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79132,
+    "indexKey": "personalty",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79259,
+    "indexKey": "petaurist",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79506,
+    "indexKey": "phellogen",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 79993,
+    "indexKey": "physalis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80023,
+    "indexKey": "physiography",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80488,
+    "indexKey": "Pindaric",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80612,
+    "indexKey": "pinwheel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80803,
+    "indexKey": "pithecanthropus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80823,
+    "indexKey": "pitta",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80832,
+    "indexKey": "pituitaries",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 80833,
+    "indexKey": "pituitary",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81084,
+    "indexKey": "plasmalemma",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81085,
+    "indexKey": "plasma membrane",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81195,
+    "indexKey": "Plattdeutsch",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81203,
+    "indexKey": "platypus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81375,
+    "indexKey": "plexus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81467,
+    "indexKey": "plugboard",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81579,
+    "indexKey": "pluviometer",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81634,
+    "indexKey": "PnP",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81635,
+    "indexKey": "po",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81750,
+    "indexKey": "poinciana",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81890,
+    "indexKey": "poler",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81977,
+    "indexKey": "pollenosis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 81995,
+    "indexKey": "pollinosis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 82065,
+    "indexKey": "Polydeuces",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 82220,
+    "indexKey": "pompilid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 82343,
+    "indexKey": "popery",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 82868,
+    "indexKey": "potoroo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 83733,
+    "indexKey": "prestidigitation",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 83762,
+    "indexKey": "pretence",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 83763,
+    "indexKey": "pretences",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 83770,
+    "indexKey": "pretense",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_TARGET_QUARANTINED"
+    ]
+  },
+  {
+    "sourceOrdinal": 85035,
+    "indexKey": "provocateur",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85036,
+    "indexKey": "provocateurs",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85146,
+    "indexKey": "pseudocyesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85158,
+    "indexKey": "pseudopregnancy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85264,
+    "indexKey": "psychopathy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85481,
+    "indexKey": "puha",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 85897,
+    "indexKey": "putangitangi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86104,
+    "indexKey": "Pythias",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86579,
+    "indexKey": "quicklime",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86714,
+    "indexKey": "Quixote",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86720,
+    "indexKey": "quo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86729,
+    "indexKey": "quoll",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 86864,
+    "indexKey": "racon",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87075,
+    "indexKey": "ragman",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87077,
+    "indexKey": "ragmen",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87100,
+    "indexKey": "raider",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87416,
+    "indexKey": "rarebit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87464,
+    "indexKey": "rata",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87577,
+    "indexKey": "rauriki",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 87613,
+    "indexKey": "rawaru",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 88563,
+    "indexKey": "redskin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 89227,
+    "indexKey": "reliever",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 89311,
+    "indexKey": "rematch",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 89312,
+    "indexKey": "rematches",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 89580,
+    "indexKey": "reperepe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 89808,
+    "indexKey": "reremai",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 90244,
+    "indexKey": "retinol",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 90636,
+    "indexKey": "reˈliever",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 90794,
+    "indexKey": "rhumbatron",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 90985,
+    "indexKey": "right-angled",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91071,
+    "indexKey": "rimu",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91084,
+    "indexKey": "ringdove",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91189,
+    "indexKey": "riroriro",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91443,
+    "indexKey": "rockeries",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91445,
+    "indexKey": "rockery",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91470,
+    "indexKey": "rock'n'roll",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91599,
+    "indexKey": "roll-neck",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 91805,
+    "indexKey": "rosace",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 92068,
+    "indexKey": "Rover",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 92070,
+    "indexKey": "rover scout",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 92077,
+    "indexKey": "rowboat",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 92929,
+    "indexKey": "saintpaulia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93082,
+    "indexKey": "salpinx",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93124,
+    "indexKey": "saltpeter",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93125,
+    "indexKey": "saltpetre",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93357,
+    "indexKey": "Sangrail",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93419,
+    "indexKey": "sapiens",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93651,
+    "indexKey": "saturnism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93686,
+    "indexKey": "saurel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93845,
+    "indexKey": "scald-crow",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93942,
+    "indexKey": "scapewheel",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 93984,
+    "indexKey": "scarlatina",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 94136,
+    "indexKey": "schlumbergera",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 94455,
+    "indexKey": "Scottie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 94456,
+    "indexKey": "scotties",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 94465,
+    "indexKey": "scotty",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 94842,
+    "indexKey": "SDI",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 95919,
+    "indexKey": "sensum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96155,
+    "indexKey": "serosa",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96254,
+    "indexKey": "sessions",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96371,
+    "indexKey": "sewen",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96375,
+    "indexKey": "sewin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96893,
+    "indexKey": "sheltie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96894,
+    "indexKey": "shelties",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 96895,
+    "indexKey": "shelty",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 97123,
+    "indexKey": "shiso",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 97648,
+    "indexKey": "Siamese",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 98170,
+    "indexKey": "sinapism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 98437,
+    "indexKey": "siwash",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 98500,
+    "indexKey": "siècle",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 98595,
+    "indexKey": "skidlid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 98832,
+    "indexKey": "slam-bang",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99244,
+    "indexKey": "SLR",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99324,
+    "indexKey": "smallage",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99371,
+    "indexKey": "smart",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99380,
+    "indexKey": "smarted",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99384,
+    "indexKey": "smarting",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99581,
+    "indexKey": "snackette",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99597,
+    "indexKey": "snailfish",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99802,
+    "indexKey": "snowbird",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99842,
+    "indexKey": "snow-in-summer",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99926,
+    "indexKey": "soapie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 99927,
+    "indexKey": "soapies",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 100195,
+    "indexKey": "softs",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 100444,
+    "indexKey": "somatotrophin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 100445,
+    "indexKey": "somatotropin",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 100595,
+    "indexKey": "sorb",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 100769,
+    "indexKey": "sourwood",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 101423,
+    "indexKey": "sphenoid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 101440,
+    "indexKey": "spheroid",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 101569,
+    "indexKey": "spinmeister",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 102275,
+    "indexKey": "squill",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 102779,
+    "indexKey": "state",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 102818,
+    "indexKey": "states",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 102841,
+    "indexKey": "stating",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 103367,
+    "indexKey": "Stijl",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 103632,
+    "indexKey": "stonecast",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 103633,
+    "indexKey": "stone cast",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 103783,
+    "indexKey": "storm-cock",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 104006,
+    "indexKey": "strawworm",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 104279,
+    "indexKey": "strontia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 104567,
+    "indexKey": "subception",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105182,
+    "indexKey": "sulphur-bottom",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105419,
+    "indexKey": "superdelegate",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105461,
+    "indexKey": "superhet",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105493,
+    "indexKey": "superload",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105568,
+    "indexKey": "superteacher",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 105787,
+    "indexKey": "surmullet",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 106601,
+    "indexKey": "syngamy",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 106602,
+    "indexKey": "syngenesis",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 106673,
+    "indexKey": "syringa",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 107044,
+    "indexKey": "talkbox",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 107110,
+    "indexKey": "tamarillo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 107241,
+    "indexKey": "tanto",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 107319,
+    "indexKey": "tara",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 107782,
+    "indexKey": "tectonics",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 108180,
+    "indexKey": "tenpins",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 108250,
+    "indexKey": "terbia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 108486,
+    "indexKey": "tetrachloromethane",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 108922,
+    "indexKey": "thick-knee",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109049,
+    "indexKey": "Thisbe",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109082,
+    "indexKey": "thoria",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109357,
+    "indexKey": "Thummim",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109427,
+    "indexKey": "thyrotoxicosis",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ALIAS",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 109747,
+    "indexKey": "tina",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109867,
+    "indexKey": "tirewoman",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109868,
+    "indexKey": "tirewomen",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109871,
+    "indexKey": "tiriti",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 109892,
+    "indexKey": "titania",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110093,
+    "indexKey": "together",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110259,
+    "indexKey": "tonetic",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110390,
+    "indexKey": "topee",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110404,
+    "indexKey": "topi",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110438,
+    "indexKey": "topper",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 110888,
+    "indexKey": "Tractarianism",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 111134,
+    "indexKey": "transcriptase",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 111223,
+    "indexKey": "transit",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 111879,
+    "indexKey": "trinitrophenol",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 111977,
+    "indexKey": "Trismegistus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112132,
+    "indexKey": "troppo",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112188,
+    "indexKey": "trove",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112205,
+    "indexKey": "trucker",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112206,
+    "indexKey": "truckers",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112751,
+    "indexKey": "turpentine",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112765,
+    "indexKey": "turtleneck",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 112766,
+    "indexKey": "turtlenecks",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 113049,
+    "indexKey": "tympanum",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 113165,
+    "indexKey": "ubiquinone",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 113190,
+    "indexKey": "udometer",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 114960,
+    "indexKey": "UPC",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 115345,
+    "indexKey": "UTC",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 115558,
+    "indexKey": "valgus",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 115729,
+    "indexKey": "varices",
+    "classification": "PROPAGATED_OR_OTHER_FAILURE",
+    "dev1Outcome": "ALIAS",
+    "dev1Issues": []
+  },
+  {
+    "sourceOrdinal": 115769,
+    "indexKey": "varix",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "ENTRY",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 115836,
+    "indexKey": "vaudeville",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 115890,
+    "indexKey": "veejay",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 116483,
+    "indexKey": "video disk",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 116484,
+    "indexKey": "videodisk",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 116857,
+    "indexKey": "vita",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 116859,
+    "indexKey": "vitae",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 116916,
+    "indexKey": "vitro",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 117768,
+    "indexKey": "washaway",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 118519,
+    "indexKey": "wellingtonia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 118819,
+    "indexKey": "wheatgrass",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 118971,
+    "indexKey": "whio",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 119036,
+    "indexKey": "whisky-jack",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 119331,
+    "indexKey": "wide",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 119528,
+    "indexKey": "windbill",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 119783,
+    "indexKey": "wirewalker",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120108,
+    "indexKey": "Woodser",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120225,
+    "indexKey": "work day",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120226,
+    "indexKey": "workday",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120309,
+    "indexKey": "workweek",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120310,
+    "indexKey": "workweeks",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120441,
+    "indexKey": "wraparound",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120472,
+    "indexKey": "wreckfish",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120755,
+    "indexKey": "yacca",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120765,
+    "indexKey": "yacka",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120770,
+    "indexKey": "yaffle",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 120975,
+    "indexKey": "yeti",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 121071,
+    "indexKey": "yorkie",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 121132,
+    "indexKey": "ytterbia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 121136,
+    "indexKey": "yttria",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 121365,
+    "indexKey": "zirconia",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  },
+  {
+    "sourceOrdinal": 121492,
+    "indexKey": "zygoma",
+    "classification": "DIRECT_PHRASE_ONLY",
+    "dev1Outcome": "FAIL",
+    "dev1Issues": [
+      "REFERENCE_OUT_OF_SCOPE_PHRASE"
+    ]
+  }
+]
