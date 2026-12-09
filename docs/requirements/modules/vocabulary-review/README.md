@@ -20,7 +20,7 @@
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
 | [decisions.md](decisions.md) | 已确认决策、依据及待研究事项 | 原 D-01～D-10 保留 |
 | [acceptance.md](acceptance.md) | 跨功能验收、候选用例及发布准入 | 原 35 项候选用例保留，未执行 |
-| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、精确规则 A / 增强文字过滤 B、人工评价 | v0.3 设计已更新，未执行 |
+| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、精确规则 A / 增强文字过滤 B、自动评价 | 首轮79%覆盖；v0.4取消人工评审 |
 
 ## 3. 按任务阅读
 

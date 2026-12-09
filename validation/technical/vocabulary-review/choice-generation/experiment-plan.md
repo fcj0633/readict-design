@@ -1,6 +1,6 @@
 # RV-EXP-01 实验实施与执行计划
 
-2026-12-09｜修订 v0.3｜待实施；本文件用于指导开发 Agent 在设计仓库完成实验，不是运行报告。
+2026-12-09｜修订 v0.4｜首轮已执行，后续按自动评价；本文件用于指导开发 Agent 在设计仓库完成实验，不是运行报告。
 
 ## 1. 实施目标与目录
 
@@ -22,14 +22,14 @@ choice-generation/
     inventory.py              # 统计
     sampling.py               # 样本冻结与身份探针
     generator.py              # A/B、过滤和题目验证
-    review.py                 # 盲审表导出与汇总
+    review.py                 # 已有历史盲审工具及汇总（不再必需）
   tests/                      # 待实现，少量关键合成测试
   results/README.md
   results/<run-id>/           # 后续运行的脱敏证据
   .local/                     # 私有样本、完整题目、临时输出
 ~~~
 
-无需为了保持目录形式拆成过多文件；可合并短模块，但保证输入、生成、评估职责分离。CLI 和配置名是本次设计的待实现契约，并非已经存在。实验脚本、合成数据、配置及公开结果提交到设计仓库；真实词典、全文、私有原句和人工审核原文不提交。
+无需为了保持目录形式拆成过多文件；可合并短模块，但保证输入、生成、评估职责分离。首轮 CLI、配置、模块及必要测试已经实现；自动汇总状态调整为后续任务。实验脚本、合成数据、配置及公开结果提交到设计仓库；真实词典、全文、私有原句和人工审核原文不提交。
 
 ## 2. P0：确认本机正式输入
 
@@ -61,7 +61,7 @@ try {
 输出：
 - 私有 inventory-details.json：按词性/长度/词条分类的详情及异常记录；
 - 可提交 inventory-summary.json：版本、总数、不同 lemma、POS 分布、长度分布、质量原因、候选池大小、身份歧义、选项组合组数及预算遗漏统计；
-- material-review.csv（本机）：至少 20 个真实义项的 ID、源定位、人工映射检查结果。若真实原始源缺失，标记 SOURCE_REPLAY_NOT_AVAILABLE，仍能检查正式包内引用，但不能宣称重放源已验证。
+- material-review.csv（本机）：至少 20 个真实义项的 ID、源定位、自动源定位及摘要检查结果（不做翻译语义评审）。若真实原始源缺失，标记 SOURCE_REPLAY_NOT_AVAILABLE，仍能检查正式包内引用，但不能宣称重放源已验证。
 
 初始体检与出题使用同一配置文件；开发集调参后用冻结配置重新生成候选池统计，分别保存初始和最终摘要。阶段门槛：输入完整、关联无错、目标主要词性池有可用候选；若数据体检发现严重源义项问题，先报告，不能继续用错误数据宣称成功。小词性池不足可保留为真实降级，不要求所有 POS 都能出题。
 
@@ -91,9 +91,9 @@ try {
 
 ## 5. P3：实现规则并对比
 
-按技术设计第 4～5 节实现多义项组合、共享候选池和候选排列。A 使用身份/锚点 POS/全义项精确过滤；B 在 A 基础上增加包含及 bigram Jaccard。两者搜索预算、长度窗、目标身份和降级条件相同，不引入原句义项选择。只在开发集调整参数，冻结 config.json 后运行正式集；A/B 均为待审核候选。
+按技术设计第 4～5 节实现多义项组合、共享候选池和候选排列。A 使用身份/锚点 POS/全义项精确过滤；B 在 A 基础上增加包含及 bigram Jaccard。两者搜索预算、长度窗、目标身份和降级条件相同，不引入原句义项选择。只在开发集调整参数，冻结 config.json 后运行正式集；A/B 均为自动技术验证候选。
 
-主种子建议 20261209；开发样本抽样种子 20261201，正式抽样 20261202。正式 100 词各生成 A、B 一次（200 个尝试）。另从正式样本预先冻结 30 词（每层6），以第二、第三种子 20261210、20261211 重复 B（60 个额外尝试）；评估稳定性，不能只展示效果最好的一组。如主实验最终推荐 A，另以相同 repeat.jsonl 和两个种子复测 A，完整审核后才能给出完整推荐结论。全部生成成功题需人工审核；若资源不足先完成主实验并标明重复实验未完成，不给完整通过结论。
+主种子建议 20261209；开发样本抽样种子 20261201，正式抽样 20261202。正式 100 词各生成 A、B 一次（200 个尝试）。另从正式样本预先冻结 30 词（每层6），以第二、第三种子 20261210、20261211 重复 B（60 个额外尝试）；评估稳定性，不能只展示效果最好的一组。如主实验最终推荐 A，另以相同 repeat.jsonl 和两个种子复测 A，完成自动检查后再给出完整工程推荐结论。无需人工审核；重复实验未完成时如实说明。
 
 每次尝试均记录 status、失败原因、耗时、候选池规模、不同候选数 uniqueCandidatesExamined、含重复访问次数 candidateVisits、每类过滤数量（主原因与多原因分开）；无论是否生成，不静默丢弃。相同输入同规则同种子重跑应产生相同目标、选项 ID、顺序及原因；耗时、时间戳和 runId 可不同。无可靠释义与无合格干扰项要有不同输出。
 
@@ -108,15 +108,15 @@ try {
 - 固定种子重现、A/B 共用候选排列；错误引用不能猜身份，正确组合不依赖收藏首义或原句。
 不新增完整应用集成测试、浏览器测试或压力测试。合成通过只能证明算法流程，不能证明真实题质量。
 
-## 6. P4：人工评价及结果汇总
+## 6. P4：自动评价及结果汇总
 
-按 [评估规则](evaluation-rules.md) 导出盲审表。先提供题面和四个选项，不显示方案、系统答案或过滤规则；评价者在查词确认后标记所有包含任意目标合法义项的选项、可读性等；正确选项不必覆盖所有义项。第二步揭晓系统答案并核对目标及每个展示组来源。A/B 混排，blindId 与内部记录的映射本机保存；同一人也可审核但声明非独立双评审。不得用 AI 代替人工唯一性判定；无法判断则待复核而非通过。
+按 [自动评价标准](evaluation-rules.md) 进行真实包来源、四项结构、完整义项、精确冲突、身份、词性、降级及复现检查。统计 A/B 同目标配对差异和增强规则命中，不将命中等同语义纠错。无需输出人工盲审页面、填 ratings 或等待人工判断。语义质量独立标为 NOT_EVALUATED。
 
-审核每一成功生成题，未生成尝试由程序保留原因并检查降级。对 A/B 全部严重错误和待复核题逐条归因，报告同一目标的配对结果；人工检查至少 10 个被 B 的包含/bigram 过滤拒绝的候选（两种规则尽量均覆盖，包含高风险误排）了解覆盖损失，不必全面枚举每个词的所有候选。
+首轮已有自动结果及历史盲审工具，保留原结果不重写。现有 summarize 不传 ratings 可得到真实自动指标，但旧状态仍 PENDING_REVIEW；后续调整默认自动状态及指标，不能直接把空值填零或人工PASS。无需重复完整首轮运行。按 [执行分析](results/20261209-01/analysis-v0.4.md) 先研究未知 POS 造成的覆盖损失，旧集回归、新独立分层与全量抽样对照，完成拟选 A 额外种子验证。候选参数和降级方式需记录版本。
 
-## 7. 待实现的 CLI 契约
+## 7. CLI 复现与自动汇总
 
-以下命令为开发完成后在实验目录执行的目标接口，不是现有命令。实现时保持参数与输出含义；若调整须同步本文和 README。所有输出使用新 run 目录，禁止覆盖旧结果。传入 bundle 路径后再次校验本轮固定摘要。
+以下为已实现的 CLI；用于需要复现或新一轮运行时，不要求为取消人工评审重新跑第一轮。实现时保持参数与输出含义；若调整须同步本文和 README。所有输出使用新 run 目录，禁止覆盖旧结果。传入 bundle 路径后再次校验本轮固定摘要。
 
 ~~~powershell
 Set-Location $exp
@@ -128,15 +128,13 @@ python choice_exp.py generate --bundle $bundle --config config.json --samples .l
 python choice_exp.py inventory --bundle $bundle --config config.json --out .local/run-01/inventory-final
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/eval.jsonl --variants A B --seeds 20261209 --out .local/run-01/eval
 python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/repeat.jsonl --variants B --seeds 20261210 20261211 --out .local/run-01/repeat
-# 若主实验推荐 A，额外执行下行（并将 repeat-a 加入审核、汇总的 --runs）
+# 若推荐 A，另执行下行并将 repeat-a 加入汇总的 --runs
 # python choice_exp.py generate --bundle $bundle --config config.json --samples .local/run-01/samples/repeat.jsonl --variants A --seeds 20261210 20261211 --out .local/run-01/repeat-a
 python choice_exp.py probe --bundle $bundle --config config.json --out .local/run-01/probes
-python choice_exp.py review-export --runs .local/run-01/eval .local/run-01/repeat --out .local/run-01/review
-# 人工填写 ratings.csv 并保留审核者/日期
-python choice_exp.py summarize --runs .local/run-01/eval .local/run-01/repeat --ratings .local/run-01/review/ratings.csv --out .local/run-01/report
+python choice_exp.py summarize --runs .local/run-01/eval .local/run-01/repeat --out .local/run-01/report
 ~~~
 
-生成输出尝试 JSONL 包含全部输入，包括失败和阻断；审核导出支持 CSV UTF-8 BOM（Windows Excel 读取）或 UTF-8 JSONL，防止公式注入，源文字不改变；汇总校验样本、尝试和审核记录一一对应、不得漏审、重复审或用不同输入混算。CLI 非零退出用于输入/契约/内部错误；合法单词无法出题不是运行错误，而是每条尝试的明确状态。
+生成输出尝试 JSONL 包含全部输入，包括失败和阻断；汇总核对样本、尝试及配置版本，不能漏掉失败或用不同输入混算。历史审核导出及导入工具不再为必经环节。CLI 非零退出用于输入/契约/内部错误；合法单词无法出题不是运行错误，而是每条尝试的明确状态。
 
 ## 8. P5：归档、结论与实施顺序
 
@@ -145,9 +143,9 @@ python choice_exp.py summarize --runs .local/run-01/eval .local/run-01/repeat --
 | EXP-01 输入与体检 | validate 真实通过；实际 hash/counts；初始及冻结配置的体检统计、源检查边界 |
 | EXP-02 样本冻结 | 20/100/30 重复子集及探针清单、分层方法、hash；开发/正式不重叠 |
 | EXP-03 生成实现 | CLI、配置、必要单测；A/B 同输入运行和固定种子复现 |
-| EXP-04 审核 | 每道生成题的真实人工判定，保留不确定；全样本覆盖率及错误归因 |
+| EXP-04 自动评价 | 全样本自动结构检查、覆盖、规则拒绝及错误归因；语义 NOT_EVALUATED |
 | EXP-05 结论 | A/B 是否各自达门槛、配对差异及增强过滤的收益与损失、下一步技术选型、实际限制；脱敏证据归档 |
 
 P0/P1 失败则不进入真实生成；P3 无需等待完整产品需求冻结，但不能直接提交生产功能。若 A/B 均失败，先按错误类型修正规则，在新独立评估集重测；不能用原正式集反复调参后称独立验证。实验结果通过也只批准“候选技术具备可行性”，不代表自动出题质量、产品效果或上线通过。
 
-每批任务提交前核对 git diff，禁止 add .local、真实源包、电子书、私有句子、凭据。没有真实文件、没有人工判断、没有实际执行时分别写明 NOT_RUN/BLOCKED_INPUT/PENDING_REVIEW，不生成假报告或填充假指标。
+每批任务提交前核对 git diff，禁止 add .local、真实源包、电子书、私有句子、凭据。没有实际输入或运行时分别写明 BLOCKED_INPUT/NOT_RUN；语义 NOT_EVALUATED，不生成假报告或填充假指标。
