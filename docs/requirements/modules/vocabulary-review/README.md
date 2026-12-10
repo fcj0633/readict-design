@@ -14,7 +14,7 @@
 | [FRS-RV-01](specifications/FRS-RV-01-学习任务管理.md) | 首页、选词、分组入口、结算与提醒 | 详细正文已编写，统计默认待评审 |
 | [FRS-RV-02](specifications/FRS-RV-02-新词学习.md) | 新词三阶段与失败重置 | 详细正文已编写，待整体评审 |
 | [FRS-RV-03](specifications/FRS-RV-03-旧词复习.md) | 旧词首次回忆及遗忘强化 | 详细正文已编写，待整体评审 |
-| [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 详细正文已编写，待评审；出题待验证 |
+| [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 已按第二轮实测更新 A1 细则，待整体评审 |
 | [FRS-RV-05](specifications/FRS-RV-05-组内调度与进度.md) | 组内顺序、重现、进度及恢复 | 详细正文已编写，精确默认待评审 |
 | [FRS-RV-06](specifications/FRS-RV-06-长期复习计划.md) | 到期条件、复习结果与长期计划 | 详细正文已编写；FSRS 候选及时间规则待验证 |
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
@@ -30,7 +30,7 @@
 | 第一次了解模块 | PRD → 公共规则 → 本页文档地图 |
 | 新词学习开发设计 | FRS-RV-02 → 04 → 05 → 01、06 的相关依赖 → 公共规则及验收 |
 | 旧词复习开发设计 | FRS-RV-03 → 04 → 05 → 01、06 → 公共规则及验收 |
-| 选择题可行性 | FRS-RV-04 → RV-EXP-01 技术设计与执行计划 → 相关决策 |
+| 选择题可行性 | FRS-RV-04 第3、8、11.1节 → RV-EXP-01 第二轮报告 → D-04/05 |
 | 长期调度评审 | FRS-RV-06 → D-09 → [RV-EXP-02 技术验证](../../../../validation/technical/vocabulary-review/long-term-scheduling/README.md) |
 | 首页、结算与提醒 | FRS-RV-01 → 05、06 → 验收 |
 | 全流程验收 | acceptance.md → 各规格的对应需求 → 实际验证证据 |
@@ -47,4 +47,4 @@ PRD 负责背景、目标、整体旅程和范围；详细行为由对应 FRS �
 
 原 [主 PRD](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-study-review-DRAFT.md) 和 [配套清单](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-review-decisions-and-cases.md) 保留于 Git 历史；旧文件路径改为导航页。原第 1～4 章主体进入 PRD，第 5 章公共概念和生命周期进入公共规则，具体功能规则归入六份规格；原第 6～15 章尚未编写的安排已迁入各文档的后续编写范围。原选择题实验方案独立存放，35 项候选验收与 10 项决策保持原编号。
 
-FRS-RV-01～06 已完成详细正文；下一步开展轻量 RV-EXP-02 长期调度工程验证，完善公共异常、跨规格一致性及完整验收。FRS-RV-01、05 的精确组织、排序、恢复及统计默认待评审。长期调度源码研究已完成，候选参数、库兼容及跨日策略待评审和验证；原型试用待完成；2026-12-09 已同步 vNext 选择题多义项组合需求；没有修改应用代码、数据库或正式 V1.1 需求。
+FRS-RV-01～06 已完成详细正文；下一步开展轻量 RV-EXP-02 长期调度工程验证，完善公共异常、跨规格一致性及完整验收。FRS-RV-01、05 的精确组织、排序、恢复及统计默认待评审。长期调度源码研究已完成，候选参数、库兼容及跨日策略待评审和验证；原型试用待完成；2026-12-10 已根据 RV-EXP-01 第二轮实测登记 A1 推荐细则、降级、题目实例及补充验收；专项工程验证建议结束，语义未评价；没有修改应用代码、数据库或正式 V1.1 需求。
