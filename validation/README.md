@@ -21,4 +21,4 @@ UI 新输出默认在原型 .artifacts/ux 中，确认归档时复制选定证�
 
 - [RV-EXP-01 牛津词典数据可用性与纯规则选择题实验](technical/vocabulary-review/choice-generation/README.md)：基于正式 OALD10 包的独立实验；第二轮自动验证已执行，推荐 A1 候选，语义未评价。
 
-- [RV-EXP-02 FSRS 长期复习算法工程适配验证](technical/vocabulary-review/long-term-scheduling/README.md)：真实 Java-FSRS 依赖、核心行为及业务时间策略的最小自动验证；设计已完成，未实施、未执行。
+- [RV-EXP-02 FSRS 长期复习算法工程适配验证](technical/vocabulary-review/long-term-scheduling/README.md)：真实 Java-FSRS 依赖、核心行为及业务时间策略的最小自动验证；已实施执行，23/23逻辑场景通过，ENGINEERING_FEASIBLE_WITH_OPEN_POLICY，候选策略待整体评审，真实学习效果未评价。
