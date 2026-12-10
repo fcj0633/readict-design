@@ -41,4 +41,4 @@ UX 修订是既有确认登记；本次明确批准的新增变更单独登记 C
 - [单词学习与复习模块导读](modules/vocabulary-review/README.md)：vNext Draft 0.3 已完成第一批背景、旅程、范围和概念，现迁移为总体 PRD、六份详细功能规格、公共规则、决策与验收文档；已完成 FRS-RV-02 新词学习、FRS-RV-03 旧词复习、FRS-RV-04 题型与卡片交互、FRS-RV-05 组内调度与进度详细正文；另已完成 FRS-RV-01 学习任务管理详细正文；已完成 [FRS-RV-06 长期复习计划](modules/vocabulary-review/specifications/FRS-RV-06-长期复习计划.md) 详细正文；精确调度、任务统计及 D-09 长期候选默认待评审。
 - [模块总体 PRD](modules/vocabulary-review/PRD.md) · [决策记录](modules/vocabulary-review/decisions.md) · [候选验收](modules/vocabulary-review/acceptance.md) · [复习研究资料](../ux/research/vocabulary-review/README.md)。
 
-**状态：文档结构迁移及六份功能规格正文完成，核心机制已确认，尚未冻结或批准开发。** 选择题 RV-EXP-01 第二轮及长期调度 RV-EXP-02 工程验证均已完成，推荐 A1 与 Java-FSRS1.0.0；产品默认、公共异常及整体需求评审待完成。旧 PRD 和配套清单路径保留为导航；V1.1 基线不变。
+**状态：文档结构迁移及六份功能规格正文完成，核心机制已确认，尚未冻结或批准开发。** 选择题 RV-EXP-01 第二轮及长期调度 RV-EXP-02 工程验证均已完成，推荐 A1 与 Java-FSRS1.0.0；公共异常与生命周期详细正文已完成；候选默认及整体需求评审待完成。旧 PRD 和配套清单路径保留为导航；V1.1 基线不变。
