@@ -1,0 +1,75 @@
+{
+  "appCommit": "8bf7854e4a78aac08d252bbf702286301216c726",
+  "appParentAndDependencyListCopiedExactly": true,
+  "appPomSHA256": "cd100acc9dba397ad8f9dc7a5555bd8ae710cda230371edc0246ef102165013e",
+  "canonicalArtifactURL": "https://repo.maven.apache.org/maven2/io/github/open-spaced-repetition/fsrs/1.0.0/fsrs-1.0.0.jar",
+  "codeFiles": {
+    "pom-app-compat.xml": "e987d422c63230e3b289208c9c427b43b6ce61ca3f37a90cd9aead46100ab74b",
+    "pom.xml": "e72856a97814c4cb33560ce0979175c5fbc8d6f9fa5fd3008887d57d0d8cccc3",
+    "src/test/java/com/readict/experiment/BusinessTest.java": "c0df4a70913bce5bfafa434a5b147c875c1c0e6c146c615235148dfb2de308fb",
+    "src/test/java/com/readict/experiment/CompatibilityTest.java": "46a66abf2468b2bc2d6b90f30bfa0955b5171b9074b9e6d38aa814b5068dd352",
+    "src/test/java/com/readict/experiment/CoreTest.java": "cef5788c2ca0a4807ce7610562f294ba6324e2ad16331b38cf5baa36890b32ef",
+    "src/test/java/com/readict/experiment/MemoryAdapter.java": "a61395eeea4a791006ab3a5eb524267f5cb076b35652c9d6f9781b7309821d18",
+    "src/test/java/com/readict/experiment/Probe.java": "c51c582d8a4b11b2929993798409eb21a13428ab2091b029fdf0f0eaef79a45d",
+    "verify-results.ps1": "dbc159a1b4f7fb41e50610ab69ff497323eed29441dd20b28c47fb3eb999f012"
+  },
+  "compatibilityDifferences": [
+    "new experiment coordinates",
+    "added FSRS 1.0.0",
+    "added Java release/output properties",
+    "test/compiler plugins pinned; no Boot repackage or mysql-it profile",
+    "target-app output; shared test source"
+  ],
+  "coordinate": "io.github.open-spaced-repetition:fsrs:1.0.0",
+  "designBaseline": "f257e29",
+  "downloadRepository": "https://maven.aliyun.com/repository/public (configured Maven mirror)",
+  "effectivePoms": {
+    "app": "7f5d3543c142aa35096c5094cdf0f0e50b226c2c2b9d703da05f3010151c9858",
+    "standalone": "9fd86db2a91416bf6115f047147c08955e578d56309ff9f5c8de32aca7aef42b"
+  },
+  "java": "Oracle JDK 21.0.10+8-LTS-217",
+  "maven": "3.9.14",
+  "modelConfigSHA256": "2494af2f2d8370a0ea1b364b932b0e038d508688729675199dd1a7ad8af955bc",
+  "os": "Windows 11 amd64",
+  "rawOutputDirectory": ".local/20261210-01",
+  "rawOutputs": {
+    "app-verified": {
+      "compatibility-checks.json": "29106467a685a26755f91904e7891a5846aa515d81e0b25a754d429661d2c2e4",
+      "compatibility-result.json": "973d2dca88c3ef36a33916c1ddc9692c58c78333926bc616c7002d57bd43f2d3",
+      "compatibility-traces.jsonl": "36c73c58671d8239890e0e6aa6796febd67327c0b7d4ba7cf61b304e653bd6f4"
+    },
+    "replay": {
+      "business-checks.json": "6812547e9a1c0973d12a06788fef8550dd6058291516cf536aead0105a0c78ed",
+      "business-traces.jsonl": "5f0e91f87dd704ec0f584d97b1a78a534e2086d5503d58e545c40a33d500ff69",
+      "compatibility-checks.json": "8434be9e93c7c34465f49812a89db4452f7b1a92111072379c319aa1bfd0241f",
+      "compatibility-result.json": "973d2dca88c3ef36a33916c1ddc9692c58c78333926bc616c7002d57bd43f2d3",
+      "compatibility-traces.jsonl": "09de33d23805228e6ada9afacdae145e6889981d6fa0b6c4344b4433d870aee6",
+      "core-checks.json": "f8537fd3ba190751818628dc6559fda16281c4ba3a46f24371b02ceb00b87eee",
+      "core-traces.jsonl": "688e6a67badd73bb8de136f09f54bdfd66b330aa4fd6bc6c1286bcf144c60904",
+      "time-adaptation.jsonl": "1fa616f4967626a3afe81509355367631b118fc3cccc59b2e3c85fc7bf2348b0"
+    },
+    "standalone-verified": {
+      "business-checks.json": "6812547e9a1c0973d12a06788fef8550dd6058291516cf536aead0105a0c78ed",
+      "business-traces.jsonl": "5f0e91f87dd704ec0f584d97b1a78a534e2086d5503d58e545c40a33d500ff69",
+      "compatibility-checks.json": "8434be9e93c7c34465f49812a89db4452f7b1a92111072379c319aa1bfd0241f",
+      "compatibility-result.json": "973d2dca88c3ef36a33916c1ddc9692c58c78333926bc616c7002d57bd43f2d3",
+      "compatibility-traces.jsonl": "09de33d23805228e6ada9afacdae145e6889981d6fa0b6c4344b4433d870aee6",
+      "core-checks.json": "f8537fd3ba190751818628dc6559fda16281c4ba3a46f24371b02ceb00b87eee",
+      "core-traces.jsonl": "688e6a67badd73bb8de136f09f54bdfd66b330aa4fd6bc6c1286bcf144c60904",
+      "time-adaptation.jsonl": "1fa616f4967626a3afe81509355367631b118fc3cccc59b2e3c85fc7bf2348b0"
+    }
+  },
+  "realLearningEffect": "NOT_EVALUATED",
+  "runId": "20261210-01",
+  "sourceCommit": "c561ee6c56239b621a0a45b16a6c2e688441eae5",
+  "sourceURL": "https://github.com/open-spaced-repetition/java-fsrs/tree/c561ee6c56239b621a0a45b16a6c2e688441eae5",
+  "sourcesMatch": "Six core source files LF-normalized equal to sources JAR; bytecode major 61; release JAR has not been rebuilt bit-for-bit",
+  "timezone": "UTC (Surefire JVM)",
+  "executionCommands": [
+    "mvn -B -f pom.xml test -Drv.output=.local/20261210-01/standalone-verified",
+    "mvn -B -f pom-app-compat.xml test -Dtest=CompatibilityTest -Drv.mode=app-compat -Drv.output=.local/20261210-01/app-verified",
+    "mvn -B -f pom.xml test -Drv.output=.local/20261210-01/replay",
+    "./verify-results.ps1 -Standalone .local/20261210-01/standalone-verified -AppCompat .local/20261210-01/app-verified -Replay .local/20261210-01/replay -Output .local/20261210-01/verification-final.json"
+  ],
+  "designSyncedBeforeCommit": "cf91ab5"
+}

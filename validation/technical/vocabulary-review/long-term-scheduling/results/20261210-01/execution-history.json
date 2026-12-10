@@ -1,0 +1,24 @@
+{
+  "dependencyRemediation": "NONE; no exclusions or manual Jackson version overrides",
+  "finalAndReplay": "PASS",
+  "finalAppJUnit": {
+    "errors": 0,
+    "failures": 0,
+    "methods": 1,
+    "skipped": 0
+  },
+  "finalStandaloneJUnit": {
+    "errors": 0,
+    "failures": 0,
+    "methods": 3,
+    "skipped": 0
+  },
+  "fix": "Store original per-request pass/time payload and reject mismatches independently of frozen first rating; also protects non-final retries.",
+  "initialBusiness": {
+    "E3-09": "FAIL: opposite rating on already confirmed request was not rejected",
+    "E3-10": "NOT_RUN after that assertion"
+  },
+  "initialEvidence": ".local/20261210-01/standalone and .local/standalone.log retained; not overwritten",
+  "initialLibraryAndCoreProbe": "PASS",
+  "logicalScenarios": 23
+}

@@ -1,0 +1,94 @@
+{
+  "status": "ENGINEERING_FEASIBLE_WITH_OPEN_POLICY",
+  "realLearningEffect": "NOT_EVALUATED",
+  "scenarioCount": 23,
+  "passed": 23,
+  "failed": 0,
+  "blocked": 0,
+  "notRun": 0,
+  "scenarios": {
+    "E3-01": {
+      "status": "PASS"
+    },
+    "E3-02": {
+      "status": "PASS"
+    },
+    "E3-03": {
+      "status": "PASS"
+    },
+    "E3-04": {
+      "status": "PASS"
+    },
+    "E3-05": {
+      "status": "PASS"
+    },
+    "E3-06": {
+      "status": "PASS"
+    },
+    "E3-07": {
+      "status": "PASS"
+    },
+    "E3-08": {
+      "status": "PASS"
+    },
+    "E3-09": {
+      "status": "PASS"
+    },
+    "E3-10": {
+      "status": "PASS"
+    },
+    "E1-01": {
+      "status": "PASS"
+    },
+    "E1-03": {
+      "status": "PASS"
+    },
+    "E2-01": {
+      "status": "PASS"
+    },
+    "E2-02": {
+      "status": "PASS"
+    },
+    "E2-03": {
+      "status": "PASS"
+    },
+    "E2-04": {
+      "status": "PASS"
+    },
+    "E2-05": {
+      "status": "PASS"
+    },
+    "E2-06": {
+      "status": "PASS"
+    },
+    "E2-07": {
+      "status": "PASS"
+    },
+    "E2-08": {
+      "status": "PASS"
+    },
+    "E2-09": {
+      "status": "PASS"
+    },
+    "E1-02": {
+      "status": "PASS"
+    },
+    "E1-04": {
+      "status": "PASS",
+      "allCompatibilityCallsEqual": true,
+      "semanticHash": "38cfc6edbfd7c584a62ecbbbc9c39f71d6c0a1243da3601041dc19b3edf13c71"
+    }
+  },
+  "independentFormulaTolerance": "max(1e-8,1e-8*max(abs(a),abs(b)))",
+  "replayHashes": {
+    "compatibility-checks.json": "e0eb0c3b708105c18e9116ded1aeaab6e129889852614a8fd3152c4a97081fb1",
+    "compatibility-traces.jsonl": "b97f49ecb831085d7586b5c37dfe64c99aa30d85fefa3dc71d859e055de3db8c",
+    "compatibility-result.json": "38cfc6edbfd7c584a62ecbbbc9c39f71d6c0a1243da3601041dc19b3edf13c71",
+    "core-checks.json": "8738cf086b1de82a2ead2eabb20fd430fadf324699181f7bb050e9e01ef66cc7",
+    "core-traces.jsonl": "eb3b2d9dc47d980385788f46b67fd4c9ae50a981cb808497abfccf58e9a09496",
+    "business-checks.json": "a9937c01f86e49f0cb7e7908f91cf5682a1285d9779f36284594d66ab10d5311",
+    "business-traces.jsonl": "7ee73553723f80b7883e79114df15fb36706cdac3cb649127684ba62bb463df6",
+    "time-adaptation.jsonl": "74abf5eecd414dbacc2be78226c2c027e92800c5a4053d22a33a458fa84575d8"
+  },
+  "scope": "Fixed library probes and single-threaded memory simulation; no production transaction or concurrency verification."
+}

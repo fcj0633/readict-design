@@ -1,6 +1,6 @@
 # RV-EXP-02 实验执行计划
 
-2026-12-10｜v0.1｜未执行。技术原理见 [技术设计](technical-design.md)，判定见 [评价标准](evaluation-rules.md)。
+2026-12-10｜v0.2｜已执行，23/23逻辑场景通过，见 [结果](results/20261210-01/README.md)。以下保留原计划和固定输入；实际命令见 [README](README.md#实际运行)。技术原理见 [技术设计](technical-design.md)，判定见 [评价标准](evaluation-rules.md)。
 
 ## 1. 实施顺序与目录
 
@@ -12,8 +12,8 @@ long-term-scheduling/
   technical-design.md
   experiment-plan.md
   evaluation-rules.md
-  pom.xml                 # 待实现，独立 Maven 实验
-  pom-app-compat.xml      # 待实现，实际应用等效依赖环境
+  pom.xml                 # 已实现，独立 Maven 实验
+  pom-app-compat.xml      # 已实现，实际应用等效依赖环境
   src/test/java/...       # 复用同一核心探针，少量测试/辅助模拟
   results/
     README.md
@@ -22,7 +22,7 @@ long-term-scheduling/
   target/                 # 构建产物，不提交
 ~~~
 
-以下为待实现接口和执行步骤，不表示文件或命令已存在。优先一组参数化测试而非每种排列写一个类。使用 Java 21，显式时钟/Instant，关闭 fuzzing，所有数据合成，不需要词典、真实用户账号或网络服务（依赖下载除外）。
+以下接口和执行步骤现已实现，实际执行结果见 results/20261210-01。优先一组参数化测试而非每种排列写一个类。使用 Java 21，显式时钟/Instant，关闭 fuzzing，所有数据合成，不需要词典、真实用户账号或网络服务（依赖下载除外）。
 
 | 步骤 | 产出及停止条件 |
 | --- | --- |
