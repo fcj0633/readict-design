@@ -20,7 +20,8 @@
 | [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
 | [decisions.md](decisions.md) | 已确认决策、依据及待研究事项 | 原 D-01～D-10 保留 |
 | [acceptance.md](acceptance.md) | 跨功能验收、候选用例及发布准入 | 原 35 项候选用例保留，未执行 |
-| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、精确规则 A / 增强文字过滤 B、自动评价 | 首轮79%覆盖；v0.4取消人工评审 |
+| [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、自动评价 | 第二轮已执行；推荐 A1，自动工程验证达标，语义未评价，待产品评审 |
+| [长期调度实验 RV-EXP-02](../../../../validation/technical/vocabulary-review/long-term-scheduling/README.md) | Java-FSRS 库兼容、实际算法行为及业务时间适配 | 验证设计已编写，未实施、未执行 |
 
 ## 3. 按任务阅读
 
@@ -30,7 +31,7 @@
 | 新词学习开发设计 | FRS-RV-02 → 04 → 05 → 01、06 的相关依赖 → 公共规则及验收 |
 | 旧词复习开发设计 | FRS-RV-03 → 04 → 05 → 01、06 → 公共规则及验收 |
 | 选择题可行性 | FRS-RV-04 → RV-EXP-01 技术设计与执行计划 → 相关决策 |
-| 长期调度评审 | FRS-RV-06 → D-09 → 第 11 节 RV-EXP-02 验证范围 |
+| 长期调度评审 | FRS-RV-06 → D-09 → [RV-EXP-02 技术验证](../../../../validation/technical/vocabulary-review/long-term-scheduling/README.md) |
 | 首页、结算与提醒 | FRS-RV-01 → 05、06 → 验收 |
 | 全流程验收 | acceptance.md → 各规格的对应需求 → 实际验证证据 |
 

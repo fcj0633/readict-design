@@ -19,4 +19,6 @@ UI 新输出默认在原型 .artifacts/ux 中，确认归档时复制选定证�
 
 - [M07 翻译组件真实 API 选型验证](technical/translation/README.md)：阿里云通用翻译、Qwen-MT-Flash、Hy-MT3-Pro；20条固定语料、真实调用、匿名评审、延迟与计费，当前仅设计待执行。
 
-- [RV-EXP-01 牛津词典数据可用性与纯规则选择题实验](technical/vocabulary-review/choice-generation/README.md)：基于正式 OALD10 包的独立实验；技术设计、实施计划、评估规则已编写，尚未运行及人工审核。
+- [RV-EXP-01 牛津词典数据可用性与纯规则选择题实验](technical/vocabulary-review/choice-generation/README.md)：基于正式 OALD10 包的独立实验；第二轮自动验证已执行，推荐 A1 候选，语义未评价。
+
+- [RV-EXP-02 FSRS 长期复习算法工程适配验证](technical/vocabulary-review/long-term-scheduling/README.md)：真实 Java-FSRS 依赖、核心行为及业务时间策略的最小自动验证；设计已完成，未实施、未执行。
