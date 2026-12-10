@@ -17,7 +17,7 @@
 | [FRS-RV-04](specifications/FRS-RV-04-题型与卡片交互.md) | 题型、学习材料展示、反馈及评价提交 | 已按第二轮实测更新 A1 细则，待整体评审 |
 | [FRS-RV-05](specifications/FRS-RV-05-组内调度与进度.md) | 组内顺序、重现、进度及恢复 | 详细正文已编写，精确默认待评审 |
 | [FRS-RV-06](specifications/FRS-RV-06-长期复习计划.md) | 到期条件、复习结果与长期计划 | 按 RV-EXP-02 实测更新；FSRS 推荐规则待整体评审 |
-| [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 第一批规则迁入，异常细则待编写 |
+| [business-rules.md](business-rules.md) | 术语、学习对象、公共生命周期及跨功能约束 | 公共异常细则已完成，第一轮评审修订已登记 |
 | [decisions.md](decisions.md) | 已确认决策、依据及待研究事项 | 原 D-01～D-10 保留 |
 | [acceptance.md](acceptance.md) | 跨功能验收、候选用例及发布准入 | 原 35 项候选用例保留，未执行 |
 | [选择题技术实验 RV-EXP-01](../../../../validation/technical/vocabulary-review/choice-generation/README.md) | OALD10 数据与多义项组合、自动评价 | 第二轮已执行；推荐 A1，自动工程验证达标，语义未评价，待产品评审 |
@@ -36,6 +36,8 @@
 | 全流程验收 | acceptance.md → 各规格的对应需求 → 实际验证证据 |
 
 公共异常与生命周期：优先阅读 [公共业务规则第5～10节](business-rules.md)，包括 RV-COMMON-001～013、7个完整用例、验收追踪及 L-P01～08 决策。关联规格保留正常学习流程定义，不另外建立冲突的异常规则。
+
+[第一轮需求评审及修订记录](review-round-01.md)：用户确认单条语境、04:00学习日、正常学习不放弃，并按推荐修复资料异常阻塞。下一轮开展跨规格一致性评审。
 
 ## 4. 文档维护规则
 
