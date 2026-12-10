@@ -12,6 +12,7 @@ from choice_exp.generator import Generator
 from choice_exp.inventory import inventory, source_replay, rule_audit
 from choice_exp.sampling import freeze, probes
 from choice_exp.review import export_review, read_ratings, read_runs, summarize
+from choice_exp.automatic import Checker, automatic_summary
 
 
 def config_check(c):
@@ -43,7 +44,11 @@ def generate_run(engine, samples, variants, seeds, out, meta):
     write_rows(out / 'attempts.jsonl', attempts)
     write(out / 'run.json', dict(meta, samplesHash=digest(samples), attemptsHash=digest(attempts),
                                  semanticHash=digest(semantic(attempts)), attemptCount=len(attempts)))
-    summary = summarize(attempts)
+    checker = Checker(engine.bundle, engine.config) if variants == ['A'] else None
+    checks = [checker.check(a) for a in attempts] if checker else None
+    summary = automatic_summary(attempts, checks)
+    if checks is not None:
+        write_rows(out / 'automatic-checks.jsonl', checks)
     write(out / 'summary.json', summary)
     require(not any(a['status'] == 'FINAL_CHECK_FAILED' for a in attempts), 'FINAL_CHECK_FAILED: see attempts')
     return summary
@@ -72,6 +77,7 @@ def main():
             p.add_argument('--runs', nargs='+', required=True)
         if command == 'summarize':
             p.add_argument('--ratings')
+            p.add_argument('--bundle', help='Optional bundle for independent A checks; never uses ratings by default')
         if command == 'review-export':
             p.add_argument('--audit-run', help='Optional probe directory with separate rule-audit.jsonl')
     args = parser.parse_args()
@@ -94,7 +100,19 @@ def main():
                         audit_meta['contentHash'] == config['contentHash'], 'AUDIT_BASELINE')
             result = export_review(attempts, out, config['reviewSeed'], extra)
         else:
-            result = summarize(attempts, read_ratings(args.ratings, attempts))
+            if args.ratings:
+                result = summarize(attempts, read_ratings(args.ratings, attempts))  # Historical, explicitly requested.
+            else:
+                checker = Checker(Bundle(args.bundle,config),config) if args.bundle else None
+                groups = {}
+                for variant, seed in sorted({(a['variant'],a['seed']) for a in attempts}):
+                    batch = [a for a in attempts if (a['variant'],a['seed']) == (variant,seed)]
+                    checks = [checker.check(a) for a in batch] if checker and variant == 'A' else None
+                    groups[f'{variant}-{seed}'] = automatic_summary(batch,checks)
+                states = {g['status'] for g in groups.values()}
+                result = {'semanticStatus':'NOT_EVALUATED','groups':groups,
+                          'status': next((s for s in ['AUTOMATED_CHECK_FAILED','AUTOMATED_COVERAGE_BELOW_TARGET',
+                              'AUTOMATED_VERIFICATION_REQUIRED'] if s in states),'AUTOMATED_FEASIBILITY_MET')}
         write(out / 'summary.json', result)
     else:
         started = time.perf_counter()

@@ -126,7 +126,8 @@ class Generator:
         return bool(self.bundle.trusted_lemmas(lemma) - {lemma})
 
     def candidate_order(self, sample_id, lemma, seed):
-        pool = list(self.pools[self.options[lemma]['anchorPos']])
+        pos = self.options[lemma]['anchorPos']
+        pool = list(self.options) if pos == 'unknown' and self.config.get('unknownPosGeneralPool', False) else list(self.pools[pos])
         rng([sample_id, seed, self.bundle.manifest['datasetVersion']]).shuffle(pool)
         return pool
 
@@ -141,7 +142,7 @@ class Generator:
                   'options': [], 'correctOptionId': None, 'candidatePoolSize': 0,
                   'candidateVisits': 0, 'uniqueCandidatesExamined': 0,
                   'filterPrimary': {}, 'filterAll': {}, 'rejections': [], 'passes': [],
-                  'reviewStatus': 'PENDING_REVIEW'}
+                  'semanticStatus': 'NOT_EVALUATED'}
 
         def finish(status, reason):
             result['status'], result['reason'] = status, reason
@@ -163,7 +164,8 @@ class Generator:
         result['targetOption'] = correct
         if self.display_ambiguous(lemma):
             return finish('FALLBACK_RECALL', 'DISPLAY_AMBIGUOUS')
-        if correct['anchorPos'] == 'unknown':
+        result['candidateMode'] = 'POS_UNKNOWN_POOL' if correct['anchorPos'] == 'unknown' else 'SAME_POS'
+        if correct['anchorPos'] == 'unknown' and not self.config.get('unknownPosGeneralPool', False):
             return finish('FALLBACK_RECALL', 'POS_UNKNOWN')
         order = self.candidate_order(sample['sampleId'], lemma, seed)
         result['candidateOrderHash'] = digest(order)
@@ -231,7 +233,9 @@ class Generator:
         for option in options:
             key = option['lemmaKey']
             require(option == self.options[key], 'ALTERED_OPTION')
-            require(option['length'] <= self.config['maxOptionLength'] and option['anchorPos'] == correct['anchorPos'], 'BUDGET_OR_POS')
+            require(option['length'] <= self.config['maxOptionLength'], 'BUDGET')
+            if not (correct['anchorPos'] == 'unknown' and self.config.get('unknownPosGeneralPool', False)):
+                require(option['anchorPos'] == correct['anchorPos'], 'POS')
             require(all(self.bundle.entries[s['entryId']]['lemmaKey'] == key and
                         self.bundle.senses[s['senseId']]['zh'] == s['zh'] for s in option['groups']), 'SOURCE_GROUP')
             if key == lemma:

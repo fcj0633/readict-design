@@ -1,0 +1,15 @@
+{
+  "suiteVersion": "rv-exp-01-round2-v1",
+  "samplingSeed": 20261210,
+  "mainSeed": 20261209,
+  "repeatSeeds": [20261210, 20261211],
+  "repeatSamplingSeed": 20261212,
+  "repeatCount": 30,
+  "sampleCount": 1000,
+  "configurations": {
+    "A0": {"unknownPosGeneralPool": false, "maxOptionLength": 40},
+    "A1": {"unknownPosGeneralPool": true, "maxOptionLength": 40},
+    "A2": {"unknownPosGeneralPool": false, "maxOptionLength": 60},
+    "A3": {"unknownPosGeneralPool": true, "maxOptionLength": 60}
+  }
+}
