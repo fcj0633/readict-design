@@ -1,0 +1,31 @@
+/* App palette and type from readict-app 8bf7854 frontend/src/styles/tokens.css. */
+:root {
+  --canvas: #f5f7f8;
+  --paper: #fff;
+  --ink: #26332f;
+  --secondary: #66736e;
+  --line: #dfe6e3;
+  --green: #32635c;
+  --highlight: #deeee7;
+  --soft: #edf3f0;
+  --control-line: #86968f;
+  --success-bg: #e7f1ec;
+  --error: #9b4036;
+  --error-bg: #fcefed;
+  --warning: #80521d;
+  --warning-bg: #fff4e2;
+  color: var(--ink);
+  color-scheme: light;
+  font: 14px/1.6 system-ui, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: var(--canvas);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p { margin: 0; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+a { color: var(--green); }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+svg { flex: none; }
