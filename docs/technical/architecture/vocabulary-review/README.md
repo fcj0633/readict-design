@@ -4,7 +4,8 @@
 
 - [01 系统概要设计](01-system-design.md)：实际源码、架构、职责、领域模型、核心流程、事务边界、技术取舍及后续任务。
 - [02 学习任务与状态详细设计](02-learning-task-and-state.md)：身份、显式生命周期初始化、阶段与终态、正式事件、跨组恢复、取消及状态不变量；待整体技术评审。
-- 后续详细设计（尚未编写）：03 组内调度；04 材料与题目；05 长期计划；06 数据模型；07 API与一致性；08 实施计划。相邻主题可按需要合并，避免重复定义。
+- [03 组内调度详细设计](03-group-scheduling.md)：FIFO排序、P-last间隔、当前题占用、暂停与暂缓、固定结算及需求轨迹复核；待整体技术评审。
+- 后续详细设计（尚未编写）：04 材料与题目；05 长期计划；06 数据模型；07 API与一致性；08 实施计划。相邻主题可按需要合并，避免重复定义。
 
 基线：[应用 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726)、[设计与原型 c46b4b4](https://github.com/fcj0633/readict-design/commit/c46b4b4c94862101e3936dc8dc14f6c743e70a99)；[需求](../../../requirements/modules/vocabulary-review/README.md)、[统一业务契约](../../../requirements/modules/vocabulary-review/business-state-transitions.md)、[UI设计](../../../ux/design/vocabulary-review/README.md)、[原型验收](../../../../prototypes/vocabulary-review-ui/validation/README.md)。
 
