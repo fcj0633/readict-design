@@ -1,0 +1,10 @@
+# 单词复习模块技术设计
+
+2026-12-12｜概要设计 RV-SAD 0.1｜待详细设计及评审，未实施。
+
+- [01 系统概要设计](01-system-design.md)：实际源码、架构、职责、领域模型、核心流程、事务边界、技术取舍及后续任务。
+- 后续详细设计（尚未编写）：02 学习任务与状态；03 组内调度；04 材料与题目；05 长期计划；06 数据模型；07 API与一致性；08 实施计划。相邻主题可按需要合并，避免重复定义。
+
+基线：[应用 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726)、[设计与原型 c46b4b4](https://github.com/fcj0633/readict-design/commit/c46b4b4c94862101e3936dc8dc14f6c743e70a99)；[需求](../../../requirements/modules/vocabulary-review/README.md)、[统一业务契约](../../../requirements/modules/vocabulary-review/business-state-transitions.md)、[UI设计](../../../ux/design/vocabulary-review/README.md)、[原型验收](../../../../prototypes/vocabulary-review-ui/validation/README.md)。
+
+维持 Java 模块化单体、React 前端、同一 MySQL。先确定职责和领域模型，再定表与接口；不引入微服务、Redis、MQ、通用工作流或事件溯源。当前仅新增增量设计，不修改正式 V1.1 基线、readict-app 或数据库。
