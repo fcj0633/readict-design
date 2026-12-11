@@ -3,6 +3,7 @@
 - [UI/UX 原始需求](requirements.md)：原始输入，旧学习库/复习描述以 [需求基线](../requirements/README.md) 的确认范围为准。
 - [设计规范和组件划分](design-spec.md)：当前原型的设计规则。
 - [阅读器调研](research/阅读器界面调研分析.docx)：布局与交互的参考分析。
+- [单词复习 UI/UX 详细设计](design/vocabulary-review/README.md)：基于最新需求及实际应用源码的页面、视觉、交互与 Agent 原型实施规格；待原型体验确认，不修改 V1.1。
 - [单词学习与复习竞品研究](research/vocabulary-review/README.md)：RESEARCH-REVIEW-01，阶段一调查不背单词与 Readlang；不改变 V1.1 需求范围。
 - [视觉方案](assets/concepts/)：三张初稿与选定修订稿 reader-selected.png。
 - [参考截图](assets/references/)：从调研文档提取的源参考。
