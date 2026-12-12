@@ -1,6 +1,6 @@
 # 技术设计与选型
 
-- [单词复习模块系统概要设计](architecture/vocabulary-review/README.md)：RV-SAD 0.1，模块化单体、任务/组/题目身份、A1及FSRS、跨组取消、正式提交及详细设计安排。
+- [单词复习模块](architecture/vocabulary-review/README.md) 已完成概要和详细设计，并形成 [08 实施计划](architecture/vocabulary-review/08-implementation-plan.md) 与 [RV-DEV-01～08 开发任务](implementation/vocabulary-review/README.md)。
 
 - [M02-Q01 COL 词典覆盖质量优化设计与执行计划](implementation/M02-Q01-COL词典覆盖质量优化设计与执行计划.md)：Q01-01 已实际复现r4和活动库50词，交付trace／只读query及[17词追踪报告](../../validation/implementation/m02/coverage-q01-2026-12-02/README.md)；Q01-02～06未实施，未改采用规则或切换数据集，统计差异与审核边界见报告。
 

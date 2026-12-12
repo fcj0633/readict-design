@@ -37,7 +37,7 @@
 
 公共异常与生命周期：优先阅读 [公共业务规则第5～10节](business-rules.md)，包括 RV-COMMON-001～013、7个完整用例、验收追踪及 L-P01～08 决策。关联规格保留正常学习流程定义，不另外建立冲突的异常规则。
 
-[第一轮需求评审及修订记录](review-round-01.md)：用户确认单条语境、04:00学习日、正常学习不放弃，并按推荐修复资料异常阻塞。[第二轮评审及修订记录](review-round-02.md) 已完成；跨规格联动以 [业务状态与事件转换](business-state-transitions.md) 为共同依据。[第三轮评审及修订记录](review-round-03.md) 已完成；组终态、跨组取消、系统异常暂缓及 STAT-01～10 统一见业务状态契约。下一轮进行可实现性与可验收性评审。
+[第一轮需求评审及修订记录](review-round-01.md)：用户确认单条语境、04:00学习日、正常学习不放弃，并按推荐修复资料异常阻塞。[第二轮评审及修订记录](review-round-02.md) 已完成；跨规格联动以 [业务状态与事件转换](business-state-transitions.md) 为共同依据。[第三轮评审及修订记录](review-round-03.md) 已完成；组终态、跨组取消、系统异常暂缓及 STAT-01～10 统一见业务状态契约。实施检查和待批准细则见 [第八阶段实施计划](../../../technical/architecture/vocabulary-review/08-implementation-plan.md)。开发路径见 [任务导读](../../../technical/implementation/vocabulary-review/README.md)，首项为 [RV-DEV-01](../../../technical/implementation/vocabulary-review/RV-DEV-01.md)。
 
 ## 4. 文档维护规则
 
@@ -51,4 +51,4 @@ PRD 负责背景、目标、整体旅程和范围；详细行为由对应 FRS �
 
 原 [主 PRD](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-study-review-DRAFT.md) 和 [配套清单](https://github.com/fcj0633/readict-design/blob/95ad2584c90b499d1723132c38b381d61608856a/docs/requirements/prd/PRD-vNext-vocabulary-review-decisions-and-cases.md) 保留于 Git 历史；旧文件路径改为导航页。原第 1～4 章主体进入 PRD，第 5 章公共概念和生命周期进入公共规则，具体功能规则归入六份规格；原第 6～15 章尚未编写的安排已迁入各文档的后续编写范围。原选择题实验方案独立存放，35 项候选验收与 10 项决策保持原编号。
 
-FRS-RV-01～06 已完成详细正文；RV-EXP-01 和 RV-EXP-02 专项工程验证均已完成，建议结束专项研究；公共异常与生命周期正文已完成；下一步整体需求一致性评审、候选默认确认及验收收尾。FRS-RV-01、05 的精确组织、排序、恢复及统计默认待评审。长期调度真实库兼容和核心行为已验证，推荐参数及跨日保护已写入 FRS-RV-06；待整体评审确认政策并开展正式技术与UX设计；原型试用待完成；2026-12-10 已根据 RV-EXP-01 第二轮实测登记 A1 推荐细则、降级、题目实例及补充验收；专项工程验证建议结束，语义未评价；没有修改应用代码、数据库或正式 V1.1 需求。
+FRS-RV-01～06、公共规则、两项专项工程验证、可交互原型及详细技术设计均已形成。第八阶段任务包已编写，隔离验证可从 RV-DEV-01 开始。精确业务默认、模型策略、时区及历史政策的批准门槛见实施计划。A1 语义质量、使用真实服务的原型交互及正式应用验收仍待相应任务验证。

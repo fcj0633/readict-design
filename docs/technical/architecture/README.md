@@ -1,6 +1,6 @@
 # 架构与模块设计
 
-- [单词复习模块系统概要设计](vocabulary-review/README.md)：基于实际应用、需求、专项验证和原型的增量架构设计；领域模型、模块、事务及详细设计方向，未实施。
+- [单词复习模块](vocabulary-review/README.md) 包含概要与 02–07 详细技术设计。[08 实施计划](vocabulary-review/08-implementation-plan.md) 连接设计依据、剩余门槛和 [正式开发任务](../implementation/vocabulary-review/README.md)。
 
 存放整体架构、阅读内核、接口与数据、认证和部署等技术设计。
 
