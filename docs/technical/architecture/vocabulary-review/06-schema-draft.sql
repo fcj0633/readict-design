@@ -1,4 +1,4 @@
--- RV-DD-06 0.1 | MySQL 8.x / InnoDB design draft, NOT a Flyway migration.
+-- RV-DD-06 0.2 | MySQL 8.x / InnoDB design draft, NOT a Flyway migration.
 -- Use UTC DATETIME(3), UUID BINARY(16), signed BIGINT consistent with Java long.
 -- Review schema on the actual MySQL version before migration. No production execution.
 -- Existing app_user and user_favorite_word are defined by V2 and V9.
@@ -6,7 +6,7 @@
 CREATE TABLE review_user_state (
   user_id BINARY(16) NOT NULL,
   zone_id VARCHAR(64) CHARACTER SET ascii COLLATE ascii_bin NULL,
-  auto_audio BOOLEAN NOT NULL DEFAULT FALSE,
+  auto_audio BOOLEAN NOT NULL DEFAULT TRUE,
   version BIGINT NOT NULL DEFAULT 0,
   created_at DATETIME(3) NOT NULL,
   updated_at DATETIME(3) NOT NULL,

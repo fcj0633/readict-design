@@ -1,8 +1,10 @@
 # 单词复习：统一数据模型详细设计
 
-版本：RV-DD-06 0.1｜2026-12-12｜状态：设计草案，待07一致性评审与真实MySQL验证；未实施。
+版本：RV-DD-06 0.2｜2026-12-12｜状态：设计草案，待07一致性评审与真实MySQL验证；未实施。
 
 [技术导读](README.md) · [01概要](01-system-design.md) · [02任务](02-learning-task-and-state.md) · [03调度](03-group-scheduling.md) · [04材料](04-question-generation.md) · [05长期计划](05-long-term-scheduling.md) · [完整DDL草案](06-schema-draft.sql)
+
+0.2修订：按[07 API与一致性](07-api-and-consistency.md)核对FRS-RV-04，自动发音默认由false修正为true；其余九表结构不变。
 
 ## 1. 目标、约束和源码依据
 
@@ -99,7 +101,7 @@ ON DUPLICATE KEY UPDATE user_id=user_id;
 SELECT * FROM review_user_state WHERE user_id=:user FOR UPDATE;
 ~~~
 
-auto_audio默认false是保守技术候选，zone_id初始NULL，学习时区经用户确认/校验后才允许完成归属。不会因为迁移为每个用户硬设UTC或服务器时区。有效写入在同事务更新version；纯查询、已确认回执重放不推进。此全局版本可支持首页及多端响应拒绝过期结果，但不能代替到期时间快照：没有写操作也可能到期或跨04:00，返回serverNow/learningDate仍必要。
+auto_audio默认true，依据FRS-RV-04已确认规则（07修正0.1偏差），zone_id初始NULL，学习时区经用户确认/校验后才允许完成归属。不会因为迁移为每个用户硬设UTC或服务器时区。有效写入在同事务更新version；纯查询、已确认回执重放不推进。此全局版本可支持首页及多端响应拒绝过期结果，但不能代替到期时间快照：没有写操作也可能到期或跨04:00，返回serverNow/learningDate仍必要。
 
 ## 5. 各表详细设计
 
@@ -390,6 +392,6 @@ WHERE p.favorite_id IS NULL OR p.revoked_at IS NOT NULL;
 
 ## 11. 交付和待评审项
 
-DDL草案含九表、完整字段/主键/唯一键/索引/FK/CHECK，供Agent实现前评审，而非可直接上线的迁移。查询示意明确可信校验边界；真实语法、执行计划、迁移和并发没有在本轮运行。自动发音默认false、独立协调行、历史墓碑、题面关闭即清理、JSON最小快照、请求全用户唯一键为本轮推荐决策，需在07/整体技术评审收口；模型策略、时区、历史期限、严格commit时间仍未批准。不修改既有需求或正式应用。
+DDL草案含九表、完整字段/主键/唯一键/索引/FK/CHECK，供Agent实现前评审，而非可直接上线的迁移。查询示意明确可信校验边界；真实语法、执行计划、迁移和并发没有在本轮运行。自动发音默认true（已确认需求）、独立协调行、历史墓碑、题面关闭即清理、JSON最小快照、请求全用户唯一键为本轮推荐决策，需在07/整体技术评审收口；模型策略、时区、历史期限、严格commit时间仍未批准。不修改既有需求或正式应用。
 
 下一阶段07 API与一致性：确定HTTP请求/响应、请求指纹、所有版本及资格语义、历史确认与最新状态分离、完整锁顺序和事务时序、读快照、有效发生时间及异常码；随后08实施计划。只有相关待决项关闭后，才将DDL草案转换为正式Flyway迁移。
