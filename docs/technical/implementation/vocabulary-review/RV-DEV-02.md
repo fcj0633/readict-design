@@ -1,6 +1,6 @@
 # RV-DEV-02 状态机、写入协调与回执基础
 
-[任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
+[任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md) · [实际验证及调用契约](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md)
 
 ## 交付与前置
 

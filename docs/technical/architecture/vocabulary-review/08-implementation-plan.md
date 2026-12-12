@@ -6,7 +6,7 @@
 
 ## 1. 实施准备度与依据
 
-**RV-DEV-01 隔离验证与持久化基础已验收，可进入 RV-DEV-02。** V13/V14 与核心持久化已在 MySQL 测试环境验证。依赖产品候选的业务实现和功能开放继续按各自门槛推进。[实际验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
+**RV-DEV-01 持久化和 RV-DEV-02 状态机、协调及回执均已验收。** V13/V14 与真实 MySQL 协调已验证。03 的代码依赖已满足，待其相关决定关闭。05 可开始适配与恢复验证。[RV-DEV-02 交接](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md)[实际验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
 
 | 依据 | 当前状态与用法 |
 | --- | --- |
