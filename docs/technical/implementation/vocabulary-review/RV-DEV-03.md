@@ -2,6 +2,8 @@
 
 [任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
 
+2026-12-12｜已通过定向验收｜[实施证据、批准细则与 04 交接](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md)
+
 ## 交付与前置
 
 依赖 [RV-DEV-02](RV-DEV-02.md)。在 [RV-P02、RV-P05 的相关默认](../../architecture/vocabulary-review/08-implementation-plan.md) 批准后，交付固定成员的建组、恢复、暂停、选题占用、确认阻断、取消及固定结算。真实收藏新建和取消同复习状态一起确认。向 04 提供可重试 slot 及资料资格边界，向 06 提供可复用组变更与结算逻辑。

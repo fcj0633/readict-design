@@ -1,12 +1,12 @@
 # 单词复习模块实施计划
 
-2026-12-12｜第八阶段实施准备｜任务已拆分，复习功能尚未实施
+2026-12-12｜第八阶段实施准备与进度
 
 [技术设计导读](README.md) · [开发任务与进度](../../implementation/vocabulary-review/README.md) · [第一项 RV-DEV-01](../../implementation/vocabulary-review/RV-DEV-01.md)
 
 ## 1. 实施准备度与依据
 
-**RV-DEV-01 持久化和 RV-DEV-02 状态机、协调及回执均已验收。** V13/V14 与真实 MySQL 协调已验证。03 的代码依赖已满足，待其相关决定关闭。05 可开始适配与恢复验证。[RV-DEV-02 交接](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md)[实际验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
+**RV-DEV-01～03 已验收。** 持久化、学习状态机、写入协调和回执、建组调度及收藏协作已通过各自的 MySQL 定向验证。04 的代码依赖已满足，正式材料及发布仍按其决定门槛推进。05 可开始适配与恢复验证。[RV-DEV-03 交接](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md) · [RV-DEV-02 交接](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md) · [RV-DEV-01 验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
 
 | 依据 | 当前状态与用法 |
 | --- | --- |
@@ -26,7 +26,7 @@
 | 相关正式实现前 | [业务契约 §7](../../../requirements/modules/vocabulary-review/business-state-transitions.md) 要求按服务端有效发生时间计入 04:00 学习日。[07 §11](07-api-and-consistency.md) 的事务内采样和 MySQL 物理 commit 可能分属两个学习日，影响首评、完成、长期计划与统计的同一事实。 | 确认 RV-P04。采纳后使记录时间、学习日、计划与回执在同一事务保存，明确跨界样例。若要求按物理 commit，暂停涉及时点的实现，先修订 05/07 原子契约。 |
 | 相关正式实现前 | 06 历史墓碑与回执依赖取消后最小保留。应用 V9/V10 保持收藏物理删除与例句级联，收藏回执有自己的 24 小时过期语义。 | 先明确 RV-P05 的字段和重放范围。复习历史关联 profile 墓碑，关闭题面当场清理材料。历史自动清理留待专门策略。 |
 | 01 已验证 | MySQL 8.0.44 隔离实例已验证生成列、NULL 唯一、CHECK、复合外键和 Flyway 部分失败恢复，现有测试库已迁至 V14。 | 当前 slot 归属、跨表事件指针、活动成员释放及竞争由相关事务任务实现和验证。[验证记录](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md) |
-| 对应任务解决 | `FavoriteService.save/persist` 目前先锁 book，`delete` 先锁 favorite。现有 controller 调用只传 userId，事务内协调还需重新核对认证版本。 | 02 建立 app_user 共享锁及协调行。03 将真实新建与取消接入同一锁序，入口传递可信 principal 版本。与普通收藏、设置、密码变更及词典激活跑竞争验证。 |
+| 03 已验证 | V14 激活后，收藏写入口传递可信 principal 版本。`FavoriteService` 先锁账号及用户协调行，再取原有书籍或收藏锁。 | 已验证收藏并发去重和双组取消原子性。取消与正式提交、词典激活和其余组合竞争在后续联验。[RV-DEV-03 验收](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md) |
 | 对应任务解决 | 普通查词会混合多个可信区域，收藏展示会回退首义快照。Java 小写和空白处理与实验 full casefold 有差异。 | 04 使用显式数据集、可信收藏身份和完整义项投影。按 [04 §4.2](04-question-generation.md) 核验 Unicode 规则，保留未知词性池与降级，不用展示回退评分。 |
 | 对应任务解决 | 认证采用方法与路径白名单，复习路由尚不存在。原型 Mock 通过数组序号作答、在本地生成阶段与计数。 | 06 接入精确认证与 CSRF。07 为复习页加严格 `safeReturnTo`，选择改用服务端 optionId，反馈、进度和未知提交都按正式版本及回执处理。 |
 | 首版后优化 | 当前未测正式 JVM 的索引峰值、长历史规模、浏览器外的可访问性和题目语义质量。 | 04、08 记录实际体积、延迟和视觉证据。容量参数按测量调整。独立评估语义、历史自动清理、自动词典迁移和更广设备范围。 |
@@ -38,10 +38,10 @@
 | 编号与状态 | 推荐及理由 | 影响与批准门槛 |
 | --- | --- | --- |
 | RV-P01 · 待产品/技术确认 | 采用 C-P01～05 的 A1，已知 POS 同池、未知通用池、40 Unicode 码点、完整组、冲突过滤和保守降级。沿用第二轮的结构门槛与首版原型容量。 | 冻结 04 生产生成规则前，确认 40 码点与固定题交互。07 的展示验收再核对真实字典材料在桌面和窄屏的容量。依据 [D-04/05、C-P01～05](../../../requirements/modules/vocabulary-review/decisions.md)。 |
-| RV-P02 · 待产品确认余项 | 以 FRS-RV-01 §10、FRS-RV-05 §12 和统一业务契约保留的精确默认为起点。稳定 FIFO、两类组各有一个活动组、回队尾、有效规模与统计、入口默认按已有设计，易于恢复和核对。 | 03/06 实现受影响契约前确认已批准与待定的逐项映射。尤其明确 L-P02 的同学习日多个合法完成事件按事件计、入口提示及精确排序。三轮已明确修订不再重复批准。[FRS-RV-01](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-01-学习任务管理.md) · [FRS-RV-05](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-05-组内调度与进度.md) |
+| RV-P02 · 03 建组与轮转细则已确认 | 以 FRS-RV-01 §10、FRS-RV-05 §12 和统一业务契约保留的精确默认为起点。稳定 FIFO、两类组各有一个活动组、回队尾、有效规模与统计、入口默认按已有设计，易于恢复和核对。 | 2026-12-12 批准 03 的建组排序、轮转与组内统计口径，见 [RV-DEV-03 批准记录](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md)。06/07 继续确认 L-P02 的同学习日多个合法完成事件的展示口径、首页入口提示及相关排序。三轮已明确修订不再重复批准。[FRS-RV-01](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-01-学习任务管理.md) · [FRS-RV-05](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-05-组内调度与进度.md) |
 | RV-P03 · 待产品及配置冻结 | D-09/S-P01～10 采用实验的 Java-FSRS 1.0.0、21 参数配置、Good/Again、精确到期、首次 `min(rawDue, completedAt + 24h)`、Again `max(rawDue, completedAt + 24h)`。接受方案 C 对长暂停的已知近似。 | 05 可先打通库调用、状态恢复和证据对比。业务策略进入正式路径前批准精确配置及到期行为，06 最终提交依赖其通过。[05 §3、6、11](05-long-term-scheduling.md) · [FRS-RV-06 §8、11](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-06-长期复习计划.md) |
 | RV-P04 · 待产品/技术确认 | 沿用 [07 §5.2、11](07-api-and-consistency.md) 的候选：浏览器建议 IANA ZoneId，首次经用户明确确认，后续仅显式修改。按边界 Instant 比较，DST gap 向后平移、overlap 用较早 offset。取得必要锁并核对资格后采一次 UTC 毫秒 `acceptedAt`，成功 commit 后生效。 | 06 写入时间语义前批准具体例子：03:59:59.900 采样、04:00:00.100 物理提交归前一学习日。等待锁后才采样则按新日，失败重试重新采样，已确认重放保留原值。时区修改只影响未来，精确到期不受 04:00/DST 改写。07 依同一批准实现首次使用。 |
-| RV-P05 · 01 最小历史字段白名单已确认 | 首版批准最小事实：墓碑、完成与代次证据、固定结算、请求确认 ID/指纹与最小确认。取消移除当前题面和私人资料访问，确认回放遵循当前权限。采用 L-P01～08 中尚待定的历史、坏题及版本细则。 | 2026-12-12 确认 01 的最小历史字段及首版不启用自动清理，详见 [签收与范围](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)。03/04/06 实现相关取消、资料资格和回放前确认行为。发布需核对完整保留/重放契约。物理清理期限、最大请求有效窗口和账号彻底删除另闭环，无该批准不启用清理作业。[06 §8–9](06-data-model.md) · [07 §9](07-api-and-consistency.md) |
+| RV-P05 · 01 最小历史字段及 03 相关行为已确认 | 首版批准最小事实：墓碑、完成与代次证据、固定结算、请求确认 ID/指纹与最小确认。取消移除当前题面和私人资料访问，确认回放遵循当前权限。采用 L-P01～08 中尚待定的历史、坏题及版本细则。 | 2026-12-12 确认 01 的最小历史字段及首版不启用自动清理，详见 [签收与范围](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)。2026-12-12 批准 03 的占用保留、确认作废重入和收藏异常处置，见 [RV-DEV-03 批准记录](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md)。04/06 继续确认各自的资料资格及回放细则。发布需核对完整保留/重放契约。物理清理期限、最大请求有效窗口和账号彻底删除另闭环，无该批准不启用清理作业。[06 §8–9](06-data-model.md) · [07 §9](07-api-and-consistency.md) |
 | RV-P06 · 01 九表及迁移已签收 | 以九表草案、同库事务、协调锁和严格 DTO 为默认。[06 §8.1](06-data-model.md) 的回填适用于首次启用且目标无历史。短维护窗口隔离所有旧写者，版本号在落地时核定。 | 2026-12-12 按 [真实 MySQL 证据](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md) 签收九表及首次回填，采用 V13/V14。任一目标若存在真实学习历史或无法隔离旧写者，须停在相应部署步骤。08 单独核对发布授权及恢复演练。 |
 
 ## 4. 设计、实验与正式实现复用矩阵
