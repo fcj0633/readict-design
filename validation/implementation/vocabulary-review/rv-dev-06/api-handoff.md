@@ -40,4 +40,4 @@
 | 503 | REVIEW_PREPARATION_UNAVAILABLE、REVIEW_RECONCILE_REQUIRED、REVIEW_SCAN_BUSY、SYSTEM_NOT_READY，准备可重试，写入未知仍按原键核对。 |
 | 500 | INTERNAL_ERROR，按结果未知处理。 |
 
-[真实响应样本](api-responses.json) 取自隔离库夹具及实际 HTTP 请求。部分 UUID 与时间来自各自独立场景。
+[真实响应样本](api-responses.json) 取自隔离库夹具及实际 HTTP 请求。部分 UUID 与时间来自各自独立场景。07 联调修正四选一和自主回忆的题前 headword／ipa 投影，当时的 06 样本继续保留。[07 验收](../rv-dev-07/README.md)

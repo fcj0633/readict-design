@@ -1,6 +1,6 @@
 # 单词复习开发任务与进度
 
-2026-12-12｜第八阶段任务包｜RV-DEV-01～06 已验收
+2026-12-13｜第八阶段任务包｜RV-DEV-01～07 已验收
 
 先读 [实施计划及批准记录](../../architecture/vocabulary-review/08-implementation-plan.md)，再打开 **[RV-DEV-01](RV-DEV-01.md)**。任务以[应用基线 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726) 和[详细设计基线 0d010df](https://github.com/fcj0633/readict-design/commit/0d010df438533a766baa9bcd8a3969d56941c0fe) 为起点。每次开工先核对当前应用提交与本任务依赖的文件。正式交付基线待相应批准后按 [handoff 模板与索引](../../../handoffs/README.md) 发布。
 
@@ -14,8 +14,8 @@
 | [RV-DEV-04 可信词典材料、A1 与题面发布](RV-DEV-04.md) | 03 | RV-P01/P05 本阶段细则已批准，固定样本和版本竞争通过。 | 完成 | [2826eaf](https://github.com/fcj0633/readict-app/commit/2826eaf25a8e6732b84335f9bb16b5fdeb83fe57) · [验收与 06 交接](../../../../validation/implementation/vocabulary-review/rv-dev-04/README.md) |
 | [RV-DEV-05 FSRS 适配与计划恢复](RV-DEV-05.md) | 02 | RV-P03 已批准，实际应用的完成计算、资格核验及真实 MySQL 跨进程恢复通过。 | 完成 | [d4475f6](https://github.com/fcj0633/readict-app/commit/d4475f669e276379039a6fc70217ba25b09208e8) · [验收与 06 交接](../../../../validation/implementation/vocabulary-review/rv-dev-05/README.md) |
 | [RV-DEV-06 作答、原子提交与完整 API](RV-DEV-06.md) | 04、05 | RV-P02/P03/P04/P05 受影响契约关闭。真实并发与正常 API 可交给前端。 | 完成 | [311818a](https://github.com/fcj0633/readict-app/commit/311818ac90ccea77655c272470ed79bc4693604f) · [验收记录](../../../../validation/implementation/vocabulary-review/rv-dev-06/README.md) · [正式 API 交接](../../../../validation/implementation/vocabulary-review/rv-dev-06/api-handoff.md) |
-| [RV-DEV-07 正式前端接入](RV-DEV-07.md) | 06 | 已批准的时区和界面口径可由真实 API 验证，登录后完整学习及恢复通过。 | 具备开工条件，实施计划保留 | [真实 API 样本](../../../../validation/implementation/vocabulary-review/rv-dev-06/api-responses.json) |
-| [RV-DEV-08 集成验收与部署恢复说明](RV-DEV-08.md) | 07 | 核心真实验收和恢复通过，记录首版发布决定及遗留限制。 | 待 07 | 待产生 |
+| [RV-DEV-07 正式前端接入](RV-DEV-07.md) | 06 | 已批准的时区和界面口径可由真实 API 验证，登录后完整学习及恢复通过。 | 完成 | [15582c1](https://github.com/fcj0633/readict-app/commit/15582c1c7d7cf51503fbae95124fb7c6d56c6c8a) · [浏览器验收与截图](../../../../validation/implementation/vocabulary-review/rv-dev-07/README.md) |
+| [RV-DEV-08 集成验收与部署恢复说明](RV-DEV-08.md) | 07 | 核心真实验收和恢复通过，记录首版发布决定及遗留限制。 | 具备开工条件 | [07 验收交接](../../../../validation/implementation/vocabulary-review/rv-dev-07/README.md) |
 
 关键路径为 `01 → 02 → 03 → 04 → 06 → 07 → 08`。并行路径为 `02 → 05 → 06`。04 与 05 的交付接口由 [04 §11](../../architecture/vocabulary-review/04-question-generation.md)、[05 §5、12](../../architecture/vocabulary-review/05-long-term-scheduling.md) 和 [07 §7–8](../../architecture/vocabulary-review/07-api-and-consistency.md) 约定。中间任务成果可合入支撑后续开发，复习入口整体开放须通过 08。
 
