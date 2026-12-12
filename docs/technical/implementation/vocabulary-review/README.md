@@ -1,6 +1,6 @@
 # 单词复习开发任务与进度
 
-2026-12-12｜第八阶段任务包｜RV-DEV-01～03 已验收
+2026-12-12｜第八阶段任务包｜RV-DEV-01～04 已验收
 
 先读 [实施计划及批准记录](../../architecture/vocabulary-review/08-implementation-plan.md)，再打开 **[RV-DEV-01](RV-DEV-01.md)**。任务以[应用基线 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726) 和[详细设计基线 0d010df](https://github.com/fcj0633/readict-design/commit/0d010df438533a766baa9bcd8a3969d56941c0fe) 为起点。每次开工先核对当前应用提交与本任务依赖的文件。正式交付基线待相应批准后按 [handoff 模板与索引](../../../handoffs/README.md) 发布。
 
@@ -11,9 +11,9 @@
 | [RV-DEV-01 隔离验证与持久化基础](RV-DEV-01.md) | 无 | 先核实 `readict_test` 和实装版本。RV-P05 迁移所需最小数据政策、RV-P06 技术签收及核心 DB 检查完成后，移交持久化基线。 | 完成 | [eb1fe93](https://github.com/fcj0633/readict-app/commit/eb1fe93355176ed01d2281fb172aac6414a17937) · [隔离与应用验证记录](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md) |
 | [RV-DEV-02 状态机、写入协调与回执基础](RV-DEV-02.md) | 01 | 状态机、协调及回执已通过定向验收。 | 完成 | [7a6ba05](https://github.com/fcj0633/readict-app/commit/7a6ba0506a55acbbf67f0d2060d4e0767d5f3179) · [验证与调用契约](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md) |
 | [RV-DEV-03 建组、调度与收藏协作](RV-DEV-03.md) | 02 | RV-P02/P05 本阶段细则已批准，组与收藏事务已通过定向验收。 | 完成 | [90177be](https://github.com/fcj0633/readict-app/commit/90177be3cb22ded691c1eb8510b7965ca8af6a7b) · [验收与调用契约](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md) |
-| [RV-DEV-04 可信词典材料、A1 与题面发布](RV-DEV-04.md) | 03 | RV-P01/P05 相关决定关闭。可信材料、A1 固定样本与版本竞争检查通过。 | 03 依赖已满足，待相关批准 | 待产生 |
+| [RV-DEV-04 可信词典材料、A1 与题面发布](RV-DEV-04.md) | 03 | RV-P01/P05 本阶段细则已批准，固定样本和版本竞争通过。 | 完成 | [2826eaf](https://github.com/fcj0633/readict-app/commit/2826eaf25a8e6732b84335f9bb16b5fdeb83fe57) · [验收与 06 交接](../../../../validation/implementation/vocabulary-review/rv-dev-04/README.md) |
 | [RV-DEV-05 FSRS 适配与计划恢复](RV-DEV-05.md) | 02 | 可以与 03–04 并行。RV-P03 关闭后，交付可用于正式提交的完成计算。 | 可开始适配与恢复验证，策略待批准 | 待产生 |
-| [RV-DEV-06 作答、原子提交与完整 API](RV-DEV-06.md) | 04、05 | RV-P02/P03/P04/P05 受影响契约关闭。真实并发与正常 API 可交给前端。 | 待 04、05 与相关批准 | 待产生 |
+| [RV-DEV-06 作答、原子提交与完整 API](RV-DEV-06.md) | 04、05 | RV-P02/P03/P04/P05 受影响契约关闭。真实并发与正常 API 可交给前端。 | 04 依赖已满足，待 05 与相关批准 | 待产生 |
 | [RV-DEV-07 正式前端接入](RV-DEV-07.md) | 06 | 已批准的时区和界面口径可由真实 API 验证，登录后完整学习及恢复通过。 | 待 06 | 待产生 |
 | [RV-DEV-08 集成验收与部署恢复说明](RV-DEV-08.md) | 07 | 核心真实验收和恢复通过，记录首版发布决定及遗留限制。 | 待 07 | 待产生 |
 

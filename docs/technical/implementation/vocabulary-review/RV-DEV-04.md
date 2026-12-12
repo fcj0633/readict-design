@@ -2,6 +2,8 @@
 
 [任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
 
+2026-12-12｜已通过定向验收｜[批准细则、实施证据与 06 交接](../../../../validation/implementation/vocabulary-review/rv-dev-04/README.md)
+
 ## 交付与前置
 
 依赖 [RV-DEV-03](RV-DEV-03.md)，并关闭 [RV-P01 的 A1 精确规则和 RV-P05 的词典版本/历史细则](../../architecture/vocabulary-review/08-implementation-plan.md)。交付可复用的词典资格核验、活动数据集候选索引、三类题面及替代自主回忆、两阶段题面发布和后续服务端判分所需的冻结材料。
