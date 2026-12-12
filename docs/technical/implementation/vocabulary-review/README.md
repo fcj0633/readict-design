@@ -17,6 +17,8 @@
 | [RV-DEV-07 正式前端接入](RV-DEV-07.md) | 06 | 已批准的时区和界面口径可由真实 API 验证，登录后完整学习及恢复通过。 | 完成 | [15582c1](https://github.com/fcj0633/readict-app/commit/15582c1c7d7cf51503fbae95124fb7c6d56c6c8a) · [浏览器验收与截图](../../../../validation/implementation/vocabulary-review/rv-dev-07/README.md) |
 | [RV-DEV-08 集成验收与部署恢复说明](RV-DEV-08.md) | 07 | 核心真实验收和恢复通过，记录首版发布决定及遗留限制。 | 完成（隔离验收） | [5d17c42](https://github.com/fcj0633/readict-app/commit/5d17c424aa2b36e4d04f2e5037a1f259d5df43de) · [08 验收记录](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/README.md) · [部署与恢复](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/deployment-and-recovery.md) |
 
+本机 `readict_dev` 已在独立授权下迁移到 V14 并通过启用冒烟。正式运行范围见 [本机启用记录](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13-dev/README.md)。
+
 关键路径为 `01 → 02 → 03 → 04 → 06 → 07 → 08`。并行路径为 `02 → 05 → 06`。04 与 05 的交付接口由 [04 §11](../../architecture/vocabulary-review/04-question-generation.md)、[05 §5、12](../../architecture/vocabulary-review/05-long-term-scheduling.md) 和 [07 §7–8](../../architecture/vocabulary-review/07-api-and-consistency.md) 约定。中间任务成果可合入支撑后续开发，复习入口整体开放须通过 08。
 
 ## 执行和更新约定

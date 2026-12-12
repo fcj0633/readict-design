@@ -1,0 +1,193 @@
+{
+  "migration": {
+    "applied": 2,
+    "flywayValidated": true,
+    "repeatApplied": 0,
+    "review": {
+      "review_event": 0,
+      "review_exercise": 0,
+      "review_group": 0,
+      "review_group_member": 0,
+      "review_plan": 0,
+      "review_profile": 81,
+      "review_receipt": 0,
+      "review_task": 0,
+      "review_user_state": 0
+    },
+    "preExistingTableFingerprintsMatched": true,
+    "history": [
+      "1\tV1__create_system_metadata.sql\t-1107340707\t1",
+      "2\tV2__identity_and_settings.sql\t-1854528788\t1",
+      "3\tV3__spring_session_jdbc.sql\t-860365955\t1",
+      "4\tV4__verification_and_rate_limit.sql\t-553653297\t1",
+      "5\tV5__dictionary_foundation.sql\t-1592965297\t1",
+      "6\tV6__dictionary_audio.sql\t-305420804\t1",
+      "7\tV7__library_books.sql\t1339613319\t1",
+      "8\tV8__reading_progress.sql\t-1411330580\t1",
+      "9\tV9__favorites.sql\t-1527131793\t1",
+      "10\tV10__favorite_word_examples.sql\t179605766\t1",
+      "11\tV11__translations.sql\t1808049916\t1",
+      "12\tV12__oald10_dictionary_relations.sql\t290879051\t1",
+      "13\tV13__review_schema.sql\t1333881720\t1",
+      "14\tV14__review_profile_backfill.sql\t1609539489\t1"
+    ],
+    "unchangedActiveDatasets": [
+      "OALD10\t3ebef0c1-175b-8611-98cf-9bc9e33e938b\t2",
+      "audio\tf6c163ff-131c-8968-8b23-6a1f21db6d4c\t1"
+    ]
+  },
+  "browser": {
+    "browser": "158.0.4370.61",
+    "checks": [
+      "独立验收账号登录后进入学习首页",
+      "正式书架导入和阅读器打开自编 EPUB",
+      "真实 OALD10 查词及正式收藏写入，收藏列表可读",
+      "首页的独立账号待学 2、到期 0、今日完成 0",
+      "正式提交可用原请求 ID 核对",
+      "新词三阶段正式完成，2 词、6 次练习及真实今日完成计数",
+      "授权音频返回真实媒体响应",
+      "浏览器无脚本异常"
+    ],
+    "publishRequests": [
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 66.959
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 15044.637
+      },
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 83.937
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 118.162
+      },
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 129.545
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 98.329
+      },
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 156.941
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 119.953
+      },
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 121.324
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 196.517
+      },
+      {
+        "action": "select",
+        "status": 200,
+        "milliseconds": 113.317
+      },
+      {
+        "action": "publish",
+        "status": 200,
+        "milliseconds": 93.42
+      }
+    ],
+    "audioStatuses": [
+      206,
+      206
+    ],
+    "loginToFirstHomeMilliseconds": 987,
+    "firstHomeApiMilliseconds": 96.53,
+    "homeInteractiveMilliseconds": 440,
+    "homeApiMilliseconds": 111.077,
+    "firstQuestionMilliseconds": 16691,
+    "coldLoadingVisible": true,
+    "phases": [
+      [
+        "N1",
+        "CHOICE"
+      ],
+      [
+        "N1",
+        "CHOICE"
+      ],
+      [
+        "N2",
+        "CONTEXT_RECALL"
+      ],
+      [
+        "N2",
+        "CONTEXT_RECALL"
+      ],
+      [
+        "N3",
+        "FREE_RECALL"
+      ],
+      [
+        "N3",
+        "FREE_RECALL"
+      ]
+    ],
+    "settlement": {
+      "N": 2,
+      "R": 0,
+      "C": 2,
+      "B": 0,
+      "P": "6",
+      "E": "0",
+      "unknown": 0
+    },
+    "ok": true
+  },
+  "afterSmoke": {
+    "historyVerified": true,
+    "personal": {
+      "favorites": 81,
+      "newProfiles": 81,
+      "tasks": 0,
+      "events": 0,
+      "plans": 0,
+      "groups": 0
+    },
+    "synthetic": {
+      "favorites": 2,
+      "learnedProfiles": 2,
+      "events": 6,
+      "generation1Plans": 2,
+      "initialCompletions": 2,
+      "terminalGroups": 1
+    },
+    "dictionaryAndAudioFingerprintsMatched": true
+  },
+  "performance": {
+    "a1BuildMilliseconds": 14609,
+    "jvmMethodEntryUsedHeapBytes": 50170144,
+    "jvmMethodExitUsedHeapBytes": 242306400,
+    "coldPublishMilliseconds": 15044.637,
+    "warmPublishMilliseconds": [
+      118.162,
+      98.329,
+      119.953,
+      196.517,
+      93.42
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "complete": true,
+  "mysql": "8.0.44",
+  "flyway": "12.4.0",
+  "sqlBytes": 409829735,
+  "bookArchive": {
+    "files": 30,
+    "checkedDatabaseReferences": 12
+  },
+  "audioArchive": {
+    "files": 245613,
+    "allReferencedPathsPresent": 245613,
+    "checkedContentSamples": 3
+  },
+  "restored": {
+    "v12AllRowsMatched": true,
+    "applied": 2,
+    "review": {
+      "review_event": 0,
+      "review_exercise": 0,
+      "review_group": 0,
+      "review_group_member": 0,
+      "review_plan": 0,
+      "review_profile": 81,
+      "review_receipt": 0,
+      "review_task": 0,
+      "review_user_state": 0
+    },
+    "repeatApplied": 0,
+    "flywayValidated": true
+  },
+  "sourceRemainedAtV12": true
+}
