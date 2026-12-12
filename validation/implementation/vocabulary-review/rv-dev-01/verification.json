@@ -1,0 +1,300 @@
+{
+  "scratch_migration": {
+    "mysql": "8.0.44",
+    "flyway": "12.4.0",
+    "scratch_port": 33306,
+    "ddl_sha256": "bd270c661469dec65c4c31aae3e9eb5196817fecdcfe100915e25d53885a18f7",
+    "baseline_history": [
+      "1\tV1__create_system_metadata.sql\t-1107340707\t1",
+      "2\tV2__identity_and_settings.sql\t-1854528788\t1",
+      "3\tV3__spring_session_jdbc.sql\t-860365955\t1",
+      "4\tV4__verification_and_rate_limit.sql\t-553653297\t1",
+      "5\tV5__dictionary_foundation.sql\t-1592965297\t1",
+      "6\tV6__dictionary_audio.sql\t-305420804\t1",
+      "7\tV7__library_books.sql\t1339613319\t1",
+      "8\tV8__reading_progress.sql\t-1411330580\t1",
+      "9\tV9__favorites.sql\t-1527131793\t1",
+      "10\tV10__favorite_word_examples.sql\t179605766\t1",
+      "11\tV11__translations.sql\t1808049916\t1",
+      "12\tV12__oald10_dictionary_relations.sql\t290879051\t1"
+    ],
+    "scratch_seed_favorites": 2,
+    "scratch_seed_examples": 2,
+    "upgrade_migrations": 2,
+    "injected_mysql_error": 1146,
+    "failed_table": "review_user_state",
+    "restored_upgrade_migrations": 2,
+    "repeat_migrations": 0,
+    "fresh_migrations": 14,
+    "source_fixture_sha256": "5b2d2807fe6953c8a77f551288506bbefb8e53450fe7161553c929760a2e6681"
+  },
+  "formal_migration": {
+    "v13_v14": [
+      "13\tV13__review_schema.sql\t1333881720\t1",
+      "14\tV14__review_profile_backfill.sql\t1609539489\t1"
+    ],
+    "upgraded": 2,
+    "repeat": 0,
+    "fresh": 14,
+    "backfill_conflict": 1062
+  },
+  "constraint_assertions": [
+    {
+      "case": "baseline 2 profiles",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "initial opens",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "initial unique",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rt_obligation"
+    },
+    {
+      "case": "open obligation unique across generations",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rt_open"
+    },
+    {
+      "case": "two historical task NULLs coexist",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "DUE generation unique",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rt_obligation"
+    },
+    {
+      "case": "DUE invalid phase",
+      "result": "PASS",
+      "mysql_error": 3819,
+      "constraint": "ck_rt_kind"
+    },
+    {
+      "case": "partial first assessment",
+      "result": "PASS",
+      "mysql_error": 3819,
+      "constraint": "ck_rt_first"
+    },
+    {
+      "case": "cross-owner profile binding",
+      "result": "PASS",
+      "mysql_error": 1216,
+      "constraint": "fk_rt_profile"
+    },
+    {
+      "case": "additional same-owner profiles",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "independent task anchors",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "different group kinds coexist",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "paused group still owns active kind",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rg_active_kind"
+    },
+    {
+      "case": "active group cannot have half-filled terminal fields",
+      "result": "PASS",
+      "mysql_error": 3819,
+      "constraint": "ck_rg_state"
+    },
+    {
+      "case": "two terminal group NULLs coexist",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "first member occupies task",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "duplicate member position",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rgm_position"
+    },
+    {
+      "case": "duplicate wait order",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rgm_wait"
+    },
+    {
+      "case": "same task occupied across groups",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rgm_active_task"
+    },
+    {
+      "case": "cross-owner group membership",
+      "result": "PASS",
+      "mysql_error": 1216,
+      "constraint": "fk_rgm_group"
+    },
+    {
+      "case": "wrong task/favorite within same owner",
+      "result": "PASS",
+      "mysql_error": 1216,
+      "constraint": "fk_rgm_task"
+    },
+    {
+      "case": "publish a live exercise",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "one live exercise per group",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_re_live_group"
+    },
+    {
+      "case": "exercise task is not the bound member",
+      "result": "PASS",
+      "mysql_error": 1216,
+      "constraint": "fk_re_member"
+    },
+    {
+      "case": "half-filled example pair",
+      "result": "PASS",
+      "mysql_error": 3819,
+      "constraint": "ck_re_example"
+    },
+    {
+      "case": "closed exercise must clear frozen payload",
+      "result": "PASS",
+      "mysql_error": 3819,
+      "constraint": "ck_re_state"
+    },
+    {
+      "case": "close exercise and clear payload",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "multiple closed exercises may have NULL live id",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "formal exercise accepted",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "exercise cannot confirm twice",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rev_exercise"
+    },
+    {
+      "case": "sequence not reusable by another exercise",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rev_group_seq"
+    },
+    {
+      "case": "formal event cannot bind wrong group",
+      "result": "PASS",
+      "mysql_error": 1216,
+      "constraint": "fk_rev_exercise"
+    },
+    {
+      "case": "slot and member released when group closes",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "task can move into a later group",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "historical due membership",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "historical exercises",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "one due completion",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "one completion per task",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rev_completion"
+    },
+    {
+      "case": "one completion per generated generation",
+      "result": "PASS",
+      "mysql_error": 1062,
+      "constraint": "uk_rev_generation"
+    },
+    {
+      "case": "binary UUID, millisecond and finite double data",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "favorite physical deletion preserves profile and clears legacy example",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "receipt is scoped by user and request",
+      "result": "PASS",
+      "mysql_error": null
+    },
+    {
+      "case": "binary UUID UTC milliseconds JSON DOUBLE survive restart",
+      "result": "PASS",
+      "mysql_error": null
+    }
+  ],
+  "application": {
+    "commit": "eb1fe93355176ed01d2281fb172aac6414a17937",
+    "database": "readict_test",
+    "flyway_history": 14,
+    "executed_first_start": 2,
+    "executed_repeat": 0,
+    "unit_tests": {
+      "DatabaseEnvironmentGuardTest": 2,
+      "TypeHandlerTest": 3
+    },
+    "integration_tests": {
+      "FoundationIT": 8,
+      "ReviewPersistenceIT": 2
+    },
+    "failures": 0,
+    "skips": 0,
+    "test_fixture_users_remaining": 0,
+    "review_rows_remaining": 0,
+    "scratch_server_stopped": true
+  }
+}

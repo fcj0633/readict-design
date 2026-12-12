@@ -1,6 +1,6 @@
 # RV-DEV-01 隔离验证与持久化基础
 
-[任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
+[任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md) · [实际验证与交接](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
 
 ## 交付与前置
 

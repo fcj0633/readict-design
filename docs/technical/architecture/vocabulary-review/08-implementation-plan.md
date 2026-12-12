@@ -6,14 +6,14 @@
 
 ## 1. 实施准备度与依据
 
-现有输入足够启动 **RV-DEV-01 隔离验证与持久化基础** 的验证工作。九表正式迁移、依赖产品候选的业务实现和功能开放各有独立门槛。先做影响实施的核对，按工作包补齐真实工程证据。
+**RV-DEV-01 隔离验证与持久化基础已验收，可进入 RV-DEV-02。** V13/V14 与核心持久化已在 MySQL 测试环境验证。依赖产品候选的业务实现和功能开放继续按各自门槛推进。[实际验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
 
 | 依据 | 当前状态与用法 |
 | --- | --- |
 | 已确认的产品需求 | 以 [PRD](../../../requirements/modules/vocabulary-review/PRD.md)、[六份 FRS 索引](../../../requirements/modules/vocabulary-review/README.md)、[D-01～10 及三轮修订](../../../requirements/modules/vocabulary-review/decisions.md)、[公共规则 §5–10](../../../requirements/modules/vocabulary-review/business-rules.md) 和 [业务状态与事件转换 §2–8](../../../requirements/modules/vocabulary-review/business-state-transitions.md) 定位权威口径。沿用新词三阶段且失败重置、旧词首评及遗忘强化、两题间隔且必要时缩短、用户当地 04:00 学习日、取消与重收藏、正式确认与读取分离及三轮已明确修订。 |
 | 已形成的技术设计 | [01 概要 §2–8](01-system-design.md) 和 [02–07 详细设计](README.md) 定义 Java 模块化单体、MySQL 九表、身份和版本、队列、材料、长期计划和 HTTP 契约。其余工程细节以任务验收收口。 |
 | 已验证的专项 | [选择题第二轮](../../../../validation/technical/vocabulary-review/choice-generation/results/20261210-02/README.md) 的 A1 在旧 100 词和新 1000 词中分别生成 87% 和 94.4%，自动结构验证达标，语义质量为 NOT_EVALUATED。[长期计划实验](../../../../validation/technical/vocabulary-review/long-term-scheduling/results/20261210-01/README.md) 的 23/23 场景覆盖真实库、应用等效 Maven 依赖和内存业务模型，生产持久化及事务仍需验证。[原型验收](../../../../prototypes/vocabulary-review-ui/validation/README.md) 有 8 张实际浏览器截图，基于 Mock 数据与行为。 |
-| 候选与缺口 | §3 登记待批准的选择及受影响任务。正式环境尚需证明 MySQL 约束、迁移与恢复、并发和锁顺序、真实字典材料与 Java 索引、FSRS 持久化重启、实际 API 联调及视觉效果。验收编号沿用现有 [AC-RV-01～35](../../../requirements/modules/vocabulary-review/acceptance.md)，通过状态由任务证据更新。 |
+| 候选与缺口 | §3 登记待批准的选择及受影响任务。01 的真实 MySQL 约束、迁移和失败恢复已通过 [验收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)。后续继续验证并发锁顺序、正式字典材料与 Java 索引、FSRS 重启、API 联调及视觉效果。验收编号沿用现有 [AC-RV-01～35](../../../requirements/modules/vocabulary-review/acceptance.md)，通过状态由任务证据更新。 |
 
 同步时，[设计 main 0d010df](https://github.com/fcj0633/readict-design/commit/0d010df438533a766baa9bcd8a3969d56941c0fe) 含 01–07，较本地原工作区 `c46b4b4` 领先 7 个提交。设计原型对应 [c46b4b4](https://github.com/fcj0633/readict-design/commit/c46b4b4c94862101e3936dc8dc14f6c743e70a99)。[应用 main 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726) 在本地与远端一致，工作区干净。本次在设计仓库独立工作树编写文档，原工作区仍持有书架、原型与需求变更等本地改动。
 
@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | 相关正式实现前 | [业务契约 §7](../../../requirements/modules/vocabulary-review/business-state-transitions.md) 要求按服务端有效发生时间计入 04:00 学习日。[07 §11](07-api-and-consistency.md) 的事务内采样和 MySQL 物理 commit 可能分属两个学习日，影响首评、完成、长期计划与统计的同一事实。 | 确认 RV-P04。采纳后使记录时间、学习日、计划与回执在同一事务保存，明确跨界样例。若要求按物理 commit，暂停涉及时点的实现，先修订 05/07 原子契约。 |
 | 相关正式实现前 | 06 历史墓碑与回执依赖取消后最小保留。应用 V9/V10 保持收藏物理删除与例句级联，收藏回执有自己的 24 小时过期语义。 | 先明确 RV-P05 的字段和重放范围。复习历史关联 profile 墓碑，关闭题面当场清理材料。历史自动清理留待专门策略。 |
-| 对应任务解决 | 本机 `MySQL80` 服务在运行，客户端为 8.0.44。服务端版本、SQL mode、真实约束及九表迁移未验证。草案覆盖状态和主要唯一性，当前 slot 归属、跨表事件指针、活动成员释放等需要事务校验。 | 01 在确认隔离库后验证生成列、NULL 唯一、CHECK、外键和 Flyway 部分失败。按草案做最小修正，真并发由 03/04/06 继续验证。 |
+| 01 已验证 | MySQL 8.0.44 隔离实例已验证生成列、NULL 唯一、CHECK、复合外键和 Flyway 部分失败恢复，现有测试库已迁至 V14。 | 当前 slot 归属、跨表事件指针、活动成员释放及竞争由相关事务任务实现和验证。[验证记录](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md) |
 | 对应任务解决 | `FavoriteService.save/persist` 目前先锁 book，`delete` 先锁 favorite。现有 controller 调用只传 userId，事务内协调还需重新核对认证版本。 | 02 建立 app_user 共享锁及协调行。03 将真实新建与取消接入同一锁序，入口传递可信 principal 版本。与普通收藏、设置、密码变更及词典激活跑竞争验证。 |
 | 对应任务解决 | 普通查词会混合多个可信区域，收藏展示会回退首义快照。Java 小写和空白处理与实验 full casefold 有差异。 | 04 使用显式数据集、可信收藏身份和完整义项投影。按 [04 §4.2](04-question-generation.md) 核验 Unicode 规则，保留未知词性池与降级，不用展示回退评分。 |
 | 对应任务解决 | 认证采用方法与路径白名单，复习路由尚不存在。原型 Mock 通过数组序号作答、在本地生成阶段与计数。 | 06 接入精确认证与 CSRF。07 为复习页加严格 `safeReturnTo`，选择改用服务端 optionId，反馈、进度和未知提交都按正式版本及回执处理。 |
@@ -41,8 +41,8 @@
 | RV-P02 · 待产品确认余项 | 以 FRS-RV-01 §10、FRS-RV-05 §12 和统一业务契约保留的精确默认为起点。稳定 FIFO、两类组各有一个活动组、回队尾、有效规模与统计、入口默认按已有设计，易于恢复和核对。 | 03/06 实现受影响契约前确认已批准与待定的逐项映射。尤其明确 L-P02 的同学习日多个合法完成事件按事件计、入口提示及精确排序。三轮已明确修订不再重复批准。[FRS-RV-01](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-01-学习任务管理.md) · [FRS-RV-05](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-05-组内调度与进度.md) |
 | RV-P03 · 待产品及配置冻结 | D-09/S-P01～10 采用实验的 Java-FSRS 1.0.0、21 参数配置、Good/Again、精确到期、首次 `min(rawDue, completedAt + 24h)`、Again `max(rawDue, completedAt + 24h)`。接受方案 C 对长暂停的已知近似。 | 05 可先打通库调用、状态恢复和证据对比。业务策略进入正式路径前批准精确配置及到期行为，06 最终提交依赖其通过。[05 §3、6、11](05-long-term-scheduling.md) · [FRS-RV-06 §8、11](../../../requirements/modules/vocabulary-review/specifications/FRS-RV-06-长期复习计划.md) |
 | RV-P04 · 待产品/技术确认 | 沿用 [07 §5.2、11](07-api-and-consistency.md) 的候选：浏览器建议 IANA ZoneId，首次经用户明确确认，后续仅显式修改。按边界 Instant 比较，DST gap 向后平移、overlap 用较早 offset。取得必要锁并核对资格后采一次 UTC 毫秒 `acceptedAt`，成功 commit 后生效。 | 06 写入时间语义前批准具体例子：03:59:59.900 采样、04:00:00.100 物理提交归前一学习日。等待锁后才采样则按新日，失败重试重新采样，已确认重放保留原值。时区修改只影响未来，精确到期不受 04:00/DST 改写。07 依同一批准实现首次使用。 |
-| RV-P05 · 待产品数据政策及技术确认 | 首版批准最小事实：墓碑、完成与代次证据、固定结算、请求确认 ID/指纹与最小确认。取消移除当前题面和私人资料访问，确认回放遵循当前权限。采用 L-P01～08 中尚待定的历史、坏题及版本细则。 | 01 最终迁移前确认字段和首次初始化前提。03/04/06 实现相关取消、资料资格和回放前确认行为。发布需批准首版保留/重放口径。物理清理期限、最大请求有效窗口和账号彻底删除另闭环，无该批准不启用清理作业。[06 §8–9](06-data-model.md) · [07 §9](07-api-and-consistency.md) |
-| RV-P06 · 待技术签收 | 以九表草案、同库事务、协调锁和严格 DTO 为默认。[06 §8.1](06-data-model.md) 的回填适用于首次启用且目标无历史。短维护窗口隔离所有旧写者，版本号在落地时核定。 | 01 开始隔离验证无需等待商业策略全部冻结。正式迁移须通过隔离验证并获技术签收，任一目标若存在真实学习历史或无法隔离旧写者须停在相应部署步骤。08 单独核对发布授权及恢复演练。 |
+| RV-P05 · 01 最小历史字段白名单已确认 | 首版批准最小事实：墓碑、完成与代次证据、固定结算、请求确认 ID/指纹与最小确认。取消移除当前题面和私人资料访问，确认回放遵循当前权限。采用 L-P01～08 中尚待定的历史、坏题及版本细则。 | 2026-12-12 确认 01 的最小历史字段及首版不启用自动清理，详见 [签收与范围](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)。03/04/06 实现相关取消、资料资格和回放前确认行为。发布需核对完整保留/重放契约。物理清理期限、最大请求有效窗口和账号彻底删除另闭环，无该批准不启用清理作业。[06 §8–9](06-data-model.md) · [07 §9](07-api-and-consistency.md) |
+| RV-P06 · 01 九表及迁移已签收 | 以九表草案、同库事务、协调锁和严格 DTO 为默认。[06 §8.1](06-data-model.md) 的回填适用于首次启用且目标无历史。短维护窗口隔离所有旧写者，版本号在落地时核定。 | 2026-12-12 按 [真实 MySQL 证据](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md) 签收九表及首次回填，采用 V13/V14。任一目标若存在真实学习历史或无法隔离旧写者，须停在相应部署步骤。08 单独核对发布授权及恢复演练。 |
 
 ## 4. 设计、实验与正式实现复用矩阵
 
@@ -72,4 +72,4 @@
 | FSRS 与时间 | 05、06，[05 §11 M01～M15](05-long-term-scheduling.md)、[07 §13 API13/14](07-api-and-consistency.md) | 固定轨迹和跨日 Again、旧 Card 重建和重启、精确 due、DST/时区与批准的跨 04:00 归属。 |
 | 原子确认与实际界面 | 06–08，[07 §13 API01～18](07-api-and-consistency.md)、[AC-RV-01～35](../../../requirements/modules/vocabulary-review/acceptance.md) | 回滚与丢响应、取消/重开/词典激活的两种先后顺序、不同用户权限、浏览器恢复和既有阅读/收藏/翻译回归。 |
 
-真实数据库验证只在已核实的隔离 `readict_test` 实施，并记录失败注入与真实 MySQL 结果的边界。普通单测使用无数据库配置。实验结果保留原状态，阶段 8 的检查只覆盖文档及其依据。本次未执行 DDL、正式测试、应用功能修改或生产操作。
+真实数据库验证只在已核实的隔离 `readict_test` 实施，并记录失败注入与真实 MySQL 结果的边界。普通单测使用无数据库配置。实验结果保留原状态。阶段 8 仅完成文档及依据核对，后续实际工程结果按任务登记。[RV-DEV-01 验收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
