@@ -6,7 +6,7 @@
 
 ## 1. 实施准备度与依据
 
-**RV-DEV-01～05 已验收。** 持久化、状态机与协调、建组和收藏协作、可信材料与题面发布、长期计划计算及恢复均已通过定向验收。06 的两项代码依赖已满足，正式提交仍按其任务书关闭相关业务契约。 [RV-DEV-05 交接](../../../../validation/implementation/vocabulary-review/rv-dev-05/README.md) · [RV-DEV-04 交接](../../../../validation/implementation/vocabulary-review/rv-dev-04/README.md) · [RV-DEV-03 交接](../../../../validation/implementation/vocabulary-review/rv-dev-03/README.md) · [RV-DEV-02 交接](../../../../validation/implementation/vocabulary-review/rv-dev-02/README.md) · [RV-DEV-01 验收及签收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
+**RV-DEV-01～08 已完成隔离验收。** 正式应用的新旧词流程、浏览器恢复和真实 MySQL 迁移及恢复已验收。实际环境开放继续受发布授权、目标配置、停写备份和冒烟门槛约束。 [开发任务与进度](../../implementation/vocabulary-review/README.md) · [RV-DEV-08 验收](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/README.md) · [部署与恢复](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/deployment-and-recovery.md)
 
 | 依据 | 当前状态与用法 |
 | --- | --- |
@@ -72,4 +72,4 @@
 | FSRS 与时间 | 05、06，[05 §11 M01～M15](05-long-term-scheduling.md)、[07 §13 API13/14](07-api-and-consistency.md) | 固定轨迹和跨日 Again、旧 Card 重建和重启、精确 due、DST/时区与批准的跨 04:00 归属。 |
 | 原子确认与实际界面 | 06–08，[07 §13 API01～18](07-api-and-consistency.md)、[AC-RV-01～35](../../../requirements/modules/vocabulary-review/acceptance.md) | 回滚与丢响应、取消/重开/词典激活的两种先后顺序、不同用户权限、浏览器恢复和既有阅读/收藏/翻译回归。 |
 
-真实数据库验证只在已核实的隔离 `readict_test` 实施，并记录失败注入与真实 MySQL 结果的边界。普通单测使用无数据库配置。实验结果保留原状态。阶段 8 仅完成文档及依据核对，后续实际工程结果按任务登记。[RV-DEV-01 验收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)
+真实数据库验证只在已核实的隔离 `readict_test` 实施，并记录失败注入与真实 MySQL 结果的边界。普通单测使用无数据库配置。实验结果保留原状态。各任务的工程结果与适用范围见任务记录，RV-DEV-08 同时在独立测试副本演练迁移和恢复。[RV-DEV-01 验收](../../../../validation/implementation/vocabulary-review/rv-dev-01/README.md)

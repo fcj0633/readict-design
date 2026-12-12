@@ -2,6 +2,8 @@
 
 [任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
 
+隔离集成验收已通过。实际环境发布另按手册执行。 [验收记录](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/README.md) · [追踪矩阵](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/matrix.md) · [部署与恢复](../../../../validation/implementation/vocabulary-review/rv-dev-08/2026-12-13/deployment-and-recovery.md)
+
 ## 交付与前置
 
 依赖 [RV-DEV-07](RV-DEV-07.md) 及之前各任务的实现、验证和相关批准记录。交付正式应用关键流程证据、数据库及异常验证结果、适用环境的部署和恢复说明，以及清晰的首版发布判定。先在隔离环境完成验收，实际功能开放须有对应环境的发布授权。

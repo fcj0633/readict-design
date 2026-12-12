@@ -1,0 +1,31 @@
+{
+  "mysql": "8.0.44",
+  "flyway": "12.4.0",
+  "port": 33308,
+  "source": "actual application rows of one synthetic account, imported into restored V14 replica",
+  "coldCopy": true,
+  "flywayValidated": true,
+  "repeatApplied": 0,
+  "rowCounts": {
+    "app_user": 1,
+    "user_favorite_word": 2,
+    "review_user_state": 1,
+    "review_profile": 2,
+    "review_task": 4,
+    "review_group": 3,
+    "review_group_member": 5,
+    "review_exercise": 7,
+    "review_event": 6,
+    "review_plan": 2,
+    "review_receipt": 33
+  },
+  "allRowsIdentical": true,
+  "retainedConfirmation": {
+    "operation": "SUBMIT",
+    "phase": "O3",
+    "firstRating": "AGAIN",
+    "firstObservationUnchanged": true,
+    "longTermGeneration": 2,
+    "eventSnapshotAndPlanPresent": true
+  }
+}
