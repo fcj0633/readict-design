@@ -4,6 +4,8 @@
 
 ## 交付与前置
 
+正式接入先用 [RV-DEV-06 API 交接](../../../../validation/implementation/vocabulary-review/rv-dev-06/api-handoff.md) 和 [真实响应样本](../../../../validation/implementation/vocabulary-review/rv-dev-06/api-responses.json) 核对实现。原型移植与浏览器验收按本任务范围执行。
+
 依赖 [RV-DEV-06](RV-DEV-06.md) 的可用真实 API、会话、版本和恢复契约。按 RV-P01/P02/P04 的已批准界面和时区行为，在正式应用提供学习首页、专注练习、服务端确认的结算、暂停恢复与结果核对。沿用原型的视觉和交互。
 
 - 阅读 [UX 导读](../../../ux/design/vocabulary-review/README.md)、[设计规范 §3–8](../../../ux/design/vocabulary-review/design-spec.md)、[原型指南 §2、4–5](../../../ux/design/vocabulary-review/prototype-guide.md) 和 [07 §4–7、12.2](../../architecture/vocabulary-review/07-api-and-consistency.md)。复用 [原型 App 的 Home/Study/SummaryPage](../../../../prototypes/vocabulary-review-ui/src/App.tsx)、[Exercise 的 WordHead/Prompt/Feedback](../../../../prototypes/vocabulary-review-ui/src/components/Exercise.tsx)、[StudyHeader](../../../../prototypes/vocabulary-review-ui/src/components/StudyHeader.tsx)、[presentation](../../../../prototypes/vocabulary-review-ui/src/presentation.ts) 和原型的 [review.css](../../../../prototypes/vocabulary-review-ui/src/styles/review.css)。看 [原型运行与八张截图](../../../../prototypes/vocabulary-review-ui/validation/README.md) 的布局、词卡、选项、多义项展开、原句、底部按钮、暂停和未知反馈。

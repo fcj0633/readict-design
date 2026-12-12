@@ -23,6 +23,8 @@
 
 ## 验收与交接
 
+正式实现及验证见 [RV-DEV-06 验收记录](../../../../validation/implementation/vocabulary-review/rv-dev-06/README.md)。实际请求、响应、版本及错误分支见 [RV-DEV-07 API 交接](../../../../validation/implementation/vocabulary-review/rv-dev-06/api-handoff.md)。
+
 - **核心业务** · [API02–16](../../architecture/vocabulary-review/07-api-and-consistency.md) 的最小真实组合覆盖选题、揭晓、纠错、重开、暂停恢复、异常终态、重复及迟到、提交已确认但下一题失败。核对 [STAT-01～10](../../../requirements/modules/vocabulary-review/business-state-transitions.md)、两类组并存、重复完成不累计，真实失败码明确。
 - **数据库/API** · 以真实 MySQL 两连接或两请求测 submit/cancel、submit/reopen、submit/activate 的两种顺序，账号版本及死锁回滚。模拟回滚与 commit 后丢响应并验证事件、计划、计数、回执原子一致。执行批准口径的跨 04:00、DST、失败重试、精确到期边界。验证严格 DTO、会话/CSRF、路径白名单、用户隔离、无泄露和无副作用 GET。
 - **可选优化** · 事务时长、锁等待、续扫及 EXPLAIN 按数据量测量并记录。

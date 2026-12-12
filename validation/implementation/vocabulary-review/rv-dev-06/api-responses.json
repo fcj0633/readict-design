@@ -1,0 +1,401 @@
+{
+  "home": {
+    "userVersion": "35",
+    "serverNow": "2026-01-10T12:00:00.000Z",
+    "learningDate": "2026-01-10",
+    "zoneId": "Asia/Shanghai",
+    "countsStatus": "CONFIRMED",
+    "initial": {
+      "pending": 0,
+      "blocked": 0,
+      "unchecked": 0,
+      "completedToday": 0,
+      "activeGroup": null
+    },
+    "due": {
+      "pending": 0,
+      "blocked": 0,
+      "unchecked": 0,
+      "completedToday": 1,
+      "activeGroup": null
+    },
+    "anomalies": {
+      "unknownDue": 0,
+      "identity": 0
+    },
+    "preferences": {
+      "autoAudio": true,
+      "zoneId": "Asia/Shanghai"
+    }
+  },
+  "prompt-choice": {
+    "exerciseId": "75e169da-3291-4aa7-a7be-555066667c1d",
+    "taskId": "94f63b74-8e5c-425d-8e14-3e26cad3983b",
+    "groupId": "2f20fafd-d363-48a2-b72e-7aad6661ba07",
+    "favoriteId": "04e2c8ad-e6b5-4ff1-b046-01793e789c6a",
+    "phase": "O2",
+    "questionType": "CHOICE",
+    "state": "UNANSWERED",
+    "slotRevision": "3",
+    "attemptRevision": "1",
+    "answerRevision": "0",
+    "headword": null,
+    "ipa": null,
+    "options": [
+      {
+        "id": "381d8986-ab79-41c5-a858-ab75d8d0d7c4",
+        "text": "（举止或样貌）男子气的，男性化的（用于女性时尤意含冒犯）"
+      },
+      {
+        "id": "25498817-04a3-4d94-9d32-ed75e349087b",
+        "text": "不完美的；有错误的；有缺陷的 / 错误的；有错误的"
+      },
+      {
+        "id": "40ed0e67-fd62-4d3a-a575-3e5041bd6bfd",
+        "text": "易碎的；易损的 / 不牢固的；脆弱的 / 纤巧的；精细的；纤巧美丽的 / 虚弱的"
+      },
+      {
+        "id": "491fe62b-f819-4d7a-ac17-95210d0f872d",
+        "text": "重要的；有重大影响的；有巨大价值的 / 影响很大的；权威的"
+      }
+    ],
+    "context": null
+  },
+  "prompt-context_recall": {
+    "exerciseId": "f316d999-bf61-4767-8a77-1049c501a35e",
+    "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+    "groupId": "0a38fb39-7932-4939-9b70-e2a9bdb78b22",
+    "favoriteId": "04e2c8ad-e6b5-4ff1-b046-01793e789c6a",
+    "phase": "N2",
+    "questionType": "CONTEXT_RECALL",
+    "state": "UNANSWERED",
+    "slotRevision": "3",
+    "attemptRevision": "1",
+    "answerRevision": "0",
+    "headword": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "options": [],
+    "context": {
+      "exampleId": "dc1e7687-4c2c-473d-9930-8868bb5a85e2",
+      "sentence": "It is fragile.",
+      "surface": "fragile",
+      "start": 6,
+      "end": 13
+    }
+  },
+  "prompt-free_recall": {
+    "exerciseId": "2faa17b1-ee7e-41e7-b3d1-816228e39d6c",
+    "taskId": "94f63b74-8e5c-425d-8e14-3e26cad3983b",
+    "groupId": "2f20fafd-d363-48a2-b72e-7aad6661ba07",
+    "favoriteId": "04e2c8ad-e6b5-4ff1-b046-01793e789c6a",
+    "phase": "O3",
+    "questionType": "FREE_RECALL",
+    "state": "UNANSWERED",
+    "slotRevision": "5",
+    "attemptRevision": "1",
+    "answerRevision": "0",
+    "headword": null,
+    "ipa": null,
+    "options": [],
+    "context": null
+  },
+  "feedback-choice": {
+    "state": "REVEALED",
+    "exerciseId": "75e169da-3291-4aa7-a7be-555066667c1d",
+    "taskId": "94f63b74-8e5c-425d-8e14-3e26cad3983b",
+    "groupId": "2f20fafd-d363-48a2-b72e-7aad6661ba07",
+    "favoriteId": "04e2c8ad-e6b5-4ff1-b046-01793e789c6a",
+    "phase": "O2",
+    "questionType": "CHOICE",
+    "slotRevision": "3",
+    "attemptRevision": "1",
+    "answerRevision": "1",
+    "headword": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "provisionalResult": "PASS",
+    "feedback": {
+      "kind": "CHOICE",
+      "selectedText": "易碎的；易损的 / 不牢固的；脆弱的 / 纤巧的；精细的；纤巧美丽的 / 虚弱的",
+      "correctText": "易碎的；易损的 / 不牢固的；脆弱的 / 纤巧的；精细的；纤巧美丽的 / 虚弱的"
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "text": "易碎的；易损的"
+      },
+      {
+        "pos": "adjective",
+        "text": "不牢固的；脆弱的"
+      },
+      {
+        "pos": "adjective",
+        "text": "纤巧的；精细的；纤巧美丽的"
+      },
+      {
+        "pos": "adjective",
+        "text": "虚弱的"
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "dc1e7687-4c2c-473d-9930-8868bb5a85e2",
+        "sentence": "It is fragile.",
+        "surface": "fragile",
+        "wordStart": 6,
+        "wordEnd": 13,
+        "bookTitle": "Fixture",
+        "translation": null
+      }
+    ],
+    "canCorrect": false
+  },
+  "feedback-context_recall": {
+    "state": "REVEALED",
+    "exerciseId": "f316d999-bf61-4767-8a77-1049c501a35e",
+    "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+    "groupId": "0a38fb39-7932-4939-9b70-e2a9bdb78b22",
+    "favoriteId": "04e2c8ad-e6b5-4ff1-b046-01793e789c6a",
+    "phase": "N2",
+    "questionType": "CONTEXT_RECALL",
+    "slotRevision": "3",
+    "attemptRevision": "1",
+    "answerRevision": "1",
+    "headword": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "provisionalResult": "PASS",
+    "feedback": {
+      "kind": "RECALL",
+      "selectedText": null,
+      "correctText": null
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "text": "易碎的；易损的"
+      },
+      {
+        "pos": "adjective",
+        "text": "不牢固的；脆弱的"
+      },
+      {
+        "pos": "adjective",
+        "text": "纤巧的；精细的；纤巧美丽的"
+      },
+      {
+        "pos": "adjective",
+        "text": "虚弱的"
+      }
+    ],
+    "examples": [
+      {
+        "exampleId": "dc1e7687-4c2c-473d-9930-8868bb5a85e2",
+        "sentence": "It is fragile.",
+        "surface": "fragile",
+        "wordStart": 6,
+        "wordEnd": 13,
+        "bookTitle": "Fixture",
+        "translation": null
+      }
+    ],
+    "canCorrect": true
+  },
+  "feedback-free_recall": {
+    "state": "REVEALED",
+    "exerciseId": "70e176d9-4378-4e56-b0e7-7f77c26c88d7",
+    "taskId": "a8eb770f-12c2-46e4-96c5-bab7da8644a6",
+    "groupId": "d869c99d-19ff-464f-a48d-98dea4158237",
+    "favoriteId": "58bac0ef-0398-40bf-9fac-99fa7e669e34",
+    "phase": "N3",
+    "questionType": "FREE_RECALL",
+    "slotRevision": "1",
+    "attemptRevision": "1",
+    "answerRevision": "1",
+    "headword": "fragile",
+    "ipa": "/ˈfrædʒaɪl/",
+    "provisionalResult": "PASS",
+    "feedback": {
+      "kind": "RECALL",
+      "selectedText": null,
+      "correctText": null
+    },
+    "senses": [
+      {
+        "pos": "adjective",
+        "text": "易碎的；易损的"
+      },
+      {
+        "pos": "adjective",
+        "text": "不牢固的；脆弱的"
+      },
+      {
+        "pos": "adjective",
+        "text": "纤巧的；精细的；纤巧美丽的"
+      },
+      {
+        "pos": "adjective",
+        "text": "虚弱的"
+      }
+    ],
+    "examples": [],
+    "canCorrect": true
+  },
+  "submit-complete": {
+    "confirmation": {
+      "requestId": "4e404f75-ab35-4c6e-a8ad-d74c80e8a3eb",
+      "operation": "SUBMIT",
+      "result": "APPLIED",
+      "confirmedAt": "2026-01-02T12:00:00.000Z",
+      "userVersion": "16",
+      "groupId": "0a38fb39-7932-4939-9b70-e2a9bdb78b22",
+      "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+      "exerciseId": "caf6e961-6e21-4814-bbb9-d76932873788",
+      "eventId": "57d9b10b-7dd8-46d7-8949-ff655f8661c1",
+      "groupSeq": "3",
+      "formalResult": "PASS",
+      "taskCompleted": true
+    },
+    "replayed": false,
+    "current": {
+      "userVersion": "16",
+      "serverNow": "2026-01-02T12:00:00.000Z",
+      "learningDate": "2026-01-02",
+      "groupId": "0a38fb39-7932-4939-9b70-e2a9bdb78b22",
+      "kind": "INITIAL",
+      "status": "TERMINAL",
+      "groupRevision": "14",
+      "progress": {
+        "N": 1,
+        "R": 0,
+        "C": 1,
+        "B": 0,
+        "P": "3",
+        "E": "0",
+        "unknown": 0
+      },
+      "slot": null,
+      "exercise": null,
+      "settlement": {
+        "outcome": "COMPLETE",
+        "endedAt": "2026-01-02T12:00:00.000Z",
+        "progress": {
+          "N": 1,
+          "R": 0,
+          "C": 1,
+          "B": 0,
+          "P": "3",
+          "E": "0",
+          "unknown": 0
+        },
+        "members": [
+          {
+            "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+            "position": 1,
+            "result": "DONE",
+            "headword": "fragile",
+            "sense": {
+              "pos": "adjective",
+              "text": "易碎的；易损的"
+            }
+          }
+        ]
+      },
+      "nextAction": "SETTLEMENT"
+    },
+    "currentUnavailable": false
+  },
+  "settlement-after-cancel": {
+    "outcome": "COMPLETE",
+    "endedAt": "2026-01-02T12:00:00.000Z",
+    "progress": {
+      "N": 1,
+      "R": 0,
+      "C": 1,
+      "B": 0,
+      "P": "3",
+      "E": "0",
+      "unknown": 0
+    },
+    "members": [
+      {
+        "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+        "position": 1,
+        "result": "DONE",
+        "headword": null,
+        "sense": null
+      }
+    ]
+  },
+  "submit-current-unavailable": {
+    "confirmation": {
+      "requestId": "4954de37-6e56-4a53-a72a-07ecbc9828a2",
+      "operation": "SUBMIT",
+      "result": "APPLIED",
+      "confirmedAt": "2026-01-02T19:59:59.900Z",
+      "userVersion": "6",
+      "groupId": "d869c99d-19ff-464f-a48d-98dea4158237",
+      "taskId": "a8eb770f-12c2-46e4-96c5-bab7da8644a6",
+      "exerciseId": "70e176d9-4378-4e56-b0e7-7f77c26c88d7",
+      "eventId": "6d3a5e93-2d8a-42b7-817c-3fc188c30b3e",
+      "groupSeq": "1",
+      "formalResult": "PASS",
+      "taskCompleted": true
+    },
+    "replayed": false,
+    "current": null,
+    "currentUnavailable": true
+  },
+  "request-confirmed": {
+    "status": "CONFIRMED",
+    "confirmation": {
+      "requestId": "4954de37-6e56-4a53-a72a-07ecbc9828a2",
+      "operation": "SUBMIT",
+      "result": "APPLIED",
+      "confirmedAt": "2026-01-02T19:59:59.900Z",
+      "userVersion": "6",
+      "groupId": "d869c99d-19ff-464f-a48d-98dea4158237",
+      "taskId": "a8eb770f-12c2-46e4-96c5-bab7da8644a6",
+      "exerciseId": "70e176d9-4378-4e56-b0e7-7f77c26c88d7",
+      "eventId": "6d3a5e93-2d8a-42b7-817c-3fc188c30b3e",
+      "groupSeq": "1",
+      "formalResult": "PASS",
+      "taskCompleted": true
+    }
+  },
+  "request-after-lost-response": {
+    "status": "CONFIRMED",
+    "confirmation": {
+      "requestId": "e3c46421-dccd-4413-a02d-99e03c504f89",
+      "operation": "SUBMIT",
+      "result": "APPLIED",
+      "confirmedAt": "2026-01-02T12:00:00.000Z",
+      "userVersion": "6",
+      "groupId": "0a38fb39-7932-4939-9b70-e2a9bdb78b22",
+      "taskId": "88133aa8-05fd-4b34-bd95-62fe50f5cc26",
+      "exerciseId": "e554091b-b00f-49d1-b7af-ec83a34bae26",
+      "eventId": "12549893-1102-4851-88d2-07db3e3bf35e",
+      "groupSeq": "1",
+      "formalResult": "PASS",
+      "taskCompleted": false
+    }
+  },
+  "exercise-already-confirmed": {
+    "detail": "请检查请求后重试。",
+    "instance": "/api/v1/review/exercises/70e176d9-4378-4e56-b0e7-7f77c26c88d7/submit",
+    "status": 409,
+    "title": "本题已正式确认，请核对学习组和原请求",
+    "type": "urn:readict:error:exercise-already-confirmed",
+    "code": "EXERCISE_ALREADY_CONFIRMED",
+    "requestId": "f19ff321-9fbc-40a7-9346-a034b1c4ae81",
+    "retryable": false
+  },
+  "next-preparation-failed": {
+    "detail": "请稍后重试。",
+    "instance": "/api/v1/review/groups/0a38fb39-7932-4939-9b70-e2a9bdb78b22/publish",
+    "status": 503,
+    "title": "复习材料暂不可用，请重试原题",
+    "type": "urn:readict:error:review-preparation-unavailable",
+    "code": "REVIEW_PREPARATION_UNAVAILABLE",
+    "requestId": "31778c69-5889-45da-bb44-959639c1e762",
+    "retryable": true
+  }
+}
