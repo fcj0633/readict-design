@@ -2,6 +2,8 @@
 
 [任务导读](README.md) · [实施计划](../../architecture/vocabulary-review/08-implementation-plan.md)
 
+2026-12-12｜已通过定向验收｜[RV-P03 签收、恢复证据与 06 交接](../../../../validation/implementation/vocabulary-review/rv-dev-05/README.md)
+
 ## 交付与前置
 
 依赖 [RV-DEV-02](RV-DEV-02.md)，可和 03–04 并行。交付正式 POM 依赖、与第三方库隔离的纯完成计算、长期状态持久化与可信快照恢复。可先验证适配和恢复，[RV-P03](../../architecture/vocabulary-review/08-implementation-plan.md) 批准后才冻结生产配置及到期策略。有效发生时间和时区由 06 按 RV-P04 传入。
