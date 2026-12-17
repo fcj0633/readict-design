@@ -2,6 +2,8 @@
 
 2026-12-17 · [需求 CR-0010](../../../../docs/requirements/changes/CR-0010-按来源书籍学习新词.md) · [实施契约](../../../../docs/technical/implementation/vocabulary-review/RV-SCOPE-01.md)
 
+后续部署见 [本机开发库 V15 启用与恢复记录](2026-12-17-dev/README.md)。以下为切换前的隔离验收。
+
 应用基线 66a4c8f，交付提交 [7c9f337](https://github.com/fcj0633/readict-app/commit/7c9f337fec3a8c7db7fb13a240819bad50f8e6c0)。开发数据库和对外提供的静态构建均未切换。本次只验收增量功能，不重复进行 FSRS 或 A1 实验。
 
 ## 数据库和后端
