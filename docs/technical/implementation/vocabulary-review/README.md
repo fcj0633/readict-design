@@ -4,6 +4,10 @@
 
 先读 [实施计划及批准记录](../../architecture/vocabulary-review/08-implementation-plan.md)，再打开 **[RV-DEV-01](RV-DEV-01.md)**。任务以[应用基线 8bf7854](https://github.com/fcj0633/readict-app/commit/8bf7854e4a78aac08d252bbf702286301216c726) 和[详细设计基线 0d010df](https://github.com/fcj0633/readict-design/commit/0d010df438533a766baa9bcd8a3969d56941c0fe) 为起点。每次开工先核对当前应用提交与本任务依赖的文件。正式交付基线待相应批准后按 [handoff 模板与索引](../../../handoffs/README.md) 发布。
 
+## 独立增量
+
+[RV-SCOPE-01 按来源书籍学习新词](RV-SCOPE-01.md) · 旧词复习继续覆盖全部到期单词。
+
 ## 路线和进度
 
 | 任务 | 依赖 | 开工或进入下一步的条件 | 状态 | 实现提交 / 验证证据 |
