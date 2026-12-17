@@ -2,6 +2,8 @@
 
 [CR-0010](../../../requirements/changes/CR-0010-按来源书籍学习新词.md) · [验证与交付](../../../../validation/implementation/vocabulary-review/rv-scope-01/README.md)
 
+学习页内切换范围的后续规则见 [RV-SCOPE-02](RV-SCOPE-02.md)。
+
 ## 依赖和实现顺序
 
 基于应用 66a4c8f、设计 654d8fe。独立增量沿用 RV-DEV-01～08 的账号锁、回执优先、组内调度和收藏生命周期。
