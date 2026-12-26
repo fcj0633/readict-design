@@ -5,7 +5,10 @@ const panel = $('#popup'),
   main = $('#main'),
   navbar = $('#nav');
 const narrow = matchMedia('(max-width: 960px)');
-const key = 'readict-rd06-03';
+// Later review pages can supply their own screens while keeping this version available.
+const edition = window.readictPreview;
+const key = edition?.storageKey ?? 'readict-rd06-03';
+const speechRoot = new URL('speech/', document.currentScript.src);
 const icon = (name, size = 19) =>
   `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${glyphs[name]}</svg>`;
 const btn = (act, content, cls = '', value = '', label = '', extra = '') =>
@@ -105,7 +108,7 @@ function speak(id) {
   halt();
   if (was) return;
   const word = wordAt(id).word;
-  const u = new Audio('speech/' + word + '.wav');
+  const u = new Audio(new URL(word + '.wav', speechRoot).href);
   u.dataset.word = word;
   voice = u;
   document.querySelectorAll(`[data-act="sound"][data-value="${id}"]`).forEach((b) => {
@@ -135,7 +138,8 @@ function show(next = screen) {
   navbar.hidden = !navNames[next];
   navbar.innerHTML = navbar.hidden ? '' : nav();
   main.className = navbar.hidden ? 'focus-page' : 'wrap';
-  main.innerHTML = { learn: home, favorites: library, shelf, quiz, finish: summary, read: reader }[next]();
+  const pages = { learn: home, favorites: library, shelf, quiz, finish: summary, read: reader, ...edition?.pages };
+  main.innerHTML = pages[next]();
   window.scrollTo(0, 0);
   const h = main.querySelector('h1');
   if (h) {
@@ -610,4 +614,5 @@ document.addEventListener('keydown', (e) => {
 narrow.addEventListener('change', () => {
   if (screen === 'favorites' && selected !== null) openWord(selected);
 });
-show('learn');
+if (edition) edition.start();
+else show('learn');
