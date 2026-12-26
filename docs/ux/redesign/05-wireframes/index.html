@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Readict · 交互线框</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="wireframe.js"></script>
+</head>
+<body>
+  <aside id="lab" aria-label="线框比较工具">
+    <div class="bar">
+      <span class="lab-label">RD-05　交互线框</span>
+      <div class="variants" role="group" aria-label="切换首页方案">
+        <button data-plan="A">A 续读首页</button>
+        <button data-plan="B">B 单本书</button>
+        <button data-plan="C">C 直达正文</button>
+      </div>
+      <button id="options">对照设置</button>
+    </div>
+  </aside>
+  <div id="app"></div>
+  <div id="notice" role="status"></div>
+  <section id="lookup" role="dialog" aria-label="词典" hidden></section>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+</body>
+</html>

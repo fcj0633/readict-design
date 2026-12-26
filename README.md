@@ -6,7 +6,7 @@
 
 | 内容 | 入口 | 当前状态 |
 |---|---|---|
-| 全产品 UI/UX 重设计 | [完整计划](docs/ux/redesign/README.md) · [偏好与设计简报](docs/ux/redesign/03-design-brief/README.md) | RD-03 已收齐首轮 18 条反馈，偏好摘要待确认 |
+| 全产品 UI/UX 重设计 | [完整计划](docs/ux/redesign/README.md) · [信息架构](docs/ux/redesign/04-information-architecture/README.md) · [线框评审](docs/ux/redesign/05-wireframes/README.md) | 偏好已确认，RD-04 与 RD-05 已交付，三种入口待评审 |
 | 需求基线 | [需求索引](docs/requirements/README.md) | PRD V1.1；收藏，不包含复习 |
 | 后续版本：单词学习与复习 | [模块导读](docs/requirements/modules/vocabulary-review/README.md) | Draft 0.3；文档重构完成，详细规格待编写 |
 | 需求变更 | [变更登记](docs/requirements/changes/README.md) | 提供流程，尚未新建变更单 |

@@ -2,11 +2,11 @@
 
 2026-12-26 · 项目启动 · 设计仓库基线 `0b56a20` · 正式应用观察基线 `94e97e7`
 
-**第一阶段已收齐 18 条看图反馈。** [偏好摘要与设计简报 v0.2](03-design-brief/README.md) 待用户确认。下一阶段优先比较首页入口、阅读空间与收藏详情，查词先试随词浮层。用户确认完整设计与可操作原型后，才能把方案用于正式前端。
+**第二阶段已交付，等待体验反馈。** 用户确认总体偏好，A4 的书封网格更符合习惯，仍希望增强阅读氛围。[RD-04 信息架构](04-information-architecture/README.md) 和 [RD-05 交互线框](05-wireframes/README.md) 对照续读首页、单本书和直达正文。当前建议优先试 A，入口和风格尚未选定。用户确认完整设计与可操作原型后，才能把方案用于正式前端。
 
 [打开本地看图评审页](03-design-brief/index.html) · [RD-01 产品现状](01-product-research/README.md) · [RD-02 视觉研究](02-visual-research/README.md) · [RD-03 偏好与简报](03-design-brief/README.md) · [决策记录](decisions.md)
 
-评审页可在本地直接用浏览器打开。GitHub 阅读时可使用 [带图的评审清单](03-design-brief/gallery.md)，用编号反馈。
+[打开 RD-05 本地原型](05-wireframes/index.html) · [截图与检查记录](../../../validation/redesign/2026-12-26/README.md) · [首轮看图清单](03-design-brief/gallery.md)
 
 ## 设计任务
 
