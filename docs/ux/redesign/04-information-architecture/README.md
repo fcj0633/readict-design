@@ -1,5 +1,7 @@
 # RD-04 · 阅读、查词与学习的信息架构
 
+> 2026-12-27 · 本轮三案均已否决，以下保留原始候选记录。请查看[重新设计的三张参考图](../06-visual-directions/round-01/README.md)。
+
 2026-12-26 · 候选 v1 · [设计简报](../03-design-brief/README.md) · [体验三种入口](../05-wireframes/index.html) · [线框评审](../05-wireframes/README.md)
 
 ## 先决定打开 Readict 时看见什么
