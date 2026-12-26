@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Readict · 界面偏好评审</title>
+  <link rel="stylesheet" href="review.css">
+  <script defer src="references.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header>
+    <div class="frame bar">
+      <div class="brand"><strong>Readict</strong><span>界面偏好评审</span></div>
+      <div class="bar"><span id="progress" aria-live="polite"></span><button id="results" class="primary">查看选择</button></div>
+    </div>
+  </header>
+  <main class="frame">
+    <nav aria-label="评审分组" id="tabs"></nav>
+    <h1 tabindex="-1" id="question"></h1>
+    <p id="hint"></p>
+    <div id="cards"></div>
+    <div class="actions">
+      <span id="storage" role="status">选择会保存在当前浏览器，点击已选项可取消。</span>
+      <div class="bar">
+        <button id="back">上一组</button>
+        <button id="next" class="primary"></button>
+      </div>
+    </div>
+    <noscript>请打开 <a href="gallery.md">图册</a>，按编号记录偏好。</noscript>
+  </main>
+  <template id="sample">
+    <article>
+      <button class="picture"><img alt=""><span class="zoom">放大</span></button>
+      <div class="caption"><b></b><h2></h2><a target="_blank" rel="noopener noreferrer"></a></div>
+      <p class="subtitle"></p>
+      <div class="choices" role="group"></div>
+      <input type="text" placeholder="可选，写下喜欢或介意的地方">
+    </article>
+  </template>
+  <dialog id="viewer" aria-label="大图浏览">
+    <div class="bar toolbar">
+      <strong id="current"></strong>
+      <div class="bar">
+        <button id="previousImage">上一张</button>
+        <button id="nextImage">下一张</button>
+        <a id="original" target="_blank" rel="noopener">原图</a>
+        <button data-close>关闭</button>
+      </div>
+    </div>
+    <img id="enlarged" alt="">
+    <div id="largeChoices" class="choices" role="group"></div>
+  </dialog>
+  <dialog id="summary" aria-labelledby="summaryTitle">
+    <div class="bar toolbar"><h2 id="summaryTitle">我的选择</h2><button data-close>关闭</button></div>
+    <p>把下面的文字发回对话即可。可跳过任意一组，也可以写下想补看的风格。</p>
+    <textarea id="extra" rows="2" aria-label="整体感受" placeholder="其他想法、常用设备或绝对不喜欢的风格（可选）"></textarea>
+    <textarea id="output" rows="9" aria-label="选择汇总" readonly></textarea>
+    <div class="bar"><button id="copy" class="primary">复制反馈</button><button id="save">下载文本</button><span id="message" role="status"></span></div>
+  </dialog>
+</body>
+</html>
