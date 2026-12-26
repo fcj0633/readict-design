@@ -2,7 +2,7 @@
 
 2026-12-26 · 项目启动 · 设计仓库基线 `0b56a20` · 正式应用观察基线 `94e97e7`
 
-**2026-12-27 · 已撤回上一轮推荐，重新探索视觉方向。** 用户否决 RD-05 三案，认为过于依赖原版本。先看 [RD-06 三张全新桌面概念图](06-visual-directions/round-01/README.md)。[RD-04 信息架构](04-information-architecture/README.md) 与 [RD-05 线框](05-wireframes/README.md) 仅保留作历史记录。完整设计与可操作原型经用户确认后再投入使用。
+**2026-12-27 · RD-06 第二轮待评审。** 用户认为[首轮](06-visual-directions/round-01/README.md)过于花哨，书架可以简约，收藏与学习仍需重做。查看[收藏、学习与书架三张新稿](06-visual-directions/round-02/README.md)。[RD-04 信息架构](04-information-architecture/README.md) 与 [RD-05 线框](05-wireframes/README.md) 仅保留作历史记录。完整设计与可操作原型经用户确认后再投入使用。
 
 [打开本地看图评审页](03-design-brief/index.html) · [RD-01 产品现状](01-product-research/README.md) · [RD-02 视觉研究](02-visual-research/README.md) · [RD-03 偏好与简报](03-design-brief/README.md) · [决策记录](decisions.md)
 
