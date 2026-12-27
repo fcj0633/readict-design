@@ -1,6 +1,6 @@
 # UX 与视觉设计
 
-- [全产品重设计计划](redesign/README.md) · [现状](redesign/01-product-research/README.md) · [视觉参考](redesign/02-visual-research/README.md) · [看图评审与偏好记录](redesign/03-design-brief/README.md) · [信息架构](redesign/04-information-architecture/README.md) · [历史线框](redesign/05-wireframes/README.md) · [书架与整页词条](redesign/06-visual-directions/round-04/README.md)
+- [全产品重设计计划](redesign/README.md) · [现状](redesign/01-product-research/README.md) · [视觉参考](redesign/02-visual-research/README.md) · [看图评审与偏好记录](redesign/03-design-brief/README.md) · [信息架构](redesign/04-information-architecture/README.md) · [历史线框](redesign/05-wireframes/README.md) · [书架与整页词条](redesign/06-visual-directions/round-04/README.md) · [中号详情与实施计划](redesign/implementation-bridge.md)
 - [UI/UX 原始需求](requirements.md)：原始输入，旧学习库/复习描述以 [需求基线](../requirements/README.md) 的确认范围为准。
 - [暮色书房](../technical/implementation/UX-U06-暮色书房.md) · [正式前端多尺寸验收](../../validation/implementation/ux-u06/2026-12-14/design-qa.md)
 - [设计规范和组件划分](design-spec.md)：当前原型的设计规则。

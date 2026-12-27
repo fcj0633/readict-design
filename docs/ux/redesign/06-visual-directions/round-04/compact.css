@@ -1,0 +1,66 @@
+/* Keep the word list in view and the controls in place while stepping through words. */
+#entry {
+  scroll-padding-block: 72px 96px;
+}
+@media (min-width: 731px) {
+  #entry {
+    margin: auto;
+    width: min(840px, 92vw);
+    height: min(650px, 88dvh);
+    border-radius: 16px;
+    box-shadow: 0 16px 64px rgb(21 47 44 / 16%);
+  }
+  #entry::backdrop {
+    background: rgb(15 33 30 / 25%);
+  }
+  .sheet-wrap {
+    width: calc(100% - 80px);
+  }
+  .sheet-actions .between {
+    height: 60px;
+  }
+  .sheet-copy {
+    padding: 26px 0 12px;
+  }
+  #lemma {
+    font-size: calc(46px * var(--factor));
+    letter-spacing: -0.9px;
+  }
+  .lemma-row .listen {
+    width: 44px;
+    height: 44px;
+  }
+  #entry .pronounce {
+    font-size: calc(19px * var(--factor));
+    margin-top: 6px;
+  }
+  .sheet-copy .defs {
+    font-size: calc(18px * var(--factor));
+    margin: 16px 0 22px;
+    gap: 6px;
+  }
+  .sheet-copy .defs i {
+    font-size: calc(17px * var(--factor));
+  }
+  .saved-context {
+    padding: 20px 24px;
+  }
+  .source-title .cover {
+    width: 32px;
+  }
+  .source-title h2 {
+    font-size: 17px;
+  }
+  .saved-context .passage {
+    font-size: calc(22px * var(--factor));
+    margin-top: 15px;
+    text-wrap: pretty;
+  }
+  #entry .translated {
+    font-size: calc(16px * var(--factor));
+    margin-top: 12px;
+  }
+  .sheet-foot .sheet-wrap {
+    min-height: 68px;
+  }
+}

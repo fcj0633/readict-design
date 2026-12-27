@@ -6,7 +6,7 @@
 
 | 内容 | 入口 | 当前状态 |
 |---|---|---|
-| 全产品 UI/UX 重设计 | [完整计划](docs/ux/redesign/README.md) · [书架与整页词条](docs/ux/redesign/06-visual-directions/round-04/README.md) | RD-06 第四轮体验待反馈 |
+| 全产品 UI/UX 重设计 | [完整计划](docs/ux/redesign/README.md) · [中号词条](docs/ux/redesign/06-visual-directions/round-04/compact.html) · [实施衔接](docs/ux/redesign/implementation-bridge.md) | RD-06 整体方向初步认可，待确认详情与实施范围 |
 | 需求基线 | [需求索引](docs/requirements/README.md) | PRD V1.1；收藏，不包含复习 |
 | 后续版本：单词学习与复习 | [模块导读](docs/requirements/modules/vocabulary-review/README.md) | Draft 0.3；文档重构完成，详细规格待编写 |
 | 需求变更 | [变更登记](docs/requirements/changes/README.md) | 提供流程，尚未新建变更单 |
