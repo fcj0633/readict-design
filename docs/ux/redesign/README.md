@@ -2,6 +2,8 @@
 
 2026-12-26 · 项目启动 · 设计仓库基线 `0b56a20` · 正式应用观察基线 `94e97e7`
 
+**2026-12-29 · RD-09、RD-10 交互稿待评审。** [本机体验](http://127.0.0.1:49369/docs/ux/redesign/09-product/index.html) · [启动与场景](09-product/README.md) · [设计规范](10-design-system/README.md) · [接口与实施清单](09-product/handoff.md) · [验证与截图](../../../validation/redesign/2026-12-29/product/README.md)。沿用 RD-08 方向，提供 74 个场景和真实 EPUB 试读。正式应用未改动。
+
 **2026-12-28 · RD-08 阅读留白修订待体验。** [打开试读](07-core-experience/index.html) · [对照原稿与新稿](../../../validation/redesign/2026-12-28/spacing/README.md)。去掉纸面外框，合并顶部信息，重新分配行距、段距和页尾留白。以下保留历次记录。
 
 **2026-12-28 · RD-08 宽屏修订待体验。** [打开新稿](07-core-experience/index.html) · [行宽与分页实测](../../../validation/redesign/2026-12-28/wide/README.md)。书名与章节收至一行，作者移到目录，默认行宽适应窗口，取消额外专注模式。下方为历史版本记录。
