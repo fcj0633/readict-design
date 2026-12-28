@@ -1,8 +1,8 @@
 /* The book and its furniture share the same margins in every theme. */
 .reader {
-  --paper: #fffcf4;
-  --desk: #f1f1e9;
-  --ink: #292e27;
+  --paper: #fbf9f2;
+  --settings-width: 352px;
+  --ink: #322f29;
   --muted: #667067;
   --jade: #326650;
   --edge: #dedfd3;
@@ -11,12 +11,11 @@
   --mark: #f6dfa0;
   --glass: #fffef9;
   --rule: #d2d9cb;
-  background: var(--desk);
+  background: var(--paper);
   color: var(--ink);
 }
 [data-theme='white'] {
   --paper: #fff;
-  --desk: #f2f5f3;
   --glass: #fff;
   --edge: #dce5df;
   --ink: #182f29;
@@ -25,7 +24,6 @@
 [data-theme='dark'] {
   color-scheme: dark;
   --paper: #202a2c;
-  --desk: #172123;
   --ink: #dadfd7;
   --muted: #a0b1ac;
   --edge: #3a494b;
@@ -68,35 +66,87 @@ html:has(body.reader) {
   height: 100dvh;
   display: flex;
   flex-direction: column;
-  padding: 0 0 12px;
 }
 .bookbar {
   flex: none;
-  width: min(94%, 1420px);
-  height: 48px;
-  margin: 0 auto;
   color: var(--muted);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(0, 1fr);
+  align-items: center;
+  padding-inline: clamp(20px, 3.2vw, 72px);
+  height: clamp(60px, 8vh, 84px);
 }
-.bookbar .logo {
-  color: var(--ink);
-  font-size: 22px;
-  gap: 6px;
+.book-id,
+.chapter {
+  display: flex;
+  min-width: 0;
+  align-items: center;
 }
-.bookbar .logo svg {
-  height: 27px;
-  width: 27px;
-  stroke: var(--desk);
+.book-id {
+  gap: 12px;
+}
+.bookbar .back {
+  margin-left: -10px;
+  gap: 8px;
+  white-space: nowrap;
 }
 .bookbar .separator {
   height: 18px;
   width: 1px;
   background: var(--rule);
-  margin-left: 10px;
+  margin-right: 10px;
+}
+.book-id .cover {
+  width: 23px;
+  height: 33px;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px #34250b20;
+}
+.book-id h1,
+.chapter-title {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.book-id h1 {
+  font:
+    17px/1.5 Georgia,
+    serif;
+  color: var(--ink);
+}
+.chapter {
+  justify-content: center;
+  gap: 16px;
+  max-width: 34vw;
+  font:
+    italic 17px/1.5 Georgia,
+    serif;
+}
+.chapter-index {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  font:
+    normal 12px/1.5 Georgia,
+    serif;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.chapter-index::after {
+  content: '';
+  width: 26px;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.66;
+}
+.book-tools {
+  justify-self: end;
+  gap: clamp(6px, 1vw, 20px);
 }
 .bookbar button {
   padding: 0 10px;
   font-size: 14px;
-  color: var(--ink);
 }
 .book-tools .icon {
   padding: 0;
@@ -104,72 +154,17 @@ html:has(body.reader) {
 .paper {
   position: relative;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr) auto;
   grid-template-columns: minmax(0, 1fr);
   flex: 1;
   min-height: 0;
-  width: min(calc(100% - 40px), calc(var(--measure) + 204px));
-  margin: 0 auto;
-  padding-inline: clamp(20px, 5vw, 88px);
-  background: var(--paper);
-  border: 1px solid var(--edge);
-  border-radius: 5px;
-  box-shadow:
-    0 2px 10px #26332706,
-    0 6px 40px #24301f05;
+  padding: clamp(26px, 5.4vh, 80px) 5vw max(1.7vh, env(safe-area-inset-bottom));
+  row-gap: clamp(20px, 3.7vh, 64px);
 }
 .paper > * {
   width: 100%;
   max-width: var(--measure);
   margin-inline: auto;
-}
-.chapter {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  height: clamp(48px, 6.5vh, 64px);
-  user-select: none;
-  color: var(--muted);
-}
-.chapter h1,
-.chapter-title {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.chapter h1 {
-  font:
-    600 17px/1.4 Georgia,
-    serif;
-  color: var(--jade);
-  letter-spacing: -0.2px;
-}
-.chapter-rule {
-  flex: 1;
-  min-width: 14px;
-  height: 1px;
-  background: var(--edge);
-}
-.chapter-name {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  min-width: 0;
-  font:
-    italic 16px/1.4 Georgia,
-    serif;
-}
-.chapter-index {
-  font:
-    normal 12px/1.3 Georgia,
-    serif;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-}
-.chapter-title::before {
-  content: '·';
-  margin-right: 10px;
 }
 .toc-book {
   display: flex;
@@ -202,16 +197,17 @@ html:has(body.reader) {
 }
 .typeset {
   display: flow-root;
+  text-wrap: pretty;
 }
 .typeset p + p {
-  margin-top: 0.62em;
+  margin-top: var(--paragraph);
 }
 .opening::first-letter {
   font:
-    normal 2.95em/0.85 Georgia,
+    normal 3.25em/0.85 Georgia,
     serif;
   float: left;
-  margin: 0.075em 0.105em 0 0;
+  margin: 0.09em 0.14em 0 0;
   color: var(--jade);
 }
 .token {
@@ -237,39 +233,71 @@ html:has(body.reader) {
   box-shadow: 0 1px var(--accent);
 }
 .turnbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   height: 36px;
   user-select: none;
-  gap: 5px;
-  font-size: 12px;
+  gap: 24px;
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 .turnbar button {
-  min-height: 34px;
-  font-size: 13px;
-  gap: 4px;
-  padding: 0 6px;
-}
-.turnbar button:first-child {
-  margin-left: -6px;
-}
-.turnbar button:last-child {
-  margin-right: -6px;
+  min-height: 36px;
+  width: 42px;
+  padding: 0;
 }
 .position {
   display: flex;
   align-items: center;
-  gap: 12px;
   white-space: nowrap;
+  gap: 14px;
 }
 .position span + span {
-  padding-left: 12px;
-  border-left: 1px solid var(--edge);
+  border-left: 1px solid var(--rule);
+  padding-left: 14px;
+}
+.reader dialog.prefs {
+  width: min(var(--settings-width), 94vw);
+  padding: 20px;
+}
+.prefs .chip {
+  padding: 0 6px;
+  white-space: nowrap;
+}
+.prefs .reset-type {
+  padding: 0 6px;
+  font-size: 13px;
+  color: var(--jade);
+}
+/* Leave room for the widest measure (940px), the panel and its margins. */
+@media (min-width: 1370px) {
+  /* Use spare space in the left margin for a life-size preview. */
+  .reader:has(dialog.prefs[open]) .prose {
+    --gutter: calc((100vw - 100%) / 2);
+    transform: translateX(clamp(22px - var(--gutter), var(--gutter) - var(--settings-width) - 56px, 0px));
+  }
+  .reader dialog.prefs {
+    margin: clamp(60px, 8vh, 84px) 24px auto auto;
+    max-height: calc(91dvh - 18px);
+    box-shadow:
+      0 12px 44px #27251919,
+      0 2px 8px #27251909;
+    border: 1px solid var(--edge);
+  }
+  .reader dialog.prefs::backdrop {
+    background: transparent;
+    backdrop-filter: none;
+  }
+}
+.prefs small {
+  color: var(--muted);
 }
 .prefs fieldset {
   border: 0;
   padding: 0;
-  margin: 20px 0;
+  margin: 17px 0;
 }
 .prefs legend {
   font-size: 14px;
@@ -277,7 +305,7 @@ html:has(body.reader) {
   color: var(--muted);
 }
 .prefs .row {
-  gap: 8px;
+  gap: 6px;
 }
 .chip {
   border: 1px solid var(--edge);
@@ -494,76 +522,68 @@ html:has(body.reader) {
   padding: 0 14px;
 }
 
-@media (max-width: 740px) {
-  .reader,
-  .bookbar {
-    background: var(--paper);
-  }
-  .bookbar {
-    height: 44px;
-    width: 94%;
-  }
-  .bookbar .logo,
-  .bookbar .separator,
+@media (max-width: 1050px) {
   .book-tools button span {
     display: none;
   }
-  .bookbar .back {
-    padding: 0 5px;
-  }
-  .book-tools {
-    gap: 5px;
-  }
   .book-tools button {
     padding: 0;
-    min-width: 37px;
+    min-width: 38px;
   }
-  .folio {
-    padding: 0 0 env(safe-area-inset-bottom);
+  .book-id {
+    gap: 8px;
   }
-  .paper {
-    width: 100%;
-    padding-inline: 5%;
-    box-shadow: none;
-    border: 0;
+  .bookbar .separator {
+    margin-right: 3px;
+  }
+}
+@media (max-width: 800px) {
+  .bookbar {
+    height: auto;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 12px;
+    padding: 10px 5vw 0;
+  }
+  .book-id .cover {
+    display: none;
+  }
+  .book-id h1 {
+    font-size: 15px;
+  }
+  .bookbar .back {
+    padding-right: 2px;
   }
   .chapter {
-    height: 42px;
-    gap: 10px;
-  }
-  .chapter h1 {
-    font-size: 14px;
-    max-width: 45%;
-    flex-shrink: 0;
-  }
-  .chapter-name {
-    font-size: 13px;
-    gap: 5px;
+    grid-row: 2;
+    grid-column: 1/-1;
+    max-width: 100%;
+    gap: 12px;
+    font-size: 15px;
   }
   .chapter-index {
     font-size: 11px;
-    letter-spacing: 0;
+    gap: 12px;
   }
-  .chapter-title {
-    display: none;
+  .book-tools {
+    gap: 1px;
   }
-  .chapter-rule {
-    min-width: 6px;
-  }
-  .position {
-    gap: 7px;
-    font-size: 11px;
-  }
-  .position span + span {
-    padding-left: 7px;
+  .paper {
+    padding-inline: 6vw;
+    padding-top: 3vh;
+    row-gap: 2.5vh;
   }
   .turnbar {
-    height: 38px;
-  }
-  .turnbar button {
-    min-height: 38px;
+    gap: 10px;
     font-size: 12px;
   }
+  .position {
+    gap: 10px;
+  }
+  .position span + span {
+    padding-left: 10px;
+  }
+}
+@media (max-width: 740px) {
   .lookup-top {
     padding: 12px 10px 6px 16px;
   }
@@ -593,31 +613,30 @@ html:has(body.reader) {
     margin-top: 10px;
     padding-top: 12px;
   }
-  .prefs {
-    padding: 18px;
+  .reader dialog.prefs {
+    padding: 16px;
   }
   .prefs fieldset {
     margin: 14px 0;
   }
 }
 @media (max-height: 620px) {
-  .folio {
-    padding-bottom: 0;
-  }
   .bookbar {
-    height: 42px;
+    height: 44px;
+    padding-top: 0;
   }
-  .chapter {
-    height: 34px;
+  @media (max-width: 800px) {
+    .chapter {
+      display: none;
+    }
   }
-  .chapter h1,
-  .chapter-name {
-    font-size: 14px;
+  .paper {
+    padding-block: 1.5vh;
+    row-gap: 1.5vh;
   }
-  .turnbar {
-    height: 32px;
-  }
+  .turnbar,
   .turnbar button {
+    height: 32px;
     min-height: 32px;
   }
   .lookup-top {

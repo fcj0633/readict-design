@@ -16,9 +16,16 @@ function commit() {
 }
 state.anchors ??= {};
 // A tab carrying the previous default should open the revised layout once.
-if (!state.prefs.layoutRevision) {
-  if (state.prefs.width === 720) state.prefs.width = 'auto';
-  state.prefs.layoutRevision = 2;
+if (!state.prefs.layoutRevision && state.prefs.width === 720) state.prefs.width = 'auto';
+if ((state.prefs.layoutRevision ?? 0) < 3) {
+  const prefs = state.prefs,
+    defaults = readingDefaults();
+  if (prefs.size === 20 && prefs.leading === 1.6) {
+    prefs.size = defaults.size;
+    prefs.leading = defaults.leading;
+  }
+  prefs.paragraph = defaults.paragraph;
+  prefs.layoutRevision = defaults.layoutRevision;
 }
 const escapeText = (t) =>
   String(t)
@@ -214,7 +221,7 @@ const actions = {
   help() {
     modal(
       '体验说明',
-      `<p>《秘密花园》提供三章原创试读，点任意英文词查释义，拖选短语可试翻译。右上角目录可查看作者和章节，阅读设置可调整行宽。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键、页脚箭头或轻点书页两侧空白翻页。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供短篇片段。</p>`,
+      `<p>《秘密花园》提供三章原创试读，点任意英文词查释义，拖选短语可试翻译。右上角目录可查看作者和章节，阅读设置可调整行宽、行距和段距。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键、页脚箭头或轻点书页两侧空白翻页。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供短篇片段。</p>`,
     );
   },
   settings() {

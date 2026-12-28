@@ -28,21 +28,17 @@ function reader() {
     p = state.prefs,
     chapter = chapterBase[bookId] + page;
 
-  return `<header class="bookbar between">
- <div class="row"><div class="logo">${icon('BookOpen', 24)}Readict</div><span class="separator"></span>${btn('go', icon('ArrowLeft', 17) + '书架', 'back', 'shelf')}</div>
+  return `<header class="bookbar">
+ <div class="book-id">${btn('go', icon('ArrowLeft', 18) + '书架', 'back', 'shelf')}<span class="separator"></span>${cover(bookId)}<h1 title="${b.title}" lang="en">${b.title}</h1></div>
+ <div class="chapter" lang="en"><span class="chapter-index">Chapter ${bookId ? chapter : ['VII', 'VIII', 'IX'][page]}</span><span class="chapter-title" title="${pageFor(bookId, page)[0]}">${pageFor(bookId, page)[0]}</span></div>
  <div class="row book-tools">${btn('toc', icon('contents', 19) + '<span>目录</span>', '', '', '章节目录')}${btn('prefs', icon('text', 21) + '<span>阅读设置</span>', '', '', '阅读设置')}${small('help', 'CircleHelp', '体验说明')}</div>
  </header>
- <article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--measure:${measure(p.width)}">
- <header class="chapter" lang="en">
- <h1 title="${b.title}">${b.title}</h1>
- <span class="chapter-rule" aria-hidden="true"></span>
- <div class="chapter-name"><span class="chapter-index">Chapter ${bookId ? chapter : ['VII', 'VIII', 'IX'][page]}</span><span class="chapter-title" title="${pageFor(bookId, page)[0]}">${pageFor(bookId, page)[0]}</span></div>
- </header>
+ <article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--paragraph:${p.paragraph}em;--measure:${measure(p.width)}">
  <div class="prose" lang="en" tabindex="0" aria-label="试读正文，Enter 开始查词"><div class="typeset"></div></div>
- <footer class="turnbar between">
- ${btn('turn', icon('ChevronLeft', 16) + '上一页', '', -1, '上一页')}
+ <footer class="turnbar">
+ ${btn('turn', icon('ChevronLeft', 19), '', -1, '上一页')}
  <div aria-live="polite" class="position"><span class="counter"></span><span class="ratio"></span></div>
- ${btn('turn', '下一页' + icon('ChevronRight', 16), '', 1, '下一页')}
+ ${btn('turn', icon('ChevronRight', 19), '', 1, '下一页')}
  </footer>
  </article>`;
 }
@@ -68,6 +64,11 @@ function setPrefs() {
         [1.8, '标准'],
         [2, '宽松'],
       ]) +
+      row('段距', 'paragraph', [
+        [0.6, '紧凑'],
+        [1, '标准'],
+        [1.4, '宽松'],
+      ]) +
       row('正文宽度', 'width', [
         [660, '紧凑'],
         [720, '标准'],
@@ -79,7 +80,7 @@ function setPrefs() {
         ['warm', '暖纸'],
         ['dark', '夜读'],
       ]) +
-      '<small>偏好自动保存，调整后从当前阅读位置继续。</small>',
+      `<div class="between"><small>本页自动保存阅读偏好</small>${btn('pref', '恢复默认排版', 'reset-type', 'default')}</div>`,
     'prefs',
   );
 }
@@ -228,8 +229,12 @@ const readerActions = {
   },
   prefs: setPrefs,
   pref(v) {
-    const [key, value] = v.split(':');
-    state.prefs[key] = Number(value) || value;
+    if (v === 'default') {
+      state.prefs = { ...readingDefaults(), theme: state.prefs.theme };
+    } else {
+      const [key, value] = v.split(':');
+      state.prefs[key] = Number(value) || value;
+    }
     commit();
     const paper = $('.paper'),
       p = state.prefs;
@@ -238,6 +243,7 @@ const readerActions = {
       type: "'" + p.font + "'",
       size: p.size + 'px',
       leading: p.leading,
+      paragraph: p.paragraph + 'em',
       measure: measure(p.width),
     }))
       paper.style.setProperty('--' + key, v);

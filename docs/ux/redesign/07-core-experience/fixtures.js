@@ -293,6 +293,17 @@ const savedExample = (book, sentence, surface, wordStart, zh, stored = false) =>
   zh,
   translation: stored ? { text: zh, provider: 'sample' } : null,
 });
+function readingDefaults() {
+  return {
+    font: 'Georgia',
+    size: matchMedia('(max-width:800px)').matches ? 20 : 22,
+    leading: 1.8,
+    paragraph: 1,
+    width: 'auto',
+    layoutRevision: 3,
+    theme: 'warm',
+  };
+}
 function initialState() {
   const saved = samples.slice(0, seedCount).map((w) => ({
     id: w.id,
@@ -316,7 +327,7 @@ function initialState() {
     anchors: {},
     positions: [1, 0, 0, 0, 0, 0],
     recent: [0, 2, 1],
-    prefs: { font: 'Georgia', size: 20, leading: 1.6, width: 'auto', layoutRevision: 2, theme: 'warm' },
+    prefs: readingDefaults(),
     scale: 1,
     scope: [0],
     today: { new: 4, due: 0 },

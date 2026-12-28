@@ -22,6 +22,36 @@ function pageHTML(words, start, end) {
   }
   return html + '</p>';
 }
+// Find the longest prefix that fits using the actual font and line spacing.
+function fitWords(copy, words, start, high, height) {
+  let low = start;
+  while (low < high) {
+    const end = Math.ceil((low + high) / 2);
+    copy.innerHTML = pageHTML(words, start, end);
+    if (copy.getBoundingClientRect().height <= height + 0.01) low = end;
+    else high = end - 1;
+  }
+  return Math.max(start + 1, low);
+}
+// Prefer keeping a paragraph together over leaving a single line either
+// side of a page break. On short screens preserve forward progress.
+function tidyBreak(copy, words, start, end, lineHeight) {
+  if (!words[end] || words[end].paragraph) return end;
+  let from = end - 1,
+    to = end + 1;
+  while (from > start && !words[from].paragraph) from--;
+  while (to < words.length && !words[to].paragraph) to++;
+  copy.innerHTML = pageHTML(words, start, end);
+  const lastLines = Math.round(copy.lastElementChild.getBoundingClientRect().height / lineHeight);
+  if (lastLines === 1 && from > start) return from;
+  copy.innerHTML = pageHTML(words, end, to);
+  if (copy.offsetHeight > 1.5 * lineHeight) return end;
+  if (lastLines <= 2) return from > start ? from : end;
+  // Move one line of a long paragraph onto the following page.
+  copy.innerHTML = pageHTML(words, start, end);
+  const limit = copy.getBoundingClientRect().height - lineHeight * 0.5;
+  return fitWords(copy, words, start, end - 1, limit);
+}
 function paginate() {
   if (view !== 'read') return;
   hideLookup();
@@ -31,20 +61,12 @@ function paginate() {
   const height = box.getBoundingClientRect().height;
   if (!height) return;
   const anchor = state.anchors[bookId] || 0;
-  // Measure in the actual typeface, line spacing and viewport. Find the
-  // longest fitting prefix. Write to the same box we use for the final page.
+  const lineHeight = parseFloat(getComputedStyle(box).lineHeight);
   sheets = [];
   let start = 0;
   while (start < words.length) {
-    let low = start,
-      high = words.length;
-    while (low < high) {
-      const end = Math.ceil((low + high) / 2);
-      copy.innerHTML = pageHTML(words, start, end);
-      if (copy.getBoundingClientRect().height <= height + 0.01) low = end;
-      else high = end - 1;
-    }
-    const end = Math.max(start + 1, low);
+    let end = fitWords(copy, words, start, words.length, height);
+    if (height >= lineHeight * 5) end = tidyBreak(copy, words, start, end, lineHeight);
     sheets.push({ start, html: pageHTML(words, start, end) });
     start = end;
   }
@@ -52,7 +74,6 @@ function paginate() {
   // shortest complete paragraph possible, with a two-line limit on borrowing.
   const last = sheets.at(-1),
     previous = sheets.at(-2);
-  const lineHeight = parseFloat(getComputedStyle(box).lineHeight);
   if (previous && height >= lineHeight * 5) {
     copy.innerHTML = last.html;
     if (copy.offsetHeight < lineHeight * 1.5) {
