@@ -1,0 +1,273 @@
+html {
+  scrollbar-gutter: stable;
+}
+.context {
+  position: relative;
+}
+.source-title {
+  gap: 9px;
+  align-items: center;
+  padding-right: 100px;
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+.source-title span {
+  font:
+    17px/1.5 Georgia,
+    'Microsoft YaHei',
+    serif;
+}
+.source-title small {
+  font-size: 12px;
+}
+.translation button {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  font-size: 14px;
+  gap: 6px;
+  min-height: 36px;
+}
+#lookup .translation button {
+  top: 10px;
+  right: 0;
+}
+#lookup .source-title span {
+  font:
+    14px/1.6 'Microsoft YaHei',
+    sans-serif;
+}
+#entry .saved-context {
+  margin-top: 14px;
+}
+#entry .passage {
+  margin-bottom: 0;
+}
+#entry .sheet-actions {
+  margin: 0;
+}
+#entry .sheet-foot .sheet-wrap {
+  align-items: center;
+}
+#entry .translated,
+.feedback .translated {
+  margin-bottom: 0;
+}
+#entry .sheet-copy .defs {
+  gap: 7px;
+}
+#entry .sheet-copy .defs [hidden],
+#lookup .defs [hidden],
+.feedback .defs [hidden] {
+  display: none;
+}
+#entry .step {
+  max-width: 100%;
+}
+#entry .step span {
+  min-width: 0;
+}
+#sentinel {
+  height: 1px;
+}
+#notice {
+  z-index: 50;
+}
+.warning {
+  padding: 10px 18px;
+  background: #fff7e4;
+  color: #765210;
+  margin-bottom: 14px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.warning button {
+  white-space: nowrap;
+  padding: 0 14px;
+}
+.session {
+  background: #eaf2ec;
+  padding: 32px 6%;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+.session .booktitle {
+  font-size: clamp(31px, 3.4vw, 44px);
+  margin: 10px 0;
+}
+.session .actions {
+  margin-top: 22px;
+}
+.dial {
+  width: 158px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--jade) var(--value), #d1e2d7 0);
+  display: grid;
+  place-items: center;
+  margin-right: 5%;
+  position: relative;
+}
+.dial div {
+  border-radius: 50%;
+  background: #eaf2ec;
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.dial b {
+  font:
+    italic 56px/1 Georgia,
+    serif;
+  color: var(--jade);
+}
+.bookrows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 6%;
+  margin-top: 12px;
+}
+.bookrow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  text-align: left;
+  gap: 16px;
+  border-radius: 0;
+  min-height: 68px;
+  border-bottom: 1px solid var(--edge);
+  padding: 10px 8px;
+}
+.bookrow strong {
+  font:
+    19px/1.4 Georgia,
+    serif;
+  overflow-wrap: anywhere;
+}
+.bookrow svg {
+  color: var(--jade);
+}
+.bookrow small {
+  font-size: 14px;
+}
+.empty {
+  margin: 40px;
+  color: var(--muted);
+}
+.feedback .context {
+  padding: 18px 20px;
+}
+.feedback .passage {
+  font-size: 20px;
+  margin-bottom: 0;
+}
+.feedback .translated {
+  scroll-margin-bottom: 108px;
+}
+#no-book {
+  grid-column: 1/-1;
+}
+@media (max-width: 740px) {
+  .bookrows {
+    grid-template-columns: 1fr;
+  }
+  .session {
+    display: block;
+    min-height: 0;
+    padding: 22px;
+  }
+  .session .resume {
+    width: 100%;
+  }
+  .session .booktitle {
+    width: calc(100% - 90px);
+    font-size: 26px;
+    letter-spacing: -0.5px;
+  }
+  .session .status {
+    width: calc(100% - 85px);
+    font-size: 13px;
+  }
+  .session .actions {
+    margin-top: 22px;
+    gap: 10px;
+  }
+  .session .primary {
+    min-width: 110px;
+    padding-inline: 15px;
+  }
+  .session button {
+    font-size: 14px;
+  }
+  .dial {
+    position: absolute;
+    right: 16px;
+    top: 26px;
+    width: 84px;
+    margin: 0;
+  }
+  .dial b {
+    font-size: 29px;
+  }
+  .dial small {
+    font-size: 10px;
+  }
+  .bookrow {
+    gap: 10px;
+    min-height: 60px;
+  }
+  .bookrow strong {
+    font-size: 17px;
+  }
+  .bookrow small {
+    font-size: 12px;
+  }
+  .source-title {
+    gap: 6px;
+    padding-right: 90px;
+  }
+  .source-title span {
+    font-size: 15px;
+  }
+  .translation button {
+    right: 6px;
+    top: 11px;
+    font-size: 13px;
+  }
+  .feedback .context {
+    padding: 16px 14px;
+  }
+  .sheet-foot .step strong {
+    font-size: 15px;
+  }
+  #entry .passage {
+    font-size: calc(19px * var(--factor));
+  }
+  #entry .translated {
+    font-size: calc(16px * var(--factor));
+  }
+}
+@media (max-width: 440px) {
+  html {
+    scrollbar-gutter: auto;
+  }
+}
+
+.feedback .context .translated {
+  margin-top: 12px;
+  line-height: 1.75;
+}
+.study .choice {
+  overflow-wrap: anywhere;
+}
+.dial b {
+  font-variant-numeric: lining-nums;
+}
+@media (max-width: 740px) {
+  .session .status {
+    line-height: 1.7;
+  }
+}
