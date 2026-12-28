@@ -18,6 +18,10 @@ const inkBranch = `<svg class="engraving" viewBox="0 0 206 115" fill="none" aria
 const pageIndex = () => state.positions[bookId];
 const lines = () => pageFor(bookId, pageIndex())[1];
 
+// The two fixed legacy widths remain selectable in this prototype.
+function measure(width) {
+  return width === 'auto' ? 'clamp(720px, 600px + 15vw, 860px)' : width + 'px';
+}
 function reader() {
   const b = books[bookId],
     page = pageIndex(),
@@ -26,22 +30,21 @@ function reader() {
 
   return `<header class="bookbar between">
  <div class="row"><div class="logo">${icon('BookOpen', 24)}Readict</div><span class="separator"></span>${btn('go', icon('ArrowLeft', 17) + '书架', 'back', 'shelf')}</div>
- <div class="row book-tools">${btn('toc', icon('contents', 19) + '<span>目录</span>', '', '', '章节目录')}${btn('prefs', icon('text', 21) + '<span>阅读设置</span>', '', '', '阅读设置')}${small('focus', 'expand', '专注阅读')}${small('help', 'CircleHelp', '体验说明')}</div>
+ <div class="row book-tools">${btn('toc', icon('contents', 19) + '<span>目录</span>', '', '', '章节目录')}${btn('prefs', icon('text', 21) + '<span>阅读设置</span>', '', '', '阅读设置')}${small('help', 'CircleHelp', '体验说明')}</div>
  </header>
- <article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--measure:${p.width}px">
+ <article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--measure:${measure(p.width)}">
  <header class="chapter" lang="en">
- <h1>${b.title}</h1>
- <p class="byline">${b.author}</p>
- <div class="chapter-name"><span>Chapter ${bookId ? chapter : ['VII', 'VIII', 'IX'][page]}　·　${pageFor(bookId, page)[0]}</span></div>
- ${bookId === 0 ? inkBranch : ''}</header>
+ <h1 title="${b.title}">${b.title}</h1>
+ <span class="chapter-rule" aria-hidden="true"></span>
+ <div class="chapter-name"><span class="chapter-index">Chapter ${bookId ? chapter : ['VII', 'VIII', 'IX'][page]}</span><span class="chapter-title" title="${pageFor(bookId, page)[0]}">${pageFor(bookId, page)[0]}</span></div>
+ </header>
  <div class="prose" lang="en" tabindex="0" aria-label="试读正文，Enter 开始查词"><div class="typeset"></div></div>
  <footer class="turnbar between">
  ${btn('turn', icon('ChevronLeft', 16) + '上一页', '', -1, '上一页')}
  <div aria-live="polite" class="position"><span class="counter"></span><span class="ratio"></span></div>
  ${btn('turn', '下一页' + icon('ChevronRight', 16), '', 1, '下一页')}
  </footer>
- </article>
- ${small('focus', 'reduce', '退出专注', '', 'exit-zen')}`;
+ </article>`;
 }
 function setPrefs() {
   const p = state.prefs;
@@ -66,8 +69,10 @@ function setPrefs() {
         [2, '宽松'],
       ]) +
       row('正文宽度', 'width', [
-        [660, '标准'],
-        [720, '宽松'],
+        [660, '紧凑'],
+        [720, '标准'],
+        ['auto', '自适应'],
+        [940, '宽屏'],
       ]) +
       row('背景', 'theme', [
         ['white', '清白'],
@@ -218,7 +223,7 @@ const readerActions = {
   toc() {
     modal(
       '章节目录',
-      `<small>${books[bookId].title} · 试读章节</small><div class="toc">${(bookId ? [0] : [0, 1, 2]).map((i) => btn('page', `<span>第 ${chapterBase[bookId] + i} 章</span><strong>${pageFor(bookId, i)[0]}</strong>` + (pageIndex() === i ? icon('BookOpen') : ''), '', i, '', pageIndex() === i ? 'aria-current="page"' : '')).join('')}</div>`,
+      `<div class="toc-book" lang="en"><div><strong>${books[bookId].title}</strong><p>${books[bookId].author}</p></div>${bookId === 0 ? inkBranch : ''}</div><small>试读章节</small><div class="toc">${(bookId ? [0] : [0, 1, 2]).map((i) => btn('page', `<span>第 ${chapterBase[bookId] + i} 章</span><strong>${pageFor(bookId, i)[0]}</strong>` + (pageIndex() === i ? icon('BookOpen') : ''), '', i, '', pageIndex() === i ? 'aria-current="page"' : '')).join('')}</div>`,
     );
   },
   prefs: setPrefs,
@@ -233,17 +238,12 @@ const readerActions = {
       type: "'" + p.font + "'",
       size: p.size + 'px',
       leading: p.leading,
-      measure: p.width + 'px',
+      measure: measure(p.width),
     }))
       paper.style.setProperty('--' + key, v);
     paginate();
     setPrefs();
     panel.querySelector(`[data-value="${v}"]`).focus({ preventScroll: true });
-  },
-  focus() {
-    focusMode = !focusMode;
-    document.body.classList.toggle('zen', focusMode);
-    paginate();
   },
   dismiss: hideLookup,
   save(v, b) {
@@ -270,7 +270,7 @@ function readerKeys(e) {
     if (selection) {
       hideLookup();
       $('.prose')?.focus({ preventScroll: true });
-    } else if (focusMode) readerActions.focus();
+    }
     return;
   }
   if (

@@ -15,6 +15,11 @@ function commit() {
   } catch {}
 }
 state.anchors ??= {};
+// A tab carrying the previous default should open the revised layout once.
+if (!state.prefs.layoutRevision) {
+  if (state.prefs.width === 720) state.prefs.width = 'auto';
+  state.prefs.layoutRevision = 2;
+}
 const escapeText = (t) =>
   String(t)
     .replaceAll('&', '&amp;')
@@ -23,8 +28,6 @@ const escapeText = (t) =>
     .replaceAll('"', '&quot;');
 Object.assign(glyphs, {
   contents: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.3M3 12h.3M3 18h.3" stroke-width="2.2"/>',
-  expand: '<path d="M3 9V4h5M16 4h5v5M3 15v5h5M16 20h5v-5"/>',
-  reduce: '<path d="M8 3v5H3M21 8h-5V3M3 16h5v5M21 16h-5v5"/>',
   translate: '<path d="M3 6h12M9 3v3M13 6c-1 5-5 9-10 11M5 10c1 2 3 4 6 5M12 21l5-12 5 12M14 17h6"/>',
   text: '<path d="M2 19 8 4l6 15M4 14h8M15 19l3.5-9L22 19M16 16h5"/>',
 });
@@ -42,8 +45,7 @@ const chip = (text, action, value, active) =>
 let view,
   bookId = 0,
   voice = null,
-  timer,
-  focusMode = false;
+  timer;
 function toast(message) {
   const n = $('#notice');
   n.textContent = message;
@@ -144,7 +146,7 @@ function render() {
   hideLookup();
   $('#notice').hidden = true;
   document.body.dataset.theme = view === 'read' ? state.prefs.theme : '';
-  document.body.className = view === 'read' ? 'reader ' + (focusMode ? 'zen' : '') : '';
+  document.body.className = view === 'read' ? 'reader' : '';
   nav.hidden = !['shelf', 'favorites', 'learn'].includes(view);
   nav.innerHTML = nav.hidden ? '' : menu();
   main.className = nav.hidden ? (view === 'read' ? 'folio' : 'focus-page') : 'wrap';
@@ -173,7 +175,6 @@ function go(page, replace = false) {
     state.readOffset[bookId] = scrollY;
   }
   if (view === 'favorites') listScroll = $('#list').scrollTop;
-  if (page !== 'read') focusMode = false;
   if (location.hash !== '#' + page) history[replace ? 'replaceState' : 'pushState'](null, '', '#' + page);
   loadRoute();
 }
@@ -213,7 +214,7 @@ const actions = {
   help() {
     modal(
       '体验说明',
-      `<p>《秘密花园》提供三章原创试读，点任意英文词查释义，拖选短语可试翻译。目录、阅读设置与专注模式在右上方。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键、页脚箭头或轻点书页两侧空白翻页。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供短篇片段。</p>`,
+      `<p>《秘密花园》提供三章原创试读，点任意英文词查释义，拖选短语可试翻译。右上角目录可查看作者和章节，阅读设置可调整行宽。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键、页脚箭头或轻点书页两侧空白翻页。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供短篇片段。</p>`,
     );
   },
   settings() {

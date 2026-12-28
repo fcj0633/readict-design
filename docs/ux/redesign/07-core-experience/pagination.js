@@ -48,18 +48,25 @@ function paginate() {
     sheets.push({ start, html: pageHTML(words, start, end) });
     start = end;
   }
-  // Avoid a final page with only a line or two. Prefer a paragraph break.
-  const last = sheets.at(-1), previous = sheets.at(-2);
-  if (previous && words.length - last.start < (last.start - previous.start) / 4) {
-    const midpoint = Math.ceil((words.length + previous.start) / 2);
-    const boundary = words.findIndex((word, i) => i >= midpoint && i < last.start && word.paragraph);
-    const split = boundary > 0 ? boundary : midpoint;
-    const tail = pageHTML(words, split, words.length);
-    copy.innerHTML = tail;
-    if (copy.getBoundingClientRect().height <= height) {
-      previous.html = pageHTML(words, previous.start, split);
-      last.start = split;
-      last.html = tail;
+  // Only move text if the last page would be a single line. Transfer the
+  // shortest complete paragraph possible, with a two-line limit on borrowing.
+  const last = sheets.at(-1),
+    previous = sheets.at(-2);
+  const lineHeight = parseFloat(getComputedStyle(box).lineHeight);
+  if (previous && height >= lineHeight * 5) {
+    copy.innerHTML = last.html;
+    if (copy.offsetHeight < lineHeight * 1.5) {
+      for (let split = last.start - 1; split > previous.start; split--) {
+        const tail = pageHTML(words, split, words.length);
+        copy.innerHTML = tail;
+        if (copy.offsetHeight > lineHeight * 3.5) break;
+        if (words[split].paragraph && copy.offsetHeight > lineHeight * 1.5) {
+          previous.html = pageHTML(words, previous.start, split);
+          last.start = split;
+          last.html = tail;
+          break;
+        }
+      }
     }
   }
   const index = sheets.findLastIndex((page) => page.start <= anchor);

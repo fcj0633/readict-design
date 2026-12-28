@@ -2,6 +2,8 @@
 
 2026-12-26 · 项目启动 · 设计仓库基线 `0b56a20` · 正式应用观察基线 `94e97e7`
 
+**2026-12-28 · RD-08 宽屏修订待体验。** [打开新稿](07-core-experience/index.html) · [行宽与分页实测](../../../validation/redesign/2026-12-28/wide/README.md)。书名与章节收至一行，作者移到目录，默认行宽适应窗口，取消额外专注模式。下方为历史版本记录。
+
 **2026-12-28 · RD-08 单页修订待体验。** [打开固定单页](07-core-experience/index.html) · [词旁浮层](07-core-experience/index.html#float) · [验证](../../../validation/redesign/2026-12-28/paged/README.md)。已按反馈收小页脚，恢复居中书名和章节信息，仅保留随词浮层。
 
 **2026-12-28 · RD-07、RD-08 初稿。** [开始试读](07-core-experience/index.html) · [核心操作与接口依据](07-core-experience/README.md) · [比较两种查词方式](08-comparison/README.md) · [验证与截图](../../../validation/redesign/2026-12-28/README.md)。本轮按衔接计划深化一套完整核心流程，比较紧邻选词与页边固定，替代原表中的三套概念比较。正式应用未修改。

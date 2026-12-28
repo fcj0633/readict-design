@@ -316,7 +316,7 @@ function initialState() {
     anchors: {},
     positions: [1, 0, 0, 0, 0, 0],
     recent: [0, 2, 1],
-    prefs: { font: 'Georgia', size: 20, leading: 1.6, width: 720, theme: 'warm' },
+    prefs: { font: 'Georgia', size: 20, leading: 1.6, width: 'auto', layoutRevision: 2, theme: 'warm' },
     scale: 1,
     scope: [0],
     today: { new: 4, due: 0 },
