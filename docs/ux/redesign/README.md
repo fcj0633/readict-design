@@ -2,7 +2,9 @@
 
 2026-12-26 · 项目启动 · 设计仓库基线 `0b56a20` · 正式应用观察基线 `94e97e7`
 
-**2026-12-28 · RD-07、RD-08 已交付候选交互稿，待评审二。** [开始试读](07-core-experience/index.html) · [核心操作与接口依据](07-core-experience/README.md) · [比较两种查词方式](08-comparison/README.md) · [验证与截图](../../../validation/redesign/2026-12-28/README.md)。本轮按衔接计划深化一套完整核心流程，比较紧邻选词与页边固定，替代原表中的三套概念比较。正式应用未修改。
+**2026-12-28 · RD-08 单页修订待体验。** [打开固定单页](07-core-experience/index.html) · [词旁浮层](07-core-experience/index.html#float) · [验证](../../../validation/redesign/2026-12-28/paged/README.md)。已按反馈收小页脚，恢复居中书名和章节信息，仅保留随词浮层。
+
+**2026-12-28 · RD-07、RD-08 初稿。** [开始试读](07-core-experience/index.html) · [核心操作与接口依据](07-core-experience/README.md) · [比较两种查词方式](08-comparison/README.md) · [验证与截图](../../../validation/redesign/2026-12-28/README.md)。本轮按衔接计划深化一套完整核心流程，比较紧邻选词与页边固定，替代原表中的三套概念比较。正式应用未修改。
 
 **2026-12-27 · RD-06 第四轮整体方向初步认可，收藏详情偏大。** [试用中号词条](06-visual-directions/round-04/compact.html) · [从概念稿到正式应用](implementation-bridge.md)。后续节奏调整待确认，保留下方原计划与评审节点。
 

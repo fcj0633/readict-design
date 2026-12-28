@@ -14,6 +14,7 @@ function commit() {
     sessionStorage.setItem(storage, JSON.stringify(state));
   } catch {}
 }
+state.anchors ??= {};
 const escapeText = (t) =>
   String(t)
     .replaceAll('&', '&amp;')
@@ -24,9 +25,6 @@ Object.assign(glyphs, {
   contents: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.3M3 12h.3M3 18h.3" stroke-width="2.2"/>',
   expand: '<path d="M3 9V4h5M16 4h5v5M3 15v5h5M16 20h5v-5"/>',
   reduce: '<path d="M8 3v5H3M21 8h-5V3M3 16h5v5M21 16h-5v5"/>',
-  dock: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M14 4v16"/>',
-  float:
-    '<rect x="2" y="4" width="14" height="12" rx="2"/><rect x="9" y="10" width="13" height="10" rx="2" fill="var(--paper)"/>',
   translate: '<path d="M3 6h12M9 3v3M13 6c-1 5-5 9-10 11M5 10c1 2 3 4 6 5M12 21l5-12 5 12M14 17h6"/>',
   text: '<path d="M2 19 8 4l6 15M4 14h8M15 19l3.5-9L22 19M16 16h5"/>',
 });
@@ -121,7 +119,7 @@ function shelf() {
     b = books[id];
   return `<section class="reading-now"><div class="current-book">${btn('read', cover(id), 'current-cover', id, '继续阅读')}<div class="current-text">
 <div class="now-label">${icon('BookOpen')}正在阅读</div><h2 lang="en">${b.title}</h2><p class="author">${b.author}</p>
-<div class="book-progress"><span>第 ${chapterBase[id] + state.positions[id]} 章</span><progress max="100" value="${progressBase[id] + state.positions[id]}"></progress><b>${progressBase[id] + state.positions[id]}%</b></div>
+<div class="book-progress"><span>第 ${chapterBase[id] + state.positions[id]} 章</span><progress max="100" value="${bookProgress(id)}"></progress><b>${bookProgress(id)}%</b></div>
 ${btn('read', '继续阅读' + icon('ArrowRight'), 'primary', id)}</div></div>
 <div class="recents"><h3>最近读过</h3>${recent
     .slice(0, 2)
@@ -129,7 +127,7 @@ ${btn('read', '继续阅读' + icon('ArrowRight'), 'primary', id)}</div></div>
       btn(
         'read',
         cover(j) +
-          `<span><strong>${books[j].title}</strong><small>已读 ${progressBase[j] + state.positions[j]}%</small></span>` +
+          `<span><strong>${books[j].title}</strong><small>已读 ${bookProgress(j)}%</small></span>` +
           icon('ChevronRight'),
         'recent-item',
         j,
@@ -155,6 +153,7 @@ function render() {
   ]();
   window.scrollTo(0, 0);
   if (view === 'favorites') bindList();
+  if (view === 'read') paginate();
   const h = main.querySelector('h1');
   if (h) {
     h.tabIndex = -1;
@@ -167,7 +166,6 @@ function loadRoute() {
   bookId = state.recent[0];
   view = ['shelf', 'learn', 'favorites'].includes(hash) ? hash : 'read';
   render();
-  if (view === 'read') window.scrollTo(0, state.readOffset?.[bookId] || 0);
 }
 function go(page, replace = false) {
   if (view === 'read') {
@@ -215,7 +213,7 @@ const actions = {
   help() {
     modal(
       '体验说明',
-      `<p>《秘密花园》提供三段原创试读，点任意英文词查释义，拖选短语可试翻译。目录、阅读设置与专注模式在右上方。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键翻页或换词。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供单页片段。</p>`,
+      `<p>《秘密花园》提供三章原创试读，点任意英文词查释义，拖选短语可试翻译。目录、阅读设置与专注模式在右上方。</p><p>查词试试 silence、light、Wetherwick。按 Esc 关闭浮层，左右键、页脚箭头或轻点书页两侧空白翻页。学习可按 A–D 选择，Enter 提交，Esc 暂停。</p><p>数据仅用于设计体验。示例段落、词义和译文均为本地样本。其余五本书提供短篇片段。</p>`,
     );
   },
   settings() {
@@ -269,13 +267,13 @@ document.addEventListener('keydown', (e) => {
 });
 history.scrollRestoration = 'manual';
 if (['#float', '#dock'].includes(location.hash)) {
-  state.prefs.mode = location.hash.slice(1);
   state.recent = [0, ...state.recent.filter((id) => id !== 0)];
   state.positions[0] = 1;
-  state.readOffset = { ...state.readOffset, 0: 0 };
+  state.anchors[0] = 0;
   history.replaceState(null, '', '#read');
   loadRoute();
-  lineLookup([...document.querySelectorAll('.token')].find((el) => el.textContent === 'silence'));
+  const first = [...document.querySelectorAll('.token')].find((el) => el.textContent === 'silence');
+  if (first) lineLookup(first);
 } else {
   if (!location.hash) history.replaceState(null, '', '#read');
   if (location.hash.startsWith('#word-')) {

@@ -52,6 +52,64 @@ const samplePages = [
         '墙的另一边，某处传来了鸟儿的歌声。',
         1,
       ],
+      [
+        'It was the same little song she had heard at the window, only now there was a second voice.',
+        '那正是她曾在窗前听到的小曲，只不过这回又多了一个声音。',
+      ],
+      [
+        'She put the key in her pocket and began to walk slowly along the wall.',
+        '她把钥匙放进口袋，沿着墙慢慢走着。',
+        1,
+      ],
+      ['At every step the leaves brushed against her coat.', '她每走一步，树叶都轻轻拂过她的外套。'],
+      ['There was no sign of a door.', '一点也看不出这里有扇门。'],
+      ['Then the wind came.', '这时起风了。', 1],
+      [
+        'It lifted the curtain of ivy, and for a moment she could see a narrow line of green paint under the leaves.',
+        '风掀开常春藤的帘幕，有那么一瞬，她看见叶子底下露出了一道细细的绿漆。',
+      ],
+      ['She took one step back.', '她往后退了一步。'],
+      ['The leaves fell into place again.', '叶子又落回了原处。'],
+      ['“I know where you are now,” she said.', '“现在我知道你在哪儿了。”她说。', 1],
+      [
+        'This time she held the ivy aside and ran her hand down the wood.',
+        '这一次，她拨开常春藤，用手顺着木板向下摸去。',
+      ],
+      [
+        'Under a thick patch of moss her fingers came to a little hole.',
+        '在一块厚厚的苔藓下面，她的手指摸到一个小孔。',
+      ],
+      ['She took the key out of her pocket.', '她从口袋里取出钥匙。', 1],
+      [
+        'The robin was on the wall again, his head on one side, waiting.',
+        '知更鸟又回到了墙头，歪着脑袋等着。',
+      ],
+      [
+        'For the first time in a very long while, she was glad to have someone with her.',
+        '很久以来，她头一次因为有人陪伴而感到高兴。',
+        1,
+      ],
+      [
+        '“If the key is the right one,” she said to the bird, “you will have to show me where to go.”',
+        '“如果这把钥匙是对的，”她对鸟儿说，“你就得给我带路。”',
+        1,
+      ],
+      [
+        'He gave a little hop along the wall and looked down into the garden.',
+        '它在墙头往前跳了一小步，低头朝花园里望去。',
+      ],
+      ['She was glad he did not fly away.', '她很高兴它没有飞走。'],
+      ['For a moment she stood with her hand on the door and listened.', '她手扶着门，站着听了一会儿。', 1],
+      [
+        'On this side of the wall she could hear the sound of the wind in the trees and the distant bell of the house.',
+        '在墙的这一边，她听得到风吹树响，还听得到远处宅子里的钟声。',
+      ],
+      ['On the other side she could hear nothing at all.', '墙的另一边却什么也听不到。'],
+      ['Then, very slowly, she put the key into the lock.', '然后，她慢慢地把钥匙插进锁里。', 1],
+      ['It went in so easily that she almost laughed.', '钥匙就这样轻易地插了进去，她差点笑出声来。'],
+      ['The little bird turned his head.', '小鸟歪了歪脑袋。', 1],
+      ['“I know,” she whispered.', '“我知道，”她轻声说。'],
+      ['“You have been waiting a long time.”', '“你已经等了很久了。”'],
     ],
   ],
   [
@@ -131,6 +189,17 @@ const lexicon = [
   ['tree', 'triː', 'n.', '树，乔木'],
 ];
 const inflections = {
+  gave: 'give',
+  is: 'be',
+  looked: 'look',
+  listened: 'listen',
+  laughed: 'laugh',
+  lifted: 'lift',
+  fell: 'fall',
+  said: 'say',
+  are: 'be',
+  ran: 'run',
+  fingers: 'finger',
   coming: 'come',
   hid: 'hide',
   lay: 'lie',
@@ -179,12 +248,12 @@ const inflections = {
   heard: 'hear',
 };
 const basic = {
-  'n.': 'curtain 帘幕 stream 小溪 morning 清晨 rain 雨 window 窗户 stone 石头 drop 水滴 water 水 today 今天 head 头 coat 外套 thing 事物 moment 片刻 eye 眼睛 foot 脚 sun 太阳 hand 手 side 一边 bird 鸟 click 咔哒声 crack 缝隙 apple 苹果 word 单词 grass 草地 beak 鸟喙 time 时间 page 书页 story 故事 end 结尾 name 名字 sound 声音 footsteps 脚步声 change 变化 voice 嗓音 meeting 会面 mistake 错误 road 路 bell 钟声 bridge 桥 boat 小船 dawn 黎明 year 年 memory 记忆力 names 名字 detail 细节 clock 钟 place 地方 smile 微笑',
-  'v.': 'leave 离开，留下 hide 隐藏 lie 躺，位于 love 喜欢 cross 穿过 stand 站立 have 有 see 看见 seem 似乎 lead 通往 turn 转动 say 说 come 来 take 拿起 go 去 grow 生长 catch 接住，捕捉到 remember 想起 open 打开 begin 开始 sing 歌唱 sit 坐 wait 等候 hold 握住 be 是，处于 know 知道 hear 听到 make 使得 move 移动 admit 承认 break 打破 test 考验 enter 进入 stop 停下 smile 微笑 show 展示 do 做',
+  'n.': 'hop 跳跃 house 房子 lock 锁 song 歌曲 pocket 口袋 step 步子 sign 迹象 line 线条 paint 油漆 wood 木头 moss 苔藓 finger 手指 hole 小孔 while 一段时间 curtain 帘幕 stream 小溪 morning 清晨 rain 雨 window 窗户 stone 石头 drop 水滴 water 水 today 今天 head 头 coat 外套 thing 事物 moment 片刻 eye 眼睛 foot 脚 sun 太阳 hand 手 side 一边 bird 鸟 click 咔哒声 crack 缝隙 apple 苹果 word 单词 grass 草地 beak 鸟喙 time 时间 page 书页 story 故事 end 结尾 name 名字 sound 声音 footsteps 脚步声 change 变化 voice 嗓音 meeting 会面 mistake 错误 road 路 bell 钟声 bridge 桥 boat 小船 dawn 黎明 year 年 memory 记忆力 names 名字 detail 细节 clock 钟 place 地方 smile 微笑',
+  'v.': 'give 给 look 看 fly 飞 listen 听 laugh 笑 put 放置 walk 走路 lift 掀起 fall 落下 run 跑，滑过 leave 离开，留下 hide 隐藏 lie 躺，位于 love 喜欢 cross 穿过 stand 站立 have 有 see 看见 seem 似乎 lead 通往 turn 转动 say 说 come 来 take 拿起 go 去 grow 生长 catch 接住，捕捉到 remember 想起 open 打开 begin 开始 sing 歌唱 sit 坐 wait 等候 hold 握住 be 是，处于 know 知道 hear 听到 make 使得 move 移动 admit 承认 break 打破 test 考验 enter 进入 stop 停下 smile 微笑 show 展示 do 做',
   'adj.':
-    'green 绿色的 surprising 令人惊讶的 single 单个的 new 新的 first 最初的 little 小的 small 小的 warm 温暖的 other 另外的 soft 轻柔的 afraid 害怕的 long 漫长的 second 第二的 old 旧的 whole 整个的 quiet 安静的',
+    'right 正确的 same 相同的 one 一个 no 没有 glad 高兴的 green 绿色的 surprising 令人惊讶的 single 单个的 new 新的 first 最初的 little 小的 small 小的 warm 温暖的 other 另外的 soft 轻柔的 afraid 害怕的 long 漫长的 second 第二的 old 旧的 whole 整个的 quiet 安静的',
   'adv.':
-    'there 那里，存在 very 很 before 以前 somewhere 在某处 out 向外 even 甚至 just 就，正好 quite 十分 then 然后 gone 离开了 down 向下 so 如此 almost 几乎 how 多么 inside 在里面 last 最后 not 不 never 从不 now 现在 home 回家',
+    'easily 轻易地 away 离开 nothing 没有什么 all 全部 someone 某个人 only 只是 slowly 缓慢地 along 沿着 back 往后 again 再次 there 那里，存在 very 很 before 以前 somewhere 在某处 out 向外 even 甚至 just 就，正好 quite 十分 then 然后 gone 离开了 down 向下 so 如此 almost 几乎 how 多么 inside 在里面 last 最后 not 不 never 从不 now 现在 home 回家',
   'prep.':
     'after 在…之后 to 向，到 on 在…上面 with 带着 of …的 in 在…里面 into 到…里面 against 靠着 above 在…上方 for 为了，在…期间 at 在 from 从 through 穿过 under 在…下方',
   'pron.':
@@ -225,12 +294,10 @@ const savedExample = (book, sentence, surface, wordStart, zh, stored = false) =>
   translation: stored ? { text: zh, provider: 'sample' } : null,
 });
 function initialState() {
-  const saved = samples
-    .slice(0, seedCount)
-    .map((w) => ({
-      id: w.id,
-      examples: [savedExample(w.book, w.text, w.word, w.text.indexOf(w.word), w.translation, w.id === 6)],
-    }));
+  const saved = samples.slice(0, seedCount).map((w) => ({
+    id: w.id,
+    examples: [savedExample(w.book, w.text, w.word, w.text.indexOf(w.word), w.translation, w.id === 6)],
+  }));
   saved[6].examples.push(
     savedExample(5, 'I caught a glimpse of the green light.', 'light', 32, '我瞥见了那盏绿灯。'),
   );
@@ -246,9 +313,10 @@ function initialState() {
   );
   return {
     saved,
+    anchors: {},
     positions: [1, 0, 0, 0, 0, 0],
     recent: [0, 2, 1],
-    prefs: { font: 'Georgia', size: 22, leading: 1.8, width: 720, theme: 'warm', mode: 'float' },
+    prefs: { font: 'Georgia', size: 20, leading: 1.6, width: 720, theme: 'warm' },
     scale: 1,
     scope: [0],
     today: { new: 4, due: 0 },

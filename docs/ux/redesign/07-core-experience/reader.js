@@ -1,6 +1,4 @@
-// Chapter composition and the two lookup placements use the same text ranges.
-let selection = null,
-  hint = true;
+let selection = null;
 const inkBranch = `<svg class="engraving" viewBox="0 0 206 115" fill="none" aria-hidden="true">
 <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
 <path d="M4 104Q75 80 115 85T202 63M33 95Q66 90 83 77M60 89Q42 85 23 67M163 80Q184 61 189 43M173 76Q189 77 201 87" stroke-width="1.4"/>
@@ -19,34 +17,31 @@ const inkBranch = `<svg class="engraving" viewBox="0 0 206 115" fill="none" aria
 </g></svg>`;
 const pageIndex = () => state.positions[bookId];
 const lines = () => pageFor(bookId, pageIndex())[1];
-function wordRun([text, , breakBefore], index) {
-  return (
-    (index === 0 ? '' : breakBefore ? '</p><p>' : ' ') +
-    `<span data-sentence="${index}">` +
-    text.replace(/[a-z]+/gi, (t, offset) => `<span class="token" data-at="${offset}">${t}</span>`) +
-    '</span>'
-  );
-}
+
 function reader() {
   const b = books[bookId],
     page = pageIndex(),
-    total = bookId ? 1 : 3,
     p = state.prefs,
     chapter = chapterBase[bookId] + page;
-  const progress = progressBase[bookId] + page;
-  return `<div class="bookbar between"><div class="row">${btn('go', icon('ArrowLeft') + '书架', 'back', 'shelf')}<span class="separator"></span><div class="row running">${cover(bookId)}<strong>${b.title}</strong></div></div>
- <div class="row book-tools">${btn('toc', icon('contents', 20) + '<span>目录</span>', '', '', '章节目录')}${btn('prefs', icon('text', 22) + '<span>阅读设置</span>', '', '', '阅读设置')}${small('focus', focusMode ? 'reduce' : 'expand', focusMode ? '退出专注' : '专注阅读')}${small('help', 'CircleHelp', '体验说明')}</div></div>
- <div class="sheet-space"><article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--measure:${p.width}px">
- <header class="chapter"><div><div class="chapter-no">Chapter ${['VII', 'VIII', 'IX'][page] && bookId === 0 ? ['VII', 'VIII', 'IX'][page] : chapter}</div>
- <h1 lang="en">${pageFor(bookId, page)[0]}</h1></div>${bookId === 0 ? inkBranch : ''}</header>
- <div class="prose" lang="en" tabindex="0" aria-label="试读正文，Enter 开始查词"><p>${lines().map(wordRun).join('')}</p></div>
- <div class="endleaf">◆</div>
- </article></div>
- <div class="turnbar"><div class="between turninner">${btn('page', icon('ChevronLeft', 18) + '<span>上一页</span>', '', page - 1, '上一页', !page ? 'disabled' : '')}
- <div class="row folio-progress"><span>第 ${chapter} 章</span><progress value="${progress}" max="100" aria-label="全书进度"></progress><span>${progress}%</span></div>
- ${btn('page', '<span>下一页</span>' + icon('ChevronRight', 18), '', page + 1, '下一页', page + 1 === total ? 'disabled' : '')}</div></div>
- ${hint ? `<div class="tip"><span>点词查释义 · 划选翻译</span>${small('hint', 'X', '知道了')}</div>` : ''}
- ${focusMode ? small('focus', 'reduce', '退出专注', '', 'exit-zen') : ''}`;
+
+  return `<header class="bookbar between">
+ <div class="row"><div class="logo">${icon('BookOpen', 24)}Readict</div><span class="separator"></span>${btn('go', icon('ArrowLeft', 17) + '书架', 'back', 'shelf')}</div>
+ <div class="row book-tools">${btn('toc', icon('contents', 19) + '<span>目录</span>', '', '', '章节目录')}${btn('prefs', icon('text', 21) + '<span>阅读设置</span>', '', '', '阅读设置')}${small('focus', 'expand', '专注阅读')}${small('help', 'CircleHelp', '体验说明')}</div>
+ </header>
+ <article class="paper" style="--type:'${p.font}';--size:${p.size}px;--leading:${p.leading};--measure:${p.width}px">
+ <header class="chapter" lang="en">
+ <h1>${b.title}</h1>
+ <p class="byline">${b.author}</p>
+ <div class="chapter-name"><span>Chapter ${bookId ? chapter : ['VII', 'VIII', 'IX'][page]}　·　${pageFor(bookId, page)[0]}</span></div>
+ ${bookId === 0 ? inkBranch : ''}</header>
+ <div class="prose" lang="en" tabindex="0" aria-label="试读正文，Enter 开始查词"><div class="typeset"></div></div>
+ <footer class="turnbar between">
+ ${btn('turn', icon('ChevronLeft', 16) + '上一页', '', -1, '上一页')}
+ <div aria-live="polite" class="position"><span class="counter"></span><span class="ratio"></span></div>
+ ${btn('turn', '下一页' + icon('ChevronRight', 16), '', 1, '下一页')}
+ </footer>
+ </article>
+ ${small('focus', 'reduce', '退出专注', '', 'exit-zen')}`;
 }
 function setPrefs() {
   const p = state.prefs;
@@ -79,13 +74,7 @@ function setPrefs() {
         ['warm', '暖纸'],
         ['dark', '夜读'],
       ]) +
-      (innerWidth >= 1140
-        ? row('查词位置', 'mode', [
-            ['float', '紧邻选词'],
-            ['dock', '页边固定'],
-          ])
-        : '') +
-      '<small>宽屏可选页边词典，手机自动从底部展开。</small>',
+      '<small>偏好自动保存，调整后从当前阅读位置继续。</small>',
     'prefs',
   );
 }
@@ -95,15 +84,10 @@ function hideLookup() {
   lookup.hidden = true;
   lookup.replaceChildren();
   selection = null;
-  document.body.classList.remove('docked', 'phone-card');
   document.querySelectorAll('.marked').forEach((el) => el.classList.remove('marked'));
 }
-function removeHint() {
-  hint = false;
-  $('.tip')?.remove();
-}
 function lineLookup(el) {
-  const index = +el.parentElement.dataset.sentence;
+  const index = +el.dataset.sentence;
   const [sentence, zh] = lines()[index],
     surface = el.textContent,
     w = lookupWord(surface);
@@ -147,13 +131,12 @@ function selectRange() {
 }
 function openLookup(item) {
   hideLookup();
-  removeHint();
   selection = item;
   for (const token of item.tokens || [item.el]) token.classList.add('marked');
   const { w, surface, example, phrase, zh } = item;
   const unknown = surface === 'Wetherwick';
   const head = phrase ? '选区翻译' : w?.word || surface;
-  const title = `<div class="lookup-top between"><div class="row"><h2 lang="${phrase ? 'zh' : 'en'}">${head}</h2>${w ? sound(w) : ''}</div><div class="row">${w ? saveButton(w.id) : ''}${small('mode', 'dock', '切换查词位置', '', 'swap')}${small('dismiss', 'X', '关闭查词')}</div></div>`;
+  const title = `<div class="lookup-top between"><div class="row"><h2 lang="${phrase ? 'zh' : 'en'}">${head}</h2>${w ? sound(w) : ''}</div><div class="row">${w ? saveButton(w.id) : ''}${small('dismiss', 'X', '关闭查词')}</div></div>`;
   const meta = w
     ? `<div class="phonetic">${w.ipa ? '/' + w.ipa + '/' : ''} ${w.word !== surface.toLowerCase() ? '<small>原文词形 ' + surface + '</small>' : ''}</div>`
     : '';
@@ -171,7 +154,7 @@ function openLookup(item) {
     : meta + candidates + (w ? definitions(w) : explain) + exampleBlock(example, '原文语境');
   lookup.innerHTML = title + `<div class="lookup-scroll">${body}</div>`;
   lookup.hidden = false;
-  positionLookup(true);
+  positionLookup();
 }
 function saveButton(id) {
   return btn(
@@ -183,44 +166,36 @@ function saveButton(id) {
     `aria-pressed="${!!saved(id)}"`,
   );
 }
-function positionLookup(initial = false) {
-  if (!selection) return;
-  const phone = innerWidth <= 740,
-    dock = state.prefs.mode === 'dock' && innerWidth >= 1140;
-  document.body.classList.toggle('docked', dock);
-  document.body.classList.toggle('phone-card', phone);
-  lookup.className = phone ? 'mobile-lookup' : dock ? 'margin-lookup' : 'near-lookup';
-  const swap = lookup.querySelector('.swap');
-  swap.innerHTML = icon(dock ? 'float' : 'dock');
-  swap.title = dock ? '紧邻选词' : '页边固定';
-  swap.setAttribute('aria-label', swap.title);
-  const el = selection.el;
+
+function positionLookup() {
+  lookup.className = 'near-lookup';
   lookup.style.cssText = '';
-  if (phone || dock) {
-    if (initial) {
-      const r = el.getBoundingClientRect(),
-        end = phone ? innerHeight * 0.44 : innerHeight - 90;
-      if (r.top < 76 || r.bottom > end) window.scrollBy(0, r.top - end * 0.53);
-    }
-    return;
-  }
-  const r = el.getBoundingClientRect(),
-    width = lookup.offsetWidth;
-  const x = Math.max(16, Math.min(innerWidth - width - 16, r.left + r.width / 2 - width * 0.35));
-  const below = innerHeight - r.bottom - 26,
-    above = r.top - 24;
-  const up = below < Math.min(390, lookup.scrollHeight) && above > below;
-  const height = Math.max(145, Math.min(up ? above : below, 520));
-  lookup.style.maxHeight = height + 'px';
-  lookup.style.left = x + 'px';
-  lookup.style.top =
-    (up ? Math.max(10, r.top - 13 - Math.min(lookup.offsetHeight, height)) : r.bottom + 13) + 'px';
-  lookup.style.setProperty('--pointer', Math.max(20, Math.min(width - 20, r.left + r.width / 2 - x)) + 'px');
+  // Keep the selected word clear of the card. Let long entries scroll inside it.
+  const first = selection.el.getBoundingClientRect();
+  const last = selection.tokens?.at(-1)?.getBoundingClientRect() || first;
+  const gap = 12,
+    edge = 9;
+  const below = innerHeight - last.bottom - gap - edge,
+    above = first.top - gap - edge;
+  const up = below < Math.min(400, lookup.scrollHeight + 44) && above > below;
+  const anchor = up ? first : last;
+  const room = up ? above : below;
+  const width = lookup.offsetWidth;
+  const center = anchor.left + anchor.width / 2;
+  const left = Math.max(edge, Math.min(innerWidth - width - edge, center - width * 0.4));
+  lookup.style.left = left + 'px';
+  lookup.style.maxHeight = Math.max(128, Math.min(520, room)) + 'px';
+  const height = lookup.offsetHeight;
+  const y = up ? anchor.top - gap - height : anchor.bottom + gap;
+  lookup.style.top = Math.max(edge, Math.min(y, innerHeight - edge - height)) + 'px';
+  lookup.style.setProperty('--pointer', Math.max(20, Math.min(width - 20, center - left)) + 'px');
   lookup.classList.toggle('above', up);
-  if (up) lookup.style.maxHeight = Math.min(height, lookup.offsetHeight) + 'px';
+  if (up) lookup.style.maxHeight = height + 'px';
 }
 const readerActions = {
-  hint: removeHint,
+  turn(v) {
+    turnSheet(+v);
+  },
   candidate(v) {
     const w = wordMap.get(v);
     if (!w || !selection) return;
@@ -238,13 +213,7 @@ const readerActions = {
     lookup.querySelector('.defs').outerHTML = definitions(w);
   },
   page(v) {
-    const i = +v;
-    if (i < 0 || i > (bookId ? 0 : 2)) return;
-    state.positions[bookId] = i;
-    state.readOffset ??= {};
-    state.readOffset[bookId] = 0;
-    removeHint();
-    render();
+    showChapter(+v);
   },
   toc() {
     modal(
@@ -267,21 +236,16 @@ const readerActions = {
       measure: p.width + 'px',
     }))
       paper.style.setProperty('--' + key, v);
+    paginate();
     setPrefs();
     panel.querySelector(`[data-value="${v}"]`).focus({ preventScroll: true });
   },
   focus() {
     focusMode = !focusMode;
     document.body.classList.toggle('zen', focusMode);
-    if (!$('.exit-zen'))
-      main.insertAdjacentHTML('beforeend', small('focus', 'reduce', '退出专注', '', 'exit-zen'));
+    paginate();
   },
   dismiss: hideLookup,
-  mode() {
-    state.prefs.mode = state.prefs.mode === 'float' ? 'dock' : 'float';
-    commit();
-    positionLookup(true);
-  },
   save(v, b) {
     const id = +v;
     if (saved(id)) removeSaved(id);
@@ -319,8 +283,10 @@ function readerKeys(e) {
     lineLookup(tokens[Math.max(0, i + (e.key === 'ArrowLeft' ? -1 : 1))] || tokens[0]);
     return;
   }
-  if (!selection && ['ArrowLeft', 'ArrowRight'].includes(e.key))
-    readerActions.page(pageIndex() + (e.key === 'ArrowLeft' ? -1 : 1));
+  if (!selection && ['ArrowLeft', 'ArrowRight', 'PageUp', 'PageDown'].includes(e.key)) {
+    e.preventDefault();
+    turnSheet(['ArrowLeft', 'PageUp'].includes(e.key) ? -1 : 1);
+  }
 }
 document.addEventListener(
   'click',
@@ -331,7 +297,13 @@ document.addEventListener(
       return;
     }
     if (e.target.matches('.token')) lineLookup(e.target);
-    else hideLookup();
+    else if (!selection && e.target.matches('.paper')) {
+      const area = $('.prose').getBoundingClientRect();
+      if (e.clientY >= area.top && e.clientY <= area.bottom) {
+        if (e.clientX < area.left) turnSheet(-1);
+        if (e.clientX > area.right) turnSheet(1);
+      }
+    } else hideLookup();
   },
   true,
 );
@@ -351,17 +323,3 @@ document.addEventListener('pointerup', (e) => {
       if (view === 'read') selectRange();
     }, 30);
 });
-window.addEventListener('resize', () => {
-  if (selection) positionLookup(true);
-});
-window.addEventListener(
-  'scroll',
-  () => {
-    if (selection && lookup.classList.contains('near-lookup')) {
-      const r = selection.el.getBoundingClientRect();
-      if (r.bottom < 50 || r.top > innerHeight - 50) hideLookup();
-      else positionLookup();
-    }
-  },
-  { passive: true },
-);

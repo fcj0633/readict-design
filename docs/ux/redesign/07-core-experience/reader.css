@@ -56,130 +56,145 @@
 .reader #notice {
   border: 1px solid var(--edge);
 }
-.folio {
-  min-height: 100dvh;
+
+html:has(body.reader) {
+  overflow: hidden;
+  scrollbar-gutter: auto;
 }
-.bookbar,
-.turnbar {
-  position: sticky;
-  background: var(--desk);
-  z-index: 4;
-  color: var(--muted);
+.reader {
+  overflow: hidden;
+}
+.folio {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 12px;
 }
 .bookbar {
-  top: 0;
-  height: 72px;
-  width: min(92%, 1400px);
-  margin: auto;
+  flex: none;
+  width: min(94%, 1420px);
+  height: 56px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+.bookbar .logo {
+  color: var(--ink);
+  font-size: 22px;
+  gap: 6px;
+}
+.bookbar .logo svg {
+  height: 27px;
+  width: 27px;
+  stroke: var(--desk);
 }
 .bookbar .separator {
-  height: 20px;
+  height: 18px;
   width: 1px;
   background: var(--rule);
-  margin: 0 9px;
+  margin-left: 10px;
 }
-.bookbar .back,
-.book-tools button {
-  padding: 0 11px;
-  color: var(--ink);
-  font-size: 15px;
-}
-.running .cover {
-  height: 34px;
-  width: 23px;
-  box-shadow: 0 1px 3px #0002;
-  border-radius: 1px 3px 3px 1px;
-}
-.running strong {
-  font: 600 18px var(--serif);
+.bookbar button {
+  padding: 0 10px;
+  font-size: 14px;
   color: var(--ink);
 }
 .book-tools .icon {
   padding: 0;
 }
-.sheet-space {
-  width: min(95%, 960px);
-  margin: auto;
-}
 .paper {
-  max-width: calc(var(--measure) + 188px);
-  padding: clamp(40px, 6.2vh, 72px) clamp(28px, 6vw, 80px) 42px;
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  flex: 1;
+  min-height: 0;
+  width: min(calc(100% - 40px), calc(var(--measure) + 204px));
   margin: 0 auto;
-  min-height: calc(100dvh - 144px);
+  padding-inline: clamp(20px, 5vw, 88px);
   background: var(--paper);
-  box-shadow:
-    0 1px 3px #26332709,
-    0 6px 40px #24301f05;
   border: 1px solid var(--edge);
   border-radius: 5px;
+  box-shadow:
+    0 2px 10px #26332706,
+    0 6px 40px #24301f05;
 }
-.paper .prose,
-.paper .chapter {
+.paper > * {
   width: 100%;
   max-width: var(--measure);
   margin-inline: auto;
 }
 .chapter {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  text-align: center;
   position: relative;
-  margin: 0 auto clamp(25px, 4vh, 48px);
-  padding-bottom: 26px;
-  border-bottom: 1px solid var(--rule);
+  padding: clamp(14px, 2.8vh, 32px) 0 clamp(14px, 2.6vh, 28px);
+  user-select: none;
 }
 .chapter h1 {
   font:
-    normal clamp(32px, 3.05vw, 46px) / 1.15 Georgia,
+    600 clamp(28px, 3.75vh, 36px) / 1.15 Georgia,
     serif;
-  letter-spacing: -1.35px;
+  letter-spacing: -0.9px;
+}
+.byline {
+  font:
+    italic 15px/1.45 Georgia,
+    serif;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.chapter-name {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  font:
+    600 13px/1.45 Georgia,
+    serif;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--jade);
   margin-top: 12px;
 }
-.chapter-no {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  font:
-    600 13px Georgia,
-    serif;
-  color: var(--jade);
-  letter-spacing: 0.21em;
-  text-transform: uppercase;
-}
-.chapter-no:after {
+.chapter-name:before,
+.chapter-name:after {
   content: '';
   height: 1px;
-  background: var(--accent);
-  width: 38px;
+  width: 56px;
+  background: var(--rule);
 }
 .engraving {
-  width: 24%;
+  position: absolute;
+  right: 0;
+  top: 20%;
+  width: 14%;
+  max-width: 100px;
   color: var(--jade);
-  flex: none;
 }
 .prose {
+  min-height: 0;
   font:
-    normal var(--size) / var(--leading) var(--type),
+    var(--size) / var(--leading) var(--type),
     serif;
   overflow-wrap: anywhere;
-  font-kerning: normal;
-  outline-offset: 12px;
+  outline-offset: 7px;
 }
-.prose p {
-  margin: 0 0 0.86em;
+.typeset {
+  display: flow-root;
 }
-.prose p:first-child::first-letter {
+.typeset p + p {
+  margin-top: 0.62em;
+}
+.opening::first-letter {
   font:
-    normal 3.08em/0.84 Georgia,
+    normal 2.95em/0.85 Georgia,
     serif;
   float: left;
-  margin: 0.09em 0.095em 0 0;
+  margin: 0.075em 0.105em 0 0;
   color: var(--jade);
 }
 .token {
   cursor: pointer;
   text-decoration-thickness: 1px;
-  text-underline-offset: 5px;
+  text-underline-offset: 4px;
   border-radius: 3px;
 }
 @media (hover: hover) {
@@ -196,92 +211,58 @@
   color: var(--ink);
 }
 .marked {
-  box-shadow: 0 2px var(--accent);
-}
-.endleaf {
-  color: var(--accent);
-  text-align: center;
-  font-size: 12px;
-  margin: 28px 0 0;
+  box-shadow: 0 1px var(--accent);
 }
 .turnbar {
-  position: fixed;
-  bottom: 0;
-  width: 100%;
-  left: 0;
-  border-top: 1px solid var(--edge);
-  background: var(--glass);
-}
-.turninner {
-  width: min(91%, 890px);
-  height: 64px;
-  margin: auto;
-}
-.turninner button {
-  padding: 0 12px;
-  font-size: 14px;
-  color: var(--ink);
-}
-.folio-progress {
-  font-size: 14px;
-  gap: 18px;
-  white-space: nowrap;
+  height: 36px;
+  user-select: none;
+  gap: 5px;
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
+  color: var(--muted);
 }
-.folio-progress progress {
-  width: clamp(135px, 19vw, 320px);
-  height: 4px;
+.turnbar button {
+  min-height: 34px;
+  font-size: 13px;
+  gap: 4px;
+  padding: 0 6px;
 }
-.folio-progress progress::-webkit-progress-bar {
-  background: var(--edge);
+.turnbar button:first-child {
+  margin-left: -6px;
 }
-.folio-progress progress::-webkit-progress-value {
-  background: var(--jade);
+.turnbar button:last-child {
+  margin-right: -6px;
 }
-.folio {
-  padding-bottom: 85px;
-}
-.tip {
-  position: fixed;
-  bottom: 82px;
-  right: 22px;
+.position {
   display: flex;
   align-items: center;
-  gap: 6px;
-  font-size: 13px;
-  padding: 4px 6px 4px 15px;
-  border-radius: 9px;
-  border: 1px solid var(--edge);
-  background: var(--glass);
-  color: var(--muted);
-  box-shadow: 0 4px 22px #1933280c;
+  gap: 12px;
+  white-space: nowrap;
 }
-.tip button {
-  width: 28px;
-  height: 28px;
-  min-height: 28px;
-}
-.tip button svg {
-  width: 15px;
+.position span + span {
+  padding-left: 12px;
+  border-left: 1px solid var(--edge);
 }
 .exit-zen,
-.zen :is(.bookbar, .turnbar, .tip) {
+.zen .bookbar,
+.zen .chapter {
   display: none;
 }
-.zen,
 .zen .folio {
+  padding: 0;
   background: var(--paper);
 }
 .zen .paper {
-  border-color: transparent;
+  padding-top: 30px;
+  border: 0;
   box-shadow: none;
 }
 .zen .exit-zen {
   display: flex;
   position: fixed;
-  right: 18px;
-  top: 16px;
-  opacity: 0.55;
+  right: 6px;
+  top: 1px;
+  opacity: 0.6;
 }
 .zen .exit-zen:hover {
   opacity: 1;
@@ -513,159 +494,85 @@
   background: var(--pale);
   padding: 0 14px;
 }
-.docked .sheet-space {
-  width: calc(100% - 456px);
-  margin-left: max(2%, (100% - 1340px)/2);
-  max-width: 890px;
-}
-.docked .paper {
-  padding-inline: clamp(22px, (100% - var(--measure) - 2px)/2, 70px);
-}
-.docked .prose,
-.docked .chapter {
-  max-width: var(--measure);
-  margin-inline: auto;
-}
-#lookup.margin-lookup {
-  width: 390px;
-  right: max(2%, (100% - 1340px)/2);
-  top: 105px;
-  max-height: calc(100dvh - 200px);
-  box-shadow: 0 5px 20px #25382f09;
-}
-@media (max-width: 1139px) {
-  .swap {
-    display: none;
-  }
-}
-@media (max-width: 900px) {
-  .paper {
-    padding-inline: 6%;
-  }
-  .running strong {
-    font-size: 16px;
-  }
-  .bookbar .row {
-    gap: 5px;
-  }
-}
+
 @media (max-width: 740px) {
-  .bookbar {
-    height: 56px;
-    width: 96%;
-  }
-  .bookbar .separator,
-  .book-tools span,
-  .running .cover,
-  .book-tools [data-act='help'] {
-    display: none;
-  }
-  .bookbar .back {
-    font-size: 0;
-    gap: 0;
-    padding: 0;
-    min-width: 37px;
-  }
-  .bookbar > .row:first-child,
-  .running {
-    min-width: 0;
-  }
-  .running strong {
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
-  }
-  .book-tools {
-    flex: none;
-  }
-  .book-tools button {
-    width: 38px;
-    padding: 0;
-  }
   .reader,
   .bookbar {
     background: var(--paper);
   }
   .bookbar {
-    border-bottom: 1px solid var(--edge);
+    height: 44px;
+    width: 94%;
   }
-  .sheet-space {
-    width: 100%;
+  .bookbar .logo,
+  .bookbar .separator,
+  .book-tools button span {
+    display: none;
+  }
+  .bookbar .back {
+    padding: 0 5px;
+  }
+  .book-tools {
+    gap: 5px;
+  }
+  .book-tools button {
+    padding: 0;
+    min-width: 37px;
+  }
+  .folio {
+    padding: 0 0 env(safe-area-inset-bottom);
   }
   .paper {
-    border: 0;
+    width: 100%;
+    padding-inline: 5%;
     box-shadow: none;
-    padding: 30px 5.7%;
+    border: 0;
   }
   .chapter {
-    margin-bottom: 24px;
-    padding-bottom: 19px;
-    gap: 8px;
+    padding: 10px 0 16px;
   }
   .chapter h1 {
-    font-size: clamp(21px, 5.9vw, 32px);
-    letter-spacing: -0.65px;
-    margin-top: 9px;
+    font-size: 25px;
   }
-  .chapter-no {
+  .byline {
+    font-size: 13px;
+    margin-top: 3px;
+  }
+  .chapter-name {
     font-size: 11px;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.05em;
+    margin-top: 8px;
+    gap: 8px;
+  }
+  .chapter-name:before,
+  .chapter-name:after {
+    flex: 1;
   }
   .engraving {
-    width: 25%;
+    display: none;
   }
-  .prose {
-    font-size: var(--size);
+  .position {
+    gap: 7px;
+    font-size: 11px;
   }
-  .turninner {
-    height: 54px;
-    width: 96%;
+  .position span + span {
+    padding-left: 7px;
   }
   .turnbar {
-    padding-bottom: env(safe-area-inset-bottom);
+    height: 38px;
   }
-  .turninner button span {
-    display: none;
-  }
-  .folio-progress {
+  .turnbar button {
+    min-height: 38px;
     font-size: 12px;
-    gap: 10px;
-  }
-  .folio-progress progress {
-    width: 26vw;
-  }
-  .tip {
-    right: 12px;
-    bottom: 70px;
-  }
-  #lookup.mobile-lookup {
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    max-height: 55dvh;
-    border-radius: 20px 20px 0 0;
-    padding-bottom: env(safe-area-inset-bottom);
-  }
-  .phone-card .folio {
-    padding-bottom: 60dvh;
-  }
-  .phone-card .turnbar {
-    display: none;
-  }
-  .reader .prefs {
-    max-height: 86dvh;
-  }
-  .reader .prefs .chip {
-    min-height: 40px;
   }
   .lookup-top {
-    padding: 16px 12px 7px 18px;
+    padding: 12px 10px 6px 16px;
   }
   .lookup-top h2 {
-    font-size: 26px;
+    font-size: 25px;
   }
   .lookup-scroll {
-    padding: 0 18px 18px;
+    padding: 0 16px 16px;
   }
   .lookup-top .listen {
     margin-left: 2px;
@@ -676,6 +583,17 @@
   .save {
     padding: 0 7px;
   }
+  #lookup .defs {
+    font-size: 16px;
+    margin: 9px 0;
+  }
+  #lookup .passage {
+    font-size: 17px;
+  }
+  #lookup .context {
+    margin-top: 10px;
+    padding-top: 12px;
+  }
   .prefs {
     padding: 18px;
   }
@@ -683,8 +601,52 @@
     margin: 14px 0;
   }
   .zen .exit-zen {
-    right: 3px;
+    right: 2px;
     top: 0;
+    height: 30px;
+    min-height: 30px;
+  }
+}
+@media (max-height: 620px) {
+  .folio {
+    padding-bottom: 0;
+  }
+  .bookbar {
+    height: 42px;
+  }
+  .chapter {
+    padding: 7px 0 10px;
+  }
+  .chapter h1 {
+    font-size: 21px;
+  }
+  .byline,
+  .engraving {
+    display: none;
+  }
+  .chapter-name {
+    font-size: 11px;
+    margin-top: 3px;
+  }
+  .turnbar {
+    height: 32px;
+  }
+  .turnbar button {
+    min-height: 32px;
+  }
+  .lookup-top {
+    padding: 5px 14px 2px;
+  }
+  .lookup-top h2 {
+    font-size: 22px;
+  }
+}
+@media (max-height: 340px) {
+  .chapter h1 {
+    display: none;
+  }
+  .chapter {
+    padding: 2px 0;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
