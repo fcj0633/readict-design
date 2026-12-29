@@ -1,0 +1,19 @@
+{
+  "name": "readict-trial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node build.mjs && node serve.mjs",
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "epubjs": "0.3.93",
+    "jszip": "3.10.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

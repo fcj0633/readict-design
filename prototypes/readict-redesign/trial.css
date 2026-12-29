@@ -1,0 +1,68 @@
+#engine,
+.book-viewport {
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+#engine iframe {
+  border: 0;
+}
+.engine-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 16px;
+  background: var(--paper);
+  font-size: 15px;
+}
+@media (min-width: 1370px) {
+  .reader:has(dialog.prefs[open]) #engine {
+    --gutter: calc((100vw - 100%) / 2);
+    transform: translateX(clamp(22px - var(--gutter), var(--gutter) - var(--settings-width) - 56px, 0px));
+  }
+}
+#engine {
+  max-width: calc(var(--measure) + 8px);
+}
+.saved-link {
+  border-top: 1px solid var(--edge);
+  padding: 6px 16px 6px 22px;
+  flex: none;
+}
+.saved-link button {
+  min-height: 36px;
+}
+.saved-link > span,
+.origin-link,
+.study-link,
+.saved-link button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--jade, #326650);
+}
+#entry .origin-link {
+  margin-top: 10px;
+  padding: 4px 0;
+}
+#entry .end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+#entry .study-link {
+  margin-right: auto;
+}
+.chapter-index[hidden] {
+  display: none;
+}
+.study .completion progress {
+  min-width: 0;
+}
