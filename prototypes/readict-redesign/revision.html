@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN" data-revision="2">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Readict · 第二轮试读</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23326650'/%3E%3Cpath fill='%23fbf9f2' d='M5 7Q11 6 15 9V25Q11 22 5 23ZM27 7Q21 6 17 9V25Q21 22 27 23Z'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="../06-visual-directions/round-03/style.css" />
+    <link rel="stylesheet" href="../06-visual-directions/round-04/reading.css" />
+    <link rel="stylesheet" href="../06-visual-directions/round-04/compact.css" />
+    <link rel="stylesheet" href="../07-core-experience/pages.css" />
+    <link rel="stylesheet" href="../07-core-experience/reader.css" />
+    <link rel="stylesheet" href="../09-product/product.css" />
+    <link rel="stylesheet" href="./trial.css" />
+    <link rel="stylesheet" href="revision.css" />
+    <script defer src="zip.js"></script>
+    <script defer src="../06-visual-directions/round-03/icons.js"></script>
+    <script defer src="../06-visual-directions/round-03/sample.js"></script>
+    <script defer src="../07-core-experience/fixtures.js"></script>
+    <script defer src="../09-product/pagination.js"></script>
+    <script defer src="../09-product/reader.js"></script>
+    <script defer src="../07-core-experience/favorites.js"></script>
+    <script defer src="../07-core-experience/study.js"></script>
+    <script defer src="../09-product/epub.js"></script>
+    <script defer src="../09-product/library.js"></script>
+    <script defer src="../09-product/member.js"></script>
+    <script defer src="../09-product/scenes.js"></script>
+    <script defer src="../09-product/experience.js"></script>
+    <script defer src="engine.js"></script>
+    <script defer src="trial.js"></script>
+    <script defer src="revision.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header id="nav"></header>
+    <main id="main"></main>
+    <aside id="lookup" aria-label="查词与翻译" hidden></aside>
+    <dialog id="popup" closedby="any" aria-labelledby="dialogTitle"></dialog>
+    <word-page id="entry" hidden role="main" aria-labelledby="lemma"></word-page>
+    <dialog id="gallery" closedby="any" aria-labelledby="gallery-title"></dialog>
+    <input type="file" id="epub-file" accept=".epub" hidden />
+    <div role="status" id="notice" hidden></div>
+  </body>
+</html>

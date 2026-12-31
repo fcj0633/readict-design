@@ -4,7 +4,8 @@ let engine = null,
   refreshEngine = 0,
   engineObserver = null;
 let resetting = false;
-const trialKey = 'readict.rd11.session.v1';
+const revised = document.documentElement.dataset.revision === '2';
+const trialKey = revised ? 'readict.rd12.session.v2' : 'readict.rd11.session.v1';
 const engineHost = () => $('#engine');
 const useEngine = () => view === 'read' && ['moby', 'fixture'].includes(books[bookId]?.dataset);
 const trialLexicon = {
@@ -147,6 +148,7 @@ function restoreTrial() {
     const item = wordMap.get(word);
     if (item && !item.ipa) Object.assign(item, { ipa, trialVoice: true });
   }
+  if (revised) registerWords();
   try {
     const data = JSON.parse(sessionStorage.getItem(trialKey));
     if (data?.state?.trial) {
@@ -166,6 +168,7 @@ function restoreTrial() {
   state.volumes = [3, 0, 2, 1, 4, 5];
   state.fresh = [3];
   state.saved = state.saved.filter((row) => !row.examples.some((ex) => ex.bookTitle === books[3].title));
+  if (revised) addWordLibrary();
   state.scope = [3];
   state.sessions = {};
   state.today = { new: 0, due: 0 };
@@ -183,7 +186,7 @@ function rememberTrial() {
         order,
         limit,
         mask,
-        listScroll: $('#list')?.scrollTop ?? listScroll,
+        listScroll: entry.open ? listScroll : ($('#list')?.scrollTop ?? listScroll),
       }),
     );
   } catch {}
@@ -251,6 +254,7 @@ function realLookup(info, rects) {
   if (w && saved(w.id)) addSavedAction(w.id);
 }
 function addSavedAction(id) {
+  if (revised) return syncSavedLink(id);
   const root = lookup;
   if (!root || root.querySelector('.saved-link')) return;
   root.insertAdjacentHTML(
@@ -275,14 +279,14 @@ function engineConfig() {
     chapter,
     cfi: intent?.cfi || mark?.cfi,
     returnWord: intent,
-    prefs: { ...state.prefs },
+    prefs: { ...state.prefs, revised },
     key: engineKey,
     close: hideLookup,
     select: realLookup,
     failed: () => {
       ready(false);
     },
-    found: () => toast('已定位到收藏的原句'),
+    found: () => !revised && toast('已定位到收藏的原句'),
     fallback: () => toast('原位置暂时无法定位，请在本章查找'),
     moved(place) {
       if (!host.isConnected) return;
@@ -472,7 +476,7 @@ function installTrial() {
     },
     true,
   );
-  new MutationObserver(extendDetail).observe(entry, { childList: true });
+  if (!revised) new MutationObserver(extendDetail).observe(entry, { childList: true });
 }
 function extendDetail() {
   if (!entry.open || !saved(opened) || entry.querySelector('.study-link')) return;

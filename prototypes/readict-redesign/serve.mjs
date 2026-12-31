@@ -3,7 +3,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 
 const root = new URL('../../', import.meta.url);
-const home = '/docs/ux/redesign/11-trial/index.html';
+const home = '/docs/ux/redesign/12-round-02/index.html';
 const core = '/validation/technical/reader-core/';
 const extra = ['public/books/moby-dick.epub', 'public/books/fixture.epub'].map((file) => core + file);
 const mime = {
@@ -14,16 +14,18 @@ const mime = {
   wav: 'audio/wav',
   epub: 'application/epub+zip',
 };
-const port = Number(process.argv[2] || 49370);
+const port = Number(process.argv[2] || 49371);
 const server = http.createServer((req, res) => {
   const path = req.url.split('?')[0];
   if (path === '/') {
     res.writeHead(302, { Location: home });
     return res.end();
   }
-  const asset = path.match(
-    /^\/docs\/ux\/redesign\/11-trial\/(index\.html|trial\.css|(?:engine|zip|trial|app)\.js)$/,
+  const revision = path.startsWith('/docs/ux/redesign/12-round-02/');
+  const requested = path.match(
+    /^\/docs\/ux\/redesign\/(?:11-trial|12-round-02)\/(index\.html|(?:trial|revision)\.css|(?:engine|zip|trial|app|revision)\.js)$/,
   )?.[1];
+  const asset = revision && requested === 'index.html' ? 'revision.html' : requested;
   if (
     !asset &&
     !extra.includes(path) &&

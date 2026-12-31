@@ -124,9 +124,10 @@ function modal(title, html, cls = '') {
 function menu() {
   const tabs = [
     ['shelf', 'LibraryBig', '书架'],
-    ['favorites', 'Bookmark', '收藏'],
     ['learn', 'GraduationCap', '学习'],
+    ['favorites', 'Bookmark', '收藏'],
   ];
+  if (!revised) tabs.push(tabs.splice(1, 1)[0]);
   return `<div class="wrap bar"><div class="logo">${icon('BookOpen', 30)}Readict</div><nav>${tabs.map(([id, i, n]) => btn('go', icon(i, 20) + n + (id === 'learn' && pending('due').length ? '<i class="dot" aria-label="有待复习词"></i>' : ''), 'tab', id, '', view === id ? 'aria-current="page"' : '')).join('')}</nav><div class="tools">${scenarioButton()}${small('go', 'user', '个人账户与设置', 'account')}</div></div>`;
 }
 
@@ -174,6 +175,7 @@ function render() {
         .insertAdjacentHTML('afterend', `<div class="scene-corner">${scenarioButton()}</div>`);
   }
   refineView();
+  if (revised) refineRevision();
   const h = main.querySelector('h1');
   if (h) {
     h.tabIndex = -1;
@@ -203,11 +205,18 @@ function loadRoute() {
   render();
 }
 function go(page, replace = false) {
-  if (view === 'favorites' && $('#list')) listScroll = $('#list').scrollTop;
+  if (view === 'favorites' && !entry.open && $('#list')) listScroll = $('#list').scrollTop;
   if (location.hash !== '#' + page) history[replace ? 'replaceState' : 'pushState'](null, '', '#' + page);
   loadRoute();
 }
 function onPop() {
+  if (revised && entry.open) {
+    entry.close();
+    fault = '';
+    loadRoute();
+    if (location.hash === '#favorites') returnFocus();
+    return;
+  }
   if (entry.open && location.hash === '#favorites' && $('#list')) return closeDetail();
   fault = '';
   loadRoute();
@@ -284,6 +293,11 @@ document.addEventListener('keydown', (e) => {
   }
   if (panel.open || gallery.open) return;
   if (entry.open) {
+    if (revised && e.key === 'Escape') {
+      e.preventDefault();
+      actions.back();
+      return;
+    }
     if (['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp'].includes(e.key)) {
       e.preventDefault();
       if (!e.repeat) actions.step(['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : -1);
@@ -302,8 +316,9 @@ document.addEventListener('keydown', (e) => {
 });
 history.scrollRestoration = 'manual';
 installTrial();
+if (revised) installRevision();
 if (!location.hash) history.replaceState(null, '', '#read/3');
-if (location.hash.startsWith('#word-')) {
+if (!revised && location.hash.startsWith('#word-')) {
   const id = +location.hash.slice(6);
   go('favorites', true);
   openDetail(id);

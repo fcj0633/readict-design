@@ -1,5 +1,7 @@
 # RD-10 · Readict 界面与交互规范
 
+> 2027-01-01 更新 · [RD-12 第二轮修订规范](../12-round-02/README.md)及[新版试读](http://127.0.0.1:49371/docs/ux/redesign/12-round-02/index.html#favorites)已就绪。当前服务同时提供[第一轮对照](http://127.0.0.1:49371/docs/ux/redesign/11-trial/index.html#favorites)。以下保留当时的评审记录。
+
 2026-12-29 · 评审草案 · [可操作的规范页](http://127.0.0.1:49369/docs/ux/redesign/09-product/index.html#scene=system) · [全产品体验稿](../09-product/README.md) · [接口与实施清单](../09-product/handoff.md)
 
 ## 产品方向

@@ -35,15 +35,33 @@ function typography(p) {
  body section,body div{margin:0!important;padding:0!important}
  h1,body section header:first-child{display:none!important}
  p{margin:0 0 ${Number(p.paragraph)}em!important;padding:0!important; text-indent:0!important;text-align:left!important;orphans:2;widows:2;overflow-wrap:anywhere;hyphens:none!important;white-space:normal!important}
- body section header+p::first-letter{font:normal 3em/.88 Georgia,serif;float:left;margin:.09em .12em 0 0;color:${accent}}
+ ${p.revised ? 'body p::first-letter{font:inherit!important;color:inherit!important;float:none!important;margin:0!important;text-transform:none!important}' : `body section header+p::first-letter{font:normal 3em/.88 Georgia,serif;float:left;margin:.09em .12em 0 0;color:${accent}}`}
  body img{display:block;max-width:95%!important;max-height:32vh!important;object-fit:contain;margin:12px auto}
  body a{color:${accent}!important}
- ::selection,::highlight(readict){background:${mark};color:${ink}}
+ ::selection,::highlight(readict){background:${p.revised ? (p.theme === 'dark' ? '#3a4038' : '#dce5d6') : mark};color:${ink}}
  `;
 }
-function surface(doc, range) {
+function surface(doc, range, host, origin = false) {
   const selection = doc.defaultView.getSelection();
   selection.removeAllRanges();
+  // Draw outside the EPUB tree so the CFI and column geometry never change.
+  if (host) {
+    const bounds = host.getBoundingClientRect();
+    const marks = visibleRect(range, doc.defaultView.frameElement, host).map((r) => {
+      const el = document.createElement('span');
+      el.className = origin ? 'word-tint origin' : 'word-tint';
+      el.setAttribute('aria-hidden', 'true');
+      Object.assign(el.style, {
+        left: r.left - bounds.left + 'px',
+        top: r.top - bounds.top + 'px',
+        width: r.width + 'px',
+        height: r.height + 'px',
+      });
+      host.append(el);
+      return el;
+    });
+    return () => marks.forEach((el) => el.remove());
+  }
   const { CSS, Highlight } = doc.defaultView;
   if (CSS.highlights && Highlight) {
     CSS.highlights.set('readict', new Highlight(range));
@@ -88,7 +106,7 @@ function Reader({ config, api }) {
       const rects = visibleRect(range, frame, host);
       if (!rects.length) return;
       clear();
-      unmark = surface(range.startContainer.ownerDocument, range);
+      unmark = surface(range.startContainer.ownerDocument, range, config.prefs.revised && host);
       config.select(info, rects);
     };
     function listen(contents) {
@@ -260,7 +278,7 @@ function Reader({ config, api }) {
                 !visibleRect(range, contents.document.defaultView.frameElement, host).length
               )
                 return config.fallback();
-              unmark = surface(contents.document, range);
+              unmark = surface(contents.document, range, config.prefs.revised && host, true);
               config.found();
             } catch {
               config.fallback();

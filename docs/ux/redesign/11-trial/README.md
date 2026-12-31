@@ -1,5 +1,7 @@
 # RD-11 · 连续试读原型
 
+> 2027-01-01 更新 · [RD-12 第二轮修订规范](../12-round-02/README.md)及[新版试读](http://127.0.0.1:49371/docs/ux/redesign/12-round-02/index.html#favorites)已就绪。当前服务同时提供[第一轮对照](http://127.0.0.1:49371/docs/ux/redesign/11-trial/index.html#favorites)。以下保留当时的评审记录。
+
 2026-12-30 · [在浏览器打开《白鲸》](http://127.0.0.1:49370/docs/ux/redesign/11-trial/index.html#read/3) · [原型代码](../../../../prototypes/readict-redesign/) · [RD-12 评审清单](../12-acceptance/README.md) · [实测与截图](../../../../validation/redesign/2026-12-30/README.md)
 
 ## 建议先亲自走一遍

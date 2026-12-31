@@ -1,5 +1,7 @@
 # RD-12 · 体验验收与设计交付候选
 
+> 2027-01-01 更新 · [RD-12 第二轮修订规范](../12-round-02/README.md)及[新版试读](http://127.0.0.1:49371/docs/ux/redesign/12-round-02/index.html#favorites)已就绪。当前服务同时提供[第一轮对照](http://127.0.0.1:49371/docs/ux/redesign/11-trial/index.html#favorites)。以下保留当时的评审记录。
+
 2026-12-30 · 评审四待用户决定 · [打开连续试读](http://127.0.0.1:49370/docs/ux/redesign/11-trial/index.html#read/3) · [体验说明](../11-trial/README.md) · [浏览器证据](../../../../validation/redesign/2026-12-30/README.md)
 
 上一轮反馈为“整体体验下来还可以”。本次沿用已认可的视觉方向，优先处理真实书页定位、找到已收藏的出处，以及从原句进入学习的连续性。可将本次提交作为可回看的评审版本。正式设计冻结与 RD-13 均等待明确批准。
