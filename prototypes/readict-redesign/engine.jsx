@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import ePub from 'epubjs';
+import { columnPage } from './paging.mjs';
 import { wordRange, externalRect } from './passage.mjs';
 
 // Only packaged, known fixtures enter the iframe. User imports stay in the
@@ -184,7 +185,9 @@ function Reader({ config, api }) {
           if (disposed || !loc?.start) return;
           const chapter = chapters.findIndex((i) => i.index === loc.start.index);
           if (chapter === -1) return;
-          const { page, total } = loc.start.displayed;
+          const { total } = loc.start.displayed;
+          const { container, layout } = rendition.manager;
+          const page = columnPage(loc.start.displayed, container.scrollLeft, layout.delta);
           last = {
             chapter,
             page,
@@ -209,7 +212,14 @@ function Reader({ config, api }) {
           turning = true;
           const step = stamp;
           try {
-            if (delta > 0) await rendition.next();
+            const target = last.page + delta;
+            if (target >= 1 && target <= last.total) {
+              // Use absolute offsets so repeated fractional rounding cannot
+              // accumulate or make epub.js skip the last page of a chapter.
+              const manager = rendition.manager;
+              manager.scrollTo((target - 1) * manager.layout.delta, 0, true);
+              await rendition.reportLocation();
+            } else if (delta > 0) await rendition.next();
             else await rendition.prev();
           } catch {
             fail();

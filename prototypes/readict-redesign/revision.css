@@ -483,7 +483,31 @@ body:not(.reader) mark {
   padding: 0 22px 17px;
 }
 #lookup .phonetic {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
   font-size: 16px;
+}
+#lookup .source-form,
+#entry .source-form,
+.study .source-form {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0;
+  font:
+    13px/1.5 'Microsoft YaHei',
+    sans-serif;
+  color: var(--muted);
+  white-space: normal;
+}
+.source-form b {
+  font:
+    16px/1.4 Georgia,
+    serif;
+  color: var(--ink);
+  overflow-wrap: anywhere;
 }
 #lookup .phonetic:empty {
   display: none;

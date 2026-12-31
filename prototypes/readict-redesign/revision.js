@@ -76,13 +76,18 @@ function compactRow({ id }) {
   const meaning = mask ? '' : `<i>${w.pos}</i><span>${w.defs[0]}</span>`;
   return `<div class="wordrow">${btn('detail', `<strong lang="en">${w.word}</strong>` + meaning, 'openword', id)}${sound(w)}</div>`;
 }
-function example(ex, caption = ex.bookTitle, i = -1) {
+function sourceForm(surface, lemma) {
+  if (!surface || !lemma || surface.normalize('NFC').toLowerCase() === lemma.normalize('NFC').toLowerCase())
+    return '';
+  return `<small class="source-form">原文词形 <b lang="en">${escapeText(surface)}</b></small>`;
+}
+function example(ex, caption = ex.bookTitle, i = -1, lemma) {
   const origin =
     i >= 0 && hasSource(ex)
       ? btn('returnToWord', '回到原文' + icon('ArrowRight', 15), 'quiet origin-link', i)
       : '';
   return `<section class="context saved-context" data-example="${i}">
- ${caption ? `<div class="source-title">${icon('BookOpen', 15)}<span>${caption}</span>${origin}</div>` : ''}
+ ${caption ? `<div class="source-title">${icon('BookOpen', 15)}<span>${caption}</span>${sourceForm(ex.surface, lemma)}${origin}</div>` : ''}
  ${marked(ex)}${translationUI(ex.zh, ex.translation, '翻译原句')}</section>`;
 }
 function wordPage(id) {
@@ -118,12 +123,12 @@ function wordPage(id) {
    .join('')}</select></label>
  <div class="lex-steps">${link(-1, '上一个', 'ChevronLeft')}<small>${index + 1} / ${rows.length}</small>${link(1, '下一个', 'ChevronRight')}</div></div>
  <article class="sheet-copy">
- <div class="lex-head"><div class="lex-name"><h1 id="lemma" lang="en" tabindex="-1">${w.word}</h1>${fault === 'noAudio' ? '' : sound(w)}</div>
+ <div class="lex-head"><div class="lex-name"><h1 id="lemma" lang="en" tabindex="-1">${w.word}</h1>${fault === 'noAudio' && id === 6 ? '<small>暂无发音</small>' : sound(w)}</div>
  <div class="size-controls">${btn('scale', 'A−', 'type', -1, '缩小字号')}<span id="typeSize"></span>${btn('scale', 'A＋', 'type', 1, '放大字号')}</div></div>
  ${w.ipa ? `<p class="pronounce">/${w.ipa}/</p>` : ''}
- ${fault === 'snapshot' ? '<small>收藏时的释义</small>' : ''}
+ ${fault === 'snapshot' && id === 6 ? '<small>暂时无法更新，显示收藏时的释义</small>' : ''}
  ${definitions(w)}
- ${row.examples.map((ex, i) => example(ex, ex.bookTitle, i)).join('')}
+ ${row.examples.map((ex, i) => example(ex, ex.bookTitle, i, w.word)).join('')}
  <div class="end-actions">${study}${btn('remove', icon('Bookmark', 16) + '取消收藏', 'quiet remove', id)}</div></article>`;
   scale(0);
   document.title = w.word + ' · Readict 收藏';
@@ -183,7 +188,7 @@ function practice() {
     ? `<section class="feedback">
 <div class="result" role="status">${definitions(w)}${a.correct ? '<span class="right-answer" aria-label="正确">' + icon('CircleCheck', 18) + '</span>' : ''}</div>
 ${!a.correct && a.guess ? '<p class="mistake">你的选择　' + a.guess + '</p>' : ''}
-${example(ex)}</section>`
+${example(ex, ex.bookTitle, -1, w.word)}</section>`
     : '';
   const buttons = a
     ? (a.correct && phase ? btn('correct', '记错了', 'quiet') : '') +
@@ -218,7 +223,7 @@ function showCard(item) {
         '</div>'
       : '';
   const meta = w
-    ? `<div class="phonetic">${w.ipa ? '/' + w.ipa + '/' : ''}${surface.toLowerCase() !== w.word ? '<small>' + escapeText(surface) + '</small>' : ''}</div>`
+    ? `<div class="phonetic">${w.ipa ? '/' + w.ipa + '/' : ''}${sourceForm(surface, w.word)}</div>`
     : '';
   const unknown = `<div class="missing"><span>暂无词典释义</span>${hintFor(surface) ? btn('explain', '结合原句解释' + icon('ArrowRight', 15), 'quiet') : ''}</div>`;
   const content = phrase
@@ -270,8 +275,8 @@ function refineRevision() {
         .replace('当前范围还有 ', '')
         .replace('当前范围已学完，可以切换书籍', '本组已学完');
   }
-  if (main.querySelector('.recovery .blank p') && fault !== 'resumeFail')
-    main.querySelector('.recovery .blank p').remove();
+  const recovery = main.querySelector('.recovery .blank p');
+  if (recovery && fault.endsWith('Load')) recovery.remove();
   if (view === 'finish' && $('.summary p')) {
     const p = $('.summary p');
     if (fault === 'partial') p.textContent = '本组已完成 4 词。';
@@ -282,6 +287,10 @@ function refineRevision() {
 function installRevision() {
   // RD-09 publishes a modal-specific observer. This route owns its full-page controls.
   detailObserver.disconnect();
+  errors.shelfFail[1] = '已导入的书籍仍保留。';
+  errors.readFail[1] = '已保留上次阅读位置。';
+  errors.favoriteFail[1] = '请检查网络后重试。';
+  errors.learnFail[1] = '已提交的进度仍保留。';
   rowMarkup = compactRow;
   openDetail = openWord;
   showDetail = wordPage;
